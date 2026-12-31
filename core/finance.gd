@@ -322,10 +322,15 @@ static func review_wages(career: CareerState) -> String:
 		if club.balance < 0:
 			rate = 0.0 if want > club.wage_level else WAGE_FALL_RED
 		var was: float = club.wage_level
-		club.wage_level = clampf(snappedf(was + (want - was) * rate, 0.001), WAGE_LEVEL_MIN, WAGE_LEVEL_MAX)
+		# Pay stops at the league's top rate, and so does the level: left to climb
+		# out of sight, it would take years to come down when the money dries up.
+		var top := maxf(PlayerGenerator.top_wage_level(club), WAGE_LEVEL_MIN)
+		var level := clampf(snappedf(was + (want - was) * rate, 0.001), WAGE_LEVEL_MIN, WAGE_LEVEL_MAX)
+		club.wage_level = minf(level, top)
 		var pct := roundi((club.wage_level / was - 1.0) * 100.0)
 		if club.id == career.user_club and absi(pct) >= 3:
-			line = "PLAYERS' PAY %s %d%% IN LINE WITH THE CLUB'S INCOME." % ["RISES" if pct > 0 else "FALLS", absi(pct)]
+			line = "PLAYERS' PAY %s %d%% IN LINE WITH %s." % ["RISES" if pct > 0 else "FALLS", absi(pct),
+				"THE LEAGUE'S TOP RATE" if level > top else "THE CLUB'S INCOME"]
 	return line
 
 

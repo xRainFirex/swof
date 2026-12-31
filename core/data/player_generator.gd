@@ -19,6 +19,11 @@ const SQUAD_SIZE := 25
 const WAGE_TOP := 350000.0
 const WAGE_STEP := 5.1
 const WAGE_CAP := 1000000
+## However rich the club, nobody earns more than this many times the going rate:
+## WAGE_TOP's scale times the league's *value* factor, so pay keeps in step with
+## what players are worth there. Without it a long career's success (reputation,
+## country ranking and income all multiply) had a £14M right back on £209K a week.
+static var WAGE_OVER := 1.7
 ## Club-size factor: e^(WAGE_REP * (rep - 80)), clamped.
 const WAGE_REP := 0.035
 const WAGE_REP_MIN := 0.5
@@ -278,6 +283,63 @@ static func squad_shape(formation: String) -> Dictionary:
 	return want
 
 
+## A club's yearly chance of a wonderkid from its youth team: about one in
+## ten seasons, so a division of twelve sees one most years.
+const WONDERKID_CHANCE := 0.1
+## He never starts above this, however good the side he joins.
+const WONDERKID_MAX := 4.3
+
+
+## Once in a while a youngster comes through who can walk into the first team:
+## 17 or 18, as good as the club's eleventh-best player or a little better, with
+## far more to come (still a talent of the club's own size: a League Two
+## wonderkid may make a Premiership player, a giant's may reach 5.0). Joins on
+## top of a full squad if need be. Returns him, or null most years.
+static func wonderkid(career: CareerState, club: Club) -> Player:
+	# His own dice, so the rest of the summer is the same with or without him.
+	var rng := RandomNumberGenerator.new()
+	rng.seed = hash([career.seed, career.season, club.id, "wonderkid"])
+	if rng.randf() >= WONDERKID_CHANCE or club.player_ids.size() >= Transfers.MAX_SQUAD:
+		return null
+	return make_wonderkid(career, club, rng)
+
+
+static func make_wonderkid(career: CareerState, club: Club, rng: RandomNumberGenerator) -> Player:
+	var names := {}
+	var shirts := {}
+	var ratings := []
+	var have := {}
+	for p in career.club_players(club.id):
+		names[p.last_name] = true
+		shirts[p.shirt] = true
+		ratings.append(p.rating)
+		have[p.position] = have.get(p.position, 0) + 1
+	ratings.sort()
+	ratings.reverse()
+	var level: float = ratings[mini(10, ratings.size() - 1)] if not ratings.is_empty() else club_mean(club)
+	# A bought-in galaxy of stars doesn't make the youth team as good.
+	level = minf(level, club_mean(club) + 0.8)
+	# An outfield role the side plays, the shortest of cover first.
+	var roles := Array(Formations.roles(club.selection.formation)).filter(func(r): return r != "GK")
+	var pos: String = roles[rng.randi() % roles.size()]
+	for r in roles:
+		if have.get(r, 0) < have.get(pos, 0) and rng.randf() < 0.5:
+			pos = r
+	var p := new_player(career, club, pos, level, rng.randi_range(17, 18), rng, names)
+	p.rating = clampf(snappedf(level + rng.randf_range(0.0, 0.3), 0.1), MIN_RATING, WONDERKID_MAX)
+	# Less room the nearer the top he already is.
+	var room := rng.randf_range(1.0, 2.0) * clampf((MAX_RATING - p.rating) / 2.5, 0.2, 1.0)
+	p.potential = clampf(snappedf(p.rating + room, 0.1), p.rating, MAX_RATING)
+	reprice(p, club)
+	var no := 12
+	while shirts.has(no):
+		no += 1
+	p.shirt = no
+	career.players[p.id] = p
+	club.player_ids.append(p.id)
+	return p
+
+
 ## Brings a squad up to SQUAD_SIZE with at least MIN_KEEPERS goalkeepers by
 ## adding youth players (17-19, a little below the club's usual level) in the
 ## positions the club's formation is shortest of. Returns the players added.
@@ -316,12 +378,21 @@ static func top_up(career: CareerState, club: Club, rng: RandomNumberGenerator) 
 	return added
 
 
+## A club's pay for its league, country and size, before its own pay level.
+static func _club_rate(club: Club) -> float:
+	return float(World.fin(club.league)["wage"]) * Standing.factor(club.country, "wage") \
+		* clampf(exp(WAGE_REP * (club.reputation - 80)), WAGE_REP_MIN, WAGE_REP_MAX)
+
+
+## The pay level at which a club reaches WAGE_OVER times the going rate.
+static func top_wage_level(club: Club) -> float:
+	return WAGE_OVER * float(World.fin(club.league)["value"]) / maxf(_club_rate(club), 0.001)
+
+
 static func wage_for(rating: float, age: int, club: Club) -> int:
-	var w := WAGE_TOP * pow(WAGE_STEP, rating - MAX_RATING)
-	w *= float(World.fin(club.league)["wage"]) * Standing.factor(club.country, "wage")
-	w *= clampf(exp(WAGE_REP * (club.reputation - 80)), WAGE_REP_MIN, WAGE_REP_MAX)
+	var w := WAGE_TOP * pow(WAGE_STEP, rating - MAX_RATING) * _club_rate(club)
 	# What the club can afford: its wages follow its income (Finance.review_wages).
-	w *= club.wage_level
+	w *= minf(club.wage_level, top_wage_level(club))
 	if age < 21:
 		w *= 0.6
 	elif age < 24:

@@ -109,6 +109,7 @@ func _run() -> void:
 	test_transfers()
 	test_jobs()
 	test_records()
+	test_trophy_room()
 	test_euro_entry()
 	test_kits()
 	test_packs()
@@ -118,6 +119,7 @@ func _run() -> void:
 	test_stadium()
 	test_euro_crowds()
 	test_wage_review()
+	test_wage_ceiling()
 	test_red_sack()
 	test_cpu_sack_grace()
 	test_rest_of_world()
@@ -136,6 +138,7 @@ func _run() -> void:
 	test_fee_controls()
 	test_news()
 	test_potential_and_loans()
+	test_wonderkids()
 	test_long_career_trim()
 	test_save_format()
 	test_world_regions()
@@ -1628,6 +1631,54 @@ func test_long_career_trim() -> void:
 	sm.delete_save(9)
 
 
+func test_wonderkids() -> void:
+	section("wonderkids")
+	var c := _new_career(913)
+	gs.career = c
+	var rng := RandomNumberGenerator.new()
+	rng.seed = 3
+	for id in ["DUM", "HEA", "ESP_RMA"]:
+		var club := c.club(id)
+		for i in 12:
+			var rs := c.club_players(id).map(func(q): return q.rating)
+			rs.sort()
+			rs.reverse()
+			var p := PlayerGenerator.make_wonderkid(c, club, rng)
+			var ok: bool = p.age <= 18 and p.position != "GK" and p.rating >= minf(rs[10], PlayerGenerator.WONDERKID_MAX) - 0.05 and p.rating <= rs[10] + 0.35
+			check(ok, "%s: first-team standard at %d (%.1f, the eleventh man %.1f)" % [id, p.age, p.rating, rs[10]])
+			check(p.potential >= p.rating + 0.2 and p.potential <= PlayerGenerator.MAX_RATING, "%s: with more to come (%.1f)" % [id, p.potential])
+			check(club.player_ids.has(p.id) and c.players[p.id] == p and p.wage > 0 and c.club_players(id).filter(func(q): return q.shirt == p.shirt).size() == 1, "on the books, with his own shirt")
+			c.drop_player(p.id)
+			club.player_ids.erase(p.id)
+	# Rare, but every so often: over the seasons, about one club in ten a year.
+	var n := 0
+	var tries := 0
+	var was := c.season
+	for s in 5:
+		c.season = was + s
+		for club in c.clubs.values():
+			if club.bg or club.player_ids.size() >= Transfers.MAX_SQUAD:
+				continue
+			tries += 1
+			var p := PlayerGenerator.wonderkid(c, club)
+			if p != null:
+				n += 1
+				club.player_ids.erase(p.id)
+				c.players.erase(p.id)
+	c.season = was
+	check(absf(n / float(tries) - PlayerGenerator.WONDERKID_CHANCE) < 0.02, "%d in %d club summers" % [n, tries])
+	# The user's own is reported, and marked in the summer popup.
+	while true:
+		rng.seed = hash([c.seed, c.season, c.user_club, "wonderkid"])
+		if rng.randf() < PlayerGenerator.WONDERKID_CHANCE:
+			break
+		c.season += 1
+	var summer := {"retired": [], "youth": []}
+	var lines := SeasonRollover._players(c, rng, summer)
+	check(lines.any(func(l): return str(l).begins_with("WONDERKID!")), "the news says so")
+	check(summer.has("wonderkid") and summer["youth"].has(summer["wonderkid"]) and c.player(summer["wonderkid"]).club_id == c.user_club, "and he's in the summer popup")
+
+
 func test_potential_and_loans() -> void:
 	section("potential, development, squad news, loan keepers")
 	var c := _new_career(61)
@@ -2244,7 +2295,7 @@ func test_wage_review() -> void:
 	var c := _new_career(8)
 	for cl in c.clubs.values():
 		cl.fin = Finance.blank_ledger()
-	var rich := c.club("ESP_RMA")
+	var rich := c.club("POR_SLB")
 	var poor := c.club("STJ")
 	var user := c.club(c.user_club)
 	var rich_bill := Finance.weekly_wages(c, rich) * 52.0
@@ -2276,7 +2327,7 @@ func test_wage_review() -> void:
 	check(Finance.wage_target(rich, 1e9) == Finance.WAGE_SHARE * 1e9, "60%% of income where running costs allow")
 	var run_y := Finance.weekly_running(poor) * 52.0
 	check(absf(Finance.wage_target(poor, run_y) - Finance.WAGE_FLOOR * run_y) < 1.0, "less where they don't (down to the floor)")
-	var p: Player = c.club_players("ESP_RMA")[3]
+	var p: Player = c.club_players("POR_SLB")[3]
 	var before := p.wage
 	PlayerGenerator.reprice(p, rich)
 	check(p.wage > before, "repriced players at the rich club earn more (%d -> %d)" % [before, p.wage])
@@ -2333,6 +2384,34 @@ func test_wage_review() -> void:
 	rng.seed = 4
 	Transfers.ai_list(c, rng)
 	check(listed.call() >= 3, "deep in the red: a fire sale (%d listed)" % listed.call())
+
+
+## Pay keeps in step with what players are worth, however rich the club gets.
+func test_wage_ceiling() -> void:
+	section("wage ceiling")
+	var c := _new_career(912)
+	var ran := c.club("RAN")
+	var usual := PlayerGenerator.wage_for(4.2, 24, ran)
+	check(ran.wage_level < PlayerGenerator.top_wage_level(ran), "a new career's pay is under the ceiling")
+	# Years of winning everything: a giant's reputation, money pouring in.
+	ran.reputation = 95
+	ran.wage_level = 3.0
+	var rich := PlayerGenerator.wage_for(4.2, 24, ran)
+	var worth := PlayerGenerator.value_for(4.2, 24, ran)
+	check(rich > usual and rich <= 100000, "a 4.2 player at an all-conquering Rangers: £%d a week, not £200K (was £%d)" % [rich, usual])
+	check(rich * 52 < worth * 0.5, "a year's pay is under half his value (£%d)" % worth)
+	check(PlayerGenerator.wage_for(4.8, 27, ran) > rich * 2, "stars still earn much more")
+	var giant := c.club("ENG_LIV")
+	giant.reputation = 95
+	giant.wage_level = 3.0
+	check(PlayerGenerator.wage_for(4.2, 24, giant) > rich * 2, "and England's giants still pay more than Scotland's")
+	# The pay level stops there too, so it can come down as soon as income does.
+	ran.fin = Finance.blank_ledger()
+	ran.fin["europe"] = roundi(Finance.weekly_wages(c, ran) * 52.0 * 10.0)
+	ran.fin_history = []
+	ran.balance = 1000000
+	Finance.review_wages(c)
+	check(ran.wage_level <= PlayerGenerator.top_wage_level(ran) + 0.001, "the pay level is held at the ceiling (x%.2f)" % ran.wage_level)
 
 
 func test_transfer_pull() -> void:
@@ -3332,6 +3411,53 @@ func _check_offer_limits() -> void:
 	c.manager["unemployed"] = false
 	Jobs.next_filter(c)
 	check(Jobs.filter(c) == "all", "filter cycles back to all")
+
+
+## The trophy room: everything won, at every club, and only what the manager won.
+func test_trophy_room() -> void:
+	section("trophy room")
+	var c := _new_career(911)
+	gs.career = c
+	check(ManagementRecord.trophy_list(c).is_empty() and ManagementRecord.trophy_groups(c).is_empty(), "a new manager has won nothing")
+	# Earlier seasons, stored as they are at each rollover.
+	var past := func(season: int, club: String, name: String, comps: Array, kinds: Array, nat := false) -> Dictionary:
+		return {"season": season, "club": club, "club_name": name, "national": nat, "comps": comps, "trophies": kinds}
+	var won := func(name: String) -> Dictionary: return {"name": name, "result": "WINNERS", "won": true}
+	var s := c.season
+	c.history = [
+		{"record": past.call(s - 3, "DUM", "Dumbarton", [won.call("LEAGUE TWO"), {"name": "SCOTTISH CUP", "result": "SEMI-FINAL", "won": false}], ["league"]), "nat_records": []},
+		{"record": past.call(s - 2, "DUM", "Dumbarton", [{"name": "LEAGUE ONE", "result": "2ND", "won": false}, won.call("SCOTTISH CUP"), won.call("PLAY-OFF")], ["cup", "star"]),
+			"nat_records": [past.call(s - 2, "NAT_SCO", "Scotland", [won.call("WORLD CUP")], ["cup"], true)]},
+	]
+	var list := ManagementRecord.trophy_list(c)
+	check(list.map(func(t): return t["name"]) == ["LEAGUE TWO", "SCOTTISH CUP", "PLAY-OFF", "WORLD CUP"], "every trophy, oldest first")
+	check(list.map(func(t): return t["kind"]) == ["league", "cup", "star", "cup"], "each with its own kind of trophy")
+	# A cup won, then a move mid-season to a club that had already won one.
+	var cups := c.comps.values().filter(func(x): return x.kind == "cup" and x.id in ["SC", "LC"])
+	check(cups.size() == 2, "Scotland's two cups")
+	for cup in cups:
+		var f: Fixture = c.add_fixture(cup, 99, "FINAL", c.date, "HEA", "CEL")
+		f.played = true
+		f.hg = 1 if cup.id == "SC" else 0
+		f.ag = 1 - f.hg
+		cup.data["winner"] = "HEA" if cup.id == "SC" else "CEL"
+	check(ManagementRecord.compute(c)["trophies"] == ["cup"], "this season's cup counts at once")
+	c.manager["offers"] = [{"club": "CEL", "exp": c.date + 10}]
+	check(Jobs.accept(c, "CEL") == "", "a move mid-season")
+	var rec := ManagementRecord.compute(c)
+	check((rec["trophies"] as Array).is_empty() and rec["comps"].any(func(x): return x["won"]), "what the new club won before him is on its record, but isn't his")
+	list = ManagementRecord.trophy_list(c)
+	check(list.size() == 5 and list[-1]["name"] == "SCOTTISH CUP" and list[-1]["club"] == "HEA", "the cup won at the old club is still his")
+	# Sacked: the club's later wins aren't his.
+	Jobs.sack(c, "IN A TEST")
+	c.comps["SC"].data["winner"] = "CEL"
+	check(ManagementRecord.trophy_list(c).size() == 5, "nor is anything won after the sack")
+	var groups := ManagementRecord.trophy_groups(c)
+	check(groups.map(func(g): return g["name"]) == ["LEAGUE TWO", "SCOTTISH CUP", "WORLD CUP", "PLAY-OFF"], "shelves: leagues, cups, national teams, play-offs")
+	check(groups[1]["wins"].size() == 2 and int(groups[1]["wins"][0]["season"]) == s, "a competition's wins together, newest first")
+	# Survives a save.
+	var back := CareerState.from_dict(JSON.parse_string(JSON.stringify(c.to_dict())))
+	check(ManagementRecord.trophy_list(back).size() == 5, "kept in the save")
 
 
 func test_records() -> void:

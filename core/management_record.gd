@@ -13,8 +13,11 @@ const CUP_LABEL := {"LC": "LEAGUE CUP", "SC": "SCOTTISH CUP"}
 const EST_MINS := 75
 
 
-static func compute(career: CareerState) -> Dictionary:
-	var club := career.club(career.user_club)
+## How a club got on in each competition: {comps: [{name, result, won}],
+## trophies: a kind for each one won, in the same order}. Wins that aren't the
+## manager's (`theirs`: Callable(name) -> bool) are marked "mine": false and
+## bring no trophy.
+static func _club_comps(career: CareerState, club: Club, theirs := Callable()) -> Dictionary:
 	var comps := []
 	var trophies := []
 
@@ -24,7 +27,10 @@ static func compute(career: CareerState) -> Dictionary:
 		var champs := pos == 1 and Playoffs.league_done(career, league.id)
 		comps.append({"name": league.name.trim_prefix("SCOTTISH "), "result": "CHAMPIONS" if champs else ordinal(pos), "won": champs})
 		if champs:
-			trophies.append("league")
+			if theirs.is_valid() and theirs.call(comps[-1]["name"]):
+				comps[-1]["mine"] = false
+			else:
+				trophies.append("league")
 
 	var conf: String = World.country(club.country).get("conf", World.UEFA)
 	var abroad: Array = career.country_comps(conf) + career.country_comps("FIFA") if conf != World.UEFA else career.country_comps("FIFA")
@@ -40,10 +46,105 @@ static func compute(career: CareerState) -> Dictionary:
 			continue
 		var name: String = CUP_LABEL.get(id, comp.name)
 		var result := comp_result(career, comp, club.id, mine)
-		if result == "WINNERS":
-			trophies.append("cup" if comp.kind in ["cup", "euro", "cont"] else "star")
 		comps.append({"name": name, "result": result, "won": result == "WINNERS"})
+		if result == "WINNERS":
+			if theirs.is_valid() and theirs.call(name):
+				comps[-1]["mine"] = false
+			else:
+				trophies.append("cup" if comp.kind in ["cup", "euro", "cont"] else "star")
+	return {"comps": comps, "trophies": trophies}
 
+
+## The user's club this season, leaving out what it won without him: before he
+## took over (manager["rec_start"]) or after he was sacked (manager["rec_end"]),
+## each {season, club, won: [competition names won by then]}.
+static func _my_comps(career: CareerState) -> Dictionary:
+	var start: Dictionary = career.manager.get("rec_start", {})
+	var end: Dictionary = career.manager.get("rec_end", {})
+	var before := []
+	if int(start.get("season", -1)) == career.season and start["club"] == career.user_club:
+		before = start["won"]
+	var out: bool = career.manager.get("unemployed", false) and not end.is_empty()
+	var by_end: Array = end["won"] if out and int(end["season"]) == career.season else []
+	return _club_comps(career, career.club(career.user_club), func(name: String) -> bool:
+		return before.has(name) or (out and not by_end.has(name)))
+
+
+## Names of the competitions won in a _club_comps result (only the manager's).
+static func _won_names(res: Dictionary) -> Array:
+	return res["comps"].filter(func(c): return c["won"] and c.get("mine", true)).map(func(c): return c["name"])
+
+
+## Sacked: anything the club wins from here on isn't his.
+static func mark_sacked(career: CareerState) -> void:
+	career.manager["rec_end"] = {"season": career.season, "club": career.user_club, "won": _won_names(_my_comps(career))}
+
+
+## Off to a new club, called before user_club changes. The season's record will
+## be the new club's, so trophies already won this season are kept in
+## manager["rec_left"], and those the new club has already won are noted.
+static func mark_move(career: CareerState, to: Club) -> void:
+	var left: Array = career.manager.get("rec_left", [])
+	var old := career.club(career.user_club)
+	var mine := _my_comps(career)
+	left.append_array(_trophies_of({"season": career.season, "club": old.id, "club_name": old.name,
+		"comps": mine["comps"], "trophies": mine["trophies"]}))
+	career.manager["rec_left"] = left
+	career.manager["rec_start"] = {"season": career.season, "club": to.id, "won": _won_names(_club_comps(career, to))}
+	career.manager.erase("rec_end")
+
+
+## The trophies in one season's record, as trophy room entries.
+static func _trophies_of(rec: Dictionary) -> Array:
+	var out := []
+	var kinds: Array = rec.get("trophies", [])
+	for c in rec.get("comps", []):
+		if c["won"] and c.get("mine", true) and out.size() < kinds.size():
+			out.append({"season": int(rec["season"]), "name": c["name"], "kind": kinds[out.size()],
+				"club": rec["club"], "club_name": rec["club_name"], "national": rec.get("national", false)})
+	return out
+
+
+## Every trophy the manager has won, with all his clubs and national teams,
+## oldest first: [{season, name, kind (league / cup / star, a play-off), club,
+## club_name, national}].
+static func trophy_list(career: CareerState) -> Array:
+	var out: Array = (career.manager.get("rec_left", []) as Array).duplicate()
+	for r in all_records(career) + national_records(career):
+		out.append_array(_trophies_of(r))
+	# Sorting isn't stable, so ties go by where they were.
+	var idx := range(out.size())
+	idx.sort_custom(func(a, b): return int(out[a]["season"]) < int(out[b]["season"]) if int(out[a]["season"]) != int(out[b]["season"]) else a < b)
+	return idx.map(func(i): return out[i])
+
+
+## The trophy room's shelves: one entry per competition, league titles first,
+## then cups, national-team trophies and play-offs, most won first:
+## [{name, kind, national, wins: [trophy_list entries, newest first]}].
+static func trophy_groups(career: CareerState) -> Array:
+	var by := {}
+	for t in trophy_list(career):
+		var key := "%s|%s|%s" % [t["name"], t["kind"], t["national"]]
+		if not by.has(key):
+			by[key] = {"name": t["name"], "kind": t["kind"], "national": t["national"], "wins": []}
+		by[key]["wins"].push_front(t)
+	var out: Array = by.values()
+	var rank := func(g: Dictionary) -> int:
+		return 2 if g["national"] else {"league": 0, "cup": 1}.get(g["kind"], 3)
+	out.sort_custom(func(a, b):
+		if rank.call(a) != rank.call(b):
+			return rank.call(a) < rank.call(b)
+		if a["wins"].size() != b["wins"].size():
+			return a["wins"].size() > b["wins"].size()
+		return a["name"] < b["name"])
+	return out
+
+
+static func compute(career: CareerState) -> Dictionary:
+	var club := career.club(career.user_club)
+	var res := _my_comps(career)
+	var comps: Array = res["comps"]
+	var trophies: Array = res["trophies"]
 	var all := _tally(career.club_fixtures(club.id), club.id)
 
 	var top := {}

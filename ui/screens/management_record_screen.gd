@@ -7,8 +7,10 @@ extends Screen
 ## the best players and runs across every season under this manager.
 ## CLUB | NATIONAL TEAM tabs switch between the club record and the national
 ## team's (shown once the manager has had a national job).
+## TROPHY ROOM shows everything won, with every club and national team.
 ## params: index (record to show; default latest), then (screen for EXIT;
-## default hub), all (true = the all-time page), nat (true = national team)
+## default hub), all (true = the all-time page), nat (true = national team),
+## room (true = the trophy room)
 
 const LAVENDER := Color("a898f0")
 
@@ -21,6 +23,9 @@ var next_btn: SwosButton
 
 
 func _ready() -> void:
+	if params.get("room", false):
+		_trophy_room()
+		return
 	national = params.get("nat", false)
 	records = ManagementRecord.national_records(career()) if national else ManagementRecord.all_records(career())
 	index = clampi(int(params.get("index", records.size() - 1)), 0, maxi(0, records.size() - 1))
@@ -43,6 +48,7 @@ func _ready() -> void:
 		var q := params.duplicate()
 		q["all"] = true
 		Router.goto("record", q), 18))
+	_room_btn(foot, 18)
 	expand(btn(foot, "EXIT", Pal.RED, func(): Router.goto(params.get("then", "hub")), 18))
 	_update_arrows()
 
@@ -87,7 +93,99 @@ func _all_time() -> void:
 		var q := params.duplicate()
 		q.erase("all")
 		Router.goto("record", q), 22))
+	_room_btn(foot, 22)
 	expand(btn(foot, "EXIT", Pal.RED, func(): Router.goto(params.get("then", "hub")), 22))
+
+
+func _room_btn(foot: Control, h: int) -> void:
+	expand(btn(foot, "TROPHIES" if Ui.phone else "TROPHY ROOM", Pal.AMBER, func():
+		var q := params.duplicate()
+		q["room"] = true
+		Router.goto("record", q), h))
+
+
+## The trophy room: a cabinet with everything won on its shelves, then each
+## competition with the seasons and clubs. PC: the cabinet beside the list.
+func _trophy_room() -> void:
+	var groups := ManagementRecord.trophy_groups(career())
+	var root := make_root(3, 3, Ui.pc)
+	bar(root, "TROPHY ROOM OF %s" % str(career().manager.get("name", "")).to_upper(), Pal.TITLE, Pal.TITLE_TEXT, 16)
+	var left: Control
+	var list: VBoxContainer
+	if Ui.pc:
+		var cols := columns(root, [1.0, 1.0])
+		left = scroll_list(cols[0], 2)
+		list = scroll_list(cols[1], 1)
+	else:
+		list = scroll_list(root, 1)
+		left = list
+	var kinds := []
+	var n := {"league": 0, "cup": 0, "star": 0}
+	for g in groups:
+		for t in g["wins"]:
+			kinds.append(g["kind"])
+			n[g["kind"]] += 1
+	label(left, "%d LEAGUE TITLE%s   %d CUP%s   %d PLAY-OFF%s" % [n["league"], "" if n["league"] == 1 else "S",
+		n["cup"], "" if n["cup"] == 1 else "S", n["star"], "" if n["star"] == 1 else "S"], Pal.YELLOW, HORIZONTAL_ALIGNMENT_CENTER)
+	var cabinet := DrawBox.new(CABINET_SHELF * 2 + 4, _draw_cabinet.bind(kinds))
+	# As many shelves as the width needs (at least two, so it's never a sliver).
+	cabinet.resized.connect(func():
+		cabinet.custom_minimum_size.y = maxi(2, ceili(kinds.size() / float(_per_shelf(cabinet.size.x)))) * CABINET_SHELF + 4)
+	left.add_child(cabinet)
+	if groups.is_empty():
+		spacer(list, 6)
+		label(list, "NO TROPHIES YET", Color.WHITE, HORIZONTAL_ALIGNMENT_CENTER)
+		label(list, "WIN A LEAGUE, A CUP OR A PLAY-OFF AND IT GOES ON THE SHELF.", Pal.DIM, HORIZONTAL_ALIGNMENT_CENTER)
+	for g in groups:
+		if list.get_child_count() > 0:
+			spacer(list, 4)
+		var wins: Array = g["wins"]
+		bar(list, str(g["name"]) + ("  x%d" % wins.size() if wins.size() > 1 else ""),
+			{"league": Pal.AMBER, "cup": Pal.BLUE}.get(g["kind"], Pal.PURPLE), Color.WHITE, 13, true)
+		for t in wins:
+			list.add_child(CellRow.new([
+				{"x": 0, "w": 62, "t": Fmt.season(int(t["season"])), "bg": Pal.PANEL_DARK, "al": Retro.CENTER, "pad": 0},
+				{"x": 64, "w": 0, "t": str(t["club_name"]).to_upper(), "bg": Pal.PANEL},
+			], 13))
+	var foot := hrow(root, 3)
+	expand(btn(foot, "BACK", Pal.BLUE, func():
+		var q := params.duplicate()
+		q.erase("room")
+		Router.goto("record", q), 22))
+	expand(btn(foot, "EXIT", Pal.RED, func(): Router.goto(params.get("then", "hub")), 22))
+
+
+const CABINET_SHELF := 30
+const CABINET_STEP := 24
+
+
+static func _per_shelf(w: float) -> int:
+	return maxi(1, int((w - 12) / CABINET_STEP))
+
+
+## The cabinet: dark wood, a shelf per row, each row of trophies centred.
+func _draw_cabinet(ci: Control, kinds: Array) -> void:
+	var wood := Color("6a3c18")
+	Retro.bevel(ci, Rect2(Vector2.ZERO, ci.size), wood)
+	var per := _per_shelf(ci.size.x)
+	for s in int((ci.size.y - 4) / CABINET_SHELF):
+		var y := 4.0 + s * CABINET_SHELF
+		ci.draw_rect(Rect2(4, y, ci.size.x - 8, CABINET_SHELF - 4), Color("24120a"))
+		var row := kinds.slice(s * per, (s + 1) * per)
+		var x := floorf((ci.size.x - row.size() * CABINET_STEP) / 2.0) + 3
+		for i in row.size():
+			_draw_trophy(ci, Vector2(x + i * CABINET_STEP, y + CABINET_SHELF - 22), row[i])
+
+
+## A gold cup for a league title, silver for a cup, a star for a play-off win.
+func _draw_trophy(ci: Control, pos: Vector2, kind: String) -> void:
+	match kind:
+		"league":
+			Retro.pattern(ci, pos, CUP, {"o": Pal.GOLD, "d": Pal.GOLD.darkened(0.45)}, 2)
+		"cup":
+			Retro.pattern(ci, pos, CUP, {"o": Color("d8dce8"), "d": Color("8088a0")}, 2)
+		_:
+			Retro.icon(ci, pos + Vector2(2, 2), "star", 2)
 
 
 ## CLUB | NATIONAL TEAM, once the manager has had a national job.
@@ -166,15 +264,7 @@ func _draw_page(ci: Control) -> void:
 	var tw := 24
 	var tx := floorf((w - trophies.size() * tw) / 2.0)
 	for i in trophies.size():
-		var kind: String = trophies[i]
-		var pos := Vector2(tx + i * tw + 3, y)
-		match kind:
-			"league":
-				Retro.pattern(ci, pos, CUP, {"o": Pal.GOLD, "d": Pal.GOLD.darkened(0.45)}, 2)
-			"cup":
-				Retro.pattern(ci, pos, CUP, {"o": Color("d8dce8"), "d": Color("8088a0")}, 2)
-			_:
-				Retro.icon(ci, pos + Vector2(2, 2), "star", 2)
+		_draw_trophy(ci, Vector2(tx + i * tw + 3, y), trophies[i])
 	y += 26
 
 	_centre(ci, y, "%s SEASON" % Fmt.season(int(rec["season"])), Color.WHITE, 16)

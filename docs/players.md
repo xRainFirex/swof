@@ -33,6 +33,8 @@
   - The season's best for goals, assists, clean sheets and man of the match awards.
   - The longest runs of wins, draws and defeats, and your career total.
   - **ALL-TIME** lists the top 10 scorers, assist-makers, clean-sheet keepers, man of the match winners and appearance-makers across every season under this manager, plus the best runs and total trophies.
+  - **TROPHY ROOM** (TROPHIES on a phone; `ManagementRecord.trophy_list`, `trophy_groups`) shows everything the manager has won, with every club and national team: a cabinet (gold cups for league titles, silver for cups, stars for play-offs), then each competition with the seasons and clubs, newest first. On PC the cabinet sits beside the list. It's built from the stored season records, so older careers fill it straight away.
+	- Changing clubs mid-season keeps the trophies already won that season (`manager["rec_left"]`) and leaves out those the new club won before he came (`rec_start`). After a sacking, what the club goes on to win isn't his (`rec_end`).
   - Only club games under the manager count: national-team games are left out (`ManagementRecord.club_row`), and when he takes over a club, or signs a player, mid-season, the season so far is noted (`ManagementRecord.mark_joined`, `manager["rec_base"]`) and left out. Clean sheets count for goalkeepers only.
 	- Each table shows appearances next to the stat.
 	- Scorers and assists also show goals / assists per 90 minutes. Clean sheets and man of the match show a share per game; appearances show total minutes.

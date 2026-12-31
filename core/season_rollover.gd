@@ -332,7 +332,8 @@ static func _standing_news(career: CareerState, ranked_before: Array, rep_change
 
 ## Age, develop, retire and top up every squad. Returns news lines for the
 ## user's club: who retired and which youngsters joined. `summer` gets the same
-## as data: retired [{name, age, pos}] and youth [player ids].
+## as data: retired [{name, age, pos}], youth [player ids] and, in a rare summer,
+## wonderkid (the id of the one who is).
 static func _players(career: CareerState, rng: RandomNumberGenerator, summer: Dictionary = {}) -> Array:
 	var retired := []
 	for club in career.clubs.values():
@@ -374,6 +375,15 @@ static func _players(career: CareerState, rng: RandomNumberGenerator, summer: Di
 		club.player_ids = keep
 		# Emergency youth call-ups go back first, then the squad is topped up.
 		SquadCover.ensure(career, club, rng)
+		var star := PlayerGenerator.wonderkid(career, club)
+		if star != null:
+			if club.id == career.user_club:
+				retired.append("WONDERKID! %s (%d, %s) JOINS FROM THE YOUTH TEAM, READY FOR THE FIRST TEAM" % [star.display_name(), star.age, star.position])
+				if summer.has("youth"):
+					summer["youth"].append(star.id)
+					summer["wonderkid"] = star.id
+			elif star.rating >= 4.0 or (club.country == career.club(career.user_club).country and club.tier == 1):
+				career.add_news("%s HAVE A WONDERKID: %s (%d, %s) IS IN THE FIRST TEAM ALREADY" % [club.name, star.display_name(), star.age, star.position], true)
 		for p in PlayerGenerator.top_up(career, club, rng):
 			if club.id == career.user_club:
 				retired.append("%s (%d, %s) JOINS FROM THE YOUTH TEAM" % [p.display_name(), p.age, p.position])

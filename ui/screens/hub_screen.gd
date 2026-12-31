@@ -125,8 +125,11 @@ func _summer_popup() -> void:
 	if not youth.is_empty():
 		bar(v, "FROM THE YOUTH TEAM", Pal.GREEN.darkened(0.2), Color.WHITE, 12, true)
 		for p in youth:
+			var star: bool = p.id == int(s.get("wonderkid", -1))
+			if star:
+				label(v, "A WONDERKID! HE'S READY FOR THE FIRST TEAM.", Pal.GOLD, HORIZONTAL_ALIGNMENT_CENTER)
 			var row := CellRow.new([
-				{"x": 0, "w": -104, "t": ("%s %s" % [p.first_name, p.last_name]).to_upper(), "bg": Pal.CYAN},
+				{"x": 0, "w": -104, "t": ("%s %s" % [p.first_name, p.last_name]).to_upper(), "bg": Pal.GOLD.darkened(0.25) if star else Pal.CYAN},
 				{"xr": 102, "w": 26, "t": p.position, "bg": Pal.PANEL, "al": Retro.CENTER, "pad": 0},
 				{"xr": 74, "w": 26, "t": "%.1f" % p.rating, "bg": Pal.CELL, "al": Retro.CENTER, "pad": 0},
 				{"xr": 46, "w": 0, "t": "AGE %d" % p.age, "bg": Pal.PANEL, "al": Retro.RIGHT},

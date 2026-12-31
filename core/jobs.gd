@@ -401,6 +401,7 @@ static func _unemployed_offers(career: CareerState, rng: RandomNumberGenerator) 
 
 static func sack(career: CareerState, why: String) -> void:
 	var club := career.club(career.user_club)
+	ManagementRecord.mark_sacked(career)
 	career.manager["unemployed"] = true
 	career.manager["out_since"] = career.date
 	_set_rep(career, rep(career) - 8)
@@ -428,6 +429,7 @@ static func accept(career: CareerState, club_id: String) -> String:
 	if managing(career):
 		sack_quietly(career)
 	var club := career.club(club_id)
+	ManagementRecord.mark_move(career, club)
 	career.user_club = club_id
 	# The manager's country is always in full: any background part of it
 	# (lower divisions, or all of it) comes to life.

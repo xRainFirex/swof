@@ -443,6 +443,8 @@ func _run_tour(dir: String) -> void:
 	await _shot(dir, "25_next_season_squad")
 	Router.goto("record", {"all": true})
 	await _shot(dir, "26_record_all_time")
+	Router.goto("record", {"room": true})
+	await _shot(dir, "26b_trophy_room")
 	Router.goto("settings", {"back": "hub"})
 	await _shot(dir, "27_settings")
 	Router.goto("feedback", {"kind": "bug", "back_params": {"back": "hub"}})
