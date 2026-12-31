@@ -27,6 +27,15 @@ func _ready() -> void:
 	_box = DrawBox.new(60, _paint)
 	root.add_child(_box)
 	spacer(root)
+	# A browser build has no threads: the job runs right here, so get this
+	# screen drawn first.
+	if OS.has_feature("nothreads"):
+		for i in 3:
+			await get_tree().process_frame
+	_start()
+
+
+func _start() -> void:
 	# Nothing may be mid-write when the thread takes over.
 	SaveManager.wait()
 	var save := GameState.autosave

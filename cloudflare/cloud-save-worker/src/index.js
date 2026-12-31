@@ -47,72 +47,92 @@ async function owner(code) {
   return [...new Uint8Array(digest)].map((b) => b.toString(16).padStart(2, "0")).join("");
 }
 
+// The browser version of the game is on another site (itch.io), so its requests
+// need these headers, and the browser asks first with OPTIONS. Open to any site:
+// there are no cookies or logins here, only the headers checked below.
+const CORS = {
+  "Access-Control-Allow-Origin": "*",
+  "Access-Control-Allow-Methods": "GET, POST, PUT, DELETE, OPTIONS",
+  "Access-Control-Allow-Headers": "Content-Type, X-SWOF-Key, X-SWOF-Cloud, X-SWOF-Meta",
+  "Access-Control-Expose-Headers": "X-SWOF-Meta",
+  "Access-Control-Max-Age": "86400",
+};
+
 export default {
   async fetch(request, env) {
-    if (env.APP_KEY && request.headers.get("X-SWOF-Key") !== env.APP_KEY) {
-      return reply(403, { ok: false, error: "bad key" });
+    if (request.method === "OPTIONS") {
+      return new Response(null, { status: 204, headers: CORS });
     }
-    const code = (request.headers.get("X-SWOF-Cloud") || "").toUpperCase().replace(/[^A-Z0-9]/g, "");
-    if (code.length < 16) {
-      return reply(400, { ok: false, error: "bad cloud code" });
-    }
-    const ip = request.headers.get("CF-Connecting-IP") || "unknown";
-    if (limited(ip)) {
-      return reply(429, { ok: false, error: "too many requests - try again later" });
-    }
-    const m = new URL(request.url).pathname.match(/^\/saves(?:\/(\d))?\/?$/);
-    if (!m) {
-      return reply(404, { ok: false, error: "not found" });
-    }
-    const prefix = (await owner(code)) + "/";
-
-    if (m[1] === undefined) {
-      if (request.method !== "GET") {
-        return reply(405, { ok: false, error: "GET only" });
-      }
-      const listed = await env.SAVES.list({ prefix, include: ["customMetadata"] });
-      const slots = listed.objects.map((o) => ({
-        slot: Number(o.key.slice(prefix.length).replace(/\D/g, "")),
-        size: o.size,
-        uploaded: o.uploaded.toISOString(),
-        meta: (o.customMetadata && o.customMetadata.meta) || "",
-      }));
-      return reply(200, { ok: true, slots });
-    }
-
-    const key = `${prefix}slot_${m[1]}.sav`;
-    switch (request.method) {
-      case "GET": {
-        const obj = await env.SAVES.get(key);
-        if (!obj) {
-          return reply(404, { ok: false, error: "nothing in that slot" });
-        }
-        return new Response(obj.body, {
-          headers: {
-            "content-type": "application/octet-stream",
-            "X-SWOF-Meta": (obj.customMetadata && obj.customMetadata.meta) || "",
-          },
-        });
-      }
-      case "PUT": {
-        if (Number(request.headers.get("content-length") || 0) > MAX_BYTES) {
-          return reply(413, { ok: false, error: "save too big" });
-        }
-        const body = await request.arrayBuffer();
-        if (body.byteLength > MAX_BYTES) {
-          return reply(413, { ok: false, error: "save too big" });
-        }
-        if (new TextDecoder().decode(body.slice(0, 4)) !== MAGIC) {
-          return reply(400, { ok: false, error: "not a save file" });
-        }
-        const meta = (request.headers.get("X-SWOF-Meta") || "").slice(0, MAX_META);
-        await env.SAVES.put(key, body, { customMetadata: { meta } });
-        return reply(200, { ok: true });
-      }
-      case "DELETE":
-        await env.SAVES.delete(key);
-        return reply(200, { ok: true });
-    }
-    return reply(405, { ok: false, error: "GET, PUT or DELETE" });
+    const res = await handle(request, env);
+    for (const [k, v] of Object.entries(CORS)) res.headers.set(k, v);
+    return res;
   },
 };
+
+async function handle(request, env) {
+  if (env.APP_KEY && request.headers.get("X-SWOF-Key") !== env.APP_KEY) {
+    return reply(403, { ok: false, error: "bad key" });
+  }
+  const code = (request.headers.get("X-SWOF-Cloud") || "").toUpperCase().replace(/[^A-Z0-9]/g, "");
+  if (code.length < 16) {
+    return reply(400, { ok: false, error: "bad cloud code" });
+  }
+  const ip = request.headers.get("CF-Connecting-IP") || "unknown";
+  if (limited(ip)) {
+    return reply(429, { ok: false, error: "too many requests - try again later" });
+  }
+  const m = new URL(request.url).pathname.match(/^\/saves(?:\/(\d))?\/?$/);
+  if (!m) {
+    return reply(404, { ok: false, error: "not found" });
+  }
+  const prefix = (await owner(code)) + "/";
+
+  if (m[1] === undefined) {
+    if (request.method !== "GET") {
+      return reply(405, { ok: false, error: "GET only" });
+    }
+    const listed = await env.SAVES.list({ prefix, include: ["customMetadata"] });
+    const slots = listed.objects.map((o) => ({
+      slot: Number(o.key.slice(prefix.length).replace(/\D/g, "")),
+      size: o.size,
+      uploaded: o.uploaded.toISOString(),
+      meta: (o.customMetadata && o.customMetadata.meta) || "",
+    }));
+    return reply(200, { ok: true, slots });
+  }
+
+  const key = `${prefix}slot_${m[1]}.sav`;
+  switch (request.method) {
+    case "GET": {
+      const obj = await env.SAVES.get(key);
+      if (!obj) {
+        return reply(404, { ok: false, error: "nothing in that slot" });
+      }
+      return new Response(obj.body, {
+        headers: {
+          "content-type": "application/octet-stream",
+          "X-SWOF-Meta": (obj.customMetadata && obj.customMetadata.meta) || "",
+        },
+      });
+    }
+    case "PUT": {
+      if (Number(request.headers.get("content-length") || 0) > MAX_BYTES) {
+        return reply(413, { ok: false, error: "save too big" });
+      }
+      const body = await request.arrayBuffer();
+      if (body.byteLength > MAX_BYTES) {
+        return reply(413, { ok: false, error: "save too big" });
+      }
+      if (new TextDecoder().decode(body.slice(0, 4)) !== MAGIC) {
+        return reply(400, { ok: false, error: "not a save file" });
+      }
+      const meta = (request.headers.get("X-SWOF-Meta") || "").slice(0, MAX_META);
+      await env.SAVES.put(key, body, { customMetadata: { meta } });
+      return reply(200, { ok: true });
+    }
+    case "DELETE":
+      await env.SAVES.delete(key);
+      return reply(200, { ok: true });
+  }
+  return reply(405, { ok: false, error: "GET, PUT or DELETE" });
+}

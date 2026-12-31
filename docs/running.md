@@ -77,3 +77,16 @@ Raise `application/version` in the preset along with the Android `version/code`,
 `Ui.safe_margins` brings the screens in from the notch and home bar, on iPhones only; the globe still fills the whole display. `--notch` fakes one for previews: `godot --path . --resolution 540x1170 -- --shots=C:/some/dir --phone --notch`.
 
 `.gitignore` keeps `builds/`, `private/`, `.godot/` (which holds the export passwords), signing keys and Cloudflare's local account cache off GitHub. Check any new folder with secrets in it is listed there before pushing.
+
+## Web build
+The **Web** preset makes the browser version for itch.io (iPhone players too, as they can't install an app file). It needs Godot's `web_nothreads_release.zip` export template. Export it to an empty folder, copy `audio/hero.mp3` and `audio/music.mp3` in beside `index.html`, and zip the folder's **contents**, so `index.html` is at the top as itch.io wants:
+```
+godot --headless --path . --export-release Web C:/some/dir/index.html
+```
+To try it, serve the folder (`python -m http.server 8765 --bind 127.0.0.1`), as it won't run from a file. What's different in a browser (`Ui.is_web()`):
+- **No threads** (they need page headers that Safari and itch.io don't handle well), so building the world and the summer hold up the page; `LoadingScreen` draws itself first.
+- **Layout** follows the window's shape: landscape gets PC, portrait phone or tablet, and it swaps when the window turns (`Ui.web_layout`, `_web_reshape` in `main.gd`).
+- **Even pixels:** a script in the preset's `html/head_include` picks the canvas size. If a whole-number scale would leave more than an eighth of the page empty, the game is drawn at the next scale up and the browser shrinks it smoothly. Stretching by a fraction instead makes the font's strokes uneven.
+- **Music** is played by the page from the two mp3s (`Music.WEB_PLAYER`), not packed in the game.
+- **Saves** are in the browser's storage, which Safari may clear after a week or so without a visit. The game also saves when its tab is hidden.
+- **Cloud saves and feedback** need the CORS headers in both Workers, so deploy them again after changing those (`docs/online.md`).

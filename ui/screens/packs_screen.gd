@@ -29,7 +29,10 @@ func _ready() -> void:
 	# The system's own file picker (phones too): no storage permission needed.
 	if DisplayServer.has_feature(DisplayServer.FEATURE_NATIVE_DIALOG_FILE):
 		btn(root, "IMPORT FILE", Pal.GREEN, _pick_file, 24)
-	btn(root, "IMPORT FROM CLIPBOARD", Pal.GREEN, _import, 24)
+	if Ui.is_web():
+		btn(root, "IMPORT FILE", Pal.GREEN, _pick_web, 24)
+	else:
+		btn(root, "IMPORT FROM CLIPBOARD", Pal.GREEN, _import, 24)
 	var tr := hrow(root, 3)
 	expand(btn(tr, "COPY TEMPLATE", Pal.BLUE, _copy_template, 22))
 	if Ui.is_desktop():
@@ -47,6 +50,18 @@ func _pick_file() -> void:
 	var filters := PackedStringArray() if OS.get_name() == "Android" else PackedStringArray(["*.json ; Data packs"])
 	DisplayServer.file_dialog_show("CHOOSE A DATA PACK", "", "", false, DisplayServer.FILE_DIALOG_MODE_OPEN_FILE, filters,
 		func(ok: bool, paths: PackedStringArray, _filter: int): _picked.call_deferred(ok, paths))
+
+
+var _on_web_file: JavaScriptObject
+
+## Browser: its own file chooser (pages can't read the clipboard freely).
+func _pick_web() -> void:
+	_on_web_file = JavaScriptBridge.create_callback(func(args):
+		if is_inside_tree():
+			_install(str(args[0])))
+	JavaScriptBridge.get_interface("window").swofPack = _on_web_file
+	JavaScriptBridge.eval("""(() => { const i = document.createElement('input'); i.type = 'file'; i.accept = '.json,application/json';
+		i.onchange = () => i.files[0] && i.files[0].text().then(t => window.swofPack(t)); i.click(); })()""", true)
 
 
 func _picked(ok: bool, paths: PackedStringArray) -> void:

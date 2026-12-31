@@ -51,6 +51,27 @@ static func in_editor_tab() -> bool:
 	return Engine.has_method("is_embedded_in_editor") and Engine.call("is_embedded_in_editor")
 
 
+## In a browser there's no telling the device, and one window can be any shape:
+## landscape gets the PC layout, portrait phone or tablet by its width in CSS
+## pixels (`scale` = screen pixels per CSS pixel).
+static func web_layout(size: Vector2, scale: float) -> String:
+	if size.x > size.y:
+		return "pc"
+	return "phone" if size.x / maxf(scale, 0.1) < 600.0 else "tablet"
+
+
+static func is_web() -> bool:
+	return OS.has_feature("web")
+
+
+## Browser: the window has turned or been reshaped, so AUTO now picks another
+## layout than the one on screen.
+static func web_outgrown(win: Window) -> bool:
+	if not is_web() or mode != "auto":
+		return false
+	return web_layout(Vector2(win.size), DisplayServer.screen_get_scale()) != ("pc" if pc else ("phone" if phone else "tablet"))
+
+
 static func detect_phone() -> bool:
 	if not OS.has_feature("mobile"):
 		return false
@@ -66,6 +87,8 @@ static func load_settings() -> void:
 	if cfg.load(SETTINGS) == OK:
 		mode = cfg.get_value("ui", "size", "auto")
 		fullscreen = cfg.get_value("ui", "fullscreen", true)
+	if is_web():
+		fullscreen = false  # A page always starts in its window.
 	var args := OS.get_cmdline_user_args()
 	if args.has("--phone"):
 		mode = "phone"
@@ -87,7 +110,7 @@ static func save_settings() -> void:
 
 ## The modes on offer here: PC only on a desktop computer.
 static func modes() -> Array:
-	return MODES if is_desktop() else MODES.filter(func(m): return m != "pc")
+	return MODES if is_desktop() or is_web() else MODES.filter(func(m): return m != "pc")
 
 
 static func cycle_mode() -> void:
@@ -113,6 +136,13 @@ static func window_label() -> String:
 static func apply(win: Window, resize_window: bool = true) -> void:
 	pc = is_desktop() and (mode == "pc" or (mode == "auto" and not in_editor_tab()))
 	phone = false if pc else (detect_phone() if mode == "auto" else mode == "phone")
+	if is_web():
+		var layout := web_layout(Vector2(win.size), DisplayServer.screen_get_scale()) if mode == "auto" else mode
+		pc = layout == "pc"
+		phone = layout == "phone"
+		# The page sizes the canvas to suit (WEB PAGE in docs/running.md).
+		var base := PC_SIZE if pc else (PHONE_SIZE if phone else TABLET_SIZE)
+		JavaScriptBridge.eval("window.swofBase = [%d, %d]" % [base.x, base.y], true)
 	if pc:
 		win.content_scale_size = PC_SIZE
 		win.content_scale_aspect = Window.CONTENT_SCALE_ASPECT_EXPAND
@@ -176,6 +206,9 @@ static func margins_for(screen: Vector2, canvas: Vector2, safe: Rect2i) -> Vecto
 
 
 static func _apply_pc_window(win: Window) -> void:
+	if is_web():
+		win.mode = Window.MODE_FULLSCREEN if fullscreen else Window.MODE_WINDOWED
+		return
 	if fullscreen:
 		win.mode = Window.MODE_FULLSCREEN
 		return
@@ -189,7 +222,8 @@ static func _apply_pc_window(win: Window) -> void:
 
 ## PC: switch between fullscreen and a window (SETTINGS, or F11).
 static func toggle_fullscreen(win: Window) -> void:
-	fullscreen = not fullscreen
+	# (The browser's own Esc may have left full screen.)
+	fullscreen = win.mode != Window.MODE_FULLSCREEN if is_web() else not fullscreen
 	save_settings()
 	if pc:
 		_apply_pc_window(win)

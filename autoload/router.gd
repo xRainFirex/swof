@@ -2,6 +2,9 @@ extends Node
 ## Screen navigation. Main registers itself as `main`; screens are built in code.
 
 var main: Node
+## What's showing, so it can be laid out again (a browser window reshaped).
+var current := ""
+var current_params := {}
 
 
 func goto(screen: String, params: Dictionary = {}) -> void:
@@ -72,4 +75,6 @@ func goto(screen: String, params: Dictionary = {}) -> void:
 			push_error("Unknown screen: " + screen)
 			return
 	s.params = params
+	current = screen
+	current_params = params
 	main.show_screen(s)

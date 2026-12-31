@@ -44,64 +44,84 @@ function clean(s, max) {
     .trim();
 }
 
+// The browser version of the game is on another site (itch.io), so its requests
+// need these headers, and the browser asks first with OPTIONS. Open to any site:
+// there are no cookies or logins here, only the headers checked below.
+const CORS = {
+  "Access-Control-Allow-Origin": "*",
+  "Access-Control-Allow-Methods": "GET, POST, PUT, DELETE, OPTIONS",
+  "Access-Control-Allow-Headers": "Content-Type, X-SWOF-Key, X-SWOF-Cloud, X-SWOF-Meta",
+  "Access-Control-Expose-Headers": "X-SWOF-Meta",
+  "Access-Control-Max-Age": "86400",
+};
+
 export default {
   async fetch(request, env) {
-    if (request.method !== "POST") {
-      return reply(405, { ok: false, error: "POST only" });
+    if (request.method === "OPTIONS") {
+      return new Response(null, { status: 204, headers: CORS });
     }
-    if (env.APP_KEY && request.headers.get("X-SWOF-Key") !== env.APP_KEY) {
-      return reply(403, { ok: false, error: "bad key" });
-    }
-    const ip = request.headers.get("CF-Connecting-IP") || "unknown";
-    if (limited(ip)) {
-      return reply(429, { ok: false, error: "too many messages - try again later" });
-    }
-    let data;
-    try {
-      data = await request.json();
-    } catch {
-      return reply(400, { ok: false, error: "bad JSON" });
-    }
-    const kind = data.kind === "bug" ? "bug" : data.kind === "message" ? "message" : null;
-    const text = clean(data.text, MAX_TEXT);
-    if (!kind || text.length < 3) {
-      return reply(400, { ok: false, error: "nothing to send" });
-    }
-    const name = clean(data.name, MAX_NAME) || "Anonymous";
-    const hook = kind === "bug" ? env.BUGS_WEBHOOK : env.MESSAGES_WEBHOOK;
-    if (!hook) {
-      return reply(500, { ok: false, error: "webhook not configured" });
-    }
-
-    const fields = [];
-    if (data.info && typeof data.info === "object") {
-      const lines = Object.entries(data.info)
-        .slice(0, 15)
-        .map(([k, v]) => `**${clean(k, 30)}**: ${clean(v, 120)}`)
-        .join("\n");
-      if (lines) fields.push({ name: "Game info", value: lines.slice(0, MAX_INFO) });
-    }
-    const payload = {
-      username: kind === "bug" ? "SWOF Bug Reports" : "SWOF Messages",
-      allowed_mentions: { parse: [] },
-      embeds: [
-        {
-          title: kind === "bug" ? `Bug report from ${name}` : `Message from ${name}`,
-          description: text,
-          color: kind === "bug" ? 0xe02020 : 0x30b8f0,
-          fields,
-          timestamp: new Date().toISOString(),
-        },
-      ],
-    };
-    const res = await fetch(hook, {
-      method: "POST",
-      headers: { "content-type": "application/json" },
-      body: JSON.stringify(payload),
-    });
-    if (!res.ok) {
-      return reply(502, { ok: false, error: `discord said ${res.status}` });
-    }
-    return reply(200, { ok: true });
+    const res = await handle(request, env);
+    for (const [k, v] of Object.entries(CORS)) res.headers.set(k, v);
+    return res;
   },
 };
+
+async function handle(request, env) {
+  if (request.method !== "POST") {
+    return reply(405, { ok: false, error: "POST only" });
+  }
+  if (env.APP_KEY && request.headers.get("X-SWOF-Key") !== env.APP_KEY) {
+    return reply(403, { ok: false, error: "bad key" });
+  }
+  const ip = request.headers.get("CF-Connecting-IP") || "unknown";
+  if (limited(ip)) {
+    return reply(429, { ok: false, error: "too many messages - try again later" });
+  }
+  let data;
+  try {
+    data = await request.json();
+  } catch {
+    return reply(400, { ok: false, error: "bad JSON" });
+  }
+  const kind = data.kind === "bug" ? "bug" : data.kind === "message" ? "message" : null;
+  const text = clean(data.text, MAX_TEXT);
+  if (!kind || text.length < 3) {
+    return reply(400, { ok: false, error: "nothing to send" });
+  }
+  const name = clean(data.name, MAX_NAME) || "Anonymous";
+  const hook = kind === "bug" ? env.BUGS_WEBHOOK : env.MESSAGES_WEBHOOK;
+  if (!hook) {
+    return reply(500, { ok: false, error: "webhook not configured" });
+  }
+
+  const fields = [];
+  if (data.info && typeof data.info === "object") {
+    const lines = Object.entries(data.info)
+      .slice(0, 15)
+      .map(([k, v]) => `**${clean(k, 30)}**: ${clean(v, 120)}`)
+      .join("\n");
+    if (lines) fields.push({ name: "Game info", value: lines.slice(0, MAX_INFO) });
+  }
+  const payload = {
+    username: kind === "bug" ? "SWOF Bug Reports" : "SWOF Messages",
+    allowed_mentions: { parse: [] },
+    embeds: [
+      {
+        title: kind === "bug" ? `Bug report from ${name}` : `Message from ${name}`,
+        description: text,
+        color: kind === "bug" ? 0xe02020 : 0x30b8f0,
+        fields,
+        timestamp: new Date().toISOString(),
+      },
+    ],
+  };
+  const res = await fetch(hook, {
+    method: "POST",
+    headers: { "content-type": "application/json" },
+    body: JSON.stringify(payload),
+  });
+  if (!res.ok) {
+    return reply(502, { ok: false, error: `discord said ${res.status}` });
+  }
+  return reply(200, { ok: true });
+}

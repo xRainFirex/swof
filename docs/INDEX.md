@@ -8,6 +8,7 @@ Split from README.md on 2026-10-18. Find the section here (or grep `docs/`) and 
 - Windows build
 - Android build
 - iPhone test build (GitHub Actions)
+- Web build
 
 ## `online.md` - Bug reports, messages and cloud saves (Cloudflare Workers)
 - Bug reports and messages

@@ -23,7 +23,10 @@ func _ready() -> void:
 		Ui.cycle_mode()
 		Ui.apply(get_window())
 		Router.goto("settings", params), h)
-	label(root, "AUTO: PC ON A COMPUTER, ELSE PHONE OR TABLET BY SCREEN SIZE." if Ui.is_desktop() else "AUTO PICKS PHONE OR TABLET BY SCREEN SIZE.", Pal.DIM, HORIZONTAL_ALIGNMENT_CENTER)
+	var auto := "AUTO: PC ON A COMPUTER, ELSE PHONE OR TABLET BY SCREEN SIZE." if Ui.is_desktop() else "AUTO PICKS PHONE OR TABLET BY SCREEN SIZE."
+	if Ui.is_web():
+		auto = "AUTO FITS THE SHAPE OF THE WINDOW."
+	label(root, auto, Pal.DIM, HORIZONTAL_ALIGNMENT_CENTER)
 	if Ui.pc:
 		spacer(root, gap)
 		label(root, "DISPLAY", Pal.AMBER, HORIZONTAL_ALIGNMENT_CENTER)

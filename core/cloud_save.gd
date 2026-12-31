@@ -41,13 +41,21 @@ static func new_code() -> String:
 	# character is equally likely.
 	var n := ALPHABET.length()
 	var cap := 256 - 256 % n
-	var crypto := Crypto.new()
 	var out := ""
 	while out.length() < LENGTH:
-		for b in crypto.generate_random_bytes(LENGTH):
+		for b in _random_bytes(LENGTH):
 			if b < cap and out.length() < LENGTH:
 				out += ALPHABET[b % n]
 	return out
+
+
+## Unguessable bytes: from the browser itself on the web, where Godot leaves
+## its own Crypto out.
+static func _random_bytes(n: int) -> PackedByteArray:
+	if OS.has_feature("web"):
+		var hex := str(JavaScriptBridge.eval("Array.from(crypto.getRandomValues(new Uint8Array(%d)), b => b.toString(16).padStart(2, '0')).join('')" % n, true))
+		return hex.hex_decode()
+	return Crypto.new().generate_random_bytes(n)
 
 
 ## Use another device's code (returns false if it isn't a valid code).

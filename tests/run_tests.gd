@@ -113,6 +113,7 @@ func _run() -> void:
 	test_kits()
 	test_packs()
 	test_notch()
+	test_web_layout()
 	test_standing()
 	test_stadium()
 	test_euro_crowds()
@@ -3038,6 +3039,15 @@ func test_red_sack() -> void:
 	c.date += 7
 	check(Jobs._red_check(c, user) and not Jobs.managing(c) and said.call("FOR KEEPING THE CLUB IN THE RED"), "sacked after %d weeks in the red" % Jobs.RED_SACK_WEEKS)
 	gs.career = null
+
+
+## A browser window picks its layout by shape, in CSS pixels.
+func test_web_layout() -> void:
+	section("web layout")
+	check(Ui.web_layout(Vector2(1280, 720), 1.0) == "pc", "a landscape window gets the PC layout")
+	check(Ui.web_layout(Vector2(1170, 2100), 3.0) == "phone", "a phone held upright, whatever its pixels")
+	check(Ui.web_layout(Vector2(1640, 2200), 2.0) == "tablet", "a tablet held upright")
+	check(not Ui.web_outgrown(root), "only browsers swap layout by themselves")
 
 
 ## iPhone screens come in from the notch and home bar, less any border the

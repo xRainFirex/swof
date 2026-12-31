@@ -14,6 +14,7 @@ func _ready() -> void:
 	get_window().size_changed.connect(func():
 		Ui.fit(get_window())
 		_clear_notch.call_deferred()
+		_web_reshape.call_deferred()
 		PixelCursor.apply(get_window()))
 	PixelCursor.apply(get_window())
 	var bg := GlobeBackground.new()
@@ -24,6 +25,8 @@ func _ready() -> void:
 	screen_root.mouse_filter = Control.MOUSE_FILTER_IGNORE
 	add_child(screen_root)
 	Router.main = self
+	if Ui.is_web():
+		_web_autosave()
 	var tour := _arg("tour")
 	if tour != "":
 		_run_tour(tour)
@@ -40,6 +43,30 @@ func _ready() -> void:
 func _notification(what: int) -> void:
 	if what == NOTIFICATION_WM_CLOSE_REQUEST or what == NOTIFICATION_APPLICATION_PAUSED:
 		GameState.commit(true)
+
+
+## Browser: a turned phone or reshaped window swaps layout. Not mid-job, and not
+## while typing (a phone's keyboard reshapes the page too).
+func _web_reshape() -> void:
+	if not Ui.web_outgrown(get_window()) or Router.current in ["", "loading"] or GameState.busy:
+		return
+	var focus := get_viewport().gui_get_focus_owner()
+	if focus is LineEdit or focus is TextEdit:
+		return
+	Ui.apply(get_window())
+	Router.goto(Router.current, Router.current_params)
+
+
+var _on_hidden: JavaScriptObject
+
+## Browser: switching tab or app is the last we may hear, so save then, and
+## have the browser store it at once.
+func _web_autosave() -> void:
+	_on_hidden = JavaScriptBridge.create_callback(func(_args):
+		if JavaScriptBridge.eval("document.visibilityState", true) == "hidden":
+			GameState.commit(true)
+			JavaScriptBridge.force_fs_sync())
+	JavaScriptBridge.get_interface("document").addEventListener("visibilitychange", _on_hidden)
 
 
 ## The screens keep clear of an iPhone's notch; the globe still fills it.

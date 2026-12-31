@@ -41,7 +41,7 @@ func _ready() -> void:
 	buttons.append(ld)
 	# Music, screen layout, bug reports and messages, as in the game.
 	buttons.append(btn(box, "SETTINGS", Pal.PURPLE, func(): Router.goto("settings", {"back": "menu"}), h))
-	if not OS.has_feature("mobile"):
+	if not OS.has_feature("mobile") and not Ui.is_web():
 		buttons.append(btn(box, "QUIT", Pal.RED, func():
 			SaveManager.wait()
 			get_tree().quit(), h))
