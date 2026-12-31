@@ -7,10 +7,12 @@
 </p>
 
 <p align="center">
-  <a href="https://xrainfirex.itch.io/swof"><img src="itch/download_button.png" alt="Download on itch.io" width="360"></a>
+  <a href="https://xrainfirex.itch.io/swof"><img src="itch/download_button.png" alt="Play or download on itch.io" width="400"></a>
 </p>
 
 Take charge of a football club, pick your team, and see how far you can go. Sensational World of Football is a fast, chunky-pixel management game inspired by the football games of the 1990s. Matches play out instantly, so a season flies by.
+
+Play it [in your browser](https://xrainfirex.itch.io/swof) on a computer, tablet or phone, or download the Android version.
 
 ## Screenshots
 
@@ -55,11 +57,17 @@ Take charge of a football club, pick your team, and see how far you can go. Sens
 ## Good to know
 
 - Free, with no ads and no in-app purchases
-- Plays offline. The internet is only used for optional cloud saves, bug reports and messages
+- The Android version plays offline. The internet is only used for optional cloud saves, bug reports and messages
 - 5 save slots, plus cloud saves with no account needed
 - Almost all players are fictional, and clubs go by place-based names. You can load your own names and kits with data packs
 
 The game is still in development, so please report bugs from the **SETTINGS** menu or in the comments on [itch.io](https://xrainfirex.itch.io/swof).
+
+## Playing in your browser
+
+Open the [itch.io page](https://xrainfirex.itch.io/swof) and press **Run game**. There's nothing to install. It should work on iPhones and iPads too, but that's still being tested.
+
+Saves are kept in your browser, which can clear them, so upload your career to **CLOUD SAVES** regularly. The same cloud code brings it to the Android version, and back.
 
 ## Installing on Android
 
@@ -80,7 +88,7 @@ Open the folder in [Godot 4.7](https://godotengine.org/) and press Play. It's al
 
 ## AI use
 
-Made by one person with help from an AI assistant (Claude), which wrote much of the code. Design, direction and playtesting are human. The cover and banner were also made with AI-written code. No generative AI runs in the game.
+Made by one person with help from an AI assistant (Claude), which wrote much of the code. Design, direction and playtesting are human. The cover and banner were also made with AI-written code, and the logo, icon and music were generated with Gemini. No generative AI runs in the game.
 
 ## Disclaimer
 

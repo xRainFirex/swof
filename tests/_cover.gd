@@ -84,14 +84,14 @@ func _background(out: String) -> void:
 
 ## The README's download button, bevelled like the game's own.
 func _button(out: String) -> void:
-	W = 180
+	W = 200
 	H = 28
 	img = Image.create_empty(W, H, false, Image.FORMAT_RGB8)
 	img.fill(Color("04061c"))
 	_rect(1, 1, W - 2, H - 2, Pal.GREEN.lightened(0.4))
 	_rect(2, 2, W - 3, H - 3, Pal.GREEN.darkened(0.45))
 	_rect(2, 2, W - 4, H - 4, Pal.GREEN)
-	var t := "DOWNLOAD ON ITCH.IO"
+	var t := "PLAY OR DOWNLOAD ON ITCH.IO"
 	var x := (W - _text_w(t, 1)) / 2
 	_text(t, x + 1, 11, 1, Color("04061c"))
 	_text(t, x, 10, 1, Color.WHITE)
