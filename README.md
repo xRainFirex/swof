@@ -1,8 +1,75 @@
-# Unsensible Soccer
+<p align="center">
+  <img src="itch/banner_960x300.png" alt="Sensational World of Football" width="960">
+</p>
 
-A portrait-mode, SWOS-styled European football **management** game for Godot 4.7.
-There's no arcade match: PLAY MATCH simulates the whole game instantly and cuts straight to a retro post-match report.
+<p align="center">
+  <b>A retro pixel football management game. Pick a club from 210 nations and take them to the top.</b>
+</p>
 
-The world has 54 UEFA nations plus 8 from the rest of the world: Brazil, Argentina, the USA, Mexico, Japan, Saudi Arabia, South Korea and Australia. That's 1,400 clubs and about 35,000 generated players. Clubs, stadiums and competitions have generic names built from real places, for example Glasgow Green, Manchester Red and Tynecastle Road. Players can import real names with a data pack (see Data packs). You can manage any club. Scotland keeps its full bespoke rules (the split, SPFL play-offs, League Cup and Scottish Cup); every other nation runs on a generic format driven by its data file.
+Take charge of a football club, pick your team, and see how far you can go. Sensational World of Football is a fast, chunky-pixel management game inspired by the football games of the 1990s. Matches play out instantly, so a season flies by.
 
-The design notes are in [`docs/`](docs/INDEX.md): running and building, the rules, the world, players, Europe, the club side (jobs, transfers, finances, stadiums) and the roadmap.
+## Screenshots
+
+| Match report | Team selection | Home |
+|:---:|:---:|:---:|
+| <img src="itch/screenshot_4_match_report.png" alt="A 4-0 derby win, with match stats and scorers" width="260"> | <img src="itch/screenshot_3_team_selection.png" alt="A 4-4-2 on the pitch above the squad list" width="260"> | <img src="itch/screenshot_2_home.png" alt="The club's home screen before the next match" width="260"> |
+
+| Main menu | The world |
+|:---:|:---:|
+| <img src="itch/screenshot_1_menu.png" alt="The main menu" width="260"> | <img src="itch/screenshot_5_world.png" alt="The regions of the world and their nations" width="260"> |
+
+## The world
+
+- 210 nations, more than 4,700 clubs and around 25,000 players
+- Leagues, cups, promotion, relegation and play-offs
+- European and other continental competitions
+- International football, with qualifiers, continental championships and a 48-team World Cup
+
+## Your club
+
+- 14 formations, with injuries, suspensions and tired legs to manage
+- Bid, haggle over fees and agree personal terms with players
+- Watch youngsters develop and veterans fade
+- Balance the books, or answer to the board
+- Fill your ground and the board may build you a bigger one
+
+## Your career
+
+- Start anywhere, from a giant to a part-time side playing to 40 fans
+- Build your reputation and earn offers from bigger clubs
+- Manage a national team alongside your club
+- Look back on every season, record and trophy
+
+## Good to know
+
+- Free, with no ads and no in-app purchases
+- Plays offline. The internet is only used for optional cloud saves, bug reports and messages
+- 5 save slots, plus cloud saves with no account needed
+- Almost all players are fictional, and clubs go by place-based names. You can load your own names and kits with data packs
+
+The game is still in development, so please report bugs from the **SETTINGS** menu.
+
+## Installing on Android
+
+Needs Android 7.0 or newer and a 64-bit phone or tablet. 3 GB of memory or more is recommended.
+
+1. Download the APK on your phone and open it.
+2. If asked, allow your browser or file manager to install unknown apps.
+3. If Play Protect warns you, choose **More details**, then **Install anyway**. The game isn't on the Play Store, so Android doesn't recognise it.
+4. To update, install the new version over the old one. Your saves are kept.
+
+**Updating from v21 or earlier?** Version 22 installs as a separate app. Upload your careers to **CLOUD SAVES** in the old one and write down your cloud code, then enter it in the new one before you uninstall anything.
+
+Uninstalling the game deletes the saves on your phone, so upload them to **CLOUD SAVES** first.
+
+## Running from source
+
+Open the folder in [Godot 4.7](https://godotengine.org/) and press Play. It's all GDScript, with no add-ons. Building, testing and how the game works are covered in [`docs/`](docs/INDEX.md).
+
+## AI use
+
+Made by one person with help from an AI assistant (Claude), which wrote much of the code. Design, direction and playtesting are human. The cover and banner were also made with AI-written code. No generative AI runs in the game.
+
+## Disclaimer
+
+This is an independent fan-made game. It is not affiliated with or endorsed by any club, league, governing body or other game.
