@@ -14,9 +14,17 @@ Take charge of a football club, pick your team, and see how far you can go. Sens
 
 ## Screenshots
 
-| Match report | Team selection | Home |
+| Match report | Team selection | League table |
 |:---:|:---:|:---:|
-| <img src="itch/screenshot_4_match_report.png" alt="A 4-0 derby win, with match stats and scorers" width="260"> | <img src="itch/screenshot_3_team_selection.png" alt="A 4-4-2 on the pitch above the squad list" width="260"> | <img src="itch/screenshot_2_home.png" alt="The club's home screen before the next match" width="260"> |
+| <img src="itch/screenshot_4_match_report.png" alt="A 4-0 derby win, with match stats and scorers" width="260"> | <img src="itch/screenshot_3_team_selection.png" alt="A 4-4-2 on the pitch above the squad list" width="260"> | <img src="itch/screenshot_6_league_table.png" alt="The Scottish top division after eight games" width="260"> |
+
+| Transfers | Player profile | Home |
+|:---:|:---:|:---:|
+| <img src="itch/screenshot_7_transfers.png" alt="Searching the world for a centre back" width="260"> | <img src="itch/screenshot_8_player.png" alt="A winger's rating, value, wage and season stats" width="260"> | <img src="itch/screenshot_2_home.png" alt="The club's home screen before the next match" width="260"> |
+
+| Champions Cup | England | Finances |
+|:---:|:---:|:---:|
+| <img src="itch/screenshot_10_champions_league.png" alt="The league phase of the Champions Cup" width="260"> | <img src="itch/screenshot_11_english_league.png" alt="The English top division after eight games" width="260"> | <img src="itch/screenshot_9_finances.png" alt="Income, spending and the stadium" width="260"> |
 
 | Main menu | The world |
 |:---:|:---:|

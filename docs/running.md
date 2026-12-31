@@ -22,7 +22,7 @@ godot --path . --resolution 360x640 -- --tour=C:/some/dir
 godot --path . --resolution 1920x1080 -- --shots=C:/some/dir --pc
 ```
 
-Store page images. `--store=<dir>` takes the five itch.io screenshots (menu, home, squad, a home win's match report, world) with data packs off, so only the built-in names show; it takes a minute or two, as it plays until there's a good win. They come out at the game's own size, so enlarge them by a whole number with nearest-neighbour. `godot --headless --path . -s tests/_cover.gd` redraws the cover. The finished images are in `itch/`, which Godot ignores.
+Store page images. `--store=<dir>` takes the itch.io and README screenshots (menu, home, squad, a home win's match report, world, league tables, transfers, a player, finances, Champions Cup) with data packs off, so only the built-in names show; it takes a minute or two, as it plays until there's a good win. They come out at the game's own size, so enlarge them by a whole number with nearest-neighbour. `godot --headless --path . -s tests/_cover.gd` redraws the cover, banner, background and download button. The finished images are in `itch/`, which Godot ignores.
 
 ## Phone, tablet and PC modes
 

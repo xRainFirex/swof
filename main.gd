@@ -169,9 +169,9 @@ func _run_shots(dir: String) -> void:
 	get_tree().quit()
 
 
-## `-- --store=<dir>`: the five screenshots for the game's store page, with the
-## built-in names only: menu, home, squad, a match report (a good win) and the
-## world.
+## `-- --store=<dir>`: the screenshots for the game's store page, with the built-in
+## names only: menu, home, squad, a match report (a good win), the world, league
+## tables, transfers, a player, finances and the Champions League.
 func _run_store(dir: String) -> void:
 	DirAccess.make_dir_recursive_absolute(dir)
 	GameState.autosave = false
@@ -208,6 +208,24 @@ func _run_store(dir: String) -> void:
 	await _shot(dir, "3_team_selection")
 	Router.goto("world", {"mode": "world"})
 	await _shot(dir, "5_world")
+	Router.goto("tables", {"comp": "PREM"})
+	await _shot(dir, "6_league_table")
+	Router.goto("transfers", {"tab": "search", "pos": "CB", "rat": 3})
+	await _shot(dir, "7_transfers")
+	var star: Player = null
+	for p in c.club_players(c.user_club):
+		if star == null or p.rating > star.rating:
+			star = p
+	Router.goto("player", {"pid": star.id, "back": "squad"})
+	await _shot(dir, "8_player")
+	Router.goto("finances")
+	await _shot(dir, "9_finances")
+	Router.goto("tables", {"comp": "UCL"})
+	for sc in _current().find_children("*", "ScrollContainer", true, false):
+		sc.scroll_vertical = 420
+	await _shot(dir, "10_champions_league")
+	Router.goto("tables", {"comp": "ENG1"})
+	await _shot(dir, "11_english_league")
 	get_tree().quit()
 
 
