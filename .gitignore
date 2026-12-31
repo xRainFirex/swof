@@ -25,3 +25,5 @@ node_modules/
 
 # The zipped browser build, made for uploading to itch.io
 /itch/*.zip
+# The trailer goes on YouTube; too big for here
+/itch/*.mp4

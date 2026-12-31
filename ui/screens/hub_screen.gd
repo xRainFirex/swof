@@ -57,23 +57,14 @@ func _ready() -> void:
 		_build_pc()
 	else:
 		_build_portrait()
-	_summer_popup()
+	# One popup at a time: the prompt waits for the next visit.
+	if not _summer_popup():
+		_rate_popup()
 
 
-## The summer at the club: who retired, who came up from the youth team, and
-## the rest of its news (pay, tickets, the ranking, reputation...), shown once
-## at the start of the season (manager["summer"], SeasonRollover).
-func _summer_popup() -> void:
-	var c := career()
-	var s: Dictionary = c.manager.get("summer", {})
-	if s.is_empty() or s.get("seen", true) or int(s.get("season", -1)) != c.season or not GameState.managing():
-		return
-	var retired: Array = s.get("retired", [])
-	var youth: Array = (s.get("youth", []) as Array).map(func(pid): return c.player(int(pid))).filter(func(p): return p != null and p.club_id == c.user_club)
-	var summer_news: Array = s.get("news", [])
-	s["seen"] = true
-	if retired.is_empty() and youth.is_empty() and summer_news.is_empty():
-		return
+## A panel in the middle of a dimmed screen. Returns the box to fill; its "dim"
+## meta is what to free to close it.
+func _popup(width: float) -> VBoxContainer:
 	var dim := ColorRect.new()
 	dim.color = Color(0, 0, 0, 0.6)
 	dim.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
@@ -89,11 +80,32 @@ func _summer_popup() -> void:
 	sb.set_border_width_all(2)
 	sb.set_content_margin_all(6)
 	panel.add_theme_stylebox_override("panel", sb)
-	panel.custom_minimum_size = Vector2(minf(380.0, get_viewport_rect().size.x - 16.0), 0)
+	panel.custom_minimum_size = Vector2(minf(width, get_viewport_rect().size.x - 16.0), 0)
 	centre.add_child(panel)
 	var outer := VBoxContainer.new()
 	outer.add_theme_constant_override("separation", 3)
 	panel.add_child(outer)
+	outer.set_meta("dim", dim)
+	return outer
+
+
+## The summer at the club: who retired, who came up from the youth team, and
+## the rest of its news (pay, tickets, the ranking, reputation...), shown once
+## at the start of the season (manager["summer"], SeasonRollover).
+## True if it was shown.
+func _summer_popup() -> bool:
+	var c := career()
+	var s: Dictionary = c.manager.get("summer", {})
+	if s.is_empty() or s.get("seen", true) or int(s.get("season", -1)) != c.season or not GameState.managing():
+		return false
+	var retired: Array = s.get("retired", [])
+	var youth: Array = (s.get("youth", []) as Array).map(func(pid): return c.player(int(pid))).filter(func(p): return p != null and p.club_id == c.user_club)
+	var summer_news: Array = s.get("news", [])
+	s["seen"] = true
+	if retired.is_empty() and youth.is_empty() and summer_news.is_empty():
+		return false
+	var outer := _popup(380.0)
+	var dim: Control = outer.get_meta("dim")
 	bar(outer, "%d/%02d - THE SUMMER AT %s" % [c.season, (c.season + 1) % 100, GameState.user_club().short_name], Pal.TITLE, Pal.TITLE_TEXT, 14)
 	# Scrolls when there's more than fits.
 	var sc := ScrollContainer.new()
@@ -143,6 +155,32 @@ func _summer_popup() -> void:
 	btn(outer, "OK", Pal.GREEN, func():
 		GameState.commit()
 		dim.queue_free(), 20)
+	return true
+
+
+## Once, after the manager's first trophy: would he rate the game? (Rate). Not
+## in the tour and the like, which run with autosave off.
+func _rate_popup() -> void:
+	if not GameState.autosave or not GameState.managing() or not Rate.due(career()):
+		return
+	Rate.mark_asked(career())
+	GameState.commit()
+	var outer := _popup(300.0)
+	var dim: Control = outer.get_meta("dim")
+	bar(outer, "A TROPHY WINNER!", Pal.TITLE, Pal.TITLE_TEXT, 14)
+	spacer(outer, 3)
+	label(outer, "CONGRATULATIONS! IF YOU'RE ENJOYING THE GAME, AN HONEST RATING ON ITCH.IO HELPS OTHER PEOPLE FIND IT.", Color.WHITE, HORIZONTAL_ALIGNMENT_CENTER)
+	label(outer, "IT NEEDS A FREE ITCH.IO ACCOUNT. YOU WON'T BE ASKED AGAIN.", Pal.DIM, HORIZONTAL_ALIGNMENT_CENTER)
+	spacer(outer, 3)
+	var foot := hrow(outer, 3)
+	expand(btn(foot, "NOT NOW", Pal.BLUE, dim.queue_free, 22))
+	var yes := expand(btn(foot, "RATE THIS GAME", Pal.GREEN, func(): pass, 22)) as SwosButton
+	yes.pressed.connect(func():
+		if Rate.open():
+			dim.queue_free()
+		else:
+			yes.disabled = true
+			label(outer, "IT'S AT " + Rate.ADDRESS, Pal.GOLD, HORIZONTAL_ALIGNMENT_CENTER))
 
 
 func _build_portrait() -> void:

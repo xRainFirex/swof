@@ -41,6 +41,9 @@ func _ready() -> void:
 	buttons.append(ld)
 	# Music, screen layout, bug reports and messages, as in the game.
 	buttons.append(btn(box, "SETTINGS", Pal.PURPLE, func(): Router.goto("settings", {"back": "menu"}), h))
+	var rate := btn(box, "RATE THIS GAME", Pal.GOLD.darkened(0.25), func(): pass, h)
+	rate.pressed.connect(Rate.press.bind(rate))
+	buttons.append(rate)
 	if not OS.has_feature("mobile") and not Ui.is_web():
 		buttons.append(btn(box, "QUIT", Pal.RED, func():
 			SaveManager.wait()
@@ -53,7 +56,7 @@ func _ready() -> void:
 		label(root, "A MANAGEMENT TRIBUTE TO SWOS - CREATED BY RAINFIRE", Pal.YELLOW, HORIZONTAL_ALIGNMENT_CENTER)
 		spacer(root, 2)
 		return
-	spacer(root, 24)
+	spacer(root, 10)
 	label(root, "A MANAGEMENT TRIBUTE TO SWOS", Pal.DIM, HORIZONTAL_ALIGNMENT_CENTER)
 	label(root, "CREATED BY RAINFIRE", Pal.YELLOW, HORIZONTAL_ALIGNMENT_CENTER)
 	spacer(root, 8)

@@ -20,6 +20,13 @@ SETTINGS (main menu or in game) has **REPORT A BUG** and **MESSAGE CREATOR**: a 
   Paste each Discord webhook URL when asked. The Worker is live at `https://swof-feedback.rainfire.workers.dev` (`Feedback.URL`). With `Feedback.URL` empty, SEND stays disabled.
 - Android needs the INTERNET permission, which is on in the export preset.
 
+## Rating the game (`core/rate.gd`)
+**RATE THIS GAME** on the main menu opens the game's rating page on itch.io (`Rate.URL`) in the browser; rating needs a free itch.io account.
+- **After a first trophy**, the home screen asks once whether you'd like to rate it (RATE THIS GAME / NOT NOW). It waits its turn if the summer popup is showing. A career that already has a trophy is asked the next time its home screen opens.
+- It's asked once, whatever the answer, and not at all if RATE THIS GAME has been pressed on the menu. That's kept in `settings.cfg`, so a new career on the device doesn't ask again, and in the career itself (`manager["rate_asked"]`), so the same career doesn't ask again on another device or after its browser data is cleared.
+- If a browser blocks the new tab, the address is shown instead.
+- The tour, `--shots`, `--store` and the tests run with autosave off, so they never show it (`test_rate`).
+
 ## Cloud saves
 SAVE GAME / LOAD CAREER → **CLOUD SAVES** uploads a save slot to the cloud or downloads one, so a career can move between phone and PC.
 - **No accounts.** Each device makes a random **cloud code** on first use (16 letters and digits, shown as `XXXX-XXXX-XXXX-XXXX`, kept in `user://cloud.cfg`). Typing that code on another device (USE CODE) reaches the same saves. The code works like a password: 75 random bits, and the Worker only ever stores its SHA-256 hash.

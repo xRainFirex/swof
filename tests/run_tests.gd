@@ -110,6 +110,7 @@ func _run() -> void:
 	test_jobs()
 	test_records()
 	test_trophy_room()
+	test_rate()
 	test_euro_entry()
 	test_kits()
 	test_packs()
@@ -3458,6 +3459,32 @@ func test_trophy_room() -> void:
 	# Survives a save.
 	var back := CareerState.from_dict(JSON.parse_string(JSON.stringify(c.to_dict())))
 	check(ManagementRecord.trophy_list(back).size() == 5, "kept in the save")
+
+
+func test_rate() -> void:
+	section("rating prompt")
+	var real := Rate.settings
+	Rate.settings = "user://test_rate.cfg"
+	var cfg := ConfigFile.new()
+	cfg.set_value("audio", "muted", true)
+	cfg.save(Rate.settings)
+	var c := _new_career(912)
+	check(not Rate.asked() and not Rate.due(c), "nothing to ask a manager who has won nothing")
+	c.history = [{"record": {"season": c.season - 1, "club": "HEA", "club_name": "Hearts", "national": false,
+		"comps": [{"name": "SCOTTISH CUP", "result": "WINNERS", "won": true}], "trophies": ["cup"]}, "nat_records": []}]
+	check(Rate.due(c), "asked after a first trophy")
+	Rate.mark_asked(c)
+	check(Rate.asked() and not Rate.due(c), "but only once")
+	check(not Rate.due(_new_career(913)), "nor in another career")
+	cfg = ConfigFile.new()
+	cfg.load(Rate.settings)
+	check(cfg.get_value("audio", "muted", false), "the other settings are kept")
+	# Another device, or cleared browser data: the career itself remembers.
+	DirAccess.remove_absolute(ProjectSettings.globalize_path(Rate.settings))
+	var back := CareerState.from_dict(JSON.parse_string(JSON.stringify(c.to_dict())))
+	check(not Rate.asked() and ManagementRecord.trophy_list(back).size() == 1 and not Rate.due(back), "the same career doesn't ask again on another device")
+	Rate.settings = real
+	check(Rate.URL.begins_with("https://") and Rate.URL.ends_with("/swof/rate"), "the rating page's address")
 
 
 func test_records() -> void:

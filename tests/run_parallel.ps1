@@ -4,7 +4,7 @@
 # ones that write to user:// share one process, so they can't trip each other up.
 param([int]$Parts = 6, [string]$Godot = "C:\Program Files\Godot\Godot_v4.7.2-stable_win64_console.exe")
 $root = Split-Path $PSScriptRoot
-$disk = "save_round_trip", "save_format", "packs", "long_career_trim", "discipline", "lineup_gate", "youth_cover_and_knocks", "drop_player", "callups"
+$disk = "save_round_trip", "save_format", "packs", "long_career_trim", "discipline", "lineup_gate", "youth_cover_and_knocks", "drop_player", "callups", "rate"
 $names = @([IO.File]::ReadAllLines("$PSScriptRoot\run_tests.gd") | ForEach-Object { if ($_ -match '^\ttest_(\w+)\(\)') { $matches[1] } } | Select-Object -Unique)
 # The slowest test runs alone; the next slowest are dealt out first, one to a part.
 $longest = "full_season_and_split"

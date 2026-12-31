@@ -10,8 +10,9 @@ Split from README.md on 2026-10-18. Find the section here (or grep `docs/`) and 
 - iPhone test build (GitHub Actions)
 - Web build
 
-## `online.md` - Bug reports, messages and cloud saves (Cloudflare Workers)
+## `online.md` - Bug reports, messages, rating on itch.io and cloud saves (Cloudflare Workers)
 - Bug reports and messages
+- Rating the game (`core/rate.gd`)
 - Cloud saves
 
 ## `rules.md` - Code layout and core rules: selection, engine, discipline, fixtures, Scottish cups, play-offs, rollover, development, news
