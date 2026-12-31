@@ -1,0 +1,260 @@
+{
+ "code": "TLS",
+ "name": "TIMOR-LESTE",
+ "rank": 236,
+ "coeff": 0.0,
+ "conf": "AFC",
+ "bg": true,
+ "flag": {
+  "t": "h",
+  "c": [
+   "e30613"
+  ],
+  "dot": "ffd200"
+ },
+ "cups": [
+  {
+   "id": "TLSC",
+   "name": "TIMOR-LESTE CUP",
+   "short": "TIMOR-LESTE ",
+   "venue": "Dili Stadium",
+   "cap": 2500
+  }
+ ],
+ "leagues": [
+  {
+   "id": "TLS1",
+   "name": "TIMOR-LESTE DIVISION 1",
+   "short": "DIVISION 1",
+   "tier": 1,
+   "rounds": 3,
+   "down": 2,
+   "fin": {
+    "ticket": 4,
+    "tv": 18000,
+    "tv_spread": 0.2,
+    "run": [
+     500,
+     0.4
+    ],
+    "prize": [
+     9000,
+     2000
+    ],
+    "wage": 0.3,
+    "value": 0.18,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "DIL",
+     "Dili Black",
+     "DILI BLA",
+     20,
+     "111111",
+     "ffd200",
+     2500,
+     "Dili Stadium"
+    ],
+    [
+     "BAU",
+     "Baucau Yellow",
+     "BAUCAU YEL",
+     16,
+     "ffd200",
+     "008c45",
+     1400,
+     "Baucau Stadium"
+    ],
+    [
+     "DIE",
+     "Dili Blue",
+     "DILI BLUE",
+     15,
+     "0055a4",
+     "e30613",
+     1400,
+     "Dili Park"
+    ],
+    [
+     "BAE",
+     "Baucau Orange",
+     "BAUCAU ORA",
+     13,
+     "f58220",
+     "111111",
+     1000,
+     "Baucau Park"
+    ],
+    [
+     "DIY",
+     "Dili Sky",
+     "DILI SKY",
+     12,
+     "6cb4e8",
+     "111111",
+     800,
+     "Dili Ground"
+    ],
+    [
+     "MAL",
+     "Maliana Black",
+     "MALIANA BLA",
+     12,
+     "111111",
+     "ffd200",
+     800,
+     "Maliana Stadium"
+    ],
+    [
+     "BUC",
+     "Baucau Blue",
+     "BAUCAU BLUE",
+     9,
+     "0055a4",
+     "ffd200",
+     800,
+     "Baucau Ground"
+    ],
+    [
+     "MAE",
+     "Maliana White",
+     "MALIANA WHI",
+     9,
+     "ffffff",
+     "e30613",
+     800,
+     "Maliana Park"
+    ],
+    [
+     "SUA",
+     "Suai White",
+     "SUAI WHI",
+     8,
+     "ffffff",
+     "ffd200",
+     800,
+     "Suai Stadium"
+    ],
+    [
+     "SUE",
+     "Suai Orange",
+     "SUAI ORA",
+     3,
+     "f58220",
+     "008c45",
+     800,
+     "Suai Park"
+    ]
+   ]
+  },
+  {
+   "id": "TLS2",
+   "name": "TIMOR-LESTE DIVISION 2",
+   "short": "DIVISION 2",
+   "tier": 2,
+   "rounds": 4,
+   "up": 2,
+   "fin": {
+    "ticket": 4,
+    "tv": 4500,
+    "tv_spread": 0.2,
+    "run": [
+     300,
+     0.4
+    ],
+    "prize": [
+     2250,
+     1000
+    ],
+    "wage": 0.3,
+    "value": 0.18,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "LOS",
+     "Lospalos",
+     "LOSPALOS",
+     3,
+     "8b1a3c",
+     "008c45",
+     800,
+     "Lospalos Stadium"
+    ],
+    [
+     "SAM",
+     "Same",
+     "SAME",
+     3,
+     "008c45",
+     "0055a4",
+     800,
+     "Same Stadium"
+    ],
+    [
+     "AIL",
+     "Aileu",
+     "AILEU",
+     3,
+     "008c45",
+     "ffd200",
+     800,
+     "Aileu Stadium"
+    ],
+    [
+     "ERM",
+     "Ermera",
+     "ERMERA",
+     3,
+     "14215c",
+     "111111",
+     800,
+     "Ermera Stadium"
+    ],
+    [
+     "MAN",
+     "Manatuto",
+     "MANATUTO",
+     3,
+     "111111",
+     "ffffff",
+     800,
+     "Manatuto Stadium"
+    ],
+    [
+     "VIQ",
+     "Viqueque",
+     "VIQUEQUE",
+     3,
+     "6cb4e8",
+     "0055a4",
+     800,
+     "Viqueque Stadium"
+    ],
+    [
+     "LIQ",
+     "Liquica",
+     "LIQUICA",
+     3,
+     "ffffff",
+     "008c45",
+     800,
+     "Liquica Stadium"
+    ],
+    [
+     "OEC",
+     "Oecusse",
+     "OECUSSE",
+     3,
+     "ffffff",
+     "111111",
+     800,
+     "Oecusse Stadium"
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,302 @@
+{
+ "code": "MYA",
+ "name": "MYANMAR",
+ "rank": 198,
+ "coeff": 0.0,
+ "conf": "AFC",
+ "bg": true,
+ "flag": {
+  "t": "h",
+  "c": [
+   "ffd200",
+   "008c45",
+   "e30613"
+  ],
+  "dot": "ffffff"
+ },
+ "cups": [
+  {
+   "id": "MYAC",
+   "name": "MYANMAR CUP",
+   "short": "MYANMAR CUP",
+   "venue": "Yangon Park",
+   "cap": 7000
+  }
+ ],
+ "leagues": [
+  {
+   "id": "MYA1",
+   "name": "MYANMAR DIVISION 1",
+   "short": "DIVISION 1",
+   "tier": 1,
+   "rounds": 2,
+   "down": 2,
+   "fin": {
+    "ticket": 6,
+    "tv": 88433,
+    "tv_spread": 0.2,
+    "run": [
+     1105,
+     0.4
+    ],
+    "prize": [
+     44216,
+     3537
+    ],
+    "wage": 0.3,
+    "value": 0.2,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "YAE",
+     "Yangon Orange",
+     "YANGON ORA",
+     38,
+     "f58220",
+     "0055a4",
+     7000,
+     "Yangon Park"
+    ],
+    [
+     "YAN",
+     "Yangon Maroon",
+     "YANGON MAR",
+     36,
+     "8b1a3c",
+     "111111",
+     6400,
+     "Yangon Stadium"
+    ],
+    [
+     "YNG",
+     "Yangon Blue",
+     "YANGON BLUE",
+     36,
+     "0055a4",
+     "008c45",
+     6900,
+     "Yangon Ground"
+    ],
+    [
+     "MAN",
+     "Mandalay Blue",
+     "MANDAL. BLUE",
+     31,
+     "0055a4",
+     "ffd200",
+     5900,
+     "Mandalay Stadium"
+    ],
+    [
+     "MAE",
+     "Mandalay Orange",
+     "MANDALAY ORA",
+     30,
+     "f58220",
+     "111111",
+     5400,
+     "Mandalay Park"
+    ],
+    [
+     "MND",
+     "Mandalay White",
+     "MANDALAY WHI",
+     29,
+     "ffffff",
+     "008c45",
+     3700,
+     "Mandalay Ground"
+    ],
+    [
+     "NAY",
+     "Naypyidaw White",
+     "NAYPYID. WHI",
+     28,
+     "ffffff",
+     "111111",
+     4900,
+     "Naypyidaw Stadium"
+    ],
+    [
+     "NAE",
+     "Naypyidaw Blue",
+     "NAYPYI. BLUE",
+     27,
+     "0055a4",
+     "008c45",
+     4600,
+     "Naypyidaw Park"
+    ],
+    [
+     "MWL",
+     "Mawlamyine Blue",
+     "MAWLAM. BLUE",
+     26,
+     "0055a4",
+     "e30613",
+     2800,
+     "Mawlamyine Park"
+    ],
+    [
+     "NYP",
+     "Naypyidaw Navy",
+     "NAYPYI. NAVY",
+     25,
+     "14215c",
+     "111111",
+     2900,
+     "Naypyidaw Ground"
+    ],
+    [
+     "MAW",
+     "Mawlamyine Black",
+     "MAWLAMY. BLA",
+     23,
+     "111111",
+     "ffd200",
+     3400,
+     "Mawlamyine Stadium"
+    ],
+    [
+     "BAG",
+     "Bago",
+     "BAGO",
+     23,
+     "e30613",
+     "008c45",
+     3000,
+     "Bago Stadium"
+    ]
+   ]
+  },
+  {
+   "id": "MYA2",
+   "name": "MYANMAR DIVISION 2",
+   "short": "DIVISION 2",
+   "tier": 2,
+   "rounds": 3,
+   "up": 2,
+   "fin": {
+    "ticket": 6,
+    "tv": 22108,
+    "tv_spread": 0.2,
+    "run": [
+     300,
+     0.4
+    ],
+    "prize": [
+     11054,
+     1000
+    ],
+    "wage": 0.3,
+    "value": 0.2,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "PAT",
+     "Pathein",
+     "PATHEIN",
+     23,
+     "6cb4e8",
+     "0055a4",
+     2600,
+     "Pathein Stadium"
+    ],
+    [
+     "MON",
+     "Monywa",
+     "MONYWA",
+     22,
+     "0055a4",
+     "ffd200",
+     1800,
+     "Monywa Stadium"
+    ],
+    [
+     "MAY",
+     "Mawlamyine Sky",
+     "MAWLAMY. SKY",
+     21,
+     "6cb4e8",
+     "ffffff",
+     1900,
+     "Mawlamyine Ground"
+    ],
+    [
+     "TAU",
+     "Taunggyi",
+     "TAUNGGYI",
+     19,
+     "14215c",
+     "008c45",
+     2200,
+     "Taunggyi Stadium"
+    ],
+    [
+     "MYI",
+     "Myitkyina",
+     "MYITKYINA",
+     17,
+     "8b1a3c",
+     "111111",
+     1100,
+     "Myitkyina Stadium"
+    ],
+    [
+     "MAG",
+     "Magway",
+     "MAGWAY",
+     16,
+     "e30613",
+     "0055a4",
+     1100,
+     "Magway Stadium"
+    ],
+    [
+     "SIT",
+     "Sittwe",
+     "SITTWE",
+     15,
+     "111111",
+     "ffd200",
+     1400,
+     "Sittwe Stadium"
+    ],
+    [
+     "PYA",
+     "Pyay",
+     "PYAY",
+     12,
+     "f58220",
+     "111111",
+     800,
+     "Pyay Stadium"
+    ],
+    [
+     "LAS",
+     "Lashio",
+     "LASHIO",
+     10,
+     "e30613",
+     "008c45",
+     800,
+     "Lashio Stadium"
+    ],
+    [
+     "HPA",
+     "Hpa-An",
+     "HPA-AN",
+     10,
+     "f58220",
+     "ffffff",
+     800,
+     "Hpa-An Stadium"
+    ]
+   ]
+  }
+ ]
+}

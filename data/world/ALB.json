@@ -1,0 +1,21 @@
+{
+  "code": "ALB", "name": "ALBANIA", "rank": 36, "coeff": 16.5,
+  "flag": {"t": "h", "c": ["e41e20"], "dot": "111111"},
+  "cups": [{"id": "ALBC", "name": "ALBANIAN CUP", "short": "ALBANIAN CUP", "venue": "Tirana National Stadium", "cap": 22500}],
+  "leagues": [
+    {"id": "ALB1", "name": "ALBANIAN DIVISION 1", "short": "DIVISION 1", "tier": 1, "rounds": 4,
+     "fin": {"ticket": 3, "tv": 200000, "run": [1500, 0.5], "prize": [120000, 10000], "wage": 0.16, "value": 0.2, "com": 0.25, "crowd": 0.3},
+     "clubs": [
+      ["EGN", "Egnatia", "EGNATIA", 42, "e30613", "ffffff", 12000, "Rrogozhine Park"],
+      ["PAR", "Tirana Red", "TIRANA RED", 42, "e30613", "ffffff", 22500, "Tirana National Stadium"],
+      ["VLL", "Shkoder", "SHKODER", 40, "e30613", "0055a4", 16000, "Loro Borici"],
+      ["TIR", "Tirana White", "TIRANA WHITE", 40, "ffffff", "0055a4", 22500, "Tirana National Stadium"],
+      ["DIN", "Tirana Blue", "TIRANA BLUE", 40, "0055a4", "ffffff", 22500, "Tirana National Stadium"],
+      ["TEU", "Durres", "DURRES", 38, "0055a4", "e30613", 12040, "Niko Dovana"],
+      ["ELB", "Elbasan", "ELBASAN", 36, "0055a4", "ffffff", 12800, "Elbasan Arena"],
+      ["BYL", "Ballsh", "BALLSH", 35, "0055a4", "ffffff", 5000, "Adush Muca"],
+      ["VOR", "Vora", "VORA", 33, "0055a4", "ffffff", 2000, "Vora Stadium"],
+      ["FLA", "Vlore", "VLORE", 36, "e30613", "111111", 8200, "Flamurtari Stadium"]
+    ]}
+  ]
+}

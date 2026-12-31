@@ -1,0 +1,302 @@
+{
+ "code": "NIG",
+ "name": "NIGER",
+ "rank": 196,
+ "coeff": 0.0,
+ "conf": "CAF",
+ "bg": true,
+ "flag": {
+  "t": "h",
+  "c": [
+   "f58220",
+   "ffffff",
+   "008c45"
+  ],
+  "dot": "f58220"
+ },
+ "cups": [
+  {
+   "id": "NIGC",
+   "name": "NIGER CUP",
+   "short": "NIGER CUP",
+   "venue": "Niamey Park",
+   "cap": 9700
+  }
+ ],
+ "leagues": [
+  {
+   "id": "NIG1",
+   "name": "NIGER DIVISION 1",
+   "short": "DIVISION 1",
+   "tier": 1,
+   "rounds": 2,
+   "down": 2,
+   "fin": {
+    "ticket": 7,
+    "tv": 104976,
+    "tv_spread": 0.2,
+    "run": [
+     1312,
+     0.4
+    ],
+    "prize": [
+     52488,
+     4199
+    ],
+    "wage": 0.3,
+    "value": 0.2,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "NIE",
+     "Niamey Blue",
+     "NIAMEY BLUE",
+     39,
+     "0055a4",
+     "ffd200",
+     9700,
+     "Niamey Park"
+    ],
+    [
+     "NIA",
+     "Niamey Red",
+     "NIAMEY RED",
+     37,
+     "e30613",
+     "0055a4",
+     7300,
+     "Niamey Stadium"
+    ],
+    [
+     "NIK",
+     "Niamey Black",
+     "NIAMEY BLA",
+     36,
+     "111111",
+     "0055a4",
+     7000,
+     "Niamey Ground"
+    ],
+    [
+     "NIY",
+     "Niamey Sky",
+     "NIAMEY SKY",
+     35,
+     "6cb4e8",
+     "008c45",
+     5500,
+     "Niamey Arena"
+    ],
+    [
+     "ZIK",
+     "Zinder Black",
+     "ZINDER BLA",
+     34,
+     "111111",
+     "008c45",
+     4200,
+     "Zinder Ground"
+    ],
+    [
+     "ZIN",
+     "Zinder Sky",
+     "ZINDER SKY",
+     32,
+     "6cb4e8",
+     "ffd200",
+     3900,
+     "Zinder Stadium"
+    ],
+    [
+     "ZIY",
+     "Zinder Navy",
+     "ZINDER NAVY",
+     32,
+     "14215c",
+     "e30613",
+     5200,
+     "Zinder Park"
+    ],
+    [
+     "MAR",
+     "Maradi Blue",
+     "MARADI BLUE",
+     32,
+     "0055a4",
+     "ffffff",
+     4300,
+     "Maradi Stadium"
+    ],
+    [
+     "ZIW",
+     "Zinder Yellow",
+     "ZINDER YEL",
+     30,
+     "ffd200",
+     "ffffff",
+     5600,
+     "Zinder Arena"
+    ],
+    [
+     "MAE",
+     "Maradi White",
+     "MARADI WHI",
+     29,
+     "ffffff",
+     "111111",
+     3900,
+     "Maradi Park"
+    ],
+    [
+     "AGY",
+     "Agadez Navy",
+     "AGADEZ NAVY",
+     27,
+     "14215c",
+     "0055a4",
+     3800,
+     "Agadez Park"
+    ],
+    [
+     "MRA",
+     "Maradi Orange",
+     "MARADI ORA",
+     26,
+     "f58220",
+     "0055a4",
+     2500,
+     "Maradi Ground"
+    ]
+   ]
+  },
+  {
+   "id": "NIG2",
+   "name": "NIGER DIVISION 2",
+   "short": "DIVISION 2",
+   "tier": 2,
+   "rounds": 3,
+   "up": 2,
+   "fin": {
+    "ticket": 7,
+    "tv": 26244,
+    "tv_spread": 0.2,
+    "run": [
+     349,
+     0.4
+    ],
+    "prize": [
+     13122,
+     1049
+    ],
+    "wage": 0.3,
+    "value": 0.2,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "AGA",
+     "Agadez Black",
+     "AGADEZ BLA",
+     25,
+     "111111",
+     "ffd200",
+     2500,
+     "Agadez Stadium"
+    ],
+    [
+     "DOS",
+     "Dosso",
+     "DOSSO",
+     23,
+     "6cb4e8",
+     "ffd200",
+     2900,
+     "Dosso Stadium"
+    ],
+    [
+     "AGE",
+     "Agadez Blue",
+     "AGADEZ BLUE",
+     22,
+     "0055a4",
+     "ffffff",
+     3000,
+     "Agadez Ground"
+    ],
+    [
+     "TAH",
+     "Tahoua",
+     "TAHOUA",
+     21,
+     "f58220",
+     "111111",
+     2300,
+     "Tahoua Stadium"
+    ],
+    [
+     "DIF",
+     "Diffa",
+     "DIFFA",
+     21,
+     "e30613",
+     "008c45",
+     2800,
+     "Diffa Stadium"
+    ],
+    [
+     "TIL",
+     "Tillaberi",
+     "TILLABERI",
+     20,
+     "e30613",
+     "008c45",
+     2400,
+     "Tillaberi Stadium"
+    ],
+    [
+     "ARL",
+     "Arlit",
+     "ARLIT",
+     18,
+     "008c45",
+     "0055a4",
+     1600,
+     "Arlit Stadium"
+    ],
+    [
+     "BIR",
+     "Birni-N'Konni",
+     "BIRNI-N'KON.",
+     17,
+     "0055a4",
+     "e30613",
+     1700,
+     "Birni-N'Konni Stadium"
+    ],
+    [
+     "GAY",
+     "Gaya",
+     "GAYA",
+     15,
+     "ffffff",
+     "111111",
+     800,
+     "Gaya Stadium"
+    ],
+    [
+     "TES",
+     "Tessaoua",
+     "TESSAOUA",
+     12,
+     "111111",
+     "ffffff",
+     800,
+     "Tessaoua Stadium"
+    ]
+   ]
+  }
+ ]
+}

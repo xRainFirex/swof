@@ -1,0 +1,361 @@
+{
+ "code": "CMR",
+ "name": "CAMEROON",
+ "rank": 135,
+ "coeff": 0.0,
+ "conf": "CAF",
+ "bg": true,
+ "flag": {
+  "t": "v",
+  "c": [
+   "008c45",
+   "e30613",
+   "ffd200"
+  ]
+ },
+ "cups": [
+  {
+   "id": "CMRC",
+   "name": "CAMEROON CUP",
+   "short": "CAMEROON CUP",
+   "venue": "Douala Park",
+   "cap": 40100
+  }
+ ],
+ "leagues": [
+  {
+   "id": "CMR1",
+   "name": "CAMEROON DIVISION 1",
+   "short": "DIVISION 1",
+   "tier": 1,
+   "rounds": 2,
+   "down": 2,
+   "fin": {
+    "ticket": 11,
+    "tv": 395135,
+    "tv_spread": 0.2,
+    "run": [
+     4939,
+     0.4
+    ],
+    "prize": [
+     197567,
+     15805
+    ],
+    "wage": 0.3,
+    "value": 0.23,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "DOE",
+     "Douala White",
+     "DOUALA WHI",
+     68,
+     "ffffff",
+     "111111",
+     40100,
+     "Douala Park"
+    ],
+    [
+     "DOU",
+     "Douala Red",
+     "DOUALA RED",
+     66,
+     "e30613",
+     "ffffff",
+     30900,
+     "Douala Stadium"
+    ],
+    [
+     "DUA",
+     "Douala Orange",
+     "DOUALA ORA",
+     64,
+     "f58220",
+     "e30613",
+     30300,
+     "Douala Ground"
+    ],
+    [
+     "YAO",
+     "Yaounde Yellow",
+     "YAOUNDE YEL",
+     62,
+     "ffd200",
+     "111111",
+     40600,
+     "Yaounde Stadium"
+    ],
+    [
+     "YAE",
+     "Yaounde Orange",
+     "YAOUNDE ORA",
+     62,
+     "f58220",
+     "e30613",
+     42900,
+     "Yaounde Park"
+    ],
+    [
+     "DON",
+     "Douala Maroon",
+     "DOUALA MAR",
+     61,
+     "8b1a3c",
+     "008c45",
+     41000,
+     "Douala Arena"
+    ],
+    [
+     "YAN",
+     "Yaounde Green",
+     "YAOUNDE GRE",
+     60,
+     "008c45",
+     "0055a4",
+     36600,
+     "Yaounde Ground"
+    ],
+    [
+     "BAE",
+     "Bamenda White",
+     "BAMENDA WHI",
+     58,
+     "ffffff",
+     "008c45",
+     30500,
+     "Bamenda Park"
+    ],
+    [
+     "BAF",
+     "Bafoussam Blue",
+     "BAFOUS. BLUE",
+     58,
+     "0055a4",
+     "008c45",
+     32700,
+     "Bafoussam Stadium"
+    ],
+    [
+     "YAY",
+     "Yaounde Navy",
+     "YAOUNDE NAVY",
+     57,
+     "14215c",
+     "ffd200",
+     36900,
+     "Yaounde Arena"
+    ],
+    [
+     "BAM",
+     "Bamenda Yellow",
+     "BAMENDA YEL",
+     56,
+     "ffd200",
+     "e30613",
+     26000,
+     "Bamenda Stadium"
+    ],
+    [
+     "BFO",
+     "Bafoussam Sky",
+     "BAFOUSS. SKY",
+     55,
+     "6cb4e8",
+     "008c45",
+     33600,
+     "Bafoussam Park"
+    ],
+    [
+     "B10",
+     "Bafoussam Orange",
+     "BAFOUSS. ORA",
+     55,
+     "f58220",
+     "008c45",
+     34900,
+     "Bafoussam Ground"
+    ],
+    [
+     "BAY",
+     "Bamenda Navy",
+     "BAMENDA NAVY",
+     54,
+     "14215c",
+     "111111",
+     19300,
+     "Bamenda Ground"
+    ]
+   ]
+  },
+  {
+   "id": "CMR2",
+   "name": "CAMEROON DIVISION 2",
+   "short": "DIVISION 2",
+   "tier": 2,
+   "rounds": 2,
+   "up": 2,
+   "fin": {
+    "ticket": 11,
+    "tv": 98783,
+    "tv_spread": 0.2,
+    "run": [
+     1317,
+     0.4
+    ],
+    "prize": [
+     49391,
+     3951
+    ],
+    "wage": 0.3,
+    "value": 0.23,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "BME",
+     "Bamenda Sky",
+     "BAMENDA SKY",
+     54,
+     "6cb4e8",
+     "008c45",
+     23900,
+     "Bamenda Arena"
+    ],
+    [
+     "GAR",
+     "Garoua",
+     "GAROUA",
+     52,
+     "8b1a3c",
+     "e30613",
+     21200,
+     "Garoua Stadium"
+    ],
+    [
+     "MAR",
+     "Maroua",
+     "MAROUA",
+     51,
+     "8b1a3c",
+     "111111",
+     26900,
+     "Maroua Stadium"
+    ],
+    [
+     "BAD",
+     "Bafoussam Red",
+     "BAFOUSS. RED",
+     50,
+     "e30613",
+     "ffd200",
+     22600,
+     "Bafoussam Arena"
+    ],
+    [
+     "NGA",
+     "Ngaoundere",
+     "NGAOUNDERE",
+     48,
+     "8b1a3c",
+     "e30613",
+     26900,
+     "Ngaoundere Stadium"
+    ],
+    [
+     "EBO",
+     "Ebolowa",
+     "EBOLOWA",
+     47,
+     "ffd200",
+     "ffffff",
+     16300,
+     "Ebolowa Stadium"
+    ],
+    [
+     "KUM",
+     "Kumba",
+     "KUMBA",
+     46,
+     "8b1a3c",
+     "ffffff",
+     22600,
+     "Kumba Stadium"
+    ],
+    [
+     "LIM",
+     "Limbe",
+     "LIMBE",
+     46,
+     "ffffff",
+     "008c45",
+     13400,
+     "Limbe Stadium"
+    ],
+    [
+     "BUE",
+     "Buea",
+     "BUEA",
+     44,
+     "f58220",
+     "e30613",
+     17000,
+     "Buea Stadium"
+    ],
+    [
+     "BER",
+     "Bertoua",
+     "BERTOUA",
+     44,
+     "ffd200",
+     "0055a4",
+     13900,
+     "Bertoua Stadium"
+    ],
+    [
+     "KRI",
+     "Kribi",
+     "KRIBI",
+     44,
+     "6cb4e8",
+     "ffd200",
+     22600,
+     "Kribi Stadium"
+    ],
+    [
+     "EDE",
+     "Edea",
+     "EDEA",
+     42,
+     "ffffff",
+     "ffd200",
+     12300,
+     "Edea Stadium"
+    ],
+    [
+     "NKO",
+     "Nkongsamba",
+     "NKONGSAMBA",
+     42,
+     "14215c",
+     "111111",
+     14900,
+     "Nkongsamba Stadium"
+    ],
+    [
+     "DSC",
+     "Dschang",
+     "DSCHANG",
+     40,
+     "e30613",
+     "111111",
+     13400,
+     "Dschang Stadium"
+    ]
+   ]
+  }
+ ]
+}

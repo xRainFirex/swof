@@ -1,0 +1,261 @@
+{
+ "code": "BRU",
+ "name": "BRUNEI",
+ "rank": 240,
+ "coeff": 0.0,
+ "conf": "AFC",
+ "bg": true,
+ "flag": {
+  "t": "h",
+  "c": [
+   "ffd200",
+   "ffffff",
+   "111111"
+  ]
+ },
+ "cups": [
+  {
+   "id": "BRUC",
+   "name": "BRUNEI CUP",
+   "short": "BRUNEI CUP",
+   "venue": "Bandar Seri Begawan Ground",
+   "cap": 1100
+  }
+ ],
+ "leagues": [
+  {
+   "id": "BRU1",
+   "name": "BRUNEI DIVISION 1",
+   "short": "DIVISION 1",
+   "tier": 1,
+   "rounds": 3,
+   "down": 2,
+   "fin": {
+    "ticket": 3,
+    "tv": 13122,
+    "tv_spread": 0.2,
+    "run": [
+     500,
+     0.4
+    ],
+    "prize": [
+     6561,
+     2000
+    ],
+    "wage": 0.3,
+    "value": 0.18,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "BAD",
+     "Bandar Seri Begawan Red",
+     "BANDAR. RED",
+     15,
+     "e30613",
+     "111111",
+     1100,
+     "Bandar Seri Begawan Ground"
+    ],
+    [
+     "BAN",
+     "Bandar Seri Begawan Maroon",
+     "BANDAR. MAR",
+     14,
+     "8b1a3c",
+     "008c45",
+     1000,
+     "Bandar Seri Begawan Stadium"
+    ],
+    [
+     "BND",
+     "Bandar Seri Begawan Green",
+     "BANDAR. GRE",
+     14,
+     "008c45",
+     "0055a4",
+     900,
+     "Bandar Seri Begawan Park"
+    ],
+    [
+     "KUA",
+     "Kuala Belait Sky",
+     "KUALA B. SKY",
+     12,
+     "6cb4e8",
+     "008c45",
+     800,
+     "Kuala Belait Stadium"
+    ],
+    [
+     "KUE",
+     "Kuala Belait White",
+     "KUALA B. WHI",
+     12,
+     "ffffff",
+     "e30613",
+     800,
+     "Kuala Belait Park"
+    ],
+    [
+     "KAL",
+     "Kuala Belait Orange",
+     "KUALA B. ORA",
+     9,
+     "f58220",
+     "111111",
+     800,
+     "Kuala Belait Ground"
+    ],
+    [
+     "SEY",
+     "Seria Navy",
+     "SERIA NAVY",
+     7,
+     "14215c",
+     "111111",
+     800,
+     "Seria Park"
+    ],
+    [
+     "SER",
+     "Seria White",
+     "SERIA WHI",
+     5,
+     "ffffff",
+     "e30613",
+     800,
+     "Seria Stadium"
+    ],
+    [
+     "SRI",
+     "Seria Sky",
+     "SERIA SKY",
+     3,
+     "6cb4e8",
+     "ffd200",
+     800,
+     "Seria Ground"
+    ],
+    [
+     "TUT",
+     "Tutong Black",
+     "TUTONG BLA",
+     3,
+     "111111",
+     "008c45",
+     800,
+     "Tutong Stadium"
+    ]
+   ]
+  },
+  {
+   "id": "BRU2",
+   "name": "BRUNEI DIVISION 2",
+   "short": "DIVISION 2",
+   "tier": 2,
+   "rounds": 4,
+   "up": 2,
+   "fin": {
+    "ticket": 3,
+    "tv": 3280,
+    "tv_spread": 0.2,
+    "run": [
+     300,
+     0.4
+    ],
+    "prize": [
+     1640,
+     1000
+    ],
+    "wage": 0.3,
+    "value": 0.18,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "TUY",
+     "Tutong Sky",
+     "TUTONG SKY",
+     3,
+     "6cb4e8",
+     "111111",
+     800,
+     "Tutong Park"
+    ],
+    [
+     "TUE",
+     "Tutong Orange",
+     "TUTONG ORA",
+     3,
+     "f58220",
+     "008c45",
+     800,
+     "Tutong Ground"
+    ],
+    [
+     "BAR",
+     "Bangar",
+     "BANGAR",
+     3,
+     "111111",
+     "0055a4",
+     800,
+     "Bangar Stadium"
+    ],
+    [
+     "MUA",
+     "Muara",
+     "MUARA",
+     3,
+     "f58220",
+     "008c45",
+     800,
+     "Muara Stadium"
+    ],
+    [
+     "JER",
+     "Jerudong",
+     "JERUDONG",
+     3,
+     "6cb4e8",
+     "0055a4",
+     800,
+     "Jerudong Stadium"
+    ],
+    [
+     "GAD",
+     "Gadong",
+     "GADONG",
+     3,
+     "ffd200",
+     "0055a4",
+     800,
+     "Gadong Stadium"
+    ],
+    [
+     "KIU",
+     "Kiulap",
+     "KIULAP",
+     3,
+     "f58220",
+     "111111",
+     800,
+     "Kiulap Stadium"
+    ],
+    [
+     "LUM",
+     "Lumut",
+     "LUMUT",
+     3,
+     "111111",
+     "e30613",
+     800,
+     "Lumut Stadium"
+    ]
+   ]
+  }
+ ]
+}

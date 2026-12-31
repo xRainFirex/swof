@@ -1,0 +1,300 @@
+{
+ "code": "SRI",
+ "name": "SRI LANKA",
+ "rank": 235,
+ "coeff": 0.0,
+ "conf": "AFC",
+ "bg": true,
+ "flag": {
+  "t": "h",
+  "c": [
+   "8b1a3c"
+  ],
+  "dot": "ffd200"
+ },
+ "cups": [
+  {
+   "id": "SRIC",
+   "name": "SRI LANKA CUP",
+   "short": "SRI LANKA CU",
+   "venue": "Colombo Stadium",
+   "cap": 2200
+  }
+ ],
+ "leagues": [
+  {
+   "id": "SRI1",
+   "name": "SRI LANKA DIVISION 1",
+   "short": "DIVISION 1",
+   "tier": 1,
+   "rounds": 2,
+   "down": 2,
+   "fin": {
+    "ticket": 4,
+    "tv": 18000,
+    "tv_spread": 0.2,
+    "run": [
+     500,
+     0.4
+    ],
+    "prize": [
+     9000,
+     2000
+    ],
+    "wage": 0.3,
+    "value": 0.18,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "COL",
+     "Colombo Yellow",
+     "COLOMBO YEL",
+     19,
+     "ffd200",
+     "111111",
+     2200,
+     "Colombo Stadium"
+    ],
+    [
+     "KAN",
+     "Kandy Sky",
+     "KANDY SKY",
+     17,
+     "6cb4e8",
+     "e30613",
+     1600,
+     "Kandy Stadium"
+    ],
+    [
+     "KAE",
+     "Kandy Orange",
+     "KANDY ORA",
+     15,
+     "f58220",
+     "e30613",
+     1300,
+     "Kandy Park"
+    ],
+    [
+     "COE",
+     "Colombo White",
+     "COLOMBO WHI",
+     14,
+     "ffffff",
+     "0055a4",
+     1100,
+     "Colombo Park"
+    ],
+    [
+     "CLO",
+     "Colombo Orange",
+     "COLOMBO ORA",
+     14,
+     "f58220",
+     "008c45",
+     1000,
+     "Colombo Ground"
+    ],
+    [
+     "KAD",
+     "Kandy Red",
+     "KANDY RED",
+     13,
+     "e30613",
+     "0055a4",
+     1100,
+     "Kandy Ground"
+    ],
+    [
+     "GAW",
+     "Galle Yellow",
+     "GALLE YEL",
+     11,
+     "ffd200",
+     "e30613",
+     800,
+     "Galle Park"
+    ],
+    [
+     "GAY",
+     "Galle Navy",
+     "GALLE NAVY",
+     11,
+     "14215c",
+     "e30613",
+     800,
+     "Galle Ground"
+    ],
+    [
+     "GAL",
+     "Galle Blue",
+     "GALLE BLUE",
+     10,
+     "0055a4",
+     "e30613",
+     800,
+     "Galle Stadium"
+    ],
+    [
+     "JAF",
+     "Jaffna Red",
+     "JAFFNA RED",
+     7,
+     "e30613",
+     "008c45",
+     800,
+     "Jaffna Stadium"
+    ],
+    [
+     "JAY",
+     "Jaffna Sky",
+     "JAFFNA SKY",
+     5,
+     "6cb4e8",
+     "ffd200",
+     800,
+     "Jaffna Ground"
+    ],
+    [
+     "BAT",
+     "Batticaloa",
+     "BATTICALOA",
+     4,
+     "0055a4",
+     "008c45",
+     800,
+     "Batticaloa Stadium"
+    ]
+   ]
+  },
+  {
+   "id": "SRI2",
+   "name": "SRI LANKA DIVISION 2",
+   "short": "DIVISION 2",
+   "tier": 2,
+   "rounds": 3,
+   "up": 2,
+   "fin": {
+    "ticket": 4,
+    "tv": 4500,
+    "tv_spread": 0.2,
+    "run": [
+     300,
+     0.4
+    ],
+    "prize": [
+     2250,
+     1000
+    ],
+    "wage": 0.3,
+    "value": 0.18,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "JAN",
+     "Jaffna Green",
+     "JAFFNA GRE",
+     3,
+     "008c45",
+     "ffffff",
+     800,
+     "Jaffna Park"
+    ],
+    [
+     "NEG",
+     "Negombo",
+     "NEGOMBO",
+     3,
+     "6cb4e8",
+     "0055a4",
+     800,
+     "Negombo Stadium"
+    ],
+    [
+     "TRI",
+     "Trincomalee",
+     "TRINCOMALEE",
+     3,
+     "6cb4e8",
+     "e30613",
+     800,
+     "Trincomalee Stadium"
+    ],
+    [
+     "KUR",
+     "Kurunegala",
+     "KURUNEGALA",
+     3,
+     "8b1a3c",
+     "111111",
+     800,
+     "Kurunegala Stadium"
+    ],
+    [
+     "ANU",
+     "Anuradhapura",
+     "ANURADHAPURA",
+     3,
+     "6cb4e8",
+     "0055a4",
+     800,
+     "Anuradhapura Stadium"
+    ],
+    [
+     "RAT",
+     "Ratnapura",
+     "RATNAPURA",
+     3,
+     "111111",
+     "008c45",
+     800,
+     "Ratnapura Stadium"
+    ],
+    [
+     "MAT",
+     "Matara",
+     "MATARA",
+     3,
+     "8b1a3c",
+     "ffffff",
+     800,
+     "Matara Stadium"
+    ],
+    [
+     "BAD",
+     "Badulla",
+     "BADULLA",
+     3,
+     "f58220",
+     "e30613",
+     800,
+     "Badulla Stadium"
+    ],
+    [
+     "KAL",
+     "Kalutara",
+     "KALUTARA",
+     3,
+     "008c45",
+     "e30613",
+     800,
+     "Kalutara Stadium"
+    ],
+    [
+     "GAM",
+     "Gampaha",
+     "GAMPAHA",
+     3,
+     "8b1a3c",
+     "0055a4",
+     800,
+     "Gampaha Stadium"
+    ]
+   ]
+  }
+ ]
+}

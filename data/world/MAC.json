@@ -1,0 +1,260 @@
+{
+ "code": "MAC",
+ "name": "MACAU",
+ "rank": 245,
+ "coeff": 0.0,
+ "conf": "AFC",
+ "bg": true,
+ "flag": {
+  "t": "h",
+  "c": [
+   "008c45"
+  ],
+  "dot": "ffffff"
+ },
+ "cups": [
+  {
+   "id": "MACC",
+   "name": "MACAU CUP",
+   "short": "MACAU CUP",
+   "venue": "Macau Stadium",
+   "cap": 800
+  }
+ ],
+ "leagues": [
+  {
+   "id": "MAC1",
+   "name": "MACAU DIVISION 1",
+   "short": "DIVISION 1",
+   "tier": 1,
+   "rounds": 3,
+   "down": 2,
+   "fin": {
+    "ticket": 3,
+    "tv": 9216,
+    "tv_spread": 0.2,
+    "run": [
+     500,
+     0.4
+    ],
+    "prize": [
+     4608,
+     2000
+    ],
+    "wage": 0.3,
+    "value": 0.17,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "MAC",
+     "Macau Orange",
+     "MACAU ORA",
+     10,
+     "f58220",
+     "008c45",
+     800,
+     "Macau Stadium"
+    ],
+    [
+     "MAE",
+     "Macau Blue",
+     "MACAU BLUE",
+     10,
+     "0055a4",
+     "008c45",
+     800,
+     "Macau Park"
+    ],
+    [
+     "MAN",
+     "Macau Green",
+     "MACAU GRE",
+     9,
+     "008c45",
+     "ffffff",
+     800,
+     "Macau Ground"
+    ],
+    [
+     "TAW",
+     "Taipa Yellow",
+     "TAIPA YEL",
+     9,
+     "ffd200",
+     "008c45",
+     800,
+     "Taipa Park"
+    ],
+    [
+     "TAI",
+     "Taipa Blue",
+     "TAIPA BLUE",
+     6,
+     "0055a4",
+     "ffffff",
+     800,
+     "Taipa Stadium"
+    ],
+    [
+     "TAY",
+     "Taipa Sky",
+     "TAIPA SKY",
+     3,
+     "6cb4e8",
+     "ffffff",
+     800,
+     "Taipa Ground"
+    ],
+    [
+     "COL",
+     "Coloane Red",
+     "COLOANE RED",
+     3,
+     "e30613",
+     "ffffff",
+     800,
+     "Coloane Stadium"
+    ],
+    [
+     "CON",
+     "Coloane Green",
+     "COLOANE GRE",
+     3,
+     "008c45",
+     "0055a4",
+     800,
+     "Coloane Park"
+    ],
+    [
+     "COE",
+     "Coloane Blue",
+     "COLOANE BLUE",
+     3,
+     "0055a4",
+     "ffffff",
+     800,
+     "Coloane Ground"
+    ],
+    [
+     "COT",
+     "Cotai Green",
+     "COTAI GRE",
+     3,
+     "008c45",
+     "111111",
+     800,
+     "Cotai Stadium"
+    ]
+   ]
+  },
+  {
+   "id": "MAC2",
+   "name": "MACAU DIVISION 2",
+   "short": "DIVISION 2",
+   "tier": 2,
+   "rounds": 4,
+   "up": 2,
+   "fin": {
+    "ticket": 3,
+    "tv": 2304,
+    "tv_spread": 0.2,
+    "run": [
+     300,
+     0.4
+    ],
+    "prize": [
+     1152,
+     1000
+    ],
+    "wage": 0.3,
+    "value": 0.17,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "CTA",
+     "Cotai White",
+     "COTAI WHI",
+     3,
+     "ffffff",
+     "0055a4",
+     800,
+     "Cotai Park"
+    ],
+    [
+     "C10",
+     "Cotai Blue",
+     "COTAI BLUE",
+     3,
+     "0055a4",
+     "008c45",
+     800,
+     "Cotai Ground"
+    ],
+    [
+     "SEE",
+     "Se",
+     "SE",
+     3,
+     "6cb4e8",
+     "ffffff",
+     800,
+     "Se Stadium"
+    ],
+    [
+     "SAO",
+     "Sao Lazaro",
+     "SAO LAZARO",
+     3,
+     "ffd200",
+     "0055a4",
+     800,
+     "Sao Lazaro Stadium"
+    ],
+    [
+     "NOS",
+     "Nossa Senhora",
+     "NOSSA SENHO.",
+     3,
+     "f58220",
+     "111111",
+     800,
+     "Nossa Senhora Stadium"
+    ],
+    [
+     "SAN",
+     "Santo Antonio",
+     "SANTO ANTON.",
+     3,
+     "6cb4e8",
+     "111111",
+     800,
+     "Santo Antonio Stadium"
+    ],
+    [
+     "SOL",
+     "Sao Lourenco",
+     "SAO LOURENCO",
+     3,
+     "f58220",
+     "111111",
+     800,
+     "Sao Lourenco Stadium"
+    ],
+    [
+     "FAI",
+     "Fai Chi Kei",
+     "FAI CHI KEI",
+     3,
+     "8b1a3c",
+     "0055a4",
+     800,
+     "Fai Chi Kei Stadium"
+    ]
+   ]
+  }
+ ]
+}

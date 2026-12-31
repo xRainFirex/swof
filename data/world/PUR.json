@@ -1,0 +1,304 @@
+{
+ "code": "PUR",
+ "name": "PUERTO RICO",
+ "rank": 202,
+ "coeff": 0.0,
+ "conf": "CONCACAF",
+ "bg": true,
+ "flag": {
+  "t": "h",
+  "c": [
+   "e30613",
+   "ffffff",
+   "e30613",
+   "ffffff",
+   "e30613"
+  ],
+  "dot": "0055a4"
+ },
+ "cups": [
+  {
+   "id": "PURC",
+   "name": "PUERTO RICO CUP",
+   "short": "PUERTO RICO ",
+   "venue": "San Juan Stadium",
+   "cap": 4800
+  }
+ ],
+ "leagues": [
+  {
+   "id": "PUR1",
+   "name": "PUERTO RICO DIVISION 1",
+   "short": "DIVISION 1",
+   "tier": 1,
+   "rounds": 2,
+   "down": 2,
+   "fin": {
+    "ticket": 6,
+    "tv": 73728,
+    "tv_spread": 0.2,
+    "run": [
+     921,
+     0.4
+    ],
+    "prize": [
+     36864,
+     2949
+    ],
+    "wage": 0.3,
+    "value": 0.2,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "SAN",
+     "San Juan Maroon",
+     "SAN JUAN MAR",
+     33,
+     "8b1a3c",
+     "ffd200",
+     4800,
+     "San Juan Stadium"
+    ],
+    [
+     "SAK",
+     "San Juan Black",
+     "SAN JUAN BLA",
+     32,
+     "111111",
+     "ffffff",
+     3900,
+     "San Juan Park"
+    ],
+    [
+     "SAW",
+     "San Juan Yellow",
+     "SAN JUAN YEL",
+     32,
+     "ffd200",
+     "ffffff",
+     5300,
+     "San Juan Ground"
+    ],
+    [
+     "BAY",
+     "Bayamon Sky",
+     "BAYAMON SKY",
+     32,
+     "6cb4e8",
+     "111111",
+     3900,
+     "Bayamon Stadium"
+    ],
+    [
+     "BAN",
+     "Bayamon Green",
+     "BAYAMON GRE",
+     31,
+     "008c45",
+     "ffffff",
+     6000,
+     "Bayamon Park"
+    ],
+    [
+     "BYA",
+     "Bayamon Navy",
+     "BAYAMON NAVY",
+     29,
+     "14215c",
+     "008c45",
+     3400,
+     "Bayamon Ground"
+    ],
+    [
+     "CAR",
+     "Carolina Maroon",
+     "CAROLINA MAR",
+     28,
+     "8b1a3c",
+     "ffffff",
+     2900,
+     "Carolina Stadium"
+    ],
+    [
+     "CAE",
+     "Carolina Blue",
+     "CAROLI. BLUE",
+     26,
+     "0055a4",
+     "ffffff",
+     4200,
+     "Carolina Park"
+    ],
+    [
+     "POY",
+     "Ponce Navy",
+     "PONCE NAVY",
+     24,
+     "14215c",
+     "0055a4",
+     3300,
+     "Ponce Park"
+    ],
+    [
+     "CAN",
+     "Carolina Green",
+     "CAROLINA GRE",
+     22,
+     "008c45",
+     "e30613",
+     1800,
+     "Carolina Ground"
+    ],
+    [
+     "CAG",
+     "Caguas",
+     "CAGUAS",
+     22,
+     "0055a4",
+     "111111",
+     2800,
+     "Caguas Stadium"
+    ],
+    [
+     "PON",
+     "Ponce Maroon",
+     "PONCE MAR",
+     20,
+     "8b1a3c",
+     "ffd200",
+     1700,
+     "Ponce Stadium"
+    ]
+   ]
+  },
+  {
+   "id": "PUR2",
+   "name": "PUERTO RICO DIVISION 2",
+   "short": "DIVISION 2",
+   "tier": 2,
+   "rounds": 3,
+   "up": 2,
+   "fin": {
+    "ticket": 6,
+    "tv": 18432,
+    "tv_spread": 0.2,
+    "run": [
+     300,
+     0.4
+    ],
+    "prize": [
+     9216,
+     1000
+    ],
+    "wage": 0.3,
+    "value": 0.2,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "POD",
+     "Ponce Red",
+     "PONCE RED",
+     20,
+     "e30613",
+     "ffffff",
+     2200,
+     "Ponce Ground"
+    ],
+    [
+     "GUA",
+     "Guaynabo",
+     "GUAYNABO",
+     18,
+     "14215c",
+     "0055a4",
+     1700,
+     "Guaynabo Stadium"
+    ],
+    [
+     "MAY",
+     "Mayaguez",
+     "MAYAGUEZ",
+     15,
+     "0055a4",
+     "e30613",
+     1000,
+     "Mayaguez Stadium"
+    ],
+    [
+     "TOA",
+     "Toa Baja",
+     "TOA BAJA",
+     15,
+     "008c45",
+     "0055a4",
+     1400,
+     "Toa Baja Stadium"
+    ],
+    [
+     "ARE",
+     "Arecibo",
+     "ARECIBO",
+     14,
+     "ffd200",
+     "0055a4",
+     1000,
+     "Arecibo Stadium"
+    ],
+    [
+     "HUM",
+     "Humacao",
+     "HUMACAO",
+     13,
+     "e30613",
+     "0055a4",
+     1000,
+     "Humacao Stadium"
+    ],
+    [
+     "FAJ",
+     "Fajardo",
+     "FAJARDO",
+     13,
+     "14215c",
+     "008c45",
+     800,
+     "Fajardo Stadium"
+    ],
+    [
+     "AGU",
+     "Aguadilla",
+     "AGUADILLA",
+     10,
+     "f58220",
+     "ffd200",
+     800,
+     "Aguadilla Stadium"
+    ],
+    [
+     "VEG",
+     "Vega Baja",
+     "VEGA BAJA",
+     8,
+     "0055a4",
+     "008c45",
+     800,
+     "Vega Baja Stadium"
+    ],
+    [
+     "MAN",
+     "Manati",
+     "MANATI",
+     6,
+     "8b1a3c",
+     "0055a4",
+     800,
+     "Manati Stadium"
+    ]
+   ]
+  }
+ ]
+}

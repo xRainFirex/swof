@@ -1,0 +1,261 @@
+{
+ "code": "ERI",
+ "name": "ERITREA",
+ "rank": 243,
+ "coeff": 0.0,
+ "conf": "CAF",
+ "bg": true,
+ "flag": {
+  "t": "h",
+  "c": [
+   "008c45",
+   "e30613",
+   "0055a4"
+  ]
+ },
+ "cups": [
+  {
+   "id": "ERIC",
+   "name": "ERITREA CUP",
+   "short": "ERITREA CUP",
+   "venue": "Asmara Stadium",
+   "cap": 1200
+  }
+ ],
+ "leagues": [
+  {
+   "id": "ERI1",
+   "name": "ERITREA DIVISION 1",
+   "short": "DIVISION 1",
+   "tier": 1,
+   "rounds": 3,
+   "down": 2,
+   "fin": {
+    "ticket": 3,
+    "tv": 13122,
+    "tv_spread": 0.2,
+    "run": [
+     500,
+     0.4
+    ],
+    "prize": [
+     6561,
+     2000
+    ],
+    "wage": 0.3,
+    "value": 0.18,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "ASM",
+     "Asmara Green",
+     "ASMARA GRE",
+     14,
+     "008c45",
+     "ffffff",
+     1200,
+     "Asmara Stadium"
+    ],
+    [
+     "ASY",
+     "Asmara Sky",
+     "ASMARA SKY",
+     13,
+     "6cb4e8",
+     "ffffff",
+     800,
+     "Asmara Park"
+    ],
+    [
+     "ASK",
+     "Asmara Black",
+     "ASMARA BLA",
+     11,
+     "111111",
+     "ffffff",
+     800,
+     "Asmara Ground"
+    ],
+    [
+     "KER",
+     "Keren Red",
+     "KEREN RED",
+     9,
+     "e30613",
+     "ffffff",
+     800,
+     "Keren Stadium"
+    ],
+    [
+     "KEW",
+     "Keren Yellow",
+     "KEREN YEL",
+     8,
+     "ffd200",
+     "008c45",
+     800,
+     "Keren Park"
+    ],
+    [
+     "KEN",
+     "Keren Green",
+     "KEREN GRE",
+     6,
+     "008c45",
+     "ffffff",
+     800,
+     "Keren Ground"
+    ],
+    [
+     "MAS",
+     "Massawa Yellow",
+     "MASSAWA YEL",
+     6,
+     "ffd200",
+     "111111",
+     800,
+     "Massawa Stadium"
+    ],
+    [
+     "MAN",
+     "Massawa Maroon",
+     "MASSAWA MAR",
+     3,
+     "8b1a3c",
+     "e30613",
+     800,
+     "Massawa Park"
+    ],
+    [
+     "MSS",
+     "Massawa Green",
+     "MASSAWA GRE",
+     3,
+     "008c45",
+     "ffd200",
+     800,
+     "Massawa Ground"
+    ],
+    [
+     "ASS",
+     "Assab Yellow",
+     "ASSAB YEL",
+     3,
+     "ffd200",
+     "e30613",
+     800,
+     "Assab Stadium"
+    ]
+   ]
+  },
+  {
+   "id": "ERI2",
+   "name": "ERITREA DIVISION 2",
+   "short": "DIVISION 2",
+   "tier": 2,
+   "rounds": 4,
+   "up": 2,
+   "fin": {
+    "ticket": 3,
+    "tv": 3280,
+    "tv_spread": 0.2,
+    "run": [
+     300,
+     0.4
+    ],
+    "prize": [
+     1640,
+     1000
+    ],
+    "wage": 0.3,
+    "value": 0.18,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "ASN",
+     "Assab Green",
+     "ASSAB GRE",
+     3,
+     "008c45",
+     "ffffff",
+     800,
+     "Assab Park"
+    ],
+    [
+     "ASA",
+     "Assab Black",
+     "ASSAB BLA",
+     3,
+     "111111",
+     "ffffff",
+     800,
+     "Assab Ground"
+    ],
+    [
+     "MEN",
+     "Mendefera",
+     "MENDEFERA",
+     3,
+     "6cb4e8",
+     "0055a4",
+     800,
+     "Mendefera Stadium"
+    ],
+    [
+     "BAR",
+     "Barentu",
+     "BARENTU",
+     3,
+     "ffd200",
+     "e30613",
+     800,
+     "Barentu Stadium"
+    ],
+    [
+     "ADI",
+     "Adi Keyh",
+     "ADI KEYH",
+     3,
+     "f58220",
+     "ffd200",
+     800,
+     "Adi Keyh Stadium"
+    ],
+    [
+     "DEK",
+     "Dekemhare",
+     "DEKEMHARE",
+     3,
+     "ffffff",
+     "008c45",
+     800,
+     "Dekemhare Stadium"
+    ],
+    [
+     "GHI",
+     "Ghinda",
+     "GHINDA",
+     3,
+     "ffd200",
+     "ffffff",
+     800,
+     "Ghinda Stadium"
+    ],
+    [
+     "NAK",
+     "Nakfa",
+     "NAKFA",
+     3,
+     "f58220",
+     "e30613",
+     800,
+     "Nakfa Stadium"
+    ]
+   ]
+  }
+ ]
+}

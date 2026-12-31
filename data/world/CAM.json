@@ -1,0 +1,263 @@
+{
+ "code": "CAM",
+ "name": "CAMBODIA",
+ "rank": 215,
+ "coeff": 0.0,
+ "conf": "AFC",
+ "bg": true,
+ "flag": {
+  "t": "h",
+  "c": [
+   "0055a4",
+   "e30613",
+   "e30613",
+   "0055a4"
+  ],
+  "dot": "ffffff"
+ },
+ "cups": [
+  {
+   "id": "CAMC",
+   "name": "CAMBODIA CUP",
+   "short": "CAMBODIA CUP",
+   "venue": "Phnom Penh Park",
+   "cap": 4400
+  }
+ ],
+ "leagues": [
+  {
+   "id": "CAM1",
+   "name": "CAMBODIA DIVISION 1",
+   "short": "DIVISION 1",
+   "tier": 1,
+   "rounds": 3,
+   "down": 2,
+   "fin": {
+    "ticket": 5,
+    "tv": 49391,
+    "tv_spread": 0.2,
+    "run": [
+     617,
+     0.4
+    ],
+    "prize": [
+     24695,
+     2000
+    ],
+    "wage": 0.3,
+    "value": 0.19,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "PHE",
+     "Phnom Penh Blue",
+     "PHNOM. BLUE",
+     29,
+     "0055a4",
+     "111111",
+     4400,
+     "Phnom Penh Park"
+    ],
+    [
+     "PHN",
+     "Phnom Penh Navy",
+     "PHNOM. NAVY",
+     27,
+     "14215c",
+     "111111",
+     2800,
+     "Phnom Penh Stadium"
+    ],
+    [
+     "SIE",
+     "Siem Reap Red",
+     "SIEM RE. RED",
+     25,
+     "e30613",
+     "111111",
+     2400,
+     "Siem Reap Stadium"
+    ],
+    [
+     "BAT",
+     "Battambang Maroon",
+     "BATTAMB. MAR",
+     24,
+     "8b1a3c",
+     "0055a4",
+     3500,
+     "Battambang Stadium"
+    ],
+    [
+     "SEM",
+     "Siem Reap Orange",
+     "SIEM RE. ORA",
+     23,
+     "f58220",
+     "ffffff",
+     2300,
+     "Siem Reap Park"
+    ],
+    [
+     "SIH",
+     "Sihanoukville Black",
+     "SIHANOU. BLA",
+     22,
+     "111111",
+     "ffffff",
+     2800,
+     "Sihanoukville Stadium"
+    ],
+    [
+     "SHA",
+     "Sihanoukville Blue",
+     "SIHANO. BLUE",
+     20,
+     "0055a4",
+     "e30613",
+     1700,
+     "Sihanoukville Park"
+    ],
+    [
+     "BAE",
+     "Battambang Orange",
+     "BATTAMB. ORA",
+     19,
+     "f58220",
+     "ffd200",
+     1700,
+     "Battambang Park"
+    ],
+    [
+     "KAM",
+     "Kampong Cham",
+     "KAMPONG CHAM",
+     18,
+     "0055a4",
+     "ffd200",
+     2000,
+     "Kampong Cham Stadium"
+    ],
+    [
+     "KAT",
+     "Kampot",
+     "KAMPOT",
+     17,
+     "14215c",
+     "ffffff",
+     1100,
+     "Kampot Stadium"
+    ]
+   ]
+  },
+  {
+   "id": "CAM2",
+   "name": "CAMBODIA DIVISION 2",
+   "short": "DIVISION 2",
+   "tier": 2,
+   "rounds": 4,
+   "up": 2,
+   "fin": {
+    "ticket": 5,
+    "tv": 12347,
+    "tv_spread": 0.2,
+    "run": [
+     300,
+     0.4
+    ],
+    "prize": [
+     6173,
+     1000
+    ],
+    "wage": 0.3,
+    "value": 0.19,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "POI",
+     "Poipet",
+     "POIPET",
+     13,
+     "14215c",
+     "ffd200",
+     1000,
+     "Poipet Stadium"
+    ],
+    [
+     "TAK",
+     "Takeo",
+     "TAKEO",
+     13,
+     "ffd200",
+     "008c45",
+     800,
+     "Takeo Stadium"
+    ],
+    [
+     "KRA",
+     "Kratie",
+     "KRATIE",
+     11,
+     "ffffff",
+     "111111",
+     800,
+     "Kratie Stadium"
+    ],
+    [
+     "PUR",
+     "Pursat",
+     "PURSAT",
+     11,
+     "14215c",
+     "ffd200",
+     800,
+     "Pursat Stadium"
+    ],
+    [
+     "SVA",
+     "Svay Rieng",
+     "SVAY RIENG",
+     10,
+     "0055a4",
+     "111111",
+     800,
+     "Svay Rieng Stadium"
+    ],
+    [
+     "PRE",
+     "Prey Veng",
+     "PREY VENG",
+     5,
+     "8b1a3c",
+     "111111",
+     800,
+     "Prey Veng Stadium"
+    ],
+    [
+     "KOH",
+     "Koh Kong",
+     "KOH KONG",
+     5,
+     "8b1a3c",
+     "111111",
+     800,
+     "Koh Kong Stadium"
+    ],
+    [
+     "KEP",
+     "Kep",
+     "KEP",
+     3,
+     "0055a4",
+     "ffd200",
+     800,
+     "Kep Stadium"
+    ]
+   ]
+  }
+ ]
+}

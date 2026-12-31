@@ -1,0 +1,301 @@
+{
+ "code": "GAM",
+ "name": "GAMBIA",
+ "rank": 181,
+ "coeff": 0.0,
+ "conf": "CAF",
+ "bg": true,
+ "flag": {
+  "t": "h",
+  "c": [
+   "e30613",
+   "0055a4",
+   "008c45"
+  ]
+ },
+ "cups": [
+  {
+   "id": "GAMC",
+   "name": "GAMBIA CUP",
+   "short": "GAMBIA CUP",
+   "venue": "Banjul Stadium",
+   "cap": 10900
+  }
+ ],
+ "leagues": [
+  {
+   "id": "GAM1",
+   "name": "GAMBIA DIVISION 1",
+   "short": "DIVISION 1",
+   "tier": 1,
+   "rounds": 2,
+   "down": 2,
+   "fin": {
+    "ticket": 8,
+    "tv": 166698,
+    "tv_spread": 0.2,
+    "run": [
+     2083,
+     0.4
+    ],
+    "prize": [
+     83349,
+     6667
+    ],
+    "wage": 0.3,
+    "value": 0.21,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "BAN",
+     "Banjul Sky",
+     "BANJUL SKY",
+     48,
+     "6cb4e8",
+     "0055a4",
+     10900,
+     "Banjul Stadium"
+    ],
+    [
+     "BAE",
+     "Banjul Orange",
+     "BANJUL ORA",
+     45,
+     "f58220",
+     "e30613",
+     8800,
+     "Banjul Park"
+    ],
+    [
+     "BAY",
+     "Banjul Navy",
+     "BANJUL NAVY",
+     45,
+     "14215c",
+     "ffffff",
+     9200,
+     "Banjul Ground"
+    ],
+    [
+     "BAW",
+     "Banjul Yellow",
+     "BANJUL YEL",
+     43,
+     "ffd200",
+     "008c45",
+     10200,
+     "Banjul Arena"
+    ],
+    [
+     "SED",
+     "Serekunda Red",
+     "SEREKUN. RED",
+     42,
+     "e30613",
+     "0055a4",
+     9600,
+     "Serekunda Park"
+    ],
+    [
+     "SER",
+     "Serekunda Black",
+     "SEREKUN. BLA",
+     41,
+     "111111",
+     "ffffff",
+     6300,
+     "Serekunda Stadium"
+    ],
+    [
+     "SEW",
+     "Serekunda Yellow",
+     "SEREKUN. YEL",
+     40,
+     "ffd200",
+     "0055a4",
+     7500,
+     "Serekunda Ground"
+    ],
+    [
+     "BRW",
+     "Brikama Yellow",
+     "BRIKAMA YEL",
+     39,
+     "ffd200",
+     "e30613",
+     6100,
+     "Brikama Park"
+    ],
+    [
+     "SEE",
+     "Serekunda White",
+     "SEREKUN. WHI",
+     38,
+     "ffffff",
+     "ffd200",
+     9400,
+     "Serekunda Arena"
+    ],
+    [
+     "BRI",
+     "Brikama Blue",
+     "BRIKAMA BLUE",
+     36,
+     "0055a4",
+     "ffffff",
+     6900,
+     "Brikama Stadium"
+    ],
+    [
+     "BRE",
+     "Brikama White",
+     "BRIKAMA WHI",
+     36,
+     "ffffff",
+     "0055a4",
+     7600,
+     "Brikama Ground"
+    ],
+    [
+     "BAK",
+     "Bakau Sky",
+     "BAKAU SKY",
+     36,
+     "6cb4e8",
+     "e30613",
+     6600,
+     "Bakau Stadium"
+    ]
+   ]
+  },
+  {
+   "id": "GAM2",
+   "name": "GAMBIA DIVISION 2",
+   "short": "DIVISION 2",
+   "tier": 2,
+   "rounds": 3,
+   "up": 2,
+   "fin": {
+    "ticket": 8,
+    "tv": 41674,
+    "tv_spread": 0.2,
+    "run": [
+     555,
+     0.4
+    ],
+    "prize": [
+     20837,
+     1666
+    ],
+    "wage": 0.3,
+    "value": 0.21,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "BKA",
+     "Bakau Black",
+     "BAKAU BLA",
+     31,
+     "111111",
+     "008c45",
+     4400,
+     "Bakau Park"
+    ],
+    [
+     "FAR",
+     "Farafenni",
+     "FARAFENNI",
+     31,
+     "14215c",
+     "0055a4",
+     4000,
+     "Farafenni Stadium"
+    ],
+    [
+     "LAM",
+     "Lamin",
+     "LAMIN",
+     30,
+     "6cb4e8",
+     "ffd200",
+     5200,
+     "Lamin Stadium"
+    ],
+    [
+     "B10",
+     "Bakau Orange",
+     "BAKAU ORA",
+     29,
+     "f58220",
+     "e30613",
+     4500,
+     "Bakau Ground"
+    ],
+    [
+     "BAS",
+     "Basse",
+     "BASSE",
+     28,
+     "0055a4",
+     "ffffff",
+     4600,
+     "Basse Stadium"
+    ],
+    [
+     "GUN",
+     "Gunjur",
+     "GUNJUR",
+     28,
+     "8b1a3c",
+     "008c45",
+     3100,
+     "Gunjur Stadium"
+    ],
+    [
+     "SUK",
+     "Sukuta",
+     "SUKUTA",
+     27,
+     "ffd200",
+     "0055a4",
+     4100,
+     "Sukuta Stadium"
+    ],
+    [
+     "SOM",
+     "Soma",
+     "SOMA",
+     24,
+     "0055a4",
+     "e30613",
+     2600,
+     "Soma Stadium"
+    ],
+    [
+     "JAN",
+     "Janjanbureh",
+     "JANJANBUREH",
+     22,
+     "14215c",
+     "0055a4",
+     2800,
+     "Janjanbureh Stadium"
+    ],
+    [
+     "BRU",
+     "Brufut",
+     "BRUFUT",
+     20,
+     "8b1a3c",
+     "ffffff",
+     1800,
+     "Brufut Stadium"
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,401 @@
+{
+ "code": "NGA",
+ "name": "NIGERIA",
+ "rank": 129,
+ "coeff": 0.0,
+ "conf": "CAF",
+ "bg": true,
+ "flag": {
+  "t": "v",
+  "c": [
+   "008c45",
+   "ffffff",
+   "008c45"
+  ]
+ },
+ "cups": [
+  {
+   "id": "NGAC",
+   "name": "NIGERIA CUP",
+   "short": "NIGERIA CUP",
+   "venue": "Lagos Arena",
+   "cap": 39000
+  }
+ ],
+ "leagues": [
+  {
+   "id": "NGA1",
+   "name": "NIGERIA DIVISION 1",
+   "short": "DIVISION 1",
+   "tier": 1,
+   "rounds": 2,
+   "down": 2,
+   "fin": {
+    "ticket": 11,
+    "tv": 439002,
+    "tv_spread": 0.2,
+    "run": [
+     5487,
+     0.4
+    ],
+    "prize": [
+     219501,
+     17560
+    ],
+    "wage": 0.3,
+    "value": 0.24,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "LAY",
+     "Lagos Navy",
+     "LAGOS NAVY",
+     69,
+     "14215c",
+     "ffd200",
+     39000,
+     "Lagos Arena"
+    ],
+    [
+     "LAG",
+     "Lagos Blue",
+     "LAGOS BLUE",
+     68,
+     "0055a4",
+     "ffffff",
+     38300,
+     "Lagos Stadium"
+    ],
+    [
+     "LAE",
+     "Lagos White",
+     "LAGOS WHI",
+     67,
+     "ffffff",
+     "008c45",
+     37000,
+     "Lagos Park"
+    ],
+    [
+     "LAN",
+     "Lagos Maroon",
+     "LAGOS MAR",
+     66,
+     "8b1a3c",
+     "ffd200",
+     33700,
+     "Lagos Ground"
+    ],
+    [
+     "KAN",
+     "Kano Orange",
+     "KANO ORA",
+     66,
+     "f58220",
+     "ffd200",
+     45700,
+     "Kano Stadium"
+    ],
+    [
+     "KAK",
+     "Kano Black",
+     "KANO BLA",
+     64,
+     "111111",
+     "ffd200",
+     38300,
+     "Kano Arena"
+    ],
+    [
+     "IBA",
+     "Ibadan Sky",
+     "IBADAN SKY",
+     64,
+     "6cb4e8",
+     "0055a4",
+     41300,
+     "Ibadan Stadium"
+    ],
+    [
+     "KAW",
+     "Kano Yellow",
+     "KANO YEL",
+     63,
+     "ffd200",
+     "111111",
+     26100,
+     "Kano Ground"
+    ],
+    [
+     "IBD",
+     "Ibadan Red",
+     "IBADAN RED",
+     63,
+     "e30613",
+     "ffd200",
+     42600,
+     "Ibadan Park"
+    ],
+    [
+     "KNO",
+     "Kano Green",
+     "KANO GRE",
+     62,
+     "008c45",
+     "ffd200",
+     38700,
+     "Kano Park"
+    ],
+    [
+     "ABU",
+     "Abuja Yellow",
+     "ABUJA YEL",
+     61,
+     "ffd200",
+     "0055a4",
+     33300,
+     "Abuja Stadium"
+    ],
+    [
+     "ABN",
+     "Abuja Green",
+     "ABUJA GRE",
+     60,
+     "008c45",
+     "ffffff",
+     24500,
+     "Abuja Park"
+    ],
+    [
+     "ABE",
+     "Abuja White",
+     "ABUJA WHI",
+     60,
+     "ffffff",
+     "0055a4",
+     24200,
+     "Abuja Ground"
+    ],
+    [
+     "IBY",
+     "Ibadan Navy",
+     "IBADAN NAVY",
+     58,
+     "14215c",
+     "ffffff",
+     23600,
+     "Ibadan Ground"
+    ],
+    [
+     "BEN",
+     "Benin City",
+     "BENIN CITY",
+     58,
+     "8b1a3c",
+     "0055a4",
+     27900,
+     "Benin City Stadium"
+    ],
+    [
+     "ENU",
+     "Enugu",
+     "ENUGU",
+     57,
+     "ffffff",
+     "0055a4",
+     27800,
+     "Enugu Stadium"
+    ]
+   ]
+  },
+  {
+   "id": "NGA2",
+   "name": "NIGERIA DIVISION 2",
+   "short": "DIVISION 2",
+   "tier": 2,
+   "rounds": 2,
+   "up": 2,
+   "fin": {
+    "ticket": 11,
+    "tv": 109750,
+    "tv_spread": 0.2,
+    "run": [
+     1463,
+     0.4
+    ],
+    "prize": [
+     54875,
+     4390
+    ],
+    "wage": 0.3,
+    "value": 0.24,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "POR",
+     "Port Harcourt",
+     "PORT HARCOU.",
+     55,
+     "6cb4e8",
+     "0055a4",
+     23200,
+     "Port Harcourt Stadium"
+    ],
+    [
+     "KAD",
+     "Kaduna",
+     "KADUNA",
+     55,
+     "8b1a3c",
+     "e30613",
+     28700,
+     "Kaduna Stadium"
+    ],
+    [
+     "OWE",
+     "Owerri",
+     "OWERRI",
+     55,
+     "111111",
+     "ffd200",
+     26100,
+     "Owerri Stadium"
+    ],
+    [
+     "JOS",
+     "Jos",
+     "JOS",
+     54,
+     "8b1a3c",
+     "e30613",
+     25900,
+     "Jos Stadium"
+    ],
+    [
+     "UYO",
+     "Uyo",
+     "UYO",
+     54,
+     "ffd200",
+     "e30613",
+     23000,
+     "Uyo Stadium"
+    ],
+    [
+     "ILO",
+     "Ilorin",
+     "ILORIN",
+     53,
+     "14215c",
+     "0055a4",
+     31400,
+     "Ilorin Stadium"
+    ],
+    [
+     "ABA",
+     "Aba",
+     "ABA",
+     52,
+     "ffffff",
+     "111111",
+     25500,
+     "Aba Stadium"
+    ],
+    [
+     "CAL",
+     "Calabar",
+     "CALABAR",
+     52,
+     "111111",
+     "ffffff",
+     23200,
+     "Calabar Stadium"
+    ],
+    [
+     "AKU",
+     "Akure",
+     "AKURE",
+     49,
+     "111111",
+     "e30613",
+     18100,
+     "Akure Stadium"
+    ],
+    [
+     "MAK",
+     "Makurdi",
+     "MAKURDI",
+     47,
+     "0055a4",
+     "ffd200",
+     22700,
+     "Makurdi Stadium"
+    ],
+    [
+     "KAT",
+     "Katsina",
+     "KATSINA",
+     47,
+     "e30613",
+     "ffd200",
+     22300,
+     "Katsina Stadium"
+    ],
+    [
+     "AEO",
+     "Abeokuta",
+     "ABEOKUTA",
+     46,
+     "111111",
+     "008c45",
+     14500,
+     "Abeokuta Stadium"
+    ],
+    [
+     "WAR",
+     "Warri",
+     "WARRI",
+     45,
+     "0055a4",
+     "111111",
+     18900,
+     "Warri Stadium"
+    ],
+    [
+     "LAF",
+     "Lafia",
+     "LAFIA",
+     44,
+     "f58220",
+     "111111",
+     21700,
+     "Lafia Stadium"
+    ],
+    [
+     "MAI",
+     "Maiduguri",
+     "MAIDUGURI",
+     43,
+     "6cb4e8",
+     "0055a4",
+     19200,
+     "Maiduguri Stadium"
+    ],
+    [
+     "SOK",
+     "Sokoto",
+     "SOKOTO",
+     40,
+     "111111",
+     "e30613",
+     13600,
+     "Sokoto Stadium"
+    ]
+   ]
+  }
+ ]
+}

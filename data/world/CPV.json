@@ -1,0 +1,302 @@
+{
+ "code": "CPV",
+ "name": "CAPE VERDE",
+ "rank": 140,
+ "coeff": 0.0,
+ "conf": "CAF",
+ "bg": true,
+ "flag": {
+  "t": "h",
+  "c": [
+   "0055a4",
+   "ffffff",
+   "e30613",
+   "0055a4"
+  ]
+ },
+ "cups": [
+  {
+   "id": "CPVC",
+   "name": "CAPE VERDE CUP",
+   "short": "CAPE VERDE C",
+   "venue": "Praia Park",
+   "cap": 23500
+  }
+ ],
+ "leagues": [
+  {
+   "id": "CPV1",
+   "name": "CAPE VERDE DIVISION 1",
+   "short": "DIVISION 1",
+   "tier": 1,
+   "rounds": 2,
+   "down": 2,
+   "fin": {
+    "ticket": 10,
+    "tv": 354294,
+    "tv_spread": 0.2,
+    "run": [
+     4428,
+     0.4
+    ],
+    "prize": [
+     177147,
+     14171
+    ],
+    "wage": 0.3,
+    "value": 0.23,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "PRY",
+     "Praia Navy",
+     "PRAIA NAVY",
+     65,
+     "14215c",
+     "ffd200",
+     23500,
+     "Praia Park"
+    ],
+    [
+     "PRN",
+     "Praia Maroon",
+     "PRAIA MAR",
+     64,
+     "8b1a3c",
+     "ffd200",
+     15600,
+     "Praia Ground"
+    ],
+    [
+     "MIN",
+     "Mindelo Maroon",
+     "MINDELO MAR",
+     62,
+     "8b1a3c",
+     "ffffff",
+     22700,
+     "Mindelo Stadium"
+    ],
+    [
+     "PRA",
+     "Praia Yellow",
+     "PRAIA YEL",
+     61,
+     "ffd200",
+     "ffffff",
+     19900,
+     "Praia Stadium"
+    ],
+    [
+     "SAN",
+     "Santa Maria Red",
+     "SANTA M. RED",
+     59,
+     "e30613",
+     "ffffff",
+     17400,
+     "Santa Maria Stadium"
+    ],
+    [
+     "MIY",
+     "Mindelo Sky",
+     "MINDELO SKY",
+     57,
+     "6cb4e8",
+     "ffffff",
+     17000,
+     "Mindelo Park"
+    ],
+    [
+     "MIE",
+     "Mindelo Orange",
+     "MINDELO ORA",
+     56,
+     "f58220",
+     "0055a4",
+     17900,
+     "Mindelo Ground"
+    ],
+    [
+     "SNT",
+     "Santa Maria Maroon",
+     "SANTA M. MAR",
+     54,
+     "8b1a3c",
+     "0055a4",
+     13900,
+     "Santa Maria Park"
+    ],
+    [
+     "SAE",
+     "Santa Maria Blue",
+     "SANTA. BLUE",
+     52,
+     "0055a4",
+     "008c45",
+     13200,
+     "Santa Maria Ground"
+    ],
+    [
+     "ASW",
+     "Assomada Yellow",
+     "ASSOMADA YEL",
+     52,
+     "ffd200",
+     "e30613",
+     17500,
+     "Assomada Ground"
+    ],
+    [
+     "ASS",
+     "Assomada Maroon",
+     "ASSOMADA MAR",
+     51,
+     "8b1a3c",
+     "111111",
+     13400,
+     "Assomada Stadium"
+    ],
+    [
+     "ASD",
+     "Assomada Red",
+     "ASSOMADA RED",
+     51,
+     "e30613",
+     "111111",
+     16400,
+     "Assomada Park"
+    ]
+   ]
+  },
+  {
+   "id": "CPV2",
+   "name": "CAPE VERDE DIVISION 2",
+   "short": "DIVISION 2",
+   "tier": 2,
+   "rounds": 3,
+   "up": 2,
+   "fin": {
+    "ticket": 10,
+    "tv": 88573,
+    "tv_spread": 0.2,
+    "run": [
+     1180,
+     0.4
+    ],
+    "prize": [
+     44286,
+     3542
+    ],
+    "wage": 0.3,
+    "value": 0.23,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "PED",
+     "Pedra Badejo",
+     "PEDRA BADEJO",
+     50,
+     "6cb4e8",
+     "008c45",
+     15500,
+     "Pedra Badejo Stadium"
+    ],
+    [
+     "TAR",
+     "Tarrafal",
+     "TARRAFAL",
+     48,
+     "6cb4e8",
+     "e30613",
+     9500,
+     "Tarrafal Stadium"
+    ],
+    [
+     "SAO",
+     "Sao Filipe",
+     "SAO FILIPE",
+     48,
+     "0055a4",
+     "e30613",
+     11200,
+     "Sao Filipe Stadium"
+    ],
+    [
+     "ESP",
+     "Espargos",
+     "ESPARGOS",
+     45,
+     "ffd200",
+     "111111",
+     9300,
+     "Espargos Stadium"
+    ],
+    [
+     "POR",
+     "Porto Novo",
+     "PORTO NOVO",
+     44,
+     "e30613",
+     "111111",
+     9200,
+     "Porto Novo Stadium"
+    ],
+    [
+     "SAL",
+     "Sal Rei",
+     "SAL REI",
+     41,
+     "0055a4",
+     "e30613",
+     10300,
+     "Sal Rei Stadium"
+    ],
+    [
+     "CAL",
+     "Calheta",
+     "CALHETA",
+     41,
+     "6cb4e8",
+     "008c45",
+     9200,
+     "Calheta Stadium"
+    ],
+    [
+     "RIB",
+     "Ribeira Grande",
+     "RIBEIRA GRA.",
+     40,
+     "f58220",
+     "e30613",
+     8600,
+     "Ribeira Grande Stadium"
+    ],
+    [
+     "RIA",
+     "Ribeira Brava",
+     "RIBEIRA BRA.",
+     38,
+     "8b1a3c",
+     "ffd200",
+     8600,
+     "Ribeira Brava Stadium"
+    ],
+    [
+     "VIL",
+     "Vila do Maio",
+     "VILA DO MAIO",
+     36,
+     "ffffff",
+     "e30613",
+     6300,
+     "Vila do Maio Stadium"
+    ]
+   ]
+  }
+ ]
+}

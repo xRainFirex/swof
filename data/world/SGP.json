@@ -1,0 +1,300 @@
+{
+ "code": "SGP",
+ "name": "SINGAPORE",
+ "rank": 204,
+ "coeff": 0.0,
+ "conf": "AFC",
+ "bg": true,
+ "flag": {
+  "t": "h",
+  "c": [
+   "e30613",
+   "ffffff"
+  ]
+ },
+ "cups": [
+  {
+   "id": "SGPC",
+   "name": "SINGAPORE CUP",
+   "short": "SINGAPORE CU",
+   "venue": "Singapore Stadium",
+   "cap": 5800
+  }
+ ],
+ "leagues": [
+  {
+   "id": "SGP1",
+   "name": "SINGAPORE DIVISION 1",
+   "short": "DIVISION 1",
+   "tier": 1,
+   "rounds": 2,
+   "down": 2,
+   "fin": {
+    "ticket": 6,
+    "tv": 73728,
+    "tv_spread": 0.2,
+    "run": [
+     921,
+     0.4
+    ],
+    "prize": [
+     36864,
+     2949
+    ],
+    "wage": 0.3,
+    "value": 0.2,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "SIN",
+     "Singapore Sky",
+     "SINGAPO. SKY",
+     37,
+     "6cb4e8",
+     "ffd200",
+     5800,
+     "Singapore Stadium"
+    ],
+    [
+     "SIW",
+     "Singapore Yellow",
+     "SINGAPO. YEL",
+     34,
+     "ffd200",
+     "0055a4",
+     7000,
+     "Singapore Ground"
+    ],
+    [
+     "SIE",
+     "Singapore Orange",
+     "SINGAPO. ORA",
+     32,
+     "f58220",
+     "0055a4",
+     4100,
+     "Singapore Park"
+    ],
+    [
+     "TAW",
+     "Tampines Yellow",
+     "TAMPINES YEL",
+     32,
+     "ffd200",
+     "e30613",
+     4800,
+     "Tampines Park"
+    ],
+    [
+     "TAM",
+     "Tampines Green",
+     "TAMPINES GRE",
+     31,
+     "008c45",
+     "e30613",
+     3500,
+     "Tampines Stadium"
+    ],
+    [
+     "TAY",
+     "Tampines Navy",
+     "TAMPIN. NAVY",
+     27,
+     "14215c",
+     "008c45",
+     2700,
+     "Tampines Ground"
+    ],
+    [
+     "JUY",
+     "Jurong Navy",
+     "JURONG NAVY",
+     26,
+     "14215c",
+     "ffffff",
+     3100,
+     "Jurong Park"
+    ],
+    [
+     "JUR",
+     "Jurong Sky",
+     "JURONG SKY",
+     25,
+     "6cb4e8",
+     "111111",
+     4100,
+     "Jurong Stadium"
+    ],
+    [
+     "JUW",
+     "Jurong Yellow",
+     "JURONG YEL",
+     24,
+     "ffd200",
+     "008c45",
+     2700,
+     "Jurong Ground"
+    ],
+    [
+     "WOD",
+     "Woodlands Red",
+     "WOODLAN. RED",
+     24,
+     "e30613",
+     "111111",
+     3400,
+     "Woodlands Park"
+    ],
+    [
+     "WOO",
+     "Woodlands Black",
+     "WOODLAN. BLA",
+     23,
+     "111111",
+     "ffd200",
+     2600,
+     "Woodlands Stadium"
+    ],
+    [
+     "WOE",
+     "Woodlands Blue",
+     "WOODLA. BLUE",
+     20,
+     "0055a4",
+     "ffd200",
+     1600,
+     "Woodlands Ground"
+    ]
+   ]
+  },
+  {
+   "id": "SGP2",
+   "name": "SINGAPORE DIVISION 2",
+   "short": "DIVISION 2",
+   "tier": 2,
+   "rounds": 3,
+   "up": 2,
+   "fin": {
+    "ticket": 6,
+    "tv": 18432,
+    "tv_spread": 0.2,
+    "run": [
+     300,
+     0.4
+    ],
+    "prize": [
+     9216,
+     1000
+    ],
+    "wage": 0.3,
+    "value": 0.2,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "BED",
+     "Bedok",
+     "BEDOK",
+     20,
+     "14215c",
+     "0055a4",
+     1800,
+     "Bedok Stadium"
+    ],
+    [
+     "TOA",
+     "Toa Payoh",
+     "TOA PAYOH",
+     19,
+     "14215c",
+     "008c45",
+     2200,
+     "Toa Payoh Stadium"
+    ],
+    [
+     "HOU",
+     "Hougang",
+     "HOUGANG",
+     17,
+     "ffd200",
+     "008c45",
+     1600,
+     "Hougang Stadium"
+    ],
+    [
+     "CLE",
+     "Clementi",
+     "CLEMENTI",
+     16,
+     "6cb4e8",
+     "e30613",
+     1100,
+     "Clementi Stadium"
+    ],
+    [
+     "GEY",
+     "Geylang",
+     "GEYLANG",
+     15,
+     "e30613",
+     "111111",
+     1000,
+     "Geylang Stadium"
+    ],
+    [
+     "SEN",
+     "Sengkang",
+     "SENGKANG",
+     14,
+     "ffffff",
+     "111111",
+     800,
+     "Sengkang Stadium"
+    ],
+    [
+     "PUN",
+     "Punggol",
+     "PUNGGOL",
+     13,
+     "008c45",
+     "0055a4",
+     900,
+     "Punggol Stadium"
+    ],
+    [
+     "BIS",
+     "Bishan",
+     "BISHAN",
+     12,
+     "8b1a3c",
+     "ffffff",
+     800,
+     "Bishan Stadium"
+    ],
+    [
+     "YIS",
+     "Yishun",
+     "YISHUN",
+     12,
+     "f58220",
+     "ffd200",
+     800,
+     "Yishun Stadium"
+    ],
+    [
+     "ANG",
+     "Ang Mo Kio",
+     "ANG MO KIO",
+     6,
+     "8b1a3c",
+     "ffd200",
+     800,
+     "Ang Mo Kio Stadium"
+    ]
+   ]
+  }
+ ]
+}

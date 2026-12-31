@@ -1,0 +1,402 @@
+{
+ "code": "COL",
+ "name": "COLOMBIA",
+ "rank": 112,
+ "coeff": 0.0,
+ "conf": "CONMEBOL",
+ "bg": true,
+ "flag": {
+  "t": "h",
+  "c": [
+   "ffd200",
+   "ffd200",
+   "0055a4",
+   "e30613"
+  ]
+ },
+ "cups": [
+  {
+   "id": "COLC",
+   "name": "COLOMBIA CUP",
+   "short": "COLOMBIA CUP",
+   "venue": "Bogota Ground",
+   "cap": 56100
+  }
+ ],
+ "leagues": [
+  {
+   "id": "COL1",
+   "name": "COLOMBIA DIVISION 1",
+   "short": "DIVISION 1",
+   "tier": 1,
+   "rounds": 2,
+   "down": 2,
+   "fin": {
+    "ticket": 12,
+    "tv": 589824,
+    "tv_spread": 0.2,
+    "run": [
+     7372,
+     0.4
+    ],
+    "prize": [
+     294912,
+     23592
+    ],
+    "wage": 0.3,
+    "value": 0.25,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "BOE",
+     "Bogota White",
+     "BOGOTA WHI",
+     79,
+     "ffffff",
+     "111111",
+     56100,
+     "Bogota Ground"
+    ],
+    [
+     "BOD",
+     "Bogota Red",
+     "BOGOTA RED",
+     77,
+     "e30613",
+     "111111",
+     68300,
+     "Bogota Park"
+    ],
+    [
+     "BON",
+     "Bogota Green",
+     "BOGOTA GRE",
+     75,
+     "008c45",
+     "ffffff",
+     53200,
+     "Bogota Arena"
+    ],
+    [
+     "MEY",
+     "Medellin Navy",
+     "MEDELL. NAVY",
+     75,
+     "14215c",
+     "008c45",
+     42100,
+     "Medellin Ground"
+    ],
+    [
+     "BOG",
+     "Bogota Blue",
+     "BOGOTA BLUE",
+     74,
+     "0055a4",
+     "111111",
+     63500,
+     "Bogota Stadium"
+    ],
+    [
+     "MED",
+     "Medellin Black",
+     "MEDELLIN BLA",
+     74,
+     "111111",
+     "ffffff",
+     52700,
+     "Medellin Stadium"
+    ],
+    [
+     "CAL",
+     "Cali Maroon",
+     "CALI MAR",
+     72,
+     "8b1a3c",
+     "0055a4",
+     34200,
+     "Cali Stadium"
+    ],
+    [
+     "CAY",
+     "Cali Navy",
+     "CALI NAVY",
+     72,
+     "14215c",
+     "008c45",
+     45300,
+     "Cali Park"
+    ],
+    [
+     "MEE",
+     "Medellin Blue",
+     "MEDELL. BLUE",
+     70,
+     "0055a4",
+     "008c45",
+     56400,
+     "Medellin Park"
+    ],
+    [
+     "BAE",
+     "Barranquilla Blue",
+     "BARRAN. BLUE",
+     70,
+     "0055a4",
+     "008c45",
+     52700,
+     "Barranquilla Park"
+    ],
+    [
+     "MEN",
+     "Medellin Maroon",
+     "MEDELLIN MAR",
+     69,
+     "8b1a3c",
+     "ffd200",
+     36600,
+     "Medellin Arena"
+    ],
+    [
+     "BAR",
+     "Barranquilla Green",
+     "BARRANQ. GRE",
+     68,
+     "008c45",
+     "ffffff",
+     51300,
+     "Barranquilla Stadium"
+    ],
+    [
+     "BAY",
+     "Barranquilla Sky",
+     "BARRANQ. SKY",
+     68,
+     "6cb4e8",
+     "ffffff",
+     50700,
+     "Barranquilla Ground"
+    ],
+    [
+     "CAE",
+     "Cali Orange",
+     "CALI ORA",
+     67,
+     "f58220",
+     "ffffff",
+     47000,
+     "Cali Ground"
+    ],
+    [
+     "CUC",
+     "Cucuta",
+     "CUCUTA",
+     66,
+     "8b1a3c",
+     "008c45",
+     31300,
+     "Cucuta Stadium"
+    ],
+    [
+     "CAR",
+     "Cartagena",
+     "CARTAGENA",
+     65,
+     "ffffff",
+     "e30613",
+     48600,
+     "Cartagena Stadium"
+    ]
+   ]
+  },
+  {
+   "id": "COL2",
+   "name": "COLOMBIA DIVISION 2",
+   "short": "DIVISION 2",
+   "tier": 2,
+   "rounds": 2,
+   "up": 2,
+   "fin": {
+    "ticket": 12,
+    "tv": 147456,
+    "tv_spread": 0.2,
+    "run": [
+     1966,
+     0.4
+    ],
+    "prize": [
+     73728,
+     5898
+    ],
+    "wage": 0.3,
+    "value": 0.25,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "MAN",
+     "Manizales",
+     "MANIZALES",
+     63,
+     "ffd200",
+     "0055a4",
+     41400,
+     "Manizales Stadium"
+    ],
+    [
+     "BUC",
+     "Bucaramanga",
+     "BUCARAMANGA",
+     62,
+     "008c45",
+     "111111",
+     41800,
+     "Bucaramanga Stadium"
+    ],
+    [
+     "PER",
+     "Pereira",
+     "PEREIRA",
+     62,
+     "e30613",
+     "008c45",
+     34700,
+     "Pereira Stadium"
+    ],
+    [
+     "SAN",
+     "Santa Marta",
+     "SANTA MARTA",
+     61,
+     "111111",
+     "ffd200",
+     42700,
+     "Santa Marta Stadium"
+    ],
+    [
+     "IBA",
+     "Ibague",
+     "IBAGUE",
+     60,
+     "14215c",
+     "ffd200",
+     28500,
+     "Ibague Stadium"
+    ],
+    [
+     "TUN",
+     "Tunja",
+     "TUNJA",
+     59,
+     "ffffff",
+     "ffd200",
+     33600,
+     "Tunja Stadium"
+    ],
+    [
+     "VIL",
+     "Villavicencio",
+     "VILLAVICENC.",
+     59,
+     "8b1a3c",
+     "ffd200",
+     36700,
+     "Villavicencio Stadium"
+    ],
+    [
+     "PAS",
+     "Pasto",
+     "PASTO",
+     58,
+     "f58220",
+     "0055a4",
+     31400,
+     "Pasto Stadium"
+    ],
+    [
+     "MON",
+     "Monteria",
+     "MONTERIA",
+     57,
+     "111111",
+     "008c45",
+     32500,
+     "Monteria Stadium"
+    ],
+    [
+     "NEI",
+     "Neiva",
+     "NEIVA",
+     57,
+     "14215c",
+     "e30613",
+     33400,
+     "Neiva Stadium"
+    ],
+    [
+     "ARM",
+     "Armenia",
+     "ARMENIA",
+     55,
+     "14215c",
+     "111111",
+     29500,
+     "Armenia Stadium"
+    ],
+    [
+     "ENV",
+     "Envigado",
+     "ENVIGADO",
+     55,
+     "e30613",
+     "ffd200",
+     29100,
+     "Envigado Stadium"
+    ],
+    [
+     "ITA",
+     "Itagui",
+     "ITAGUI",
+     54,
+     "ffd200",
+     "111111",
+     31300,
+     "Itagui Stadium"
+    ],
+    [
+     "VAL",
+     "Valledupar",
+     "VALLEDUPAR",
+     54,
+     "ffd200",
+     "e30613",
+     33200,
+     "Valledupar Stadium"
+    ],
+    [
+     "POP",
+     "Popayan",
+     "POPAYAN",
+     53,
+     "6cb4e8",
+     "111111",
+     22600,
+     "Popayan Stadium"
+    ],
+    [
+     "RIO",
+     "Rionegro",
+     "RIONEGRO",
+     52,
+     "0055a4",
+     "ffffff",
+     19700,
+     "Rionegro Stadium"
+    ]
+   ]
+  }
+ ]
+}

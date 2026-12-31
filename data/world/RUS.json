@@ -1,0 +1,27 @@
+{
+  "code": "RUS", "name": "RUSSIA", "rank": 60, "coeff": 0.0, "banned": true,
+  "flag": {"t": "h", "c": ["ffffff", "0039a6", "d52b1e"]},
+  "cups": [{"id": "RUSC", "name": "RUSSIAN CUP", "short": "RUSSIAN CUP", "venue": "Luzhniki Stadium", "cap": 81000}],
+  "leagues": [
+    {"id": "RUS1", "name": "RUSSIAN DIVISION 1", "short": "DIVISION 1", "tier": 1,
+     "fin": {"ticket": 10, "tv": 6000000, "tv_spread": 0.4, "run": [15000, 0.45], "prize": [2000000, 150000], "wage": 0.5, "value": 0.45, "com": 1.0, "crowd": 0.45},
+     "clubs": [
+      ["ZEN", "St Petersburg", "ST PETERSBG", 72, "0055a4", "ffffff", 67800, "Krestovsky Arena"],
+      ["KRA", "Krasnodar", "KRASNODAR", 66, "111111", "008c45", 34291, "Krasnodar Stadium"],
+      ["SPA", "Moscow", "MOSCOW", 64, "e30613", "ffffff", 45360, "Tushino Arena"],
+      ["CSK", "Khodynka", "KHODYNKA", 64, "e30613", "0055a4", 30000, "Khodynka Arena"],
+      ["LOK", "Cherkizovo", "CHERKIZOVO", 62, "e30613", "008c45", 27320, "Cherkizovo Arena"],
+      ["DYN", "Petrovsky", "PETROVSKY", 62, "0055a4", "ffffff", 26319, "Petrovsky Arena"],
+      ["RUB", "Kazan", "KAZAN", 56, "8b1a3c", "008c45", 45379, "Kazan Arena"],
+      ["ROS", "Rostov", "ROSTOV", 55, "ffd200", "0055a4", 45000, "Rostov Arena"],
+      ["AKH", "Grozny", "GROZNY", 53, "008c45", "ffffff", 30597, "Grozny Arena"],
+      ["KRY", "Samara", "SAMARA", 53, "0055a4", "ffffff", 44918, "Samara Arena"],
+      ["DMK", "Makhachkala", "MAKHACHKALA", 50, "0055a4", "ffffff", 15200, "Kaspiysk Arena"],
+      ["ORE", "Orenburg", "ORENBURG", 50, "0055a4", "ffffff", 10046, "Orenburg Stadium"],
+      ["PNN", "Nizhny Novgorod", "NIZHNY NOV.", 50, "0055a4", "ffffff", 44899, "Nizhny Novgorod Stadium"],
+      ["AKR", "Tolyatti", "TOLYATTI", 50, "5c2d91", "ffffff", 15000, "Tolyatti Arena"],
+      ["BAL", "Kaliningrad", "KALININGRAD", 51, "0055a4", "ffffff", 35000, "Kaliningrad Arena"],
+      ["SOC", "Sochi", "SOCHI", 50, "111111", "0055a4", 44287, "Fisht Stadium"]
+    ]}
+  ]
+}

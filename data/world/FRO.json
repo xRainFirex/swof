@@ -1,0 +1,21 @@
+{
+  "code": "FRO", "name": "FAROE ISLANDS", "rank": 47, "coeff": 9.0,
+  "flag": {"t": "nordic", "c": ["ffffff", "0065bd", "ef303e"]},
+  "cups": [{"id": "FROC", "name": "FAROESE CUP", "short": "FAROESE CUP", "venue": "Torsvollur", "cap": 6040}],
+  "leagues": [
+    {"id": "FRO1", "name": "FAROESE DIVISION 1", "short": "DIVISION 1", "tier": 1, "rounds": 3,
+     "fin": {"ticket": 10, "tv": 60000, "run": [600, 0.5], "prize": [60000, 5000], "wage": 0.12, "value": 0.15, "com": 0.2, "crowd": 0.2},
+     "clubs": [
+      ["KI", "Klaksvik", "KLAKSVIK", 36, "0055a4", "ffffff", 3000, "Djupumyra"],
+      ["VIK", "Gota", "GOTA", 32, "e30613", "ffffff", 3000, "Sarpugerdi"],
+      ["HB", "Torshavn Red", "TORSHAVN RED", 32, "e30613", "111111", 6040, "Gundadalur"],
+      ["B36", "Torshavn White", "TORSHAVN WHT", 31, "ffffff", "111111", 6040, "Gundadalur"],
+      ["NSI", "Runavik", "RUNAVIK", 30, "ffd200", "0055a4", 2000, "Vid Lokin"],
+      ["EB", "Streymur", "STREYMUR", 27, "e30613", "ffffff", 1000, "Vid Margair"],
+      ["B68", "Toftir", "TOFTIR", 25, "e30613", "ffffff", 6000, "Svangaskard"],
+      ["07V", "Sorvagur", "SORVAGUR", 24, "0055a4", "ffffff", 2000, "Sorvagur"],
+      ["AB", "Argir", "ARGIR", 24, "0055a4", "ffffff", 2000, "Argir Stadium"],
+      ["TB", "Tvoroyri", "TVOROYRI", 23, "111111", "ffffff", 2000, "Vid Stadion"]
+    ]}
+  ]
+}

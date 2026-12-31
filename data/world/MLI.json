@@ -1,0 +1,361 @@
+{
+ "code": "MLI",
+ "name": "MALI",
+ "rank": 138,
+ "coeff": 0.0,
+ "conf": "CAF",
+ "bg": true,
+ "flag": {
+  "t": "v",
+  "c": [
+   "008c45",
+   "ffd200",
+   "e30613"
+  ]
+ },
+ "cups": [
+  {
+   "id": "MLIC",
+   "name": "MALI CUP",
+   "short": "MALI CUP",
+   "venue": "Bamako Stadium",
+   "cap": 27300
+  }
+ ],
+ "leagues": [
+  {
+   "id": "MLI1",
+   "name": "MALI DIVISION 1",
+   "short": "DIVISION 1",
+   "tier": 1,
+   "rounds": 2,
+   "down": 2,
+   "fin": {
+    "ticket": 10,
+    "tv": 354294,
+    "tv_spread": 0.2,
+    "run": [
+     4428,
+     0.4
+    ],
+    "prize": [
+     177147,
+     14171
+    ],
+    "wage": 0.3,
+    "value": 0.23,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "BAM",
+     "Bamako Maroon",
+     "BAMAKO MAR",
+     65,
+     "8b1a3c",
+     "008c45",
+     27300,
+     "Bamako Stadium"
+    ],
+    [
+     "BAW",
+     "Bamako Yellow",
+     "BAMAKO YEL",
+     62,
+     "ffd200",
+     "0055a4",
+     37300,
+     "Bamako Arena"
+    ],
+    [
+     "BAD",
+     "Bamako Red",
+     "BAMAKO RED",
+     61,
+     "e30613",
+     "ffffff",
+     27400,
+     "Bamako Ground"
+    ],
+    [
+     "BAY",
+     "Bamako Sky",
+     "BAMAKO SKY",
+     60,
+     "6cb4e8",
+     "0055a4",
+     22900,
+     "Bamako Park"
+    ],
+    [
+     "SIN",
+     "Sikasso Green",
+     "SIKASSO GRE",
+     60,
+     "008c45",
+     "ffd200",
+     29600,
+     "Sikasso Ground"
+    ],
+    [
+     "BAN",
+     "Bamako Green",
+     "BAMAKO GRE",
+     58,
+     "008c45",
+     "ffffff",
+     22500,
+     "Bamako Field"
+    ],
+    [
+     "SIK",
+     "Sikasso Blue",
+     "SIKASSO BLUE",
+     58,
+     "0055a4",
+     "e30613",
+     23100,
+     "Sikasso Stadium"
+    ],
+    [
+     "SID",
+     "Sikasso Red",
+     "SIKASSO RED",
+     57,
+     "e30613",
+     "0055a4",
+     24400,
+     "Sikasso Park"
+    ],
+    [
+     "SIE",
+     "Sikasso Orange",
+     "SIKASSO ORA",
+     57,
+     "f58220",
+     "ffffff",
+     20900,
+     "Sikasso Arena"
+    ],
+    [
+     "SEE",
+     "Segou White",
+     "SEGOU WHI",
+     56,
+     "ffffff",
+     "ffd200",
+     32500,
+     "Segou Park"
+    ],
+    [
+     "SEG",
+     "Segou Yellow",
+     "SEGOU YEL",
+     55,
+     "ffd200",
+     "e30613",
+     31900,
+     "Segou Stadium"
+    ],
+    [
+     "SED",
+     "Segou Red",
+     "SEGOU RED",
+     54,
+     "e30613",
+     "0055a4",
+     28000,
+     "Segou Ground"
+    ],
+    [
+     "SEK",
+     "Segou Black",
+     "SEGOU BLA",
+     53,
+     "111111",
+     "e30613",
+     30900,
+     "Segou Arena"
+    ],
+    [
+     "MOP",
+     "Mopti Red",
+     "MOPTI RED",
+     53,
+     "e30613",
+     "ffd200",
+     26300,
+     "Mopti Stadium"
+    ]
+   ]
+  },
+  {
+   "id": "MLI2",
+   "name": "MALI DIVISION 2",
+   "short": "DIVISION 2",
+   "tier": 2,
+   "rounds": 2,
+   "up": 2,
+   "fin": {
+    "ticket": 10,
+    "tv": 88573,
+    "tv_spread": 0.2,
+    "run": [
+     1180,
+     0.4
+    ],
+    "prize": [
+     44286,
+     3542
+    ],
+    "wage": 0.3,
+    "value": 0.23,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "SKA",
+     "Sikasso White",
+     "SIKASSO WHI",
+     52,
+     "ffffff",
+     "e30613",
+     28000,
+     "Sikasso Field"
+    ],
+    [
+     "MOE",
+     "Mopti Blue",
+     "MOPTI BLUE",
+     52,
+     "0055a4",
+     "111111",
+     27600,
+     "Mopti Park"
+    ],
+    [
+     "MOW",
+     "Mopti Yellow",
+     "MOPTI YEL",
+     50,
+     "ffd200",
+     "0055a4",
+     26200,
+     "Mopti Arena"
+    ],
+    [
+     "MON",
+     "Mopti Green",
+     "MOPTI GRE",
+     47,
+     "008c45",
+     "ffd200",
+     21300,
+     "Mopti Ground"
+    ],
+    [
+     "KAY",
+     "Kayes",
+     "KAYES",
+     47,
+     "14215c",
+     "ffffff",
+     17600,
+     "Kayes Stadium"
+    ],
+    [
+     "KOU",
+     "Koutiala",
+     "KOUTIALA",
+     46,
+     "111111",
+     "ffd200",
+     14100,
+     "Koutiala Stadium"
+    ],
+    [
+     "TIM",
+     "Timbuktu",
+     "TIMBUKTU",
+     45,
+     "e30613",
+     "111111",
+     19200,
+     "Timbuktu Stadium"
+    ],
+    [
+     "KAT",
+     "Kati",
+     "KATI",
+     44,
+     "6cb4e8",
+     "0055a4",
+     14700,
+     "Kati Stadium"
+    ],
+    [
+     "GAO",
+     "Gao",
+     "GAO",
+     43,
+     "111111",
+     "e30613",
+     14700,
+     "Gao Stadium"
+    ],
+    [
+     "SAN",
+     "San",
+     "SAN",
+     40,
+     "14215c",
+     "ffd200",
+     17100,
+     "San Stadium"
+    ],
+    [
+     "BOU",
+     "Bougouni",
+     "BOUGOUNI",
+     40,
+     "8b1a3c",
+     "0055a4",
+     11800,
+     "Bougouni Stadium"
+    ],
+    [
+     "NIO",
+     "Nioro",
+     "NIORO",
+     40,
+     "8b1a3c",
+     "ffffff",
+     17200,
+     "Nioro Stadium"
+    ],
+    [
+     "KID",
+     "Kidal",
+     "KIDAL",
+     38,
+     "f58220",
+     "ffd200",
+     10700,
+     "Kidal Stadium"
+    ],
+    [
+     "KOO",
+     "Koulikoro",
+     "KOULIKORO",
+     36,
+     "0055a4",
+     "ffd200",
+     12800,
+     "Koulikoro Stadium"
+    ]
+   ]
+  }
+ ]
+}

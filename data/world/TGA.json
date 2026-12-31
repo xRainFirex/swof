@@ -1,0 +1,240 @@
+{
+ "code": "TGA",
+ "name": "TONGA",
+ "rank": 252,
+ "coeff": 0.0,
+ "conf": "OFC",
+ "bg": true,
+ "flag": {
+  "t": "h",
+  "c": [
+   "e30613"
+  ],
+  "dot": "ffffff"
+ },
+ "cups": [
+  {
+   "id": "TGAC",
+   "name": "TONGA CUP",
+   "short": "TONGA CUP",
+   "venue": "Nuku'alofa Stadium",
+   "cap": 800
+  }
+ ],
+ "leagues": [
+  {
+   "id": "TGA1",
+   "name": "TONGA DIVISION 1",
+   "short": "DIVISION 1",
+   "tier": 1,
+   "rounds": 4,
+   "down": 1,
+   "fin": {
+    "ticket": 2,
+    "tv": 6173,
+    "tv_spread": 0.2,
+    "run": [
+     500,
+     0.4
+    ],
+    "prize": [
+     3086,
+     2000
+    ],
+    "wage": 0.3,
+    "value": 0.17,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "NUK",
+     "Nuku'alofa Orange",
+     "NUKU'AL. ORA",
+     10,
+     "f58220",
+     "111111",
+     800,
+     "Nuku'alofa Stadium"
+    ],
+    [
+     "NKU",
+     "Nuku'alofa Black",
+     "NUKU'AL. BLA",
+     9,
+     "111111",
+     "e30613",
+     800,
+     "Nuku'alofa Park"
+    ],
+    [
+     "NUN",
+     "Nuku'alofa Green",
+     "NUKU'AL. GRE",
+     7,
+     "008c45",
+     "0055a4",
+     800,
+     "Nuku'alofa Ground"
+    ],
+    [
+     "NEI",
+     "Neiafu Yellow",
+     "NEIAFU YEL",
+     6,
+     "ffd200",
+     "ffffff",
+     800,
+     "Neiafu Stadium"
+    ],
+    [
+     "NEK",
+     "Neiafu Black",
+     "NEIAFU BLA",
+     3,
+     "111111",
+     "ffd200",
+     800,
+     "Neiafu Park"
+    ],
+    [
+     "NEE",
+     "Neiafu White",
+     "NEIAFU WHI",
+     3,
+     "ffffff",
+     "008c45",
+     800,
+     "Neiafu Ground"
+    ],
+    [
+     "HAV",
+     "Haveluloto White",
+     "HAVELUL. WHI",
+     3,
+     "ffffff",
+     "ffd200",
+     800,
+     "Haveluloto Stadium"
+    ],
+    [
+     "HAN",
+     "Haveluloto Maroon",
+     "HAVELUL. MAR",
+     3,
+     "8b1a3c",
+     "ffd200",
+     800,
+     "Haveluloto Park"
+    ]
+   ]
+  },
+  {
+   "id": "TGA2",
+   "name": "TONGA DIVISION 2",
+   "short": "DIVISION 2",
+   "tier": 2,
+   "rounds": 4,
+   "up": 1,
+   "fin": {
+    "ticket": 2,
+    "tv": 1543,
+    "tv_spread": 0.2,
+    "run": [
+     300,
+     0.4
+    ],
+    "prize": [
+     771,
+     1000
+    ],
+    "wage": 0.3,
+    "value": 0.17,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "VAI",
+     "Vaini Yellow",
+     "VAINI YEL",
+     3,
+     "ffd200",
+     "0055a4",
+     800,
+     "Vaini Stadium"
+    ],
+    [
+     "VAY",
+     "Vaini Navy",
+     "VAINI NAVY",
+     3,
+     "14215c",
+     "ffffff",
+     800,
+     "Vaini Park"
+    ],
+    [
+     "PAN",
+     "Pangai",
+     "PANGAI",
+     3,
+     "008c45",
+     "111111",
+     800,
+     "Pangai Stadium"
+    ],
+    [
+     "OHO",
+     "Ohonua",
+     "OHONUA",
+     3,
+     "ffd200",
+     "0055a4",
+     800,
+     "Ohonua Stadium"
+    ],
+    [
+     "KOL",
+     "Kolonga",
+     "KOLONGA",
+     3,
+     "ffd200",
+     "e30613",
+     800,
+     "Kolonga Stadium"
+    ],
+    [
+     "HOU",
+     "Houma",
+     "HOUMA",
+     3,
+     "e30613",
+     "111111",
+     800,
+     "Houma Stadium"
+    ],
+    [
+     "LAP",
+     "Lapaha",
+     "LAPAHA",
+     3,
+     "e30613",
+     "008c45",
+     800,
+     "Lapaha Stadium"
+    ],
+    [
+     "MUA",
+     "Mu'a",
+     "MU'A",
+     3,
+     "ffffff",
+     "e30613",
+     800,
+     "Mu'a Stadium"
+    ]
+   ]
+  }
+ ]
+}

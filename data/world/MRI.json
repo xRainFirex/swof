@@ -1,0 +1,262 @@
+{
+ "code": "MRI",
+ "name": "MAURITIUS",
+ "rank": 237,
+ "coeff": 0.0,
+ "conf": "CAF",
+ "bg": true,
+ "flag": {
+  "t": "h",
+  "c": [
+   "e30613",
+   "0055a4",
+   "ffd200",
+   "008c45"
+  ]
+ },
+ "cups": [
+  {
+   "id": "MRIC",
+   "name": "MAURITIUS CUP",
+   "short": "MAURITIUS CU",
+   "venue": "Port Louis Stadium",
+   "cap": 1800
+  }
+ ],
+ "leagues": [
+  {
+   "id": "MRI1",
+   "name": "MAURITIUS DIVISION 1",
+   "short": "DIVISION 1",
+   "tier": 1,
+   "rounds": 3,
+   "down": 2,
+   "fin": {
+    "ticket": 4,
+    "tv": 18000,
+    "tv_spread": 0.2,
+    "run": [
+     500,
+     0.4
+    ],
+    "prize": [
+     9000,
+     2000
+    ],
+    "wage": 0.3,
+    "value": 0.18,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "POR",
+     "Port Louis Sky",
+     "PORT LO. SKY",
+     17,
+     "6cb4e8",
+     "111111",
+     1800,
+     "Port Louis Stadium"
+    ],
+    [
+     "POE",
+     "Port Louis White",
+     "PORT LO. WHI",
+     16,
+     "ffffff",
+     "111111",
+     1400,
+     "Port Louis Ground"
+    ],
+    [
+     "PON",
+     "Port Louis Maroon",
+     "PORT LO. MAR",
+     15,
+     "8b1a3c",
+     "0055a4",
+     1400,
+     "Port Louis Park"
+    ],
+    [
+     "CUR",
+     "Curepipe Sky",
+     "CUREPIPE SKY",
+     12,
+     "6cb4e8",
+     "111111",
+     900,
+     "Curepipe Stadium"
+    ],
+    [
+     "CUE",
+     "Curepipe White",
+     "CUREPIPE WHI",
+     11,
+     "ffffff",
+     "e30613",
+     800,
+     "Curepipe Park"
+    ],
+    [
+     "VAN",
+     "Vacoas Green",
+     "VACOAS GRE",
+     10,
+     "008c45",
+     "ffffff",
+     800,
+     "Vacoas Park"
+    ],
+    [
+     "CUY",
+     "Curepipe Navy",
+     "CUREPI. NAVY",
+     9,
+     "14215c",
+     "e30613",
+     800,
+     "Curepipe Ground"
+    ],
+    [
+     "QUA",
+     "Quatre Bornes Navy",
+     "QUATRE. NAVY",
+     9,
+     "14215c",
+     "ffd200",
+     800,
+     "Quatre Bornes Stadium"
+    ],
+    [
+     "VAC",
+     "Vacoas Orange",
+     "VACOAS ORA",
+     8,
+     "f58220",
+     "ffffff",
+     800,
+     "Vacoas Stadium"
+    ],
+    [
+     "QUE",
+     "Quatre Bornes White",
+     "QUATRE. WHI",
+     3,
+     "ffffff",
+     "e30613",
+     800,
+     "Quatre Bornes Park"
+    ]
+   ]
+  },
+  {
+   "id": "MRI2",
+   "name": "MAURITIUS DIVISION 2",
+   "short": "DIVISION 2",
+   "tier": 2,
+   "rounds": 4,
+   "up": 2,
+   "fin": {
+    "ticket": 4,
+    "tv": 4500,
+    "tv_spread": 0.2,
+    "run": [
+     300,
+     0.4
+    ],
+    "prize": [
+     2250,
+     1000
+    ],
+    "wage": 0.3,
+    "value": 0.18,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "ROS",
+     "Rose Hill",
+     "ROSE HILL",
+     3,
+     "e30613",
+     "0055a4",
+     800,
+     "Rose Hill Stadium"
+    ],
+    [
+     "MAH",
+     "Mahebourg",
+     "MAHEBOURG",
+     3,
+     "0055a4",
+     "111111",
+     800,
+     "Mahebourg Stadium"
+    ],
+    [
+     "TRI",
+     "Triolet",
+     "TRIOLET",
+     3,
+     "e30613",
+     "0055a4",
+     800,
+     "Triolet Stadium"
+    ],
+    [
+     "GOO",
+     "Goodlands",
+     "GOODLANDS",
+     3,
+     "8b1a3c",
+     "008c45",
+     800,
+     "Goodlands Stadium"
+    ],
+    [
+     "CEN",
+     "Centre de Flacq",
+     "CENTRE DE F.",
+     3,
+     "0055a4",
+     "ffffff",
+     800,
+     "Centre de Flacq Stadium"
+    ],
+    [
+     "BEL",
+     "Bel Air",
+     "BEL AIR",
+     3,
+     "e30613",
+     "ffffff",
+     800,
+     "Bel Air Stadium"
+    ],
+    [
+     "ROE",
+     "Rose Belle",
+     "ROSE BELLE",
+     3,
+     "008c45",
+     "0055a4",
+     800,
+     "Rose Belle Stadium"
+    ],
+    [
+     "GRA",
+     "Grand Baie",
+     "GRAND BAIE",
+     3,
+     "6cb4e8",
+     "e30613",
+     800,
+     "Grand Baie Stadium"
+    ]
+   ]
+  }
+ ]
+}

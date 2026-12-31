@@ -1,0 +1,263 @@
+{
+ "code": "SSD",
+ "name": "SOUTH SUDAN",
+ "rank": 227,
+ "coeff": 0.0,
+ "conf": "CAF",
+ "bg": true,
+ "flag": {
+  "t": "h",
+  "c": [
+   "111111",
+   "ffffff",
+   "e30613",
+   "ffffff",
+   "008c45"
+  ]
+ },
+ "cups": [
+  {
+   "id": "SSDC",
+   "name": "SOUTH SUDAN CUP",
+   "short": "SOUTH SUDAN ",
+   "venue": "Juba Park",
+   "cap": 2000
+  }
+ ],
+ "leagues": [
+  {
+   "id": "SSD1",
+   "name": "SOUTH SUDAN DIVISION 1",
+   "short": "DIVISION 1",
+   "tier": 1,
+   "rounds": 3,
+   "down": 2,
+   "fin": {
+    "ticket": 4,
+    "tv": 31103,
+    "tv_spread": 0.2,
+    "run": [
+     500,
+     0.4
+    ],
+    "prize": [
+     15551,
+     2000
+    ],
+    "wage": 0.3,
+    "value": 0.19,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "JUE",
+     "Juba Orange",
+     "JUBA ORA",
+     24,
+     "f58220",
+     "e30613",
+     2000,
+     "Juba Park"
+    ],
+    [
+     "WAU",
+     "Wau Sky",
+     "WAU SKY",
+     21,
+     "6cb4e8",
+     "008c45",
+     2200,
+     "Wau Stadium"
+    ],
+    [
+     "JUB",
+     "Juba Blue",
+     "JUBA BLUE",
+     20,
+     "0055a4",
+     "008c45",
+     2100,
+     "Juba Stadium"
+    ],
+    [
+     "JUK",
+     "Juba Black",
+     "JUBA BLA",
+     19,
+     "111111",
+     "008c45",
+     1900,
+     "Juba Ground"
+    ],
+    [
+     "WAK",
+     "Wau Black",
+     "WAU BLA",
+     17,
+     "111111",
+     "e30613",
+     1800,
+     "Wau Ground"
+    ],
+    [
+     "MAL",
+     "Malakal Blue",
+     "MALAKAL BLUE",
+     17,
+     "0055a4",
+     "ffffff",
+     1600,
+     "Malakal Stadium"
+    ],
+    [
+     "MAN",
+     "Malakal Maroon",
+     "MALAKAL MAR",
+     15,
+     "8b1a3c",
+     "008c45",
+     1200,
+     "Malakal Park"
+    ],
+    [
+     "WAN",
+     "Wau Green",
+     "WAU GRE",
+     14,
+     "008c45",
+     "e30613",
+     1000,
+     "Wau Park"
+    ],
+    [
+     "YEI",
+     "Yei Orange",
+     "YEI ORA",
+     14,
+     "f58220",
+     "ffd200",
+     1100,
+     "Yei Stadium"
+    ],
+    [
+     "YED",
+     "Yei Red",
+     "YEI RED",
+     11,
+     "e30613",
+     "ffd200",
+     800,
+     "Yei Park"
+    ]
+   ]
+  },
+  {
+   "id": "SSD2",
+   "name": "SOUTH SUDAN DIVISION 2",
+   "short": "DIVISION 2",
+   "tier": 2,
+   "rounds": 4,
+   "up": 2,
+   "fin": {
+    "ticket": 4,
+    "tv": 7775,
+    "tv_spread": 0.2,
+    "run": [
+     300,
+     0.4
+    ],
+    "prize": [
+     3887,
+     1000
+    ],
+    "wage": 0.3,
+    "value": 0.19,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "AWE",
+     "Aweil",
+     "AWEIL",
+     7,
+     "e30613",
+     "ffffff",
+     800,
+     "Aweil Stadium"
+    ],
+    [
+     "RUM",
+     "Rumbek",
+     "RUMBEK",
+     7,
+     "008c45",
+     "e30613",
+     800,
+     "Rumbek Stadium"
+    ],
+    [
+     "TOR",
+     "Torit",
+     "TORIT",
+     5,
+     "8b1a3c",
+     "e30613",
+     800,
+     "Torit Stadium"
+    ],
+    [
+     "BOR",
+     "Bor",
+     "BOR",
+     4,
+     "e30613",
+     "111111",
+     800,
+     "Bor Stadium"
+    ],
+    [
+     "YAM",
+     "Yambio",
+     "YAMBIO",
+     3,
+     "14215c",
+     "ffffff",
+     800,
+     "Yambio Stadium"
+    ],
+    [
+     "KUA",
+     "Kuajok",
+     "KUAJOK",
+     3,
+     "ffffff",
+     "e30613",
+     800,
+     "Kuajok Stadium"
+    ],
+    [
+     "REN",
+     "Renk",
+     "RENK",
+     3,
+     "ffffff",
+     "e30613",
+     800,
+     "Renk Stadium"
+    ],
+    [
+     "BEN",
+     "Bentiu",
+     "BENTIU",
+     3,
+     "0055a4",
+     "008c45",
+     800,
+     "Bentiu Stadium"
+    ]
+   ]
+  }
+ ]
+}

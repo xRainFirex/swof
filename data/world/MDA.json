@@ -1,0 +1,19 @@
+{
+  "code": "MDA", "name": "MOLDOVA", "rank": 41, "coeff": 12.5,
+  "flag": {"t": "v", "c": ["003da5", "ffd200", "cc092f"]},
+  "cups": [{"id": "MDAC", "name": "MOLDOVAN CUP", "short": "MOLDOVAN CUP", "venue": "Zimbru Stadium", "cap": 10400}],
+  "leagues": [
+    {"id": "MDA1", "name": "MOLDOVAN DIVISION 1", "short": "DIVISION 1", "tier": 1, "split": {"groups": [[1, 4], [5, 8]], "rounds": [2, 2]},
+     "fin": {"ticket": 2, "tv": 150000, "tv_spread": 0.3, "run": [1500, 0.5], "prize": [120000, 10000], "wage": 0.16, "value": 0.2, "com": 0.25, "crowd": 0.25},
+     "clubs": [
+      ["SHE", "Tiraspol", "TIRASPOL", 48, "ffd200", "111111", 12746, "Tiraspol Stadium"],
+      ["PET", "Hincesti", "HINCESTI", 40, "0055a4", "ffffff", 2000, "Stadionul Municipal"],
+      ["MIL", "Orhei", "ORHEI", 40, "e30613", "ffffff", 2539, "Complexul Sportiv Raional"],
+      ["ZIM", "Chisinau", "CHISINAU", 42, "ffd200", "008c45", 10400, "Zimbru Stadium"],
+      ["DAC", "Buiucani", "BUIUCANI", 36, "0055a4", "ffffff", 1500, "Stadionul Dacia"],
+      ["SPR", "Selemet", "SELEMET", 34, "e30613", "111111", 1000, "Selemet Stadium"],
+      ["FLO", "Floresti", "FLORESTI", 34, "0055a4", "ffffff", 1500, "Stadionul Orasenesc"],
+      ["BAL", "Balti", "BALTI", 38, "e30613", "ffffff", 5953, "Olimpia Stadium"]
+    ]}
+  ]
+}

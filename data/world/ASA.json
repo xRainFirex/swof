@@ -1,0 +1,240 @@
+{
+ "code": "ASA",
+ "name": "AMERICAN SAMOA",
+ "rank": 257,
+ "coeff": 0.0,
+ "conf": "OFC",
+ "bg": true,
+ "flag": {
+  "t": "h",
+  "c": [
+   "0055a4"
+  ],
+  "dot": "ffffff"
+ },
+ "cups": [
+  {
+   "id": "ASAC",
+   "name": "AMERICAN SAMOA CUP",
+   "short": "AMERICAN SAM",
+   "venue": "Pago Pago Stadium",
+   "cap": 800
+  }
+ ],
+ "leagues": [
+  {
+   "id": "ASA1",
+   "name": "AMERICAN SAMOA DIVISION 1",
+   "short": "DIVISION 1",
+   "tier": 1,
+   "rounds": 4,
+   "down": 1,
+   "fin": {
+    "ticket": 2,
+    "tv": 2250,
+    "tv_spread": 0.2,
+    "run": [
+     500,
+     0.4
+    ],
+    "prize": [
+     1125,
+     2000
+    ],
+    "wage": 0.3,
+    "value": 0.16,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "PAG",
+     "Pago Pago Black",
+     "PAGO PA. BLA",
+     4,
+     "111111",
+     "ffd200",
+     800,
+     "Pago Pago Stadium"
+    ],
+    [
+     "PAE",
+     "Pago Pago Blue",
+     "PAGO P. BLUE",
+     3,
+     "0055a4",
+     "e30613",
+     800,
+     "Pago Pago Park"
+    ],
+    [
+     "PAN",
+     "Pago Pago Maroon",
+     "PAGO PA. MAR",
+     3,
+     "8b1a3c",
+     "111111",
+     800,
+     "Pago Pago Ground"
+    ],
+    [
+     "TAF",
+     "Tafuna White",
+     "TAFUNA WHI",
+     3,
+     "ffffff",
+     "e30613",
+     800,
+     "Tafuna Stadium"
+    ],
+    [
+     "TAN",
+     "Tafuna Green",
+     "TAFUNA GRE",
+     3,
+     "008c45",
+     "0055a4",
+     800,
+     "Tafuna Park"
+    ],
+    [
+     "TAE",
+     "Tafuna Blue",
+     "TAFUNA BLUE",
+     3,
+     "0055a4",
+     "ffffff",
+     800,
+     "Tafuna Ground"
+    ],
+    [
+     "LEO",
+     "Leone Yellow",
+     "LEONE YEL",
+     3,
+     "ffd200",
+     "111111",
+     800,
+     "Leone Stadium"
+    ],
+    [
+     "LEY",
+     "Leone Navy",
+     "LEONE NAVY",
+     3,
+     "14215c",
+     "008c45",
+     800,
+     "Leone Park"
+    ]
+   ]
+  },
+  {
+   "id": "ASA2",
+   "name": "AMERICAN SAMOA DIVISION 2",
+   "short": "DIVISION 2",
+   "tier": 2,
+   "rounds": 4,
+   "up": 1,
+   "fin": {
+    "ticket": 2,
+    "tv": 562,
+    "tv_spread": 0.2,
+    "run": [
+     300,
+     0.4
+    ],
+    "prize": [
+     281,
+     1000
+    ],
+    "wage": 0.3,
+    "value": 0.16,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "FAL",
+     "Faleniu Blue",
+     "FALENIU BLUE",
+     3,
+     "0055a4",
+     "008c45",
+     800,
+     "Faleniu Stadium"
+    ],
+    [
+     "FAW",
+     "Faleniu Yellow",
+     "FALENIU YEL",
+     3,
+     "ffd200",
+     "ffffff",
+     800,
+     "Faleniu Park"
+    ],
+    [
+     "AUA",
+     "Aua",
+     "AUA",
+     3,
+     "8b1a3c",
+     "ffd200",
+     800,
+     "Aua Stadium"
+    ],
+    [
+     "NUU",
+     "Nu'uuli",
+     "NU'UULI",
+     3,
+     "0055a4",
+     "ffd200",
+     800,
+     "Nu'uuli Stadium"
+    ],
+    [
+     "VAI",
+     "Vaitogi",
+     "VAITOGI",
+     3,
+     "e30613",
+     "008c45",
+     800,
+     "Vaitogi Stadium"
+    ],
+    [
+     "FAG",
+     "Fagatogo",
+     "FAGATOGO",
+     3,
+     "ffd200",
+     "111111",
+     800,
+     "Fagatogo Stadium"
+    ],
+    [
+     "ILI",
+     "Ili'ili",
+     "ILI'ILI",
+     3,
+     "111111",
+     "e30613",
+     800,
+     "Ili'ili Stadium"
+    ],
+    [
+     "PAV",
+     "Pava'ia'i",
+     "PAVA'IA'I",
+     3,
+     "111111",
+     "008c45",
+     800,
+     "Pava'ia'i Stadium"
+    ]
+   ]
+  }
+ ]
+}

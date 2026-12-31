@@ -1,0 +1,301 @@
+{
+ "code": "KUW",
+ "name": "KUWAIT",
+ "rank": 161,
+ "coeff": 0.0,
+ "conf": "AFC",
+ "bg": true,
+ "flag": {
+  "t": "h",
+  "c": [
+   "008c45",
+   "ffffff",
+   "e30613"
+  ]
+ },
+ "cups": [
+  {
+   "id": "KUWC",
+   "name": "KUWAIT CUP",
+   "short": "KUWAIT CUP",
+   "venue": "Kuwait City Stadium",
+   "cap": 11300
+  }
+ ],
+ "leagues": [
+  {
+   "id": "KUW1",
+   "name": "KUWAIT DIVISION 1",
+   "short": "DIVISION 1",
+   "tier": 1,
+   "rounds": 2,
+   "down": 2,
+   "fin": {
+    "ticket": 9,
+    "tv": 219005,
+    "tv_spread": 0.2,
+    "run": [
+     2737,
+     0.4
+    ],
+    "prize": [
+     109502,
+     8760
+    ],
+    "wage": 0.3,
+    "value": 0.22,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "KUW",
+     "Kuwait City Blue",
+     "KUWAIT. BLUE",
+     51,
+     "0055a4",
+     "ffffff",
+     11300,
+     "Kuwait City Stadium"
+    ],
+    [
+     "KUN",
+     "Kuwait City Maroon",
+     "KUWAIT. MAR",
+     50,
+     "8b1a3c",
+     "ffd200",
+     9900,
+     "Kuwait City Park"
+    ],
+    [
+     "KUD",
+     "Kuwait City Red",
+     "KUWAIT. RED",
+     50,
+     "e30613",
+     "ffffff",
+     15700,
+     "Kuwait City Arena"
+    ],
+    [
+     "HAW",
+     "Hawalli Sky",
+     "HAWALLI SKY",
+     49,
+     "6cb4e8",
+     "ffffff",
+     9700,
+     "Hawalli Stadium"
+    ],
+    [
+     "HWA",
+     "Hawalli Yellow",
+     "HAWALLI YEL",
+     49,
+     "ffd200",
+     "0055a4",
+     10400,
+     "Hawalli Park"
+    ],
+    [
+     "KWA",
+     "Kuwait City Green",
+     "KUWAIT. GRE",
+     48,
+     "008c45",
+     "111111",
+     11800,
+     "Kuwait City Ground"
+    ],
+    [
+     "HAD",
+     "Hawalli Red",
+     "HAWALLI RED",
+     47,
+     "e30613",
+     "ffffff",
+     10600,
+     "Hawalli Arena"
+    ],
+    [
+     "HAY",
+     "Hawalli Navy",
+     "HAWALLI NAVY",
+     46,
+     "14215c",
+     "008c45",
+     12600,
+     "Hawalli Ground"
+    ],
+    [
+     "SAL",
+     "Salmiya Green",
+     "SALMIYA GRE",
+     45,
+     "008c45",
+     "0055a4",
+     11000,
+     "Salmiya Stadium"
+    ],
+    [
+     "SAE",
+     "Salmiya White",
+     "SALMIYA WHI",
+     43,
+     "ffffff",
+     "ffd200",
+     11300,
+     "Salmiya Park"
+    ],
+    [
+     "SAK",
+     "Salmiya Black",
+     "SALMIYA BLA",
+     41,
+     "111111",
+     "e30613",
+     6300,
+     "Salmiya Ground"
+    ],
+    [
+     "JAH",
+     "Jahra Blue",
+     "JAHRA BLUE",
+     40,
+     "0055a4",
+     "ffd200",
+     5900,
+     "Jahra Stadium"
+    ]
+   ]
+  },
+  {
+   "id": "KUW2",
+   "name": "KUWAIT DIVISION 2",
+   "short": "DIVISION 2",
+   "tier": 2,
+   "rounds": 3,
+   "up": 2,
+   "fin": {
+    "ticket": 9,
+    "tv": 54751,
+    "tv_spread": 0.2,
+    "run": [
+     730,
+     0.4
+    ],
+    "prize": [
+     27375,
+     2190
+    ],
+    "wage": 0.3,
+    "value": 0.22,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "JAE",
+     "Jahra Orange",
+     "JAHRA ORA",
+     39,
+     "f58220",
+     "008c45",
+     6300,
+     "Jahra Ground"
+    ],
+    [
+     "JAN",
+     "Jahra Maroon",
+     "JAHRA MAR",
+     36,
+     "8b1a3c",
+     "111111",
+     7400,
+     "Jahra Park"
+    ],
+    [
+     "FAR",
+     "Farwaniya",
+     "FARWANIYA",
+     35,
+     "ffd200",
+     "111111",
+     6300,
+     "Farwaniya Stadium"
+    ],
+    [
+     "FAH",
+     "Fahaheel",
+     "FAHAHEEL",
+     35,
+     "111111",
+     "008c45",
+     5800,
+     "Fahaheel Stadium"
+    ],
+    [
+     "MUB",
+     "Mubarak al-Kabeer",
+     "MUBARAK AL.",
+     35,
+     "8b1a3c",
+     "008c45",
+     4500,
+     "Mubarak al-Kabeer Stadium"
+    ],
+    [
+     "AHM",
+     "Ahmadi",
+     "AHMADI",
+     33,
+     "008c45",
+     "e30613",
+     4000,
+     "Ahmadi Stadium"
+    ],
+    [
+     "FIN",
+     "Fintas",
+     "FINTAS",
+     30,
+     "6cb4e8",
+     "ffd200",
+     5000,
+     "Fintas Stadium"
+    ],
+    [
+     "SAB",
+     "Sabah al-Salem",
+     "SABAH AL-SA.",
+     29,
+     "e30613",
+     "ffffff",
+     4300,
+     "Sabah al-Salem Stadium"
+    ],
+    [
+     "JLE",
+     "Jleeb",
+     "JLEEB",
+     29,
+     "111111",
+     "ffffff",
+     3700,
+     "Jleeb Stadium"
+    ],
+    [
+     "MAN",
+     "Mangaf",
+     "MANGAF",
+     27,
+     "6cb4e8",
+     "ffffff",
+     2700,
+     "Mangaf Stadium"
+    ]
+   ]
+  }
+ ]
+}

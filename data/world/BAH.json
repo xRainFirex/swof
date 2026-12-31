@@ -1,0 +1,261 @@
+{
+ "code": "BAH",
+ "name": "BAHAMAS",
+ "rank": 233,
+ "coeff": 0.0,
+ "conf": "CONCACAF",
+ "bg": true,
+ "flag": {
+  "t": "h",
+  "c": [
+   "6cb4e8",
+   "ffd200",
+   "6cb4e8"
+  ]
+ },
+ "cups": [
+  {
+   "id": "BAHC",
+   "name": "BAHAMAS CUP",
+   "short": "BAHAMAS CUP",
+   "venue": "Nassau Stadium",
+   "cap": 2100
+  }
+ ],
+ "leagues": [
+  {
+   "id": "BAH1",
+   "name": "BAHAMAS DIVISION 1",
+   "short": "DIVISION 1",
+   "tier": 1,
+   "rounds": 3,
+   "down": 2,
+   "fin": {
+    "ticket": 4,
+    "tv": 18000,
+    "tv_spread": 0.2,
+    "run": [
+     500,
+     0.4
+    ],
+    "prize": [
+     9000,
+     2000
+    ],
+    "wage": 0.3,
+    "value": 0.18,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "NAS",
+     "Nassau White",
+     "NASSAU WHI",
+     20,
+     "ffffff",
+     "ffd200",
+     2100,
+     "Nassau Stadium"
+    ],
+    [
+     "NAY",
+     "Nassau Sky",
+     "NASSAU SKY",
+     19,
+     "6cb4e8",
+     "008c45",
+     1300,
+     "Nassau Park"
+    ],
+    [
+     "NAK",
+     "Nassau Black",
+     "NASSAU BLA",
+     16,
+     "111111",
+     "008c45",
+     1200,
+     "Nassau Ground"
+    ],
+    [
+     "FEE",
+     "Freeport Blue",
+     "FREEPO. BLUE",
+     14,
+     "0055a4",
+     "008c45",
+     900,
+     "Freeport Park"
+    ],
+    [
+     "FRE",
+     "Freeport Yellow",
+     "FREEPORT YEL",
+     10,
+     "ffd200",
+     "008c45",
+     800,
+     "Freeport Stadium"
+    ],
+    [
+     "F10",
+     "Freeport Orange",
+     "FREEPORT ORA",
+     8,
+     "f58220",
+     "111111",
+     800,
+     "Freeport Ground"
+    ],
+    [
+     "MAR",
+     "Marsh Harbour White",
+     "MARSH H. WHI",
+     7,
+     "ffffff",
+     "008c45",
+     800,
+     "Marsh Harbour Stadium"
+    ],
+    [
+     "MAY",
+     "Marsh Harbour Sky",
+     "MARSH H. SKY",
+     7,
+     "6cb4e8",
+     "ffffff",
+     800,
+     "Marsh Harbour Park"
+    ],
+    [
+     "MAE",
+     "Marsh Harbour Blue",
+     "MARSH. BLUE",
+     4,
+     "0055a4",
+     "ffffff",
+     800,
+     "Marsh Harbour Ground"
+    ],
+    [
+     "WES",
+     "West End Navy",
+     "WEST E. NAVY",
+     4,
+     "14215c",
+     "ffd200",
+     800,
+     "West End Stadium"
+    ]
+   ]
+  },
+  {
+   "id": "BAH2",
+   "name": "BAHAMAS DIVISION 2",
+   "short": "DIVISION 2",
+   "tier": 2,
+   "rounds": 4,
+   "up": 2,
+   "fin": {
+    "ticket": 4,
+    "tv": 4500,
+    "tv_spread": 0.2,
+    "run": [
+     300,
+     0.4
+    ],
+    "prize": [
+     2250,
+     1000
+    ],
+    "wage": 0.3,
+    "value": 0.18,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "WEE",
+     "West End Blue",
+     "WEST E. BLUE",
+     3,
+     "0055a4",
+     "ffffff",
+     800,
+     "West End Park"
+    ],
+    [
+     "WST",
+     "West End Orange",
+     "WEST END ORA",
+     3,
+     "f58220",
+     "008c45",
+     800,
+     "West End Ground"
+    ],
+    [
+     "COO",
+     "Coopers Town",
+     "COOPERS TOWN",
+     3,
+     "e30613",
+     "008c45",
+     800,
+     "Coopers Town Stadium"
+    ],
+    [
+     "GEO",
+     "George Town",
+     "GEORGE TOWN",
+     3,
+     "8b1a3c",
+     "e30613",
+     800,
+     "George Town Stadium"
+    ],
+    [
+     "SPA",
+     "Spanish Wells",
+     "SPANISH WEL.",
+     3,
+     "e30613",
+     "111111",
+     800,
+     "Spanish Wells Stadium"
+    ],
+    [
+     "AND",
+     "Andros Town",
+     "ANDROS TOWN",
+     3,
+     "008c45",
+     "ffffff",
+     800,
+     "Andros Town Stadium"
+    ],
+    [
+     "ALI",
+     "Alice Town",
+     "ALICE TOWN",
+     3,
+     "6cb4e8",
+     "ffd200",
+     800,
+     "Alice Town Stadium"
+    ],
+    [
+     "DUN",
+     "Dunmore Town",
+     "DUNMORE TOWN",
+     3,
+     "111111",
+     "0055a4",
+     800,
+     "Dunmore Town Stadium"
+    ]
+   ]
+  }
+ ]
+}

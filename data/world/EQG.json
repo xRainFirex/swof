@@ -1,0 +1,301 @@
+{
+ "code": "EQG",
+ "name": "EQUATORIAL GUINEA",
+ "rank": 158,
+ "coeff": 0.0,
+ "conf": "CAF",
+ "bg": true,
+ "flag": {
+  "t": "h",
+  "c": [
+   "008c45",
+   "ffffff",
+   "e30613"
+  ]
+ },
+ "cups": [
+  {
+   "id": "EQGC",
+   "name": "EQUATORIAL GUINEA CUP",
+   "short": "EQUATORIAL G",
+   "venue": "Malabo Ground",
+   "cap": 18400
+  }
+ ],
+ "leagues": [
+  {
+   "id": "EQG1",
+   "name": "EQUATORIAL GUINEA DIVISION 1",
+   "short": "DIVISION 1",
+   "tier": 1,
+   "rounds": 2,
+   "down": 2,
+   "fin": {
+    "ticket": 9,
+    "tv": 248831,
+    "tv_spread": 0.2,
+    "run": [
+     3110,
+     0.4
+    ],
+    "prize": [
+     124415,
+     9953
+    ],
+    "wage": 0.3,
+    "value": 0.22,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "MAD",
+     "Malabo Red",
+     "MALABO RED",
+     56,
+     "e30613",
+     "ffd200",
+     18400,
+     "Malabo Ground"
+    ],
+    [
+     "MAL",
+     "Malabo Black",
+     "MALABO BLA",
+     55,
+     "111111",
+     "0055a4",
+     17600,
+     "Malabo Stadium"
+    ],
+    [
+     "MAE",
+     "Malabo Blue",
+     "MALABO BLUE",
+     55,
+     "0055a4",
+     "e30613",
+     16000,
+     "Malabo Park"
+    ],
+    [
+     "MAY",
+     "Malabo Navy",
+     "MALABO NAVY",
+     54,
+     "14215c",
+     "ffd200",
+     14700,
+     "Malabo Arena"
+    ],
+    [
+     "BAK",
+     "Bata Black",
+     "BATA BLA",
+     51,
+     "111111",
+     "e30613",
+     12100,
+     "Bata Ground"
+    ],
+    [
+     "BAT",
+     "Bata Navy",
+     "BATA NAVY",
+     48,
+     "14215c",
+     "ffffff",
+     12100,
+     "Bata Stadium"
+    ],
+    [
+     "BAN",
+     "Bata Maroon",
+     "BATA MAR",
+     48,
+     "8b1a3c",
+     "0055a4",
+     9000,
+     "Bata Park"
+    ],
+    [
+     "EBE",
+     "Ebebiyin Orange",
+     "EBEBIYIN ORA",
+     47,
+     "f58220",
+     "ffffff",
+     10400,
+     "Ebebiyin Stadium"
+    ],
+    [
+     "BAE",
+     "Bata Orange",
+     "BATA ORA",
+     44,
+     "f58220",
+     "e30613",
+     9300,
+     "Bata Arena"
+    ],
+    [
+     "EBD",
+     "Ebebiyin Red",
+     "EBEBIYIN RED",
+     44,
+     "e30613",
+     "ffd200",
+     8000,
+     "Ebebiyin Park"
+    ],
+    [
+     "EBN",
+     "Ebebiyin Green",
+     "EBEBIYIN GRE",
+     44,
+     "008c45",
+     "ffffff",
+     11500,
+     "Ebebiyin Ground"
+    ],
+    [
+     "ACY",
+     "Aconibe Navy",
+     "ACONIBE NAVY",
+     41,
+     "14215c",
+     "008c45",
+     6700,
+     "Aconibe Park"
+    ]
+   ]
+  },
+  {
+   "id": "EQG2",
+   "name": "EQUATORIAL GUINEA DIVISION 2",
+   "short": "DIVISION 2",
+   "tier": 2,
+   "rounds": 3,
+   "up": 2,
+   "fin": {
+    "ticket": 9,
+    "tv": 62207,
+    "tv_spread": 0.2,
+    "run": [
+     829,
+     0.4
+    ],
+    "prize": [
+     31103,
+     2488
+    ],
+    "wage": 0.3,
+    "value": 0.22,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "ACO",
+     "Aconibe Maroon",
+     "ACONIBE MAR",
+     40,
+     "8b1a3c",
+     "ffffff",
+     8800,
+     "Aconibe Stadium"
+    ],
+    [
+     "LUB",
+     "Luba",
+     "LUBA",
+     40,
+     "ffffff",
+     "008c45",
+     9400,
+     "Luba Stadium"
+    ],
+    [
+     "AON",
+     "Aconibe Sky",
+     "ACONIBE SKY",
+     37,
+     "6cb4e8",
+     "e30613",
+     6200,
+     "Aconibe Ground"
+    ],
+    [
+     "ANI",
+     "Anisoc",
+     "ANISOC",
+     37,
+     "111111",
+     "0055a4",
+     8700,
+     "Anisoc Stadium"
+    ],
+    [
+     "EVI",
+     "Evinayong",
+     "EVINAYONG",
+     37,
+     "111111",
+     "ffd200",
+     8300,
+     "Evinayong Stadium"
+    ],
+    [
+     "MON",
+     "Mongomo",
+     "MONGOMO",
+     36,
+     "111111",
+     "0055a4",
+     6700,
+     "Mongomo Stadium"
+    ],
+    [
+     "MBI",
+     "Mbini",
+     "MBINI",
+     32,
+     "6cb4e8",
+     "0055a4",
+     6300,
+     "Mbini Stadium"
+    ],
+    [
+     "OYA",
+     "Oyala",
+     "OYALA",
+     30,
+     "6cb4e8",
+     "111111",
+     4000,
+     "Oyala Stadium"
+    ],
+    [
+     "COG",
+     "Cogo",
+     "COGO",
+     30,
+     "111111",
+     "ffffff",
+     4000,
+     "Cogo Stadium"
+    ],
+    [
+     "RIA",
+     "Riaba",
+     "RIABA",
+     29,
+     "14215c",
+     "008c45",
+     4500,
+     "Riaba Stadium"
+    ]
+   ]
+  }
+ ]
+}

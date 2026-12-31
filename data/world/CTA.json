@@ -1,0 +1,303 @@
+{
+ "code": "CTA",
+ "name": "CENTRAL AFRICAN REPUBLIC",
+ "rank": 201,
+ "coeff": 0.0,
+ "conf": "CAF",
+ "bg": true,
+ "flag": {
+  "t": "h",
+  "c": [
+   "0055a4",
+   "ffffff",
+   "008c45",
+   "ffd200"
+  ],
+  "dot": "e30613"
+ },
+ "cups": [
+  {
+   "id": "CTAC",
+   "name": "CENTRAL AFRICAN REPUBLIC CUP",
+   "short": "CTA CUP",
+   "venue": "Bangui Stadium",
+   "cap": 5900
+  }
+ ],
+ "leagues": [
+  {
+   "id": "CTA1",
+   "name": "CENTRAL AFRICAN REPUBLIC DIVISION 1",
+   "short": "DIVISION 1",
+   "tier": 1,
+   "rounds": 2,
+   "down": 2,
+   "fin": {
+    "ticket": 6,
+    "tv": 88433,
+    "tv_spread": 0.2,
+    "run": [
+     1105,
+     0.4
+    ],
+    "prize": [
+     44216,
+     3537
+    ],
+    "wage": 0.3,
+    "value": 0.2,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "BAN",
+     "Bangui Navy",
+     "BANGUI NAVY",
+     39,
+     "14215c",
+     "e30613",
+     5900,
+     "Bangui Stadium"
+    ],
+    [
+     "BAD",
+     "Bangui Red",
+     "BANGUI RED",
+     35,
+     "e30613",
+     "008c45",
+     6400,
+     "Bangui Park"
+    ],
+    [
+     "BIN",
+     "Bimbo Green",
+     "BIMBO GRE",
+     33,
+     "008c45",
+     "0055a4",
+     6900,
+     "Bimbo Park"
+    ],
+    [
+     "BNG",
+     "Bangui Maroon",
+     "BANGUI MAR",
+     32,
+     "8b1a3c",
+     "0055a4",
+     6600,
+     "Bangui Ground"
+    ],
+    [
+     "BAY",
+     "Bangui Sky",
+     "BANGUI SKY",
+     32,
+     "6cb4e8",
+     "ffffff",
+     6000,
+     "Bangui Arena"
+    ],
+    [
+     "BIM",
+     "Bimbo Black",
+     "BIMBO BLA",
+     31,
+     "111111",
+     "0055a4",
+     4600,
+     "Bimbo Stadium"
+    ],
+    [
+     "BIY",
+     "Bimbo Navy",
+     "BIMBO NAVY",
+     28,
+     "14215c",
+     "0055a4",
+     4400,
+     "Bimbo Arena"
+    ],
+    [
+     "BEE",
+     "Berberati Orange",
+     "BERBERA. ORA",
+     28,
+     "f58220",
+     "e30613",
+     3500,
+     "Berberati Park"
+    ],
+    [
+     "BIE",
+     "Bimbo Orange",
+     "BIMBO ORA",
+     27,
+     "f58220",
+     "008c45",
+     4000,
+     "Bimbo Ground"
+    ],
+    [
+     "BER",
+     "Berberati Yellow",
+     "BERBERA. YEL",
+     25,
+     "ffd200",
+     "0055a4",
+     3700,
+     "Berberati Stadium"
+    ],
+    [
+     "BEY",
+     "Berberati Sky",
+     "BERBERA. SKY",
+     21,
+     "6cb4e8",
+     "111111",
+     2300,
+     "Berberati Ground"
+    ],
+    [
+     "CAR",
+     "Carnot Orange",
+     "CARNOT ORA",
+     21,
+     "f58220",
+     "111111",
+     2000,
+     "Carnot Stadium"
+    ]
+   ]
+  },
+  {
+   "id": "CTA2",
+   "name": "CENTRAL AFRICAN REPUBLIC DIVISION 2",
+   "short": "DIVISION 2",
+   "tier": 2,
+   "rounds": 3,
+   "up": 2,
+   "fin": {
+    "ticket": 6,
+    "tv": 22108,
+    "tv_spread": 0.2,
+    "run": [
+     300,
+     0.4
+    ],
+    "prize": [
+     11054,
+     1000
+    ],
+    "wage": 0.3,
+    "value": 0.2,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "BOU",
+     "Bouar",
+     "BOUAR",
+     20,
+     "111111",
+     "ffd200",
+     1400,
+     "Bouar Stadium"
+    ],
+    [
+     "CAW",
+     "Carnot Yellow",
+     "CARNOT YEL",
+     19,
+     "ffd200",
+     "111111",
+     1500,
+     "Carnot Park"
+    ],
+    [
+     "CAD",
+     "Carnot Red",
+     "CARNOT RED",
+     19,
+     "e30613",
+     "0055a4",
+     1400,
+     "Carnot Ground"
+    ],
+    [
+     "BAM",
+     "Bambari",
+     "BAMBARI",
+     18,
+     "ffffff",
+     "ffd200",
+     1400,
+     "Bambari Stadium"
+    ],
+    [
+     "BOS",
+     "Bossangoa",
+     "BOSSANGOA",
+     16,
+     "f58220",
+     "0055a4",
+     1100,
+     "Bossangoa Stadium"
+    ],
+    [
+     "NOL",
+     "Nola",
+     "NOLA",
+     14,
+     "ffffff",
+     "008c45",
+     800,
+     "Nola Stadium"
+    ],
+    [
+     "BRI",
+     "Bria",
+     "BRIA",
+     13,
+     "0055a4",
+     "ffffff",
+     1100,
+     "Bria Stadium"
+    ],
+    [
+     "BAU",
+     "Bangassou",
+     "BANGASSOU",
+     13,
+     "111111",
+     "0055a4",
+     800,
+     "Bangassou Stadium"
+    ],
+    [
+     "SIB",
+     "Sibut",
+     "SIBUT",
+     12,
+     "ffd200",
+     "008c45",
+     800,
+     "Sibut Stadium"
+    ],
+    [
+     "KAG",
+     "Kaga-Bandoro",
+     "KAGA-BANDORO",
+     10,
+     "8b1a3c",
+     "111111",
+     800,
+     "Kaga-Bandoro Stadium"
+    ]
+   ]
+  }
+ ]
+}

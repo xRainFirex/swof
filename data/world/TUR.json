@@ -1,0 +1,53 @@
+{
+  "code": "TUR", "name": "TURKEY", "rank": 9, "coeff": 47.2,
+  "flag": {"t": "h", "c": ["e30a17"], "dot": "ffffff"},
+  "cups": [{"id": "TURC", "name": "TURKISH CUP", "short": "TURKISH CUP", "venue": "Ataturk Olympic Stadium", "cap": 75145}],
+  "leagues": [
+    {"id": "TUR1", "name": "TURKISH DIVISION 1", "short": "DIVISION 1", "tier": 1, "down": 3,
+     "fin": {"ticket": 20, "tv": 10000000, "tv_spread": 0.6, "run": [30000, 0.4], "prize": [4000000, 300000], "wage": 0.6, "value": 0.65, "com": 1.2, "crowd": 0.7},
+     "clubs": [
+      ["GS", "Galata", "GALATA", 83, "a90432", "fdb912", 52280, "Seyrantepe"],
+      ["FB", "Kadikoy", "KADIKOY", 83, "002d72", "ffed00", 47430, "Kadikoy Stadium"],
+      ["BJK", "Dolmabahce", "DOLMABAHCE", 78, "111111", "ffffff", 42590, "Dolmabahce Stadium"],
+      ["TS", "Trabzon", "TRABZON", 72, "8b1a3c", "3aa0dc", 40782, "Trabzon Stadium"],
+      ["IBFK", "Basaksehir", "BASAKSEHIR", 68, "f37021", "002d72", 17319, "Basaksehir Stadium"],
+      ["SAM", "Samsun", "SAMSUN", 64, "e30a17", "ffffff", 33919, "Samsun 19 Mayis Stadium"],
+      ["GOZ", "Izmir", "IZMIR", 63, "ffd200", "e30a17", 20035, "Gursel Aksel Stadium"],
+      ["EYP", "Eyup", "EYUP", 61, "5c2d91", "ffd200", 2500, "Kasimpasa Stadium"],
+      ["KAS", "Kasimpasa", "KASIMPASA", 61, "002d72", "ffffff", 13500, "Kasimpasa Stadium"],
+      ["KAY", "Kayseri", "KAYSERI", 60, "ffd200", "e30a17", 32864, "Kayseri Stadium"],
+      ["ANT", "Antalya", "ANTALYA", 60, "e30a17", "ffffff", 32539, "Antalya Stadium"],
+      ["ALA", "Alanya", "ALANYA", 61, "f37021", "008c45", 10842, "Alanya Stadium"],
+      ["KON", "Konya", "KONYA", 60, "008c45", "ffffff", 42000, "Konya Stadium"],
+      ["GAZ", "Gaziantep", "GAZIANTEP", 59, "e30a17", "111111", 33502, "Gaziantep Stadium"],
+      ["RIZ", "Rize", "RIZE", 60, "008c45", "002d72", 15332, "Rize Stadium"],
+      ["GEN", "Ankara", "ANKARA", 58, "e30a17", "111111", 19626, "Eryaman Stadium"],
+      ["KOC", "Kocaeli", "KOCAELI", 58, "008c45", "111111", 34712, "Kocaeli Stadium"],
+      ["FKG", "Karagumruk", "KARAGUMRUK", 58, "e30a17", "111111", 50000, "Ataturk Olympic Stadium"]
+    ]},
+    {"id": "TUR2", "name": "TURKISH DIVISION 2", "short": "DIVISION 2", "tier": 2, "up": 2, "po": 4,
+     "fin": {"ticket": 8, "tv": 1000000, "run": [4000, 0.5], "prize": [150000, 15000], "wage": 0.3, "value": 0.3, "com": 0.4, "crowd": 0.4},
+     "clubs": [
+      ["ADS", "Adana", "ADANA", 52, "0055a4", "ffffff", 33543, "New Adana Stadium"],
+      ["HAT", "Hatay", "HATAY", 52, "a90432", "ffffff", 25000, "Mersin Stadium"],
+      ["SIV", "Sivas", "SIVAS", 55, "e30a17", "ffffff", 27532, "Sivas 4 Eylul Stadium"],
+      ["BOD", "Bodrum", "BODRUM", 52, "008c45", "ffffff", 5500, "Bodrum Ilce Stadium"],
+      ["ERZ", "Erzurum", "ERZURUM", 52, "0055a4", "ffffff", 21374, "Kazim Karabekir Stadium"],
+      ["BAN", "Bandirma", "BANDIRMA", 50, "e30a17", "0055a4", 10000, "17 Eylul Stadium"],
+      ["PEN", "Pendik", "PENDIK", 50, "e30a17", "ffffff", 2500, "Pendik Stadium"],
+      ["KEC", "Kecioren", "KECIOREN", 48, "5c2d91", "ffffff", 4300, "Ankara Aktepe Stadium"],
+      ["IGD", "Igdir", "IGDIR", 47, "e30a17", "008c45", 3000, "Igdir City Stadium"],
+      ["BOL", "Bolu", "BOLU", 48, "e30a17", "ffffff", 8881, "Bolu Ataturk Stadium"],
+      ["AME", "Diyarbakir", "DIYARBAKIR", 50, "e30a17", "008c45", 33000, "Diyarbakir Stadium"],
+      ["SAK", "Sakarya", "SAKARYA", 50, "008c45", "111111", 28154, "New Sakarya Stadium"],
+      ["MAN", "Manisa", "MANISA", 47, "0055a4", "ffffff", 16597, "Manisa 19 Mayis Stadium"],
+      ["ESE", "Esenler", "ESENLER", 47, "ffd200", "111111", 3000, "Esenler Stadium"],
+      ["SAR", "Sariyer", "SARIYER", 45, "0055a4", "ffffff", 4000, "Yusuf Ziya Onis Stadium"],
+      ["UMR", "Umraniye", "UMRANIYE", 47, "e30a17", "ffffff", 3500, "Umraniye City Stadium"],
+      ["SER", "Serik", "SERIK", 44, "f37021", "002d72", 3000, "Serik Ilce Stadium"],
+      ["COR", "Corum", "CORUM", 47, "e30a17", "111111", 15000, "Corum City Stadium"],
+      ["VAN", "Van", "VAN", 45, "e30a17", "111111", 16000, "Van Ataturk Stadium"],
+      ["BUR", "Bursa", "BURSA", 52, "008c45", "ffffff", 43331, "Bursa Arena"]
+    ]}
+  ]
+}

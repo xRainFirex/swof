@@ -1,0 +1,401 @@
+{
+ "code": "IRN",
+ "name": "IRAN",
+ "rank": 110,
+ "coeff": 0.0,
+ "conf": "AFC",
+ "bg": true,
+ "flag": {
+  "t": "h",
+  "c": [
+   "008c45",
+   "ffffff",
+   "e30613"
+  ]
+ },
+ "cups": [
+  {
+   "id": "IRNC",
+   "name": "IRAN CUP",
+   "short": "IRAN CUP",
+   "venue": "Tehran Stadium",
+   "cap": 51400
+  }
+ ],
+ "leagues": [
+  {
+   "id": "IRN1",
+   "name": "IRAN DIVISION 1",
+   "short": "DIVISION 1",
+   "tier": 1,
+   "rounds": 2,
+   "down": 2,
+   "fin": {
+    "ticket": 14,
+    "tv": 771750,
+    "tv_spread": 0.2,
+    "run": [
+     9646,
+     0.4
+    ],
+    "prize": [
+     385875,
+     30870
+    ],
+    "wage": 0.3,
+    "value": 0.26,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "TEH",
+     "Tehran Red",
+     "TEHRAN RED",
+     84,
+     "e30613",
+     "ffd200",
+     51400,
+     "Tehran Stadium"
+    ],
+    [
+     "TEE",
+     "Tehran Blue",
+     "TEHRAN BLUE",
+     84,
+     "0055a4",
+     "ffd200",
+     56300,
+     "Tehran Ground"
+    ],
+    [
+     "THR",
+     "Tehran Orange",
+     "TEHRAN ORA",
+     84,
+     "f58220",
+     "e30613",
+     60000,
+     "Tehran Arena"
+    ],
+    [
+     "TEW",
+     "Tehran Yellow",
+     "TEHRAN YEL",
+     82,
+     "ffd200",
+     "111111",
+     67100,
+     "Tehran Park"
+    ],
+    [
+     "MAE",
+     "Mashhad Blue",
+     "MASHHAD BLUE",
+     82,
+     "0055a4",
+     "008c45",
+     66700,
+     "Mashhad Park"
+    ],
+    [
+     "MAS",
+     "Mashhad Black",
+     "MASHHAD BLA",
+     81,
+     "111111",
+     "e30613",
+     71600,
+     "Mashhad Stadium"
+    ],
+    [
+     "MAN",
+     "Mashhad Green",
+     "MASHHAD GRE",
+     79,
+     "008c45",
+     "ffd200",
+     39400,
+     "Mashhad Arena"
+    ],
+    [
+     "ISE",
+     "Isfahan Orange",
+     "ISFAHAN ORA",
+     79,
+     "f58220",
+     "e30613",
+     46100,
+     "Isfahan Ground"
+    ],
+    [
+     "MAD",
+     "Mashhad Red",
+     "MASHHAD RED",
+     78,
+     "e30613",
+     "ffffff",
+     45100,
+     "Mashhad Ground"
+    ],
+    [
+     "ISD",
+     "Isfahan Red",
+     "ISFAHAN RED",
+     78,
+     "e30613",
+     "008c45",
+     63600,
+     "Isfahan Park"
+    ],
+    [
+     "TAB",
+     "Tabriz White",
+     "TABRIZ WHI",
+     78,
+     "ffffff",
+     "e30613",
+     39000,
+     "Tabriz Stadium"
+    ],
+    [
+     "ISF",
+     "Isfahan Sky",
+     "ISFAHAN SKY",
+     77,
+     "6cb4e8",
+     "ffd200",
+     37900,
+     "Isfahan Stadium"
+    ],
+    [
+     "TAK",
+     "Tabriz Black",
+     "TABRIZ BLA",
+     77,
+     "111111",
+     "008c45",
+     68000,
+     "Tabriz Park"
+    ],
+    [
+     "TAN",
+     "Tabriz Maroon",
+     "TABRIZ MAR",
+     76,
+     "8b1a3c",
+     "008c45",
+     39400,
+     "Tabriz Ground"
+    ],
+    [
+     "AHV",
+     "Ahvaz",
+     "AHVAZ",
+     73,
+     "111111",
+     "e30613",
+     56300,
+     "Ahvaz Stadium"
+    ],
+    [
+     "KAR",
+     "Karaj",
+     "KARAJ",
+     73,
+     "0055a4",
+     "ffffff",
+     56000,
+     "Karaj Stadium"
+    ]
+   ]
+  },
+  {
+   "id": "IRN2",
+   "name": "IRAN DIVISION 2",
+   "short": "DIVISION 2",
+   "tier": 2,
+   "rounds": 2,
+   "up": 2,
+   "fin": {
+    "ticket": 14,
+    "tv": 192937,
+    "tv_spread": 0.2,
+    "run": [
+     2572,
+     0.4
+    ],
+    "prize": [
+     96468,
+     7717
+    ],
+    "wage": 0.3,
+    "value": 0.26,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "QOM",
+     "Qom",
+     "QOM",
+     72,
+     "14215c",
+     "e30613",
+     49900,
+     "Qom Stadium"
+    ],
+    [
+     "SHI",
+     "Shiraz",
+     "SHIRAZ",
+     71,
+     "ffd200",
+     "008c45",
+     38700,
+     "Shiraz Stadium"
+    ],
+    [
+     "KEN",
+     "Kerman",
+     "KERMAN",
+     70,
+     "14215c",
+     "111111",
+     43100,
+     "Kerman Stadium"
+    ],
+    [
+     "RAS",
+     "Rasht",
+     "RASHT",
+     69,
+     "14215c",
+     "008c45",
+     47200,
+     "Rasht Stadium"
+    ],
+    [
+     "ARA",
+     "Arak",
+     "ARAK",
+     69,
+     "6cb4e8",
+     "111111",
+     54000,
+     "Arak Stadium"
+    ],
+    [
+     "BAN",
+     "Bandar Abbas",
+     "BANDAR ABBAS",
+     69,
+     "008c45",
+     "ffffff",
+     37000,
+     "Bandar Abbas Stadium"
+    ],
+    [
+     "KER",
+     "Kermanshah",
+     "KERMANSHAH",
+     68,
+     "0055a4",
+     "008c45",
+     37200,
+     "Kermanshah Stadium"
+    ],
+    [
+     "HAM",
+     "Hamadan",
+     "HAMADAN",
+     68,
+     "14215c",
+     "ffd200",
+     39000,
+     "Hamadan Stadium"
+    ],
+    [
+     "YAZ",
+     "Yazd",
+     "YAZD",
+     64,
+     "f58220",
+     "ffffff",
+     31800,
+     "Yazd Stadium"
+    ],
+    [
+     "ARD",
+     "Ardabil",
+     "ARDABIL",
+     63,
+     "8b1a3c",
+     "ffffff",
+     35900,
+     "Ardabil Stadium"
+    ],
+    [
+     "ZAN",
+     "Zanjan",
+     "ZANJAN",
+     63,
+     "ffffff",
+     "008c45",
+     38700,
+     "Zanjan Stadium"
+    ],
+    [
+     "ABA",
+     "Abadan",
+     "ABADAN",
+     63,
+     "14215c",
+     "ffffff",
+     40500,
+     "Abadan Stadium"
+    ],
+    [
+     "MSJ",
+     "Masjed Soleyman",
+     "MASJED SOLE.",
+     62,
+     "6cb4e8",
+     "ffd200",
+     41200,
+     "Masjed Soleyman Stadium"
+    ],
+    [
+     "SAR",
+     "Sari",
+     "SARI",
+     61,
+     "f58220",
+     "008c45",
+     40200,
+     "Sari Stadium"
+    ],
+    [
+     "BUS",
+     "Bushehr",
+     "BUSHEHR",
+     60,
+     "f58220",
+     "0055a4",
+     39100,
+     "Bushehr Stadium"
+    ],
+    [
+     "KHO",
+     "Khorramabad",
+     "KHORRAMABAD",
+     60,
+     "e30613",
+     "ffd200",
+     25900,
+     "Khorramabad Stadium"
+    ]
+   ]
+  }
+ ]
+}

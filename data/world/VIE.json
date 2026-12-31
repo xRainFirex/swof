@@ -1,0 +1,360 @@
+{
+ "code": "VIE",
+ "name": "VIETNAM",
+ "rank": 164,
+ "coeff": 0.0,
+ "conf": "AFC",
+ "bg": true,
+ "flag": {
+  "t": "h",
+  "c": [
+   "e30613"
+  ],
+  "dot": "ffd200"
+ },
+ "cups": [
+  {
+   "id": "VIEC",
+   "name": "VIETNAM CUP",
+   "short": "VIETNAM CUP",
+   "venue": "Hanoi Park",
+   "cap": 18700
+  }
+ ],
+ "leagues": [
+  {
+   "id": "VIE1",
+   "name": "VIETNAM DIVISION 1",
+   "short": "DIVISION 1",
+   "tier": 1,
+   "rounds": 2,
+   "down": 2,
+   "fin": {
+    "ticket": 9,
+    "tv": 219005,
+    "tv_spread": 0.2,
+    "run": [
+     2737,
+     0.4
+    ],
+    "prize": [
+     109502,
+     8760
+    ],
+    "wage": 0.3,
+    "value": 0.22,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "HAY",
+     "Hanoi Navy",
+     "HANOI NAVY",
+     53,
+     "14215c",
+     "008c45",
+     18700,
+     "Hanoi Park"
+    ],
+    [
+     "HNO",
+     "Hanoi Green",
+     "HANOI GRE",
+     52,
+     "008c45",
+     "0055a4",
+     19300,
+     "Hanoi Ground"
+    ],
+    [
+     "HAN",
+     "Hanoi Red",
+     "HANOI RED",
+     51,
+     "e30613",
+     "0055a4",
+     26500,
+     "Hanoi Stadium"
+    ],
+    [
+     "HOY",
+     "Ho Chi Minh City Navy",
+     "HO CHI. NAVY",
+     51,
+     "14215c",
+     "e30613",
+     29700,
+     "Ho Chi Minh City Ground"
+    ],
+    [
+     "HOC",
+     "Ho Chi Minh City Yellow",
+     "HO CHI. YEL",
+     50,
+     "ffd200",
+     "e30613",
+     21300,
+     "Ho Chi Minh City Stadium"
+    ],
+    [
+     "HON",
+     "Ho Chi Minh City Maroon",
+     "HO CHI. MAR",
+     50,
+     "8b1a3c",
+     "e30613",
+     24200,
+     "Ho Chi Minh City Park"
+    ],
+    [
+     "HAI",
+     "Haiphong Yellow",
+     "HAIPHONG YEL",
+     49,
+     "ffd200",
+     "ffffff",
+     19000,
+     "Haiphong Stadium"
+    ],
+    [
+     "HAE",
+     "Haiphong Orange",
+     "HAIPHONG ORA",
+     48,
+     "f58220",
+     "0055a4",
+     25400,
+     "Haiphong Ground"
+    ],
+    [
+     "HIP",
+     "Haiphong Sky",
+     "HAIPHONG SKY",
+     46,
+     "6cb4e8",
+     "e30613",
+     18900,
+     "Haiphong Park"
+    ],
+    [
+     "DAN",
+     "Da Nang Navy",
+     "DA NANG NAVY",
+     45,
+     "14215c",
+     "e30613",
+     17900,
+     "Da Nang Stadium"
+    ],
+    [
+     "CAN",
+     "Can Tho",
+     "CAN THO",
+     44,
+     "f58220",
+     "e30613",
+     19000,
+     "Can Tho Stadium"
+    ],
+    [
+     "DAE",
+     "Da Nang Orange",
+     "DA NANG ORA",
+     42,
+     "f58220",
+     "ffffff",
+     12300,
+     "Da Nang Park"
+    ],
+    [
+     "DAD",
+     "Da Nang Red",
+     "DA NANG RED",
+     42,
+     "e30613",
+     "111111",
+     14900,
+     "Da Nang Ground"
+    ],
+    [
+     "HUE",
+     "Hue",
+     "HUE",
+     41,
+     "14215c",
+     "0055a4",
+     12700,
+     "Hue Stadium"
+    ]
+   ]
+  },
+  {
+   "id": "VIE2",
+   "name": "VIETNAM DIVISION 2",
+   "short": "DIVISION 2",
+   "tier": 2,
+   "rounds": 2,
+   "up": 2,
+   "fin": {
+    "ticket": 9,
+    "tv": 54751,
+    "tv_spread": 0.2,
+    "run": [
+     730,
+     0.4
+    ],
+    "prize": [
+     27375,
+     2190
+    ],
+    "wage": 0.3,
+    "value": 0.22,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "NHA",
+     "Nha Trang",
+     "NHA TRANG",
+     39,
+     "6cb4e8",
+     "008c45",
+     14900,
+     "Nha Trang Stadium"
+    ],
+    [
+     "QUY",
+     "Quy Nhon",
+     "QUY NHON",
+     38,
+     "14215c",
+     "111111",
+     16500,
+     "Quy Nhon Stadium"
+    ],
+    [
+     "VIN",
+     "Vinh",
+     "VINH",
+     37,
+     "14215c",
+     "111111",
+     11900,
+     "Vinh Stadium"
+    ],
+    [
+     "THA",
+     "Thanh Hoa",
+     "THANH HOA",
+     35,
+     "008c45",
+     "111111",
+     9300,
+     "Thanh Hoa Stadium"
+    ],
+    [
+     "NAM",
+     "Nam Dinh",
+     "NAM DINH",
+     34,
+     "ffd200",
+     "ffffff",
+     9300,
+     "Nam Dinh Stadium"
+    ],
+    [
+     "BIE",
+     "Bien Hoa",
+     "BIEN HOA",
+     34,
+     "0055a4",
+     "008c45",
+     11500,
+     "Bien Hoa Stadium"
+    ],
+    [
+     "HAG",
+     "Hai Duong",
+     "HAI DUONG",
+     34,
+     "14215c",
+     "008c45",
+     11200,
+     "Hai Duong Stadium"
+    ],
+    [
+     "BIN",
+     "Binh Duong",
+     "BINH DUONG",
+     33,
+     "14215c",
+     "ffffff",
+     9100,
+     "Binh Duong Stadium"
+    ],
+    [
+     "PLE",
+     "Pleiku",
+     "PLEIKU",
+     32,
+     "111111",
+     "ffd200",
+     9900,
+     "Pleiku Stadium"
+    ],
+    [
+     "THH",
+     "Thai Binh",
+     "THAI BINH",
+     32,
+     "14215c",
+     "ffd200",
+     7600,
+     "Thai Binh Stadium"
+    ],
+    [
+     "QUA",
+     "Quang Ninh",
+     "QUANG NINH",
+     31,
+     "ffd200",
+     "e30613",
+     6500,
+     "Quang Ninh Stadium"
+    ],
+    [
+     "LON",
+     "Long An",
+     "LONG AN",
+     29,
+     "14215c",
+     "0055a4",
+     8000,
+     "Long An Stadium"
+    ],
+    [
+     "NIN",
+     "Ninh Binh",
+     "NINH BINH",
+     28,
+     "f58220",
+     "111111",
+     8700,
+     "Ninh Binh Stadium"
+    ],
+    [
+     "HAT",
+     "Ha Tinh",
+     "HA TINH",
+     26,
+     "14215c",
+     "0055a4",
+     7300,
+     "Ha Tinh Stadium"
+    ]
+   ]
+  }
+ ]
+}

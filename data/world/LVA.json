@@ -1,0 +1,21 @@
+{
+  "code": "LVA", "name": "LATVIA", "rank": 43, "coeff": 11.5,
+  "flag": {"t": "h", "c": ["9e3039", "9e3039", "ffffff", "9e3039", "9e3039"]},
+  "cups": [{"id": "LVAC", "name": "LATVIAN CUP", "short": "LATVIAN CUP", "venue": "Daugava Stadium", "cap": 10461}],
+  "leagues": [
+    {"id": "LVA1", "name": "LATVIAN DIVISION 1", "short": "DIVISION 1", "tier": 1, "rounds": 4,
+     "fin": {"ticket": 5, "tv": 100000, "run": [1000, 0.5], "prize": [80000, 5000], "wage": 0.15, "value": 0.2, "com": 0.25, "crowd": 0.25},
+     "clubs": [
+      ["RFS", "Riga", "RIGA", 42, "0055a4", "ffffff", 3000, "Riga Sports Park"],
+      ["RIG", "Skonto", "SKONTO", 40, "0055a4", "ffffff", 5000, "Riga Stadium"],
+      ["AUD", "Kekava", "KEKAVA", 36, "0055a4", "ffffff", 2000, "Audas Stadium"],
+      ["LIE", "Liepaja", "LIEPAJA", 35, "e30613", "ffffff", 5100, "Daugava Stadium Liepaja"],
+      ["VAL", "Valmiera", "VALMIERA", 36, "0055a4", "ffffff", 2000, "Jana Dalina stadions"],
+      ["JEL", "Jelgava", "JELGAVA", 32, "0055a4", "ffffff", 1560, "Zemgales Olimpiskais Centrs"],
+      ["DAU", "Daugavpils", "DAUGAVPILS", 32, "e30613", "ffd200", 4070, "Celtnieks Stadium"],
+      ["GRO", "Grobina", "GROBINA", 29, "0055a4", "ffffff", 1000, "Grobinas Stadions"],
+      ["TUK", "Tukums", "TUKUMS", 29, "e30613", "ffffff", 1000, "Tukuma pilsetas stadions"],
+      ["MET", "Imanta", "IMANTA", 28, "0055a4", "ffffff", 1000, "Hanzas vidusskolas stadions"]
+    ]}
+  ]
+}

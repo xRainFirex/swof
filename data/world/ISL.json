@@ -1,0 +1,23 @@
+{
+  "code": "ISL", "name": "ICELAND", "rank": 42, "coeff": 12.0,
+  "flag": {"t": "nordic", "c": ["02529c", "ffffff", "dc1e35"]},
+  "cups": [{"id": "ISLC", "name": "ICELANDIC CUP", "short": "ICELANDIC CUP", "venue": "Laugardalsvollur", "cap": 9800}],
+  "leagues": [
+    {"id": "ISL1", "name": "ICELANDIC DIVISION 1", "short": "DIVISION 1", "tier": 1, "split": {"groups": [[1, 6], [7, 12]], "rounds": [1, 1]},
+     "fin": {"ticket": 12, "tv": 150000, "tv_spread": 0.2, "run": [1500, 0.5], "prize": [100000, 10000], "wage": 0.16, "value": 0.22, "com": 0.3, "crowd": 0.3},
+     "clubs": [
+      ["VIK", "Fossvogur", "FOSSVOGUR", 42, "e30613", "111111", 1449, "Vikingsvollur"],
+      ["BRE", "Kopavogur", "KOPAVOGUR", 42, "008c45", "ffffff", 3009, "Kopavogsvollur"],
+      ["VAL", "Hlidarendi", "HLIDARENDI", 40, "e30613", "ffffff", 2465, "Hlidarendi Ground"],
+      ["STJ", "Gardabaer", "GARDABAER", 38, "0055a4", "ffffff", 1400, "Gardabaer Ground"],
+      ["KR", "Vesturbaer", "VESTURBAER", 38, "ffffff", "111111", 2781, "KR-vollur"],
+      ["FH", "Hafnarfjordur", "HAFNARFJORD.", 38, "111111", "ffffff", 6450, "Kaplakrikavollur"],
+      ["IA", "Akranes", "AKRANES", 36, "ffd200", "111111", 5550, "Akranesvollur"],
+      ["FRA", "Grafarholt", "GRAFARHOLT", 35, "0055a4", "ffffff", 1000, "Ulfarsardalur"],
+      ["KA", "Akureyri", "AKUREYRI", 35, "ffd200", "0055a4", 1770, "Akureyri Ground"],
+      ["IBV", "Heimaey", "HEIMAEY", 34, "ffffff", "0055a4", 2300, "Hasteinsvollur"],
+      ["VES", "Isafjordur", "ISAFJORDUR", 33, "0055a4", "ffffff", 1000, "Torfnes"],
+      ["AFT", "Mosfellsbaer", "MOSFELLSBAER", 33, "e30613", "111111", 1000, "Varma"]
+    ]}
+  ]
+}

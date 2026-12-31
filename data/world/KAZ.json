@@ -1,0 +1,25 @@
+{
+  "code": "KAZ", "name": "KAZAKHSTAN", "rank": 29, "coeff": 22.5,
+  "flag": {"t": "h", "c": ["00afca"], "dot": "fec50c"},
+  "cups": [{"id": "KAZC", "name": "KAZAKH CUP", "short": "KAZAKH CUP", "venue": "Astana Arena", "cap": 30200}],
+  "leagues": [
+    {"id": "KAZ1", "name": "KAZAKH DIVISION 1", "short": "DIVISION 1", "tier": 1,
+     "fin": {"ticket": 5, "tv": 800000, "tv_spread": 0.4, "run": [4000, 0.45], "prize": [400000, 30000], "wage": 0.3, "value": 0.3, "com": 0.5, "crowd": 0.4},
+     "clubs": [
+      ["KAI", "Almaty", "ALMATY", 56, "ffd200", "111111", 23804, "Central Stadium Almaty"],
+      ["AST", "Astana", "ASTANA", 56, "7ab2dd", "ffd200", 30200, "Astana Arena"],
+      ["AKT", "Aktobe", "AKTOBE", 50, "e30613", "ffffff", 12729, "Koblandy Batyr Stadium"],
+      ["TOB", "Kostanay", "KOSTANAY", 50, "008c45", "ffffff", 8323, "Central Stadium Kostanay"],
+      ["ORD", "Shymkent", "SHYMKENT", 49, "0055a4", "ffffff", 20000, "Kazhymukan Munaitpasov"],
+      ["YEL", "Semey", "SEMEY", 46, "0055a4", "ffffff", 8000, "Spartak Stadium Semey"],
+      ["ZHE", "Astana Blue", "ASTANA BLUE", 44, "0055a4", "ffffff", 12350, "Kazhymukan Munaitpasov Astana"],
+      ["ATY", "Atyrau", "ATYRAU", 44, "ffd200", "0055a4", 8660, "Munaishy Stadium"],
+      ["KYZ", "Petropavl", "PETROPAVL", 44, "ffffff", "e30613", 11000, "Karasai Stadium"],
+      ["OKZ", "Kokshetau", "KOKSHETAU", 42, "0055a4", "ffffff", 4500, "Okzhetpes Stadium"],
+      ["KAS", "Kyzylorda", "KYZYLORDA", 44, "e30613", "ffffff", 7500, "Gani Muratbayev Stadium"],
+      ["ULY", "Zhezkazgan", "ZHEZKAZGAN", 40, "0055a4", "ffffff", 5000, "Metallurg Stadium"],
+      ["TUR", "Turkistan", "TURKISTAN", 40, "e30613", "ffffff", 5000, "Turkistan Arena"],
+      ["ZHT", "Taldykorgan", "TALDYKORGAN", 41, "ffd200", "0055a4", 5550, "Samat Suyumbayev"]
+    ]}
+  ]
+}

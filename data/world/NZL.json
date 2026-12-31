@@ -1,0 +1,360 @@
+{
+ "code": "NZL",
+ "name": "NEW ZEALAND",
+ "rank": 147,
+ "coeff": 0.0,
+ "conf": "OFC",
+ "bg": true,
+ "flag": {
+  "t": "h",
+  "c": [
+   "14215c"
+  ],
+  "dot": "e30613"
+ },
+ "cups": [
+  {
+   "id": "NZLC",
+   "name": "NEW ZEALAND CUP",
+   "short": "NEW ZEALAND ",
+   "venue": "Auckland Stadium",
+   "cap": 45700
+  }
+ ],
+ "leagues": [
+  {
+   "id": "NZL1",
+   "name": "NEW ZEALAND DIVISION 1",
+   "short": "DIVISION 1",
+   "tier": 1,
+   "rounds": 2,
+   "down": 2,
+   "fin": {
+    "ticket": 10,
+    "tv": 316368,
+    "tv_spread": 0.2,
+    "run": [
+     3954,
+     0.4
+    ],
+    "prize": [
+     158184,
+     12654
+    ],
+    "wage": 0.3,
+    "value": 0.23,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "AUC",
+     "Auckland Yellow",
+     "AUCKLAND YEL",
+     63,
+     "ffd200",
+     "0055a4",
+     45700,
+     "Auckland Stadium"
+    ],
+    [
+     "AUE",
+     "Auckland White",
+     "AUCKLAND WHI",
+     61,
+     "ffffff",
+     "0055a4",
+     23500,
+     "Auckland Park"
+    ],
+    [
+     "WED",
+     "Wellington Red",
+     "WELLING. RED",
+     58,
+     "e30613",
+     "ffffff",
+     33400,
+     "Wellington Park"
+    ],
+    [
+     "WEK",
+     "Wellington Black",
+     "WELLING. BLA",
+     58,
+     "111111",
+     "ffd200",
+     26100,
+     "Wellington Ground"
+    ],
+    [
+     "AUN",
+     "Auckland Maroon",
+     "AUCKLAND MAR",
+     56,
+     "8b1a3c",
+     "008c45",
+     21300,
+     "Auckland Ground"
+    ],
+    [
+     "WEL",
+     "Wellington White",
+     "WELLING. WHI",
+     56,
+     "ffffff",
+     "111111",
+     25900,
+     "Wellington Stadium"
+    ],
+    [
+     "AUD",
+     "Auckland Red",
+     "AUCKLAND RED",
+     55,
+     "e30613",
+     "008c45",
+     27000,
+     "Auckland Arena"
+    ],
+    [
+     "WEW",
+     "Wellington Yellow",
+     "WELLING. YEL",
+     52,
+     "ffd200",
+     "008c45",
+     22700,
+     "Wellington Arena"
+    ],
+    [
+     "CHD",
+     "Christchurch Red",
+     "CHRISTC. RED",
+     52,
+     "e30613",
+     "0055a4",
+     18500,
+     "Christchurch Arena"
+    ],
+    [
+     "HAM",
+     "Hamilton Navy",
+     "HAMILT. NAVY",
+     52,
+     "14215c",
+     "e30613",
+     25900,
+     "Hamilton Stadium"
+    ],
+    [
+     "CHR",
+     "Christchurch Green",
+     "CHRISTC. GRE",
+     51,
+     "008c45",
+     "0055a4",
+     21800,
+     "Christchurch Stadium"
+    ],
+    [
+     "CHE",
+     "Christchurch White",
+     "CHRISTC. WHI",
+     51,
+     "ffffff",
+     "ffd200",
+     28900,
+     "Christchurch Park"
+    ],
+    [
+     "CHN",
+     "Christchurch Maroon",
+     "CHRISTC. MAR",
+     51,
+     "8b1a3c",
+     "111111",
+     27900,
+     "Christchurch Ground"
+    ],
+    [
+     "HAN",
+     "Hamilton Green",
+     "HAMILTON GRE",
+     49,
+     "008c45",
+     "111111",
+     25400,
+     "Hamilton Park"
+    ]
+   ]
+  },
+  {
+   "id": "NZL2",
+   "name": "NEW ZEALAND DIVISION 2",
+   "short": "DIVISION 2",
+   "tier": 2,
+   "rounds": 2,
+   "up": 2,
+   "fin": {
+    "ticket": 10,
+    "tv": 79092,
+    "tv_spread": 0.2,
+    "run": [
+     1054,
+     0.4
+    ],
+    "prize": [
+     39546,
+     3163
+    ],
+    "wage": 0.3,
+    "value": 0.23,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "TAU",
+     "Tauranga",
+     "TAURANGA",
+     48,
+     "6cb4e8",
+     "111111",
+     20700,
+     "Tauranga Stadium"
+    ],
+    [
+     "HAY",
+     "Hamilton Sky",
+     "HAMILTON SKY",
+     47,
+     "6cb4e8",
+     "ffd200",
+     17200,
+     "Hamilton Ground"
+    ],
+    [
+     "DUN",
+     "Dunedin",
+     "DUNEDIN",
+     47,
+     "14215c",
+     "ffffff",
+     15700,
+     "Dunedin Stadium"
+    ],
+    [
+     "HAE",
+     "Hamilton Orange",
+     "HAMILTON ORA",
+     45,
+     "f58220",
+     "008c45",
+     13300,
+     "Hamilton Arena"
+    ],
+    [
+     "NAP",
+     "Napier",
+     "NAPIER",
+     41,
+     "8b1a3c",
+     "0055a4",
+     19400,
+     "Napier Stadium"
+    ],
+    [
+     "PAL",
+     "Palmerston North",
+     "PALMERSTON.",
+     40,
+     "008c45",
+     "0055a4",
+     18600,
+     "Palmerston North Stadium"
+    ],
+    [
+     "NEL",
+     "Nelson",
+     "NELSON",
+     40,
+     "6cb4e8",
+     "008c45",
+     18400,
+     "Nelson Stadium"
+    ],
+    [
+     "ROT",
+     "Rotorua",
+     "ROTORUA",
+     39,
+     "f58220",
+     "0055a4",
+     13600,
+     "Rotorua Stadium"
+    ],
+    [
+     "NEW",
+     "New Plymouth",
+     "NEW PLYMOUTH",
+     38,
+     "008c45",
+     "0055a4",
+     16100,
+     "New Plymouth Stadium"
+    ],
+    [
+     "WHA",
+     "Whangarei",
+     "WHANGAREI",
+     37,
+     "8b1a3c",
+     "0055a4",
+     15500,
+     "Whangarei Stadium"
+    ],
+    [
+     "INV",
+     "Invercargill",
+     "INVERCARGILL",
+     37,
+     "0055a4",
+     "ffffff",
+     15200,
+     "Invercargill Stadium"
+    ],
+    [
+     "HAS",
+     "Hastings",
+     "HASTINGS",
+     37,
+     "14215c",
+     "ffffff",
+     15000,
+     "Hastings Stadium"
+    ],
+    [
+     "GIS",
+     "Gisborne",
+     "GISBORNE",
+     37,
+     "ffffff",
+     "0055a4",
+     13100,
+     "Gisborne Stadium"
+    ],
+    [
+     "QUE",
+     "Queenstown",
+     "QUEENSTOWN",
+     35,
+     "111111",
+     "ffffff",
+     12200,
+     "Queenstown Stadium"
+    ]
+   ]
+  }
+ ]
+}

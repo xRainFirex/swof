@@ -1,0 +1,362 @@
+{
+ "code": "GHA",
+ "name": "GHANA",
+ "rank": 134,
+ "coeff": 0.0,
+ "conf": "CAF",
+ "bg": true,
+ "flag": {
+  "t": "h",
+  "c": [
+   "e30613",
+   "ffd200",
+   "008c45"
+  ],
+  "dot": "111111"
+ },
+ "cups": [
+  {
+   "id": "GHAC",
+   "name": "GHANA CUP",
+   "short": "GHANA CUP",
+   "venue": "Accra Stadium",
+   "cap": 45100
+  }
+ ],
+ "leagues": [
+  {
+   "id": "GHA1",
+   "name": "GHANA DIVISION 1",
+   "short": "DIVISION 1",
+   "tier": 1,
+   "rounds": 2,
+   "down": 2,
+   "fin": {
+    "ticket": 11,
+    "tv": 395135,
+    "tv_spread": 0.2,
+    "run": [
+     4939,
+     0.4
+    ],
+    "prize": [
+     197567,
+     15805
+    ],
+    "wage": 0.3,
+    "value": 0.23,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "ACC",
+     "Accra Yellow",
+     "ACCRA YEL",
+     68,
+     "ffd200",
+     "e30613",
+     45100,
+     "Accra Stadium"
+    ],
+    [
+     "ACN",
+     "Accra Green",
+     "ACCRA GRE",
+     68,
+     "008c45",
+     "111111",
+     36200,
+     "Accra Park"
+    ],
+    [
+     "ACE",
+     "Accra Blue",
+     "ACCRA BLUE",
+     64,
+     "0055a4",
+     "008c45",
+     46000,
+     "Accra Arena"
+    ],
+    [
+     "ACY",
+     "Accra Navy",
+     "ACCRA NAVY",
+     63,
+     "14215c",
+     "008c45",
+     25900,
+     "Accra Ground"
+    ],
+    [
+     "KUN",
+     "Kumasi Green",
+     "KUMASI GRE",
+     62,
+     "008c45",
+     "ffd200",
+     37100,
+     "Kumasi Arena"
+    ],
+    [
+     "KUW",
+     "Kumasi Yellow",
+     "KUMASI YEL",
+     61,
+     "ffd200",
+     "008c45",
+     42200,
+     "Kumasi Ground"
+    ],
+    [
+     "TAM",
+     "Tamale Yellow",
+     "TAMALE YEL",
+     61,
+     "ffd200",
+     "e30613",
+     40800,
+     "Tamale Stadium"
+    ],
+    [
+     "KUM",
+     "Kumasi Maroon",
+     "KUMASI MAR",
+     60,
+     "8b1a3c",
+     "008c45",
+     34200,
+     "Kumasi Stadium"
+    ],
+    [
+     "KUY",
+     "Kumasi Sky",
+     "KUMASI SKY",
+     60,
+     "6cb4e8",
+     "0055a4",
+     28800,
+     "Kumasi Park"
+    ],
+    [
+     "TAE",
+     "Tamale Orange",
+     "TAMALE ORA",
+     57,
+     "f58220",
+     "e30613",
+     36500,
+     "Tamale Ground"
+    ],
+    [
+     "TAY",
+     "Tamale Navy",
+     "TAMALE NAVY",
+     56,
+     "14215c",
+     "008c45",
+     33500,
+     "Tamale Park"
+    ],
+    [
+     "TAK",
+     "Takoradi Green",
+     "TAKORADI GRE",
+     56,
+     "008c45",
+     "ffffff",
+     31400,
+     "Takoradi Stadium"
+    ],
+    [
+     "TAW",
+     "Takoradi Yellow",
+     "TAKORADI YEL",
+     52,
+     "ffd200",
+     "0055a4",
+     23600,
+     "Takoradi Park"
+    ],
+    [
+     "OBU",
+     "Obuasi",
+     "OBUASI",
+     52,
+     "ffd200",
+     "ffffff",
+     22600,
+     "Obuasi Stadium"
+    ]
+   ]
+  },
+  {
+   "id": "GHA2",
+   "name": "GHANA DIVISION 2",
+   "short": "DIVISION 2",
+   "tier": 2,
+   "rounds": 2,
+   "up": 2,
+   "fin": {
+    "ticket": 11,
+    "tv": 98783,
+    "tv_spread": 0.2,
+    "run": [
+     1317,
+     0.4
+    ],
+    "prize": [
+     49391,
+     3951
+    ],
+    "wage": 0.3,
+    "value": 0.23,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "KOF",
+     "Koforidua",
+     "KOFORIDUA",
+     52,
+     "e30613",
+     "111111",
+     25800,
+     "Koforidua Stadium"
+    ],
+    [
+     "TAN",
+     "Takoradi Maroon",
+     "TAKORADI MAR",
+     51,
+     "8b1a3c",
+     "111111",
+     29900,
+     "Takoradi Ground"
+    ],
+    [
+     "CAP",
+     "Cape Coast",
+     "CAPE COAST",
+     51,
+     "ffffff",
+     "111111",
+     23800,
+     "Cape Coast Stadium"
+    ],
+    [
+     "SUN",
+     "Sunyani",
+     "SUNYANI",
+     50,
+     "f58220",
+     "111111",
+     24200,
+     "Sunyani Stadium"
+    ],
+    [
+     "TEC",
+     "Techiman",
+     "TECHIMAN",
+     50,
+     "0055a4",
+     "008c45",
+     19600,
+     "Techiman Stadium"
+    ],
+    [
+     "TEM",
+     "Tema",
+     "TEMA",
+     49,
+     "ffd200",
+     "ffffff",
+     23700,
+     "Tema Stadium"
+    ],
+    [
+     "HOO",
+     "Ho",
+     "HO",
+     46,
+     "f58220",
+     "111111",
+     17300,
+     "Ho Stadium"
+    ],
+    [
+     "NSO",
+     "Nsoatre",
+     "NSOATRE",
+     45,
+     "008c45",
+     "111111",
+     17900,
+     "Nsoatre Stadium"
+    ],
+    [
+     "WAA",
+     "Wa",
+     "WA",
+     44,
+     "14215c",
+     "e30613",
+     16900,
+     "Wa Stadium"
+    ],
+    [
+     "BOL",
+     "Bolgatanga",
+     "BOLGATANGA",
+     43,
+     "ffffff",
+     "008c45",
+     18400,
+     "Bolgatanga Stadium"
+    ],
+    [
+     "TAR",
+     "Tarkwa",
+     "TARKWA",
+     43,
+     "f58220",
+     "008c45",
+     20100,
+     "Tarkwa Stadium"
+    ],
+    [
+     "DOR",
+     "Dormaa",
+     "DORMAA",
+     42,
+     "ffffff",
+     "e30613",
+     16900,
+     "Dormaa Stadium"
+    ],
+    [
+     "BER",
+     "Berekum",
+     "BEREKUM",
+     42,
+     "0055a4",
+     "ffd200",
+     13700,
+     "Berekum Stadium"
+    ],
+    [
+     "NKO",
+     "Nkoranza",
+     "NKORANZA",
+     42,
+     "ffd200",
+     "e30613",
+     20400,
+     "Nkoranza Stadium"
+    ]
+   ]
+  }
+ ]
+}

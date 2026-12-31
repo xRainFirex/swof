@@ -1,0 +1,400 @@
+{
+ "code": "MAR",
+ "name": "MOROCCO",
+ "rank": 123,
+ "coeff": 0.0,
+ "conf": "CAF",
+ "bg": true,
+ "flag": {
+  "t": "h",
+  "c": [
+   "e30613"
+  ],
+  "dot": "008c45"
+ },
+ "cups": [
+  {
+   "id": "MARC",
+   "name": "MOROCCO CUP",
+   "short": "MOROCCO CUP",
+   "venue": "Casablanca Stadium",
+   "cap": 48500
+  }
+ ],
+ "leagues": [
+  {
+   "id": "MAR1",
+   "name": "MOROCCO DIVISION 1",
+   "short": "DIVISION 1",
+   "tier": 1,
+   "rounds": 2,
+   "down": 2,
+   "fin": {
+    "ticket": 12,
+    "tv": 486000,
+    "tv_spread": 0.2,
+    "run": [
+     6075,
+     0.4
+    ],
+    "prize": [
+     243000,
+     19440
+    ],
+    "wage": 0.3,
+    "value": 0.24,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "CAS",
+     "Casablanca Red",
+     "CASABLA. RED",
+     73,
+     "e30613",
+     "111111",
+     48500,
+     "Casablanca Stadium"
+    ],
+    [
+     "CAE",
+     "Casablanca White",
+     "CASABLA. WHI",
+     71,
+     "ffffff",
+     "e30613",
+     49500,
+     "Casablanca Arena"
+    ],
+    [
+     "CAN",
+     "Casablanca Green",
+     "CASABLA. GRE",
+     70,
+     "008c45",
+     "111111",
+     32100,
+     "Casablanca Ground"
+    ],
+    [
+     "RAB",
+     "Rabat Maroon",
+     "RABAT MAR",
+     70,
+     "8b1a3c",
+     "ffffff",
+     35800,
+     "Rabat Stadium"
+    ],
+    [
+     "CAY",
+     "Casablanca Navy",
+     "CASABL. NAVY",
+     69,
+     "14215c",
+     "0055a4",
+     33900,
+     "Casablanca Park"
+    ],
+    [
+     "RAN",
+     "Rabat Green",
+     "RABAT GRE",
+     68,
+     "008c45",
+     "e30613",
+     30000,
+     "Rabat Ground"
+    ],
+    [
+     "RAE",
+     "Rabat Blue",
+     "RABAT BLUE",
+     67,
+     "0055a4",
+     "111111",
+     44200,
+     "Rabat Arena"
+    ],
+    [
+     "RAK",
+     "Rabat Black",
+     "RABAT BLA",
+     66,
+     "111111",
+     "e30613",
+     49400,
+     "Rabat Park"
+    ],
+    [
+     "MAY",
+     "Marrakesh Navy",
+     "MARRAK. NAVY",
+     65,
+     "14215c",
+     "0055a4",
+     43500,
+     "Marrakesh Park"
+    ],
+    [
+     "MAW",
+     "Marrakesh Yellow",
+     "MARRAKE. YEL",
+     63,
+     "ffd200",
+     "111111",
+     30900,
+     "Marrakesh Ground"
+    ],
+    [
+     "MAR",
+     "Marrakesh Black",
+     "MARRAKE. BLA",
+     62,
+     "111111",
+     "e30613",
+     35800,
+     "Marrakesh Stadium"
+    ],
+    [
+     "FED",
+     "Fez Red",
+     "FEZ RED",
+     61,
+     "e30613",
+     "0055a4",
+     37700,
+     "Fez Park"
+    ],
+    [
+     "FEE",
+     "Fez Orange",
+     "FEZ ORA",
+     61,
+     "f58220",
+     "e30613",
+     31400,
+     "Fez Arena"
+    ],
+    [
+     "MRR",
+     "Marrakesh Sky",
+     "MARRAKE. SKY",
+     60,
+     "6cb4e8",
+     "ffffff",
+     32500,
+     "Marrakesh Arena"
+    ],
+    [
+     "FEN",
+     "Fez Green",
+     "FEZ GRE",
+     60,
+     "008c45",
+     "e30613",
+     24100,
+     "Fez Ground"
+    ],
+    [
+     "AGA",
+     "Agadir",
+     "AGADIR",
+     60,
+     "f58220",
+     "008c45",
+     37500,
+     "Agadir Stadium"
+    ]
+   ]
+  },
+  {
+   "id": "MAR2",
+   "name": "MOROCCO DIVISION 2",
+   "short": "DIVISION 2",
+   "tier": 2,
+   "rounds": 2,
+   "up": 2,
+   "fin": {
+    "ticket": 12,
+    "tv": 121500,
+    "tv_spread": 0.2,
+    "run": [
+     1620,
+     0.4
+    ],
+    "prize": [
+     60750,
+     4860
+    ],
+    "wage": 0.3,
+    "value": 0.24,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "FEZ",
+     "Fez Black",
+     "FEZ BLA",
+     59,
+     "111111",
+     "ffffff",
+     31700,
+     "Fez Stadium"
+    ],
+    [
+     "TAN",
+     "Tangier",
+     "TANGIER",
+     58,
+     "111111",
+     "ffd200",
+     30300,
+     "Tangier Stadium"
+    ],
+    [
+     "KEN",
+     "Kenitra",
+     "KENITRA",
+     57,
+     "008c45",
+     "0055a4",
+     29000,
+     "Kenitra Stadium"
+    ],
+    [
+     "MEK",
+     "Meknes",
+     "MEKNES",
+     54,
+     "ffffff",
+     "e30613",
+     22300,
+     "Meknes Stadium"
+    ],
+    [
+     "OUJ",
+     "Oujda",
+     "OUJDA",
+     54,
+     "8b1a3c",
+     "111111",
+     31400,
+     "Oujda Stadium"
+    ],
+    [
+     "SAF",
+     "Safi",
+     "SAFI",
+     54,
+     "ffffff",
+     "e30613",
+     30600,
+     "Safi Stadium"
+    ],
+    [
+     "ELJ",
+     "El Jadida",
+     "EL JADIDA",
+     54,
+     "e30613",
+     "0055a4",
+     31400,
+     "El Jadida Stadium"
+    ],
+    [
+     "TET",
+     "Tetouan",
+     "TETOUAN",
+     53,
+     "111111",
+     "ffffff",
+     24600,
+     "Tetouan Stadium"
+    ],
+    [
+     "NAD",
+     "Nador",
+     "NADOR",
+     53,
+     "ffffff",
+     "e30613",
+     23000,
+     "Nador Stadium"
+    ],
+    [
+     "KHO",
+     "Khouribga",
+     "KHOURIBGA",
+     51,
+     "008c45",
+     "ffffff",
+     20300,
+     "Khouribga Stadium"
+    ],
+    [
+     "BEN",
+     "Beni Mellal",
+     "BENI MELLAL",
+     51,
+     "ffffff",
+     "ffd200",
+     17000,
+     "Beni Mellal Stadium"
+    ],
+    [
+     "BER",
+     "Berkane",
+     "BERKANE",
+     49,
+     "111111",
+     "0055a4",
+     20400,
+     "Berkane Stadium"
+    ],
+    [
+     "LAA",
+     "Laayoune",
+     "LAAYOUNE",
+     49,
+     "0055a4",
+     "ffffff",
+     18000,
+     "Laayoune Stadium"
+    ],
+    [
+     "MOH",
+     "Mohammedia",
+     "MOHAMMEDIA",
+     49,
+     "6cb4e8",
+     "ffffff",
+     25900,
+     "Mohammedia Stadium"
+    ],
+    [
+     "SET",
+     "Settat",
+     "SETTAT",
+     48,
+     "14215c",
+     "e30613",
+     24000,
+     "Settat Stadium"
+    ],
+    [
+     "TAZ",
+     "Taza",
+     "TAZA",
+     48,
+     "8b1a3c",
+     "e30613",
+     17200,
+     "Taza Stadium"
+    ]
+   ]
+  }
+ ]
+}

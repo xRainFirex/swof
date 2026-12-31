@@ -1,0 +1,262 @@
+{
+ "code": "NCL",
+ "name": "NEW CALEDONIA",
+ "rank": 211,
+ "coeff": 0.0,
+ "conf": "OFC",
+ "bg": true,
+ "flag": {
+  "t": "h",
+  "c": [
+   "0055a4",
+   "e30613",
+   "008c45"
+  ],
+  "dot": "ffd200"
+ },
+ "cups": [
+  {
+   "id": "NCLC",
+   "name": "NEW CALEDONIA CUP",
+   "short": "NEW CALEDONI",
+   "venue": "Noumea Stadium",
+   "cap": 3500
+  }
+ ],
+ "leagues": [
+  {
+   "id": "NCL1",
+   "name": "NEW CALEDONIA DIVISION 1",
+   "short": "DIVISION 1",
+   "tier": 1,
+   "rounds": 3,
+   "down": 2,
+   "fin": {
+    "ticket": 6,
+    "tv": 60750,
+    "tv_spread": 0.2,
+    "run": [
+     759,
+     0.4
+    ],
+    "prize": [
+     30375,
+     2430
+    ],
+    "wage": 0.3,
+    "value": 0.2,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "NOU",
+     "Noumea Black",
+     "NOUMEA BLA",
+     31,
+     "111111",
+     "ffd200",
+     3500,
+     "Noumea Stadium"
+    ],
+    [
+     "NOD",
+     "Noumea Red",
+     "NOUMEA RED",
+     28,
+     "e30613",
+     "008c45",
+     4700,
+     "Noumea Park"
+    ],
+    [
+     "NON",
+     "Noumea Maroon",
+     "NOUMEA MAR",
+     28,
+     "8b1a3c",
+     "0055a4",
+     3100,
+     "Noumea Ground"
+    ],
+    [
+     "DUM",
+     "Dumbea Blue",
+     "DUMBEA BLUE",
+     26,
+     "0055a4",
+     "e30613",
+     3000,
+     "Dumbea Stadium"
+    ],
+    [
+     "DUE",
+     "Dumbea White",
+     "DUMBEA WHI",
+     24,
+     "ffffff",
+     "e30613",
+     2900,
+     "Dumbea Park"
+    ],
+    [
+     "DUD",
+     "Dumbea Red",
+     "DUMBEA RED",
+     22,
+     "e30613",
+     "ffffff",
+     2500,
+     "Dumbea Ground"
+    ],
+    [
+     "MON",
+     "Mont-Dore Orange",
+     "MONT-DO. ORA",
+     22,
+     "f58220",
+     "0055a4",
+     3000,
+     "Mont-Dore Stadium"
+    ],
+    [
+     "MOK",
+     "Mont-Dore Black",
+     "MONT-DO. BLA",
+     20,
+     "111111",
+     "ffd200",
+     2200,
+     "Mont-Dore Park"
+    ],
+    [
+     "PAI",
+     "Paita Blue",
+     "PAITA BLUE",
+     20,
+     "0055a4",
+     "008c45",
+     2400,
+     "Paita Stadium"
+    ],
+    [
+     "PAY",
+     "Paita Navy",
+     "PAITA NAVY",
+     15,
+     "14215c",
+     "0055a4",
+     900,
+     "Paita Park"
+    ]
+   ]
+  },
+  {
+   "id": "NCL2",
+   "name": "NEW CALEDONIA DIVISION 2",
+   "short": "DIVISION 2",
+   "tier": 2,
+   "rounds": 4,
+   "up": 2,
+   "fin": {
+    "ticket": 6,
+    "tv": 15187,
+    "tv_spread": 0.2,
+    "run": [
+     300,
+     0.4
+    ],
+    "prize": [
+     7593,
+     1000
+    ],
+    "wage": 0.3,
+    "value": 0.2,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "KON",
+     "Kone",
+     "KONE",
+     14,
+     "008c45",
+     "0055a4",
+     1200,
+     "Kone Stadium"
+    ],
+    [
+     "BOU",
+     "Bourail",
+     "BOURAIL",
+     14,
+     "0055a4",
+     "008c45",
+     900,
+     "Bourail Stadium"
+    ],
+    [
+     "LIF",
+     "Lifou",
+     "LIFOU",
+     12,
+     "14215c",
+     "e30613",
+     800,
+     "Lifou Stadium"
+    ],
+    [
+     "MAR",
+     "Mare",
+     "MARE",
+     10,
+     "8b1a3c",
+     "008c45",
+     800,
+     "Mare Stadium"
+    ],
+    [
+     "POI",
+     "Poindimie",
+     "POINDIMIE",
+     10,
+     "8b1a3c",
+     "ffffff",
+     800,
+     "Poindimie Stadium"
+    ],
+    [
+     "THI",
+     "Thio",
+     "THIO",
+     8,
+     "008c45",
+     "e30613",
+     800,
+     "Thio Stadium"
+    ],
+    [
+     "HIE",
+     "Hienghene",
+     "HIENGHENE",
+     7,
+     "6cb4e8",
+     "ffd200",
+     800,
+     "Hienghene Stadium"
+    ],
+    [
+     "LAF",
+     "La Foa",
+     "LA FOA",
+     4,
+     "111111",
+     "e30613",
+     800,
+     "La Foa Stadium"
+    ]
+   ]
+  }
+ ]
+}

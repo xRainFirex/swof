@@ -1,0 +1,402 @@
+{
+ "code": "IND",
+ "name": "INDIA",
+ "rank": 184,
+ "coeff": 0.0,
+ "conf": "AFC",
+ "bg": true,
+ "flag": {
+  "t": "h",
+  "c": [
+   "f58220",
+   "ffffff",
+   "008c45"
+  ],
+  "dot": "0055a4"
+ },
+ "cups": [
+  {
+   "id": "INDC",
+   "name": "INDIA CUP",
+   "short": "INDIA CUP",
+   "venue": "Kolkata Ground",
+   "cap": 21000
+  }
+ ],
+ "leagues": [
+  {
+   "id": "IND1",
+   "name": "INDIA DIVISION 1",
+   "short": "DIVISION 1",
+   "tier": 1,
+   "rounds": 2,
+   "down": 2,
+   "fin": {
+    "ticket": 8,
+    "tv": 144000,
+    "tv_spread": 0.2,
+    "run": [
+     1800,
+     0.4
+    ],
+    "prize": [
+     72000,
+     5760
+    ],
+    "wage": 0.3,
+    "value": 0.21,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "KOY",
+     "Kolkata Navy",
+     "KOLKATA NAVY",
+     44,
+     "14215c",
+     "ffffff",
+     21000,
+     "Kolkata Ground"
+    ],
+    [
+     "KLK",
+     "Kolkata Sky",
+     "KOLKATA SKY",
+     44,
+     "6cb4e8",
+     "111111",
+     14000,
+     "Kolkata Arena"
+    ],
+    [
+     "KOL",
+     "Kolkata Orange",
+     "KOLKATA ORA",
+     43,
+     "f58220",
+     "e30613",
+     21200,
+     "Kolkata Stadium"
+    ],
+    [
+     "KOD",
+     "Kolkata Red",
+     "KOLKATA RED",
+     42,
+     "e30613",
+     "111111",
+     18300,
+     "Kolkata Park"
+    ],
+    [
+     "MUN",
+     "Mumbai Maroon",
+     "MUMBAI MAR",
+     42,
+     "8b1a3c",
+     "ffffff",
+     15100,
+     "Mumbai Park"
+    ],
+    [
+     "MUM",
+     "Mumbai Green",
+     "MUMBAI GRE",
+     41,
+     "008c45",
+     "111111",
+     18700,
+     "Mumbai Stadium"
+    ],
+    [
+     "MUW",
+     "Mumbai Yellow",
+     "MUMBAI YEL",
+     41,
+     "ffd200",
+     "008c45",
+     14100,
+     "Mumbai Arena"
+    ],
+    [
+     "DEL",
+     "Delhi Orange",
+     "DELHI ORA",
+     40,
+     "f58220",
+     "0055a4",
+     13000,
+     "Delhi Stadium"
+    ],
+    [
+     "DEE",
+     "Delhi Blue",
+     "DELHI BLUE",
+     40,
+     "0055a4",
+     "e30613",
+     17300,
+     "Delhi Park"
+    ],
+    [
+     "MUK",
+     "Mumbai Black",
+     "MUMBAI BLA",
+     38,
+     "111111",
+     "008c45",
+     16000,
+     "Mumbai Ground"
+    ],
+    [
+     "BEN",
+     "Bengaluru Blue",
+     "BENGAL. BLUE",
+     37,
+     "0055a4",
+     "ffd200",
+     12800,
+     "Bengaluru Stadium"
+    ],
+    [
+     "DEN",
+     "Delhi Maroon",
+     "DELHI MAR",
+     34,
+     "8b1a3c",
+     "ffffff",
+     11900,
+     "Delhi Ground"
+    ],
+    [
+     "GOA",
+     "Goa",
+     "GOA",
+     34,
+     "0055a4",
+     "ffffff",
+     8000,
+     "Goa Stadium"
+    ],
+    [
+     "BNG",
+     "Bengaluru Maroon",
+     "BENGALU. MAR",
+     32,
+     "8b1a3c",
+     "111111",
+     11000,
+     "Bengaluru Park"
+    ],
+    [
+     "CHE",
+     "Chennai",
+     "CHENNAI",
+     32,
+     "e30613",
+     "ffffff",
+     8300,
+     "Chennai Stadium"
+    ],
+    [
+     "HYD",
+     "Hyderabad",
+     "HYDERABAD",
+     32,
+     "111111",
+     "0055a4",
+     8400,
+     "Hyderabad Stadium"
+    ]
+   ]
+  },
+  {
+   "id": "IND2",
+   "name": "INDIA DIVISION 2",
+   "short": "DIVISION 2",
+   "tier": 2,
+   "rounds": 2,
+   "up": 2,
+   "fin": {
+    "ticket": 8,
+    "tv": 36000,
+    "tv_spread": 0.2,
+    "run": [
+     480,
+     0.4
+    ],
+    "prize": [
+     18000,
+     1440
+    ],
+    "wage": 0.3,
+    "value": 0.21,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "BEE",
+     "Bengaluru Orange",
+     "BENGALU. ORA",
+     31,
+     "f58220",
+     "ffd200",
+     9800,
+     "Bengaluru Ground"
+    ],
+    [
+     "KOC",
+     "Kochi",
+     "KOCHI",
+     30,
+     "111111",
+     "008c45",
+     6200,
+     "Kochi Stadium"
+    ],
+    [
+     "IMP",
+     "Imphal",
+     "IMPHAL",
+     29,
+     "008c45",
+     "ffd200",
+     9600,
+     "Imphal Stadium"
+    ],
+    [
+     "JAM",
+     "Jamshedpur",
+     "JAMSHEDPUR",
+     28,
+     "14215c",
+     "ffffff",
+     6900,
+     "Jamshedpur Stadium"
+    ],
+    [
+     "GUW",
+     "Guwahati",
+     "GUWAHATI",
+     27,
+     "008c45",
+     "0055a4",
+     5700,
+     "Guwahati Stadium"
+    ],
+    [
+     "BHU",
+     "Bhubaneswar",
+     "BHUBANESWAR",
+     27,
+     "6cb4e8",
+     "0055a4",
+     8000,
+     "Bhubaneswar Stadium"
+    ],
+    [
+     "SHI",
+     "Shillong",
+     "SHILLONG",
+     26,
+     "6cb4e8",
+     "0055a4",
+     7600,
+     "Shillong Stadium"
+    ],
+    [
+     "AIZ",
+     "Aizawl",
+     "AIZAWL",
+     26,
+     "8b1a3c",
+     "ffffff",
+     4800,
+     "Aizawl Stadium"
+    ],
+    [
+     "KOZ",
+     "Kozhikode",
+     "KOZHIKODE",
+     26,
+     "ffd200",
+     "0055a4",
+     6400,
+     "Kozhikode Stadium"
+    ],
+    [
+     "PUN",
+     "Pune",
+     "PUNE",
+     23,
+     "6cb4e8",
+     "e30613",
+     6200,
+     "Pune Stadium"
+    ],
+    [
+     "AHM",
+     "Ahmedabad",
+     "AHMEDABAD",
+     23,
+     "f58220",
+     "ffffff",
+     5700,
+     "Ahmedabad Stadium"
+    ],
+    [
+     "SIL",
+     "Siliguri",
+     "SILIGURI",
+     23,
+     "6cb4e8",
+     "ffffff",
+     5800,
+     "Siliguri Stadium"
+    ],
+    [
+     "THI",
+     "Thiruvananthapuram",
+     "THIRUVANANT.",
+     22,
+     "f58220",
+     "ffd200",
+     4300,
+     "Thiruvananthapuram Stadium"
+    ],
+    [
+     "GAN",
+     "Gangtok",
+     "GANGTOK",
+     20,
+     "0055a4",
+     "008c45",
+     4200,
+     "Gangtok Stadium"
+    ],
+    [
+     "LUD",
+     "Ludhiana",
+     "LUDHIANA",
+     19,
+     "111111",
+     "ffffff",
+     3400,
+     "Ludhiana Stadium"
+    ],
+    [
+     "JAL",
+     "Jalandhar",
+     "JALANDHAR",
+     16,
+     "008c45",
+     "ffffff",
+     2700,
+     "Jalandhar Stadium"
+    ]
+   ]
+  }
+ ]
+}

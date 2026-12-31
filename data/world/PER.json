@@ -1,0 +1,401 @@
+{
+ "code": "PER",
+ "name": "PERU",
+ "rank": 113,
+ "coeff": 0.0,
+ "conf": "CONMEBOL",
+ "bg": true,
+ "flag": {
+  "t": "v",
+  "c": [
+   "e30613",
+   "ffffff",
+   "e30613"
+  ]
+ },
+ "cups": [
+  {
+   "id": "PERC",
+   "name": "PERU CUP",
+   "short": "PERU CUP",
+   "venue": "Lima Park",
+   "cap": 47700
+  }
+ ],
+ "leagues": [
+  {
+   "id": "PER1",
+   "name": "PERU DIVISION 1",
+   "short": "DIVISION 1",
+   "tier": 1,
+   "rounds": 2,
+   "down": 2,
+   "fin": {
+    "ticket": 12,
+    "tv": 536238,
+    "tv_spread": 0.2,
+    "run": [
+     6702,
+     0.4
+    ],
+    "prize": [
+     268119,
+     21449
+    ],
+    "wage": 0.3,
+    "value": 0.24,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "LIE",
+     "Lima Blue",
+     "LIMA BLUE",
+     76,
+     "0055a4",
+     "ffd200",
+     47700,
+     "Lima Park"
+    ],
+    [
+     "LIM",
+     "Lima Red",
+     "LIMA RED",
+     74,
+     "e30613",
+     "ffffff",
+     63800,
+     "Lima Stadium"
+    ],
+    [
+     "ARW",
+     "Arequipa Yellow",
+     "AREQUIPA YEL",
+     73,
+     "ffd200",
+     "e30613",
+     36700,
+     "Arequipa Park"
+    ],
+    [
+     "LIK",
+     "Lima Black",
+     "LIMA BLA",
+     72,
+     "111111",
+     "ffd200",
+     45000,
+     "Lima Ground"
+    ],
+    [
+     "LIY",
+     "Lima Sky",
+     "LIMA SKY",
+     70,
+     "6cb4e8",
+     "0055a4",
+     44800,
+     "Lima Arena"
+    ],
+    [
+     "ARE",
+     "Arequipa Navy",
+     "AREQUI. NAVY",
+     70,
+     "14215c",
+     "ffffff",
+     41200,
+     "Arequipa Stadium"
+    ],
+    [
+     "TRN",
+     "Trujillo Maroon",
+     "TRUJILLO MAR",
+     68,
+     "8b1a3c",
+     "111111",
+     54000,
+     "Trujillo Park"
+    ],
+    [
+     "TRE",
+     "Trujillo Orange",
+     "TRUJILLO ORA",
+     68,
+     "f58220",
+     "111111",
+     35800,
+     "Trujillo Ground"
+    ],
+    [
+     "ARN",
+     "Arequipa Green",
+     "AREQUIPA GRE",
+     67,
+     "008c45",
+     "ffffff",
+     46500,
+     "Arequipa Ground"
+    ],
+    [
+     "ARD",
+     "Arequipa Red",
+     "AREQUIPA RED",
+     67,
+     "e30613",
+     "008c45",
+     44200,
+     "Arequipa Arena"
+    ],
+    [
+     "TRU",
+     "Trujillo Black",
+     "TRUJILLO BLA",
+     66,
+     "111111",
+     "ffd200",
+     45000,
+     "Trujillo Stadium"
+    ],
+    [
+     "CHW",
+     "Chiclayo Yellow",
+     "CHICLAYO YEL",
+     66,
+     "ffd200",
+     "111111",
+     38100,
+     "Chiclayo Ground"
+    ],
+    [
+     "CHI",
+     "Chiclayo Sky",
+     "CHICLAYO SKY",
+     64,
+     "6cb4e8",
+     "e30613",
+     29300,
+     "Chiclayo Stadium"
+    ],
+    [
+     "TUJ",
+     "Trujillo Blue",
+     "TRUJIL. BLUE",
+     63,
+     "0055a4",
+     "111111",
+     43600,
+     "Trujillo Arena"
+    ],
+    [
+     "CUS",
+     "Cusco",
+     "CUSCO",
+     62,
+     "ffd200",
+     "ffffff",
+     25600,
+     "Cusco Stadium"
+    ],
+    [
+     "CHY",
+     "Chiclayo Navy",
+     "CHICLA. NAVY",
+     61,
+     "14215c",
+     "111111",
+     32500,
+     "Chiclayo Park"
+    ]
+   ]
+  },
+  {
+   "id": "PER2",
+   "name": "PERU DIVISION 2",
+   "short": "DIVISION 2",
+   "tier": 2,
+   "rounds": 2,
+   "up": 2,
+   "fin": {
+    "ticket": 12,
+    "tv": 134059,
+    "tv_spread": 0.2,
+    "run": [
+     1787,
+     0.4
+    ],
+    "prize": [
+     67029,
+     5362
+    ],
+    "wage": 0.3,
+    "value": 0.24,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "IQU",
+     "Iquitos",
+     "IQUITOS",
+     61,
+     "ffffff",
+     "111111",
+     24000,
+     "Iquitos Stadium"
+    ],
+    [
+     "CHE",
+     "Chiclayo White",
+     "CHICLAYO WHI",
+     60,
+     "ffffff",
+     "111111",
+     28600,
+     "Chiclayo Arena"
+    ],
+    [
+     "PUN",
+     "Puno",
+     "PUNO",
+     59,
+     "ffffff",
+     "008c45",
+     34600,
+     "Puno Stadium"
+    ],
+    [
+     "PIU",
+     "Piura",
+     "PIURA",
+     58,
+     "f58220",
+     "ffffff",
+     24000,
+     "Piura Stadium"
+    ],
+    [
+     "HUA",
+     "Huancayo",
+     "HUANCAYO",
+     57,
+     "8b1a3c",
+     "008c45",
+     22200,
+     "Huancayo Stadium"
+    ],
+    [
+     "JUL",
+     "Juliaca",
+     "JULIACA",
+     57,
+     "e30613",
+     "111111",
+     20500,
+     "Juliaca Stadium"
+    ],
+    [
+     "TAC",
+     "Tacna",
+     "TACNA",
+     56,
+     "6cb4e8",
+     "111111",
+     24100,
+     "Tacna Stadium"
+    ],
+    [
+     "AYA",
+     "Ayacucho",
+     "AYACUCHO",
+     56,
+     "ffffff",
+     "ffd200",
+     26200,
+     "Ayacucho Stadium"
+    ],
+    [
+     "HUO",
+     "Huanuco",
+     "HUANUCO",
+     55,
+     "008c45",
+     "111111",
+     23500,
+     "Huanuco Stadium"
+    ],
+    [
+     "CIM",
+     "Chimbote",
+     "CHIMBOTE",
+     54,
+     "ffffff",
+     "008c45",
+     22900,
+     "Chimbote Stadium"
+    ],
+    [
+     "CAJ",
+     "Cajamarca",
+     "CAJAMARCA",
+     53,
+     "f58220",
+     "008c45",
+     18600,
+     "Cajamarca Stadium"
+    ],
+    [
+     "ICA",
+     "Ica",
+     "ICA",
+     53,
+     "008c45",
+     "ffffff",
+     28700,
+     "Ica Stadium"
+    ],
+    [
+     "PUC",
+     "Pucallpa",
+     "PUCALLPA",
+     52,
+     "0055a4",
+     "008c45",
+     17400,
+     "Pucallpa Stadium"
+    ],
+    [
+     "SUL",
+     "Sullana",
+     "SULLANA",
+     49,
+     "ffffff",
+     "e30613",
+     26500,
+     "Sullana Stadium"
+    ],
+    [
+     "TAR",
+     "Tarapoto",
+     "TARAPOTO",
+     48,
+     "6cb4e8",
+     "ffffff",
+     24400,
+     "Tarapoto Stadium"
+    ],
+    [
+     "CAL",
+     "Callao",
+     "CALLAO",
+     46,
+     "ffd200",
+     "e30613",
+     14000,
+     "Callao Stadium"
+    ]
+   ]
+  }
+ ]
+}

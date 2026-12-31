@@ -1,0 +1,240 @@
+{
+ "code": "VGB",
+ "name": "BRITISH VIRGIN ISLANDS",
+ "rank": 249,
+ "coeff": 0.0,
+ "conf": "CONCACAF",
+ "bg": true,
+ "flag": {
+  "t": "h",
+  "c": [
+   "14215c"
+  ],
+  "dot": "008c45"
+ },
+ "cups": [
+  {
+   "id": "VGBC",
+   "name": "BRITISH VIRGIN ISLANDS CUP",
+   "short": "VGB CUP",
+   "venue": "Road Town Stadium",
+   "cap": 800
+  }
+ ],
+ "leagues": [
+  {
+   "id": "VGB1",
+   "name": "BRITISH VIRGIN ISLANDS DIVISION 1",
+   "short": "DIVISION 1",
+   "tier": 1,
+   "rounds": 4,
+   "down": 1,
+   "fin": {
+    "ticket": 2,
+    "tv": 6173,
+    "tv_spread": 0.2,
+    "run": [
+     500,
+     0.4
+    ],
+    "prize": [
+     3086,
+     2000
+    ],
+    "wage": 0.3,
+    "value": 0.17,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "ROA",
+     "Road Town Blue",
+     "ROAD T. BLUE",
+     12,
+     "0055a4",
+     "e30613",
+     800,
+     "Road Town Stadium"
+    ],
+    [
+     "ROK",
+     "Road Town Black",
+     "ROAD TO. BLA",
+     8,
+     "111111",
+     "008c45",
+     800,
+     "Road Town Park"
+    ],
+    [
+     "SPA",
+     "Spanish Town Orange",
+     "SPANISH. ORA",
+     7,
+     "f58220",
+     "e30613",
+     800,
+     "Spanish Town Stadium"
+    ],
+    [
+     "RON",
+     "Road Town Green",
+     "ROAD TO. GRE",
+     6,
+     "008c45",
+     "ffffff",
+     800,
+     "Road Town Ground"
+    ],
+    [
+     "SPE",
+     "Spanish Town Blue",
+     "SPANIS. BLUE",
+     4,
+     "0055a4",
+     "e30613",
+     800,
+     "Spanish Town Park"
+    ],
+    [
+     "SPK",
+     "Spanish Town Black",
+     "SPANISH. BLA",
+     3,
+     "111111",
+     "ffd200",
+     800,
+     "Spanish Town Ground"
+    ],
+    [
+     "EAS",
+     "East End White",
+     "EAST END WHI",
+     3,
+     "ffffff",
+     "ffd200",
+     800,
+     "East End Stadium"
+    ],
+    [
+     "EAN",
+     "East End Green",
+     "EAST END GRE",
+     3,
+     "008c45",
+     "e30613",
+     800,
+     "East End Park"
+    ]
+   ]
+  },
+  {
+   "id": "VGB2",
+   "name": "BRITISH VIRGIN ISLANDS DIVISION 2",
+   "short": "DIVISION 2",
+   "tier": 2,
+   "rounds": 4,
+   "up": 1,
+   "fin": {
+    "ticket": 2,
+    "tv": 1543,
+    "tv_spread": 0.2,
+    "run": [
+     300,
+     0.4
+    ],
+    "prize": [
+     771,
+     1000
+    ],
+    "wage": 0.3,
+    "value": 0.17,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "CAN",
+     "Cane Garden Bay Blue",
+     "CANE G. BLUE",
+     3,
+     "0055a4",
+     "111111",
+     800,
+     "Cane Garden Bay Stadium"
+    ],
+    [
+     "CAY",
+     "Cane Garden Bay Navy",
+     "CANE G. NAVY",
+     3,
+     "14215c",
+     "111111",
+     800,
+     "Cane Garden Bay Park"
+    ],
+    [
+     "CAR",
+     "Carrot Bay",
+     "CARROT BAY",
+     3,
+     "ffd200",
+     "0055a4",
+     800,
+     "Carrot Bay Stadium"
+    ],
+    [
+     "SEA",
+     "Sea Cows Bay",
+     "SEA COWS BAY",
+     3,
+     "ffd200",
+     "e30613",
+     800,
+     "Sea Cows Bay Stadium"
+    ],
+    [
+     "JOS",
+     "Jost Van Dyke",
+     "JOST VAN DY.",
+     3,
+     "008c45",
+     "111111",
+     800,
+     "Jost Van Dyke Stadium"
+    ],
+    [
+     "ANE",
+     "Anegada",
+     "ANEGADA",
+     3,
+     "ffd200",
+     "0055a4",
+     800,
+     "Anegada Stadium"
+    ],
+    [
+     "LON",
+     "Long Look",
+     "LONG LOOK",
+     3,
+     "111111",
+     "ffffff",
+     800,
+     "Long Look Stadium"
+    ],
+    [
+     "BAU",
+     "Baughers Bay",
+     "BAUGHERS BAY",
+     3,
+     "008c45",
+     "e30613",
+     800,
+     "Baughers Bay Stadium"
+    ]
+   ]
+  }
+ ]
+}

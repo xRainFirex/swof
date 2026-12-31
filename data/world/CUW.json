@@ -1,0 +1,302 @@
+{
+ "code": "CUW",
+ "name": "CURACAO",
+ "rank": 142,
+ "coeff": 0.0,
+ "conf": "CONCACAF",
+ "bg": true,
+ "flag": {
+  "t": "h",
+  "c": [
+   "0055a4",
+   "0055a4",
+   "ffd200",
+   "0055a4"
+  ]
+ },
+ "cups": [
+  {
+   "id": "CUWC",
+   "name": "CURACAO CUP",
+   "short": "CURACAO CUP",
+   "venue": "Willemstad Stadium",
+   "cap": 18600
+  }
+ ],
+ "leagues": [
+  {
+   "id": "CUW1",
+   "name": "CURACAO DIVISION 1",
+   "short": "DIVISION 1",
+   "tier": 1,
+   "rounds": 2,
+   "down": 2,
+   "fin": {
+    "ticket": 10,
+    "tv": 316368,
+    "tv_spread": 0.2,
+    "run": [
+     3954,
+     0.4
+    ],
+    "prize": [
+     158184,
+     12654
+    ],
+    "wage": 0.3,
+    "value": 0.23,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "WIL",
+     "Willemstad White",
+     "WILLEMS. WHI",
+     61,
+     "ffffff",
+     "ffd200",
+     18600,
+     "Willemstad Stadium"
+    ],
+    [
+     "WIW",
+     "Willemstad Yellow",
+     "WILLEMS. YEL",
+     61,
+     "ffd200",
+     "111111",
+     15300,
+     "Willemstad Park"
+    ],
+    [
+     "WIE",
+     "Willemstad Blue",
+     "WILLEM. BLUE",
+     57,
+     "0055a4",
+     "ffffff",
+     18300,
+     "Willemstad Ground"
+    ],
+    [
+     "WID",
+     "Willemstad Red",
+     "WILLEMS. RED",
+     57,
+     "e30613",
+     "0055a4",
+     11500,
+     "Willemstad Arena"
+    ],
+    [
+     "PUN",
+     "Punda Orange",
+     "PUNDA ORA",
+     55,
+     "f58220",
+     "ffd200",
+     18300,
+     "Punda Stadium"
+    ],
+    [
+     "PUD",
+     "Punda Red",
+     "PUNDA RED",
+     54,
+     "e30613",
+     "ffffff",
+     15900,
+     "Punda Park"
+    ],
+    [
+     "PUY",
+     "Punda Sky",
+     "PUNDA SKY",
+     53,
+     "6cb4e8",
+     "111111",
+     11700,
+     "Punda Ground"
+    ],
+    [
+     "OTE",
+     "Otrobanda Orange",
+     "OTROBAN. ORA",
+     53,
+     "f58220",
+     "111111",
+     14000,
+     "Otrobanda Park"
+    ],
+    [
+     "PUW",
+     "Punda Yellow",
+     "PUNDA YEL",
+     50,
+     "ffd200",
+     "0055a4",
+     15200,
+     "Punda Arena"
+    ],
+    [
+     "PIE",
+     "Pietermaai Green",
+     "PIETERM. GRE",
+     50,
+     "008c45",
+     "e30613",
+     10100,
+     "Pietermaai Stadium"
+    ],
+    [
+     "ORO",
+     "Otrobanda Blue",
+     "OTROBA. BLUE",
+     49,
+     "0055a4",
+     "e30613",
+     10100,
+     "Otrobanda Ground"
+    ],
+    [
+     "OTR",
+     "Otrobanda Yellow",
+     "OTROBAN. YEL",
+     48,
+     "ffd200",
+     "0055a4",
+     12700,
+     "Otrobanda Stadium"
+    ]
+   ]
+  },
+  {
+   "id": "CUW2",
+   "name": "CURACAO DIVISION 2",
+   "short": "DIVISION 2",
+   "tier": 2,
+   "rounds": 3,
+   "up": 2,
+   "fin": {
+    "ticket": 10,
+    "tv": 79092,
+    "tv_spread": 0.2,
+    "run": [
+     1054,
+     0.4
+    ],
+    "prize": [
+     39546,
+     3163
+    ],
+    "wage": 0.3,
+    "value": 0.23,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "PET",
+     "Pietermaai White",
+     "PIETERM. WHI",
+     46,
+     "ffffff",
+     "0055a4",
+     10900,
+     "Pietermaai Park"
+    ],
+    [
+     "P10",
+     "Pietermaai Orange",
+     "PIETERM. ORA",
+     44,
+     "f58220",
+     "ffd200",
+     10400,
+     "Pietermaai Ground"
+    ],
+    [
+     "SAN",
+     "Santa Rosa",
+     "SANTA ROSA",
+     41,
+     "008c45",
+     "ffd200",
+     6300,
+     "Santa Rosa Stadium"
+    ],
+    [
+     "BAR",
+     "Barber",
+     "BARBER",
+     41,
+     "14215c",
+     "e30613",
+     9000,
+     "Barber Stadium"
+    ],
+    [
+     "SIN",
+     "Sint Michiel",
+     "SINT MICHIEL",
+     41,
+     "0055a4",
+     "ffd200",
+     6200,
+     "Sint Michiel Stadium"
+    ],
+    [
+     "BRI",
+     "Brievengat",
+     "BRIEVENGAT",
+     40,
+     "14215c",
+     "ffffff",
+     5600,
+     "Brievengat Stadium"
+    ],
+    [
+     "TER",
+     "Tera Kora",
+     "TERA KORA",
+     38,
+     "6cb4e8",
+     "111111",
+     6000,
+     "Tera Kora Stadium"
+    ],
+    [
+     "BAN",
+     "Banda Abou",
+     "BANDA ABOU",
+     38,
+     "0055a4",
+     "ffffff",
+     5800,
+     "Banda Abou Stadium"
+    ],
+    [
+     "SOT",
+     "Soto",
+     "SOTO",
+     36,
+     "14215c",
+     "e30613",
+     8400,
+     "Soto Stadium"
+    ],
+    [
+     "WES",
+     "Westpunt",
+     "WESTPUNT",
+     35,
+     "008c45",
+     "0055a4",
+     5400,
+     "Westpunt Stadium"
+    ]
+   ]
+  }
+ ]
+}

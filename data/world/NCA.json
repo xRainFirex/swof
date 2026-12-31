@@ -1,0 +1,302 @@
+{
+ "code": "NCA",
+ "name": "NICARAGUA",
+ "rank": 182,
+ "coeff": 0.0,
+ "conf": "CONCACAF",
+ "bg": true,
+ "flag": {
+  "t": "h",
+  "c": [
+   "0055a4",
+   "ffffff",
+   "0055a4"
+  ],
+  "dot": "ffd200"
+ },
+ "cups": [
+  {
+   "id": "NCAC",
+   "name": "NICARAGUA CUP",
+   "short": "NICARAGUA CU",
+   "venue": "Managua Park",
+   "cap": 11200
+  }
+ ],
+ "leagues": [
+  {
+   "id": "NCA1",
+   "name": "NICARAGUA DIVISION 1",
+   "short": "DIVISION 1",
+   "tier": 1,
+   "rounds": 2,
+   "down": 2,
+   "fin": {
+    "ticket": 8,
+    "tv": 144000,
+    "tv_spread": 0.2,
+    "run": [
+     1800,
+     0.4
+    ],
+    "prize": [
+     72000,
+     5760
+    ],
+    "wage": 0.3,
+    "value": 0.21,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "MAW",
+     "Managua Yellow",
+     "MANAGUA YEL",
+     45,
+     "ffd200",
+     "ffffff",
+     11200,
+     "Managua Park"
+    ],
+    [
+     "MAN",
+     "Managua Sky",
+     "MANAGUA SKY",
+     44,
+     "6cb4e8",
+     "ffd200",
+     11200,
+     "Managua Stadium"
+    ],
+    [
+     "MAE",
+     "Managua Orange",
+     "MANAGUA ORA",
+     44,
+     "f58220",
+     "008c45",
+     11700,
+     "Managua Ground"
+    ],
+    [
+     "LEN",
+     "Leon Green",
+     "LEON GRE",
+     42,
+     "008c45",
+     "ffffff",
+     9400,
+     "Leon Park"
+    ],
+    [
+     "LEO",
+     "Leon Yellow",
+     "LEON YEL",
+     40,
+     "ffd200",
+     "008c45",
+     8700,
+     "Leon Stadium"
+    ],
+    [
+     "LEK",
+     "Leon Black",
+     "LEON BLA",
+     40,
+     "111111",
+     "008c45",
+     6700,
+     "Leon Ground"
+    ],
+    [
+     "MAS",
+     "Masaya Blue",
+     "MASAYA BLUE",
+     36,
+     "0055a4",
+     "e30613",
+     6900,
+     "Masaya Stadium"
+    ],
+    [
+     "MSA",
+     "Masaya Yellow",
+     "MASAYA YEL",
+     36,
+     "ffd200",
+     "008c45",
+     6100,
+     "Masaya Park"
+    ],
+    [
+     "MAK",
+     "Masaya Black",
+     "MASAYA BLA",
+     33,
+     "111111",
+     "ffd200",
+     5600,
+     "Masaya Ground"
+    ],
+    [
+     "CHI",
+     "Chinandega Sky",
+     "CHINAND. SKY",
+     32,
+     "6cb4e8",
+     "0055a4",
+     4800,
+     "Chinandega Stadium"
+    ],
+    [
+     "CHE",
+     "Chinandega White",
+     "CHINAND. WHI",
+     32,
+     "ffffff",
+     "0055a4",
+     6600,
+     "Chinandega Ground"
+    ],
+    [
+     "MAT",
+     "Matagalpa",
+     "MATAGALPA",
+     32,
+     "ffffff",
+     "008c45",
+     6400,
+     "Matagalpa Stadium"
+    ]
+   ]
+  },
+  {
+   "id": "NCA2",
+   "name": "NICARAGUA DIVISION 2",
+   "short": "DIVISION 2",
+   "tier": 2,
+   "rounds": 3,
+   "up": 2,
+   "fin": {
+    "ticket": 8,
+    "tv": 36000,
+    "tv_spread": 0.2,
+    "run": [
+     480,
+     0.4
+    ],
+    "prize": [
+     18000,
+     1440
+    ],
+    "wage": 0.3,
+    "value": 0.21,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "CHD",
+     "Chinandega Red",
+     "CHINAND. RED",
+     31,
+     "e30613",
+     "ffffff",
+     4600,
+     "Chinandega Park"
+    ],
+    [
+     "EST",
+     "Esteli",
+     "ESTELI",
+     31,
+     "f58220",
+     "111111",
+     4400,
+     "Esteli Stadium"
+    ],
+    [
+     "GRA",
+     "Granada",
+     "GRANADA",
+     26,
+     "ffd200",
+     "008c45",
+     3200,
+     "Granada Stadium"
+    ],
+    [
+     "JIN",
+     "Jinotega",
+     "JINOTEGA",
+     26,
+     "8b1a3c",
+     "111111",
+     3100,
+     "Jinotega Stadium"
+    ],
+    [
+     "JUI",
+     "Juigalpa",
+     "JUIGALPA",
+     26,
+     "ffffff",
+     "008c45",
+     2700,
+     "Juigalpa Stadium"
+    ],
+    [
+     "BLU",
+     "Bluefields",
+     "BLUEFIELDS",
+     24,
+     "f58220",
+     "111111",
+     2200,
+     "Bluefields Stadium"
+    ],
+    [
+     "OCO",
+     "Ocotal",
+     "OCOTAL",
+     22,
+     "6cb4e8",
+     "ffffff",
+     2900,
+     "Ocotal Stadium"
+    ],
+    [
+     "JIE",
+     "Jinotepe",
+     "JINOTEPE",
+     22,
+     "008c45",
+     "e30613",
+     2900,
+     "Jinotepe Stadium"
+    ],
+    [
+     "RIV",
+     "Rivas",
+     "RIVAS",
+     21,
+     "0055a4",
+     "008c45",
+     2000,
+     "Rivas Stadium"
+    ],
+    [
+     "DIR",
+     "Diriamba",
+     "DIRIAMBA",
+     17,
+     "14215c",
+     "ffffff",
+     1100,
+     "Diriamba Stadium"
+    ]
+   ]
+  }
+ ]
+}

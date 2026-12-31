@@ -1,0 +1,361 @@
+{
+ "code": "TAN",
+ "name": "TANZANIA",
+ "rank": 171,
+ "coeff": 0.0,
+ "conf": "CAF",
+ "bg": true,
+ "flag": {
+  "t": "h",
+  "c": [
+   "008c45",
+   "111111",
+   "0055a4"
+  ]
+ },
+ "cups": [
+  {
+   "id": "TANC",
+   "name": "TANZANIA CUP",
+   "short": "TANZANIA CUP",
+   "venue": "Dar es Salaam Park",
+   "cap": 25500
+  }
+ ],
+ "leagues": [
+  {
+   "id": "TAN1",
+   "name": "TANZANIA DIVISION 1",
+   "short": "DIVISION 1",
+   "tier": 1,
+   "rounds": 2,
+   "down": 2,
+   "fin": {
+    "ticket": 8,
+    "tv": 191664,
+    "tv_spread": 0.2,
+    "run": [
+     2395,
+     0.4
+    ],
+    "prize": [
+     95832,
+     7666
+    ],
+    "wage": 0.3,
+    "value": 0.22,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "DAE",
+     "Dar es Salaam Orange",
+     "DAR ES. ORA",
+     52,
+     "f58220",
+     "111111",
+     25500,
+     "Dar es Salaam Park"
+    ],
+    [
+     "DAN",
+     "Dar es Salaam Maroon",
+     "DAR ES. MAR",
+     50,
+     "8b1a3c",
+     "008c45",
+     26500,
+     "Dar es Salaam Arena"
+    ],
+    [
+     "DAR",
+     "Dar es Salaam White",
+     "DAR ES. WHI",
+     48,
+     "ffffff",
+     "ffd200",
+     18800,
+     "Dar es Salaam Stadium"
+    ],
+    [
+     "DOD",
+     "Dodoma White",
+     "DODOMA WHI",
+     48,
+     "ffffff",
+     "0055a4",
+     19800,
+     "Dodoma Stadium"
+    ],
+    [
+     "DAK",
+     "Dar es Salaam Black",
+     "DAR ES. BLA",
+     47,
+     "111111",
+     "e30613",
+     23500,
+     "Dar es Salaam Ground"
+    ],
+    [
+     "DOY",
+     "Dodoma Sky",
+     "DODOMA SKY",
+     46,
+     "6cb4e8",
+     "111111",
+     21300,
+     "Dodoma Park"
+    ],
+    [
+     "DOW",
+     "Dodoma Yellow",
+     "DODOMA YEL",
+     43,
+     "ffd200",
+     "008c45",
+     15200,
+     "Dodoma Ground"
+    ],
+    [
+     "ARE",
+     "Arusha White",
+     "ARUSHA WHI",
+     43,
+     "ffffff",
+     "008c45",
+     14400,
+     "Arusha Ground"
+    ],
+    [
+     "ARW",
+     "Arusha Yellow",
+     "ARUSHA YEL",
+     43,
+     "ffd200",
+     "111111",
+     20300,
+     "Arusha Arena"
+    ],
+    [
+     "DOE",
+     "Dodoma Blue",
+     "DODOMA BLUE",
+     41,
+     "0055a4",
+     "e30613",
+     13000,
+     "Dodoma Arena"
+    ],
+    [
+     "ARU",
+     "Arusha Red",
+     "ARUSHA RED",
+     41,
+     "e30613",
+     "111111",
+     11600,
+     "Arusha Stadium"
+    ],
+    [
+     "ARY",
+     "Arusha Sky",
+     "ARUSHA SKY",
+     40,
+     "6cb4e8",
+     "111111",
+     17500,
+     "Arusha Park"
+    ],
+    [
+     "MWA",
+     "Mwanza Red",
+     "MWANZA RED",
+     39,
+     "e30613",
+     "008c45",
+     12600,
+     "Mwanza Stadium"
+    ],
+    [
+     "MWE",
+     "Mwanza Orange",
+     "MWANZA ORA",
+     36,
+     "f58220",
+     "ffd200",
+     13200,
+     "Mwanza Park"
+    ]
+   ]
+  },
+  {
+   "id": "TAN2",
+   "name": "TANZANIA DIVISION 2",
+   "short": "DIVISION 2",
+   "tier": 2,
+   "rounds": 2,
+   "up": 2,
+   "fin": {
+    "ticket": 8,
+    "tv": 47916,
+    "tv_spread": 0.2,
+    "run": [
+     638,
+     0.4
+    ],
+    "prize": [
+     23958,
+     1916
+    ],
+    "wage": 0.3,
+    "value": 0.22,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "MWN",
+     "Mwanza Maroon",
+     "MWANZA MAR",
+     36,
+     "8b1a3c",
+     "008c45",
+     10600,
+     "Mwanza Ground"
+    ],
+    [
+     "MAN",
+     "Mwanza White",
+     "MWANZA WHI",
+     36,
+     "ffffff",
+     "e30613",
+     10500,
+     "Mwanza Arena"
+    ],
+    [
+     "MBE",
+     "Mbeya",
+     "MBEYA",
+     36,
+     "8b1a3c",
+     "ffd200",
+     13600,
+     "Mbeya Stadium"
+    ],
+    [
+     "MOR",
+     "Morogoro",
+     "MOROGORO",
+     36,
+     "8b1a3c",
+     "111111",
+     12200,
+     "Morogoro Stadium"
+    ],
+    [
+     "ZAN",
+     "Zanzibar",
+     "ZANZIBAR",
+     35,
+     "8b1a3c",
+     "e30613",
+     9300,
+     "Zanzibar Stadium"
+    ],
+    [
+     "KIG",
+     "Kigoma",
+     "KIGOMA",
+     32,
+     "ffd200",
+     "111111",
+     10000,
+     "Kigoma Stadium"
+    ],
+    [
+     "TAN",
+     "Tanga",
+     "TANGA",
+     30,
+     "f58220",
+     "111111",
+     10000,
+     "Tanga Stadium"
+    ],
+    [
+     "TAB",
+     "Tabora",
+     "TABORA",
+     30,
+     "111111",
+     "ffd200",
+     6100,
+     "Tabora Stadium"
+    ],
+    [
+     "SON",
+     "Songea",
+     "SONGEA",
+     29,
+     "f58220",
+     "111111",
+     5800,
+     "Songea Stadium"
+    ],
+    [
+     "MOS",
+     "Moshi",
+     "MOSHI",
+     27,
+     "e30613",
+     "ffffff",
+     7900,
+     "Moshi Stadium"
+    ],
+    [
+     "IRI",
+     "Iringa",
+     "IRINGA",
+     27,
+     "ffffff",
+     "111111",
+     5600,
+     "Iringa Stadium"
+    ],
+    [
+     "MUS",
+     "Musoma",
+     "MUSOMA",
+     23,
+     "e30613",
+     "ffd200",
+     5300,
+     "Musoma Stadium"
+    ],
+    [
+     "SHI",
+     "Shinyanga",
+     "SHINYANGA",
+     23,
+     "ffd200",
+     "e30613",
+     4900,
+     "Shinyanga Stadium"
+    ],
+    [
+     "MTW",
+     "Mtwara",
+     "MTWARA",
+     22,
+     "008c45",
+     "111111",
+     4900,
+     "Mtwara Stadium"
+    ]
+   ]
+  }
+ ]
+}

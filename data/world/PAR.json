@@ -1,0 +1,361 @@
+{
+ "code": "PAR",
+ "name": "PARAGUAY",
+ "rank": 124,
+ "coeff": 0.0,
+ "conf": "CONMEBOL",
+ "bg": true,
+ "flag": {
+  "t": "h",
+  "c": [
+   "e30613",
+   "ffffff",
+   "0055a4"
+  ]
+ },
+ "cups": [
+  {
+   "id": "PARC",
+   "name": "PARAGUAY CUP",
+   "short": "PARAGUAY CUP",
+   "venue": "Asuncion Stadium",
+   "cap": 57000
+  }
+ ],
+ "leagues": [
+  {
+   "id": "PAR1",
+   "name": "PARAGUAY DIVISION 1",
+   "short": "DIVISION 1",
+   "tier": 1,
+   "rounds": 2,
+   "down": 2,
+   "fin": {
+    "ticket": 11,
+    "tv": 439002,
+    "tv_spread": 0.2,
+    "run": [
+     5487,
+     0.4
+    ],
+    "prize": [
+     219501,
+     17560
+    ],
+    "wage": 0.3,
+    "value": 0.24,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "ASU",
+     "Asuncion Red",
+     "ASUNCION RED",
+     71,
+     "e30613",
+     "ffd200",
+     57000,
+     "Asuncion Stadium"
+    ],
+    [
+     "ASE",
+     "Asuncion Orange",
+     "ASUNCION ORA",
+     68,
+     "f58220",
+     "ffffff",
+     37200,
+     "Asuncion Park"
+    ],
+    [
+     "AUN",
+     "Asuncion Blue",
+     "ASUNCI. BLUE",
+     67,
+     "0055a4",
+     "e30613",
+     48400,
+     "Asuncion Arena"
+    ],
+    [
+     "LUQ",
+     "Luque Blue",
+     "LUQUE BLUE",
+     67,
+     "0055a4",
+     "ffd200",
+     49700,
+     "Luque Stadium"
+    ],
+    [
+     "ASN",
+     "Asuncion Green",
+     "ASUNCION GRE",
+     66,
+     "008c45",
+     "0055a4",
+     42100,
+     "Asuncion Ground"
+    ],
+    [
+     "LUN",
+     "Luque Green",
+     "LUQUE GRE",
+     64,
+     "008c45",
+     "111111",
+     47000,
+     "Luque Park"
+    ],
+    [
+     "LUE",
+     "Luque Orange",
+     "LUQUE ORA",
+     63,
+     "f58220",
+     "ffffff",
+     31900,
+     "Luque Ground"
+    ],
+    [
+     "LUW",
+     "Luque Yellow",
+     "LUQUE YEL",
+     63,
+     "ffd200",
+     "111111",
+     40900,
+     "Luque Arena"
+    ],
+    [
+     "CIW",
+     "Ciudad del Este Yellow",
+     "CIUDAD. YEL",
+     62,
+     "ffd200",
+     "111111",
+     30600,
+     "Ciudad del Este Park"
+    ],
+    [
+     "CIU",
+     "Ciudad del Este Orange",
+     "CIUDAD. ORA",
+     61,
+     "f58220",
+     "ffd200",
+     39500,
+     "Ciudad del Este Stadium"
+    ],
+    [
+     "CID",
+     "Ciudad del Este Red",
+     "CIUDAD. RED",
+     60,
+     "e30613",
+     "0055a4",
+     35800,
+     "Ciudad del Este Ground"
+    ],
+    [
+     "CIK",
+     "Ciudad del Este Black",
+     "CIUDAD. BLA",
+     60,
+     "111111",
+     "ffd200",
+     35300,
+     "Ciudad del Este Arena"
+    ],
+    [
+     "SNL",
+     "San Lorenzo Maroon",
+     "SAN LOR. MAR",
+     56,
+     "8b1a3c",
+     "e30613",
+     27900,
+     "San Lorenzo Ground"
+    ],
+    [
+     "SAN",
+     "San Lorenzo White",
+     "SAN LOR. WHI",
+     55,
+     "ffffff",
+     "0055a4",
+     24100,
+     "San Lorenzo Stadium"
+    ]
+   ]
+  },
+  {
+   "id": "PAR2",
+   "name": "PARAGUAY DIVISION 2",
+   "short": "DIVISION 2",
+   "tier": 2,
+   "rounds": 2,
+   "up": 2,
+   "fin": {
+    "ticket": 11,
+    "tv": 109750,
+    "tv_spread": 0.2,
+    "run": [
+     1463,
+     0.4
+    ],
+    "prize": [
+     54875,
+     4390
+    ],
+    "wage": 0.3,
+    "value": 0.24,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "SAY",
+     "San Lorenzo Sky",
+     "SAN LOR. SKY",
+     55,
+     "6cb4e8",
+     "0055a4",
+     23900,
+     "San Lorenzo Park"
+    ],
+    [
+     "S10",
+     "San Lorenzo Green",
+     "SAN LOR. GRE",
+     55,
+     "008c45",
+     "111111",
+     26000,
+     "San Lorenzo Arena"
+    ],
+    [
+     "ENC",
+     "Encarnacion",
+     "ENCARNACION",
+     54,
+     "008c45",
+     "0055a4",
+     29400,
+     "Encarnacion Stadium"
+    ],
+    [
+     "LAM",
+     "Lambare",
+     "LAMBARE",
+     54,
+     "e30613",
+     "ffd200",
+     26900,
+     "Lambare Stadium"
+    ],
+    [
+     "CAP",
+     "Capiata",
+     "CAPIATA",
+     53,
+     "111111",
+     "008c45",
+     27200,
+     "Capiata Stadium"
+    ],
+    [
+     "FER",
+     "Fernando de la Mora",
+     "FERNANDO DE.",
+     52,
+     "008c45",
+     "ffd200",
+     18600,
+     "Fernando de la Mora Stadium"
+    ],
+    [
+     "VIL",
+     "Villarrica",
+     "VILLARRICA",
+     50,
+     "e30613",
+     "0055a4",
+     20500,
+     "Villarrica Stadium"
+    ],
+    [
+     "PED",
+     "Pedro Juan Caballero",
+     "PEDRO JUAN.",
+     50,
+     "0055a4",
+     "e30613",
+     24500,
+     "Pedro Juan Caballero Stadium"
+    ],
+    [
+     "CON",
+     "Concepcion",
+     "CONCEPCION",
+     48,
+     "ffffff",
+     "e30613",
+     18400,
+     "Concepcion Stadium"
+    ],
+    [
+     "ITA",
+     "Itaugua",
+     "ITAUGUA",
+     47,
+     "008c45",
+     "e30613",
+     24300,
+     "Itaugua Stadium"
+    ],
+    [
+     "PIL",
+     "Pilar",
+     "PILAR",
+     47,
+     "0055a4",
+     "e30613",
+     24600,
+     "Pilar Stadium"
+    ],
+    [
+     "CAA",
+     "Caaguazu",
+     "CAAGUAZU",
+     46,
+     "111111",
+     "0055a4",
+     20700,
+     "Caaguazu Stadium"
+    ],
+    [
+     "COR",
+     "Coronel Oviedo",
+     "CORONEL OVI.",
+     45,
+     "f58220",
+     "e30613",
+     19400,
+     "Coronel Oviedo Stadium"
+    ],
+    [
+     "CAE",
+     "Caacupe",
+     "CAACUPE",
+     44,
+     "ffffff",
+     "111111",
+     22400,
+     "Caacupe Stadium"
+    ]
+   ]
+  }
+ ]
+}

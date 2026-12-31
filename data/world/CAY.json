@@ -1,0 +1,240 @@
+{
+ "code": "CAY",
+ "name": "CAYMAN ISLANDS",
+ "rank": 238,
+ "coeff": 0.0,
+ "conf": "CONCACAF",
+ "bg": true,
+ "flag": {
+  "t": "h",
+  "c": [
+   "14215c"
+  ],
+  "dot": "e30613"
+ },
+ "cups": [
+  {
+   "id": "CAYC",
+   "name": "CAYMAN ISLANDS CUP",
+   "short": "CAYMAN ISLAN",
+   "venue": "George Town Ground",
+   "cap": 800
+  }
+ ],
+ "leagues": [
+  {
+   "id": "CAY1",
+   "name": "CAYMAN ISLANDS DIVISION 1",
+   "short": "DIVISION 1",
+   "tier": 1,
+   "rounds": 4,
+   "down": 1,
+   "fin": {
+    "ticket": 3,
+    "tv": 13122,
+    "tv_spread": 0.2,
+    "run": [
+     500,
+     0.4
+    ],
+    "prize": [
+     6561,
+     2000
+    ],
+    "wage": 0.3,
+    "value": 0.18,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "GED",
+     "George Town Red",
+     "GEORGE. RED",
+     14,
+     "e30613",
+     "111111",
+     800,
+     "George Town Ground"
+    ],
+    [
+     "GEO",
+     "George Town Green",
+     "GEORGE. GRE",
+     13,
+     "008c45",
+     "e30613",
+     800,
+     "George Town Stadium"
+    ],
+    [
+     "GEY",
+     "George Town Navy",
+     "GEORGE. NAVY",
+     13,
+     "14215c",
+     "ffffff",
+     900,
+     "George Town Park"
+    ],
+    [
+     "WES",
+     "West Bay Green",
+     "WEST BAY GRE",
+     12,
+     "008c45",
+     "111111",
+     800,
+     "West Bay Stadium"
+    ],
+    [
+     "WEK",
+     "West Bay Black",
+     "WEST BAY BLA",
+     7,
+     "111111",
+     "0055a4",
+     800,
+     "West Bay Ground"
+    ],
+    [
+     "WEE",
+     "West Bay Orange",
+     "WEST BAY ORA",
+     5,
+     "f58220",
+     "ffffff",
+     800,
+     "West Bay Park"
+    ],
+    [
+     "BOD",
+     "Bodden Town Red",
+     "BODDEN. RED",
+     5,
+     "e30613",
+     "0055a4",
+     800,
+     "Bodden Town Stadium"
+    ],
+    [
+     "BOE",
+     "Bodden Town Orange",
+     "BODDEN. ORA",
+     4,
+     "f58220",
+     "ffd200",
+     800,
+     "Bodden Town Park"
+    ]
+   ]
+  },
+  {
+   "id": "CAY2",
+   "name": "CAYMAN ISLANDS DIVISION 2",
+   "short": "DIVISION 2",
+   "tier": 2,
+   "rounds": 4,
+   "up": 1,
+   "fin": {
+    "ticket": 3,
+    "tv": 3280,
+    "tv_spread": 0.2,
+    "run": [
+     300,
+     0.4
+    ],
+    "prize": [
+     1640,
+     1000
+    ],
+    "wage": 0.3,
+    "value": 0.18,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "EAS",
+     "East End Sky",
+     "EAST END SKY",
+     3,
+     "6cb4e8",
+     "008c45",
+     800,
+     "East End Stadium"
+    ],
+    [
+     "EAK",
+     "East End Black",
+     "EAST END BLA",
+     3,
+     "111111",
+     "008c45",
+     800,
+     "East End Park"
+    ],
+    [
+     "NOR",
+     "North Side",
+     "NORTH SIDE",
+     3,
+     "8b1a3c",
+     "008c45",
+     800,
+     "North Side Stadium"
+    ],
+    [
+     "SAV",
+     "Savannah",
+     "SAVANNAH",
+     3,
+     "6cb4e8",
+     "008c45",
+     800,
+     "Savannah Stadium"
+    ],
+    [
+     "PRO",
+     "Prospect",
+     "PROSPECT",
+     3,
+     "111111",
+     "ffd200",
+     800,
+     "Prospect Stadium"
+    ],
+    [
+     "CAY",
+     "Cayman Brac",
+     "CAYMAN BRAC",
+     3,
+     "008c45",
+     "0055a4",
+     800,
+     "Cayman Brac Stadium"
+    ],
+    [
+     "LIT",
+     "Little Cayman",
+     "LITTLE CAYM.",
+     3,
+     "ffffff",
+     "0055a4",
+     800,
+     "Little Cayman Stadium"
+    ],
+    [
+     "RED",
+     "Red Bay",
+     "RED BAY",
+     3,
+     "6cb4e8",
+     "111111",
+     800,
+     "Red Bay Stadium"
+    ]
+   ]
+  }
+ ]
+}

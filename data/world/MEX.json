@@ -1,0 +1,29 @@
+{
+  "code": "MEX", "name": "MEXICO", "rank": 104, "coeff": 0.0, "conf": "CONCACAF",
+  "flag": {"t": "v", "c": ["006847", "ffffff", "ce1126"], "dot": "8c5a2b"},
+  "cups": [{"id": "MEXC", "name": "MEXICAN CUP", "short": "MEXICAN CUP", "venue": "Santa Ursula", "cap": 83264}],
+  "leagues": [
+    {"id": "MEX1", "name": "MEXICAN DIVISION 1", "short": "DIVISION 1", "tier": 1,
+     "fin": {"ticket": 15, "tv": 6000000, "tv_spread": 0.5, "run": [25000, 0.45], "prize": [3000000, 250000], "wage": 0.55, "value": 0.5, "com": 1.0, "crowd": 0.6},
+     "clubs": [
+      ["AME", "Mexico City Yellow", "MEX CITY YEL", 74, "ffd200", "14215c", 83264, "Santa Ursula"],
+      ["MTY", "Monterrey", "MONTERREY", 73, "14215c", "ffffff", 53500, "Guadalupe Stadium"],
+      ["TIG", "San Nicolas", "SAN NICOLAS", 73, "ffd200", "0055a4", 41615, "San Nicolas Stadium"],
+      ["CAZ", "Mexico City Blue", "MEX CITY BLU", 72, "0055a4", "ffffff", 33000, "Napoles"],
+      ["TOL", "Toluca", "TOLUCA", 71, "e30613", "ffffff", 30000, "Toluca Stadium"],
+      ["GDL", "Guadalajara Red", "GUADALAJ RED", 71, "e30613", "ffffff", 49850, "Zapopan Stadium"],
+      ["PUM", "Coyoacan", "COYOACAN", 68, "ffffff", "14215c", 72000, "Coyoacan Bowl"],
+      ["PAC", "Pachuca", "PACHUCA", 68, "ffffff", "14215c", 27512, "Hidalgo Stadium"],
+      ["LEO", "Leon", "LEON", 66, "008c45", "ffffff", 31297, "Leon Stadium"],
+      ["SAN", "Torreon", "TORREON", 65, "008c45", "ffffff", 30000, "Torreon Stadium"],
+      ["ATS", "Guadalajara Black", "GUADALAJ BLK", 65, "111111", "e30613", 55110, "Jalisco Stadium"],
+      ["TIJ", "Tijuana", "TIJUANA", 64, "e30613", "111111", 27333, "Tijuana Stadium"],
+      ["NEC", "Aguascalientes", "AGUASCALIENT", 62, "e30613", "ffffff", 23851, "Victoria"],
+      ["PUE", "Puebla", "PUEBLA", 61, "ffffff", "0055a4", 51726, "Puebla Stadium"],
+      ["QRO", "Queretaro", "QUERETARO", 61, "0055a4", "111111", 33162, "Corregidora"],
+      ["JUA", "Juarez", "JUAREZ", 61, "111111", "e30613", 19703, "Juarez Stadium"],
+      ["ASL", "San Luis", "SAN LUIS", 61, "e30613", "0055a4", 25000, "San Luis Stadium"],
+      ["MAZ", "Mazatlan", "MAZATLAN", 60, "5c2d91", "ffffff", 25000, "Mazatlan Stadium"]
+    ]}
+  ]
+}

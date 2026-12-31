@@ -1,0 +1,300 @@
+{
+ "code": "BEN",
+ "name": "BENIN",
+ "rank": 152,
+ "coeff": 0.0,
+ "conf": "CAF",
+ "bg": true,
+ "flag": {
+  "t": "v",
+  "c": [
+   "008c45",
+   "ffd200"
+  ]
+ },
+ "cups": [
+  {
+   "id": "BENC",
+   "name": "BENIN CUP",
+   "short": "BENIN CUP",
+   "venue": "Cotonou Stadium",
+   "cap": 20400
+  }
+ ],
+ "leagues": [
+  {
+   "id": "BEN1",
+   "name": "BENIN DIVISION 1",
+   "short": "DIVISION 1",
+   "tier": 1,
+   "rounds": 2,
+   "down": 2,
+   "fin": {
+    "ticket": 10,
+    "tv": 281250,
+    "tv_spread": 0.2,
+    "run": [
+     3515,
+     0.4
+    ],
+    "prize": [
+     140625,
+     11250
+    ],
+    "wage": 0.3,
+    "value": 0.22,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "COT",
+     "Cotonou Sky",
+     "COTONOU SKY",
+     61,
+     "6cb4e8",
+     "e30613",
+     20400,
+     "Cotonou Stadium"
+    ],
+    [
+     "COD",
+     "Cotonou Red",
+     "COTONOU RED",
+     56,
+     "e30613",
+     "111111",
+     19300,
+     "Cotonou Park"
+    ],
+    [
+     "CON",
+     "Cotonou Maroon",
+     "COTONOU MAR",
+     55,
+     "8b1a3c",
+     "008c45",
+     16600,
+     "Cotonou Ground"
+    ],
+    [
+     "POR",
+     "Porto-Novo Orange",
+     "PORTO-N. ORA",
+     54,
+     "f58220",
+     "ffffff",
+     12100,
+     "Porto-Novo Stadium"
+    ],
+    [
+     "POE",
+     "Porto-Novo Blue",
+     "PORTO. BLUE",
+     53,
+     "0055a4",
+     "111111",
+     17200,
+     "Porto-Novo Ground"
+    ],
+    [
+     "PAY",
+     "Parakou Navy",
+     "PARAKOU NAVY",
+     52,
+     "14215c",
+     "ffffff",
+     15300,
+     "Parakou Park"
+    ],
+    [
+     "POW",
+     "Porto-Novo Yellow",
+     "PORTO-N. YEL",
+     51,
+     "ffd200",
+     "0055a4",
+     11600,
+     "Porto-Novo Park"
+    ],
+    [
+     "PAR",
+     "Parakou Red",
+     "PARAKOU RED",
+     48,
+     "e30613",
+     "111111",
+     14000,
+     "Parakou Stadium"
+    ],
+    [
+     "PAE",
+     "Parakou White",
+     "PARAKOU WHI",
+     48,
+     "ffffff",
+     "e30613",
+     13000,
+     "Parakou Ground"
+    ],
+    [
+     "ABO",
+     "Abomey-Calavi Red",
+     "ABOMEY. RED",
+     48,
+     "e30613",
+     "008c45",
+     14800,
+     "Abomey-Calavi Stadium"
+    ],
+    [
+     "ABY",
+     "Abomey-Calavi Navy",
+     "ABOMEY. NAVY",
+     46,
+     "14215c",
+     "008c45",
+     10300,
+     "Abomey-Calavi Ground"
+    ],
+    [
+     "ABE",
+     "Abomey-Calavi White",
+     "ABOMEY. WHI",
+     45,
+     "ffffff",
+     "111111",
+     12700,
+     "Abomey-Calavi Park"
+    ]
+   ]
+  },
+  {
+   "id": "BEN2",
+   "name": "BENIN DIVISION 2",
+   "short": "DIVISION 2",
+   "tier": 2,
+   "rounds": 3,
+   "up": 2,
+   "fin": {
+    "ticket": 10,
+    "tv": 70312,
+    "tv_spread": 0.2,
+    "run": [
+     937,
+     0.4
+    ],
+    "prize": [
+     35156,
+     2812
+    ],
+    "wage": 0.3,
+    "value": 0.22,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "BOH",
+     "Bohicon",
+     "BOHICON",
+     44,
+     "6cb4e8",
+     "0055a4",
+     12200,
+     "Bohicon Stadium"
+    ],
+    [
+     "DJO",
+     "Djougou",
+     "DJOUGOU",
+     42,
+     "14215c",
+     "0055a4",
+     10500,
+     "Djougou Stadium"
+    ],
+    [
+     "NAT",
+     "Natitingou",
+     "NATITINGOU",
+     39,
+     "ffffff",
+     "0055a4",
+     9400,
+     "Natitingou Stadium"
+    ],
+    [
+     "LOK",
+     "Lokossa",
+     "LOKOSSA",
+     38,
+     "14215c",
+     "008c45",
+     7400,
+     "Lokossa Stadium"
+    ],
+    [
+     "KAN",
+     "Kandi",
+     "KANDI",
+     38,
+     "008c45",
+     "111111",
+     8700,
+     "Kandi Stadium"
+    ],
+    [
+     "OUI",
+     "Ouidah",
+     "OUIDAH",
+     37,
+     "0055a4",
+     "ffd200",
+     5500,
+     "Ouidah Stadium"
+    ],
+    [
+     "AOM",
+     "Abomey",
+     "ABOMEY",
+     36,
+     "8b1a3c",
+     "0055a4",
+     6300,
+     "Abomey Stadium"
+    ],
+    [
+     "MAL",
+     "Malanville",
+     "MALANVILLE",
+     36,
+     "8b1a3c",
+     "e30613",
+     6600,
+     "Malanville Stadium"
+    ],
+    [
+     "SAV",
+     "Savalou",
+     "SAVALOU",
+     35,
+     "ffffff",
+     "0055a4",
+     4400,
+     "Savalou Stadium"
+    ],
+    [
+     "COM",
+     "Come",
+     "COME",
+     34,
+     "008c45",
+     "111111",
+     5300,
+     "Come Stadium"
+    ]
+   ]
+  }
+ ]
+}

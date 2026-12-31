@@ -1,0 +1,240 @@
+{
+ "code": "SAM",
+ "name": "SAMOA",
+ "rank": 244,
+ "coeff": 0.0,
+ "conf": "OFC",
+ "bg": true,
+ "flag": {
+  "t": "h",
+  "c": [
+   "e30613"
+  ],
+  "dot": "14215c"
+ },
+ "cups": [
+  {
+   "id": "SAMC",
+   "name": "SAMOA CUP",
+   "short": "SAMOA CUP",
+   "venue": "Apia Stadium",
+   "cap": 1100
+  }
+ ],
+ "leagues": [
+  {
+   "id": "SAM1",
+   "name": "SAMOA DIVISION 1",
+   "short": "DIVISION 1",
+   "tier": 1,
+   "rounds": 4,
+   "down": 1,
+   "fin": {
+    "ticket": 3,
+    "tv": 13122,
+    "tv_spread": 0.2,
+    "run": [
+     500,
+     0.4
+    ],
+    "prize": [
+     6561,
+     2000
+    ],
+    "wage": 0.3,
+    "value": 0.18,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "API",
+     "Apia Red",
+     "APIA RED",
+     17,
+     "e30613",
+     "111111",
+     1100,
+     "Apia Stadium"
+    ],
+    [
+     "AIA",
+     "Apia Maroon",
+     "APIA MAR",
+     14,
+     "8b1a3c",
+     "0055a4",
+     1000,
+     "Apia Ground"
+    ],
+    [
+     "APN",
+     "Apia Green",
+     "APIA GRE",
+     13,
+     "008c45",
+     "ffd200",
+     800,
+     "Apia Park"
+    ],
+    [
+     "VAE",
+     "Vaitele Blue",
+     "VAITELE BLUE",
+     9,
+     "0055a4",
+     "e30613",
+     800,
+     "Vaitele Ground"
+    ],
+    [
+     "VAI",
+     "Vaitele Sky",
+     "VAITELE SKY",
+     7,
+     "6cb4e8",
+     "ffffff",
+     800,
+     "Vaitele Stadium"
+    ],
+    [
+     "VAK",
+     "Vaitele Black",
+     "VAITELE BLA",
+     6,
+     "111111",
+     "ffffff",
+     800,
+     "Vaitele Park"
+    ],
+    [
+     "FAL",
+     "Faleula Yellow",
+     "FALEULA YEL",
+     3,
+     "ffd200",
+     "e30613",
+     800,
+     "Faleula Stadium"
+    ],
+    [
+     "FAK",
+     "Faleula Black",
+     "FALEULA BLA",
+     3,
+     "111111",
+     "ffd200",
+     800,
+     "Faleula Park"
+    ]
+   ]
+  },
+  {
+   "id": "SAM2",
+   "name": "SAMOA DIVISION 2",
+   "short": "DIVISION 2",
+   "tier": 2,
+   "rounds": 4,
+   "up": 1,
+   "fin": {
+    "ticket": 3,
+    "tv": 3280,
+    "tv_spread": 0.2,
+    "run": [
+     300,
+     0.4
+    ],
+    "prize": [
+     1640,
+     1000
+    ],
+    "wage": 0.3,
+    "value": 0.18,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "SIU",
+     "Siusega Yellow",
+     "SIUSEGA YEL",
+     3,
+     "ffd200",
+     "111111",
+     800,
+     "Siusega Stadium"
+    ],
+    [
+     "SID",
+     "Siusega Red",
+     "SIUSEGA RED",
+     3,
+     "e30613",
+     "0055a4",
+     800,
+     "Siusega Park"
+    ],
+    [
+     "LEU",
+     "Leulumoega",
+     "LEULUMOEGA",
+     3,
+     "0055a4",
+     "008c45",
+     800,
+     "Leulumoega Stadium"
+    ],
+    [
+     "LUF",
+     "Lufilufi",
+     "LUFILUFI",
+     3,
+     "14215c",
+     "111111",
+     800,
+     "Lufilufi Stadium"
+    ],
+    [
+     "SAL",
+     "Salelologa",
+     "SALELOLOGA",
+     3,
+     "111111",
+     "0055a4",
+     800,
+     "Salelologa Stadium"
+    ],
+    [
+     "AFE",
+     "Afega",
+     "AFEGA",
+     3,
+     "e30613",
+     "111111",
+     800,
+     "Afega Stadium"
+    ],
+    [
+     "MAL",
+     "Malie",
+     "MALIE",
+     3,
+     "111111",
+     "ffffff",
+     800,
+     "Malie Stadium"
+    ],
+    [
+     "VAA",
+     "Vailima",
+     "VAILIMA",
+     3,
+     "f58220",
+     "111111",
+     800,
+     "Vailima Stadium"
+    ]
+   ]
+  }
+ ]
+}

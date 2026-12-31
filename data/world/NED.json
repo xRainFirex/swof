@@ -1,0 +1,53 @@
+{
+  "code": "NED", "name": "NETHERLANDS", "rank": 6, "coeff": 64.0,
+  "flag": {"t": "h", "c": ["ae1c28", "ffffff", "21468b"]},
+  "cups": [{"id": "NEDC", "name": "DUTCH CUP", "short": "DUTCH CUP", "venue": "De Kuip", "cap": 51117}],
+  "leagues": [
+    {"id": "NED1", "name": "DUTCH DIVISION 1", "short": "DIVISION 1", "tier": 1, "down": 2,
+     "fin": {"ticket": 28, "tv": 8000000, "tv_spread": 0.4, "run": [30000, 0.4], "prize": [5000000, 500000], "wage": 0.55, "value": 0.75, "com": 1.5, "crowd": 1.0},
+     "clubs": [
+      ["PSV", "Eindhoven Red", "EINDHOVN RED", 84, "ed1c24", "ffffff", 35000, "Eindhoven Stadium"],
+      ["AJA", "Amsterdam", "AMSTERDAM", 84, "ffffff", "d2122e", 55865, "Amsterdam Arena"],
+      ["FEY", "Rotterdam", "ROTTERDAM", 83, "ffffff", "e30613", 51117, "De Kuip"],
+      ["UTR", "Utrecht", "UTRECHT", 72, "e30613", "ffffff", 23750, "Stadion Galgenwaard"],
+      ["AZ", "Alkmaar", "ALKMAAR", 76, "e30613", "ffffff", 19478, "Alkmaar Stadium"],
+      ["TWE", "Enschede", "ENSCHEDE", 74, "e30613", "ffffff", 30205, "Enschede Stadium"],
+      ["GAE", "Deventer", "DEVENTER", 66, "e30613", "ffd500", 10400, "De Adelaarshorst"],
+      ["NEC", "Nijmegen", "NIJMEGEN", 66, "e30613", "00843d", 12500, "Goffertstadion"],
+      ["HEE", "Heerenveen", "HEERENVEEN", 66, "0055a4", "ffffff", 27224, "Heerenveen Stadium"],
+      ["PEC", "Zwolle", "ZWOLLE", 63, "0055a4", "ffffff", 14000, "Zwolle Stadium"],
+      ["FOR", "Sittard", "SITTARD", 63, "ffd500", "00843d", 12500, "Sittard Stadium"],
+      ["SPA", "Spangen", "SPANGEN", 63, "e30613", "ffffff", 11026, "Het Kasteel"],
+      ["GRO", "Groningen", "GRONINGEN", 64, "00843d", "ffffff", 22525, "Euroborg"],
+      ["HER", "Almelo", "ALMELO", 62, "111111", "ffffff", 12080, "Almelo Stadium"],
+      ["NAC", "Breda", "BREDA", 62, "ffd500", "111111", 19000, "Breda Stadium"],
+      ["TEL", "Velsen", "VELSEN", 58, "ffffff", "0055a4", 5000, "Velsen Stadium"],
+      ["VOL", "Volendam", "VOLENDAM", 59, "f37021", "ffffff", 6984, "Volendam Stadium"],
+      ["EXC", "Kralingen", "KRALINGEN", 59, "e30613", "111111", 4500, "Woudestein"]
+    ]},
+    {"id": "NED2", "name": "DUTCH DIVISION 2", "short": "DIVISION 2", "tier": 2, "up": 1, "po": 2,
+     "fin": {"ticket": 12, "tv": 800000, "run": [4000, 0.5], "prize": [200000, 20000], "wage": 0.3, "value": 0.35, "com": 0.5, "crowd": 0.6},
+     "clubs": [
+      ["WII", "Tilburg", "TILBURG", 56, "e30613", "ffffff", 14700, "Tilburg Stadium"],
+      ["RKC", "Waalwijk", "WAALWIJK", 54, "ffd500", "0055a4", 7500, "Waalwijk Stadium"],
+      ["ALM", "Almere", "ALMERE", 54, "e30613", "111111", 4501, "Almere Stadium"],
+      ["CAM", "Leeuwarden", "LEEUWARDEN", 55, "ffd500", "0055a4", 10250, "Leeuwarden Stadium"],
+      ["GRA", "Doetinchem", "DOETINCHEM", 52, "0055a4", "ffffff", 12600, "De Vijverberg"],
+      ["ADO", "The Hague", "THE HAGUE", 54, "ffd500", "00843d", 15000, "The Hague Stadium"],
+      ["ROD", "Kerkrade", "KERKRADE", 52, "ffd500", "111111", 19979, "Kerkrade Stadium"],
+      ["DOR", "Dordrecht", "DORDRECHT", 48, "e30613", "ffffff", 4235, "Dordrecht Stadium"],
+      ["EMM", "Emmen", "EMMEN", 50, "e30613", "ffffff", 8600, "De Oude Meerdijk"],
+      ["HEL", "Helmond", "HELMOND", 46, "e30613", "111111", 4142, "Helmond Stadium"],
+      ["MVV", "Maastricht", "MAASTRICHT", 47, "e30613", "ffffff", 10000, "De Geusselt"],
+      ["TOP", "Oss", "OSS", 46, "e30613", "ffffff", 4560, "Oss Stadium"],
+      ["VVV", "Venlo", "VENLO", 49, "ffd500", "111111", 8000, "De Koel"],
+      ["DBO", "Den Bosch", "DEN BOSCH", 47, "ffffff", "0055a4", 8500, "De Vliert"],
+      ["JAJ", "Amsterdam B", "AMSTERDAM B", 50, "ffffff", "d2122e", 2000, "Sportpark De Toekomst"],
+      ["JPS", "Eindhoven Red B", "EINDHOVN R B", 48, "ed1c24", "ffffff", 2500, "De Herdgang"],
+      ["JAZ", "Alkmaar B", "ALKMAAR B", 47, "e30613", "ffffff", 1500, "Alkmaar Training Ground"],
+      ["JUT", "Utrecht B", "UTRECHT B", 45, "e30613", "ffffff", 1500, "Sportcomplex Zoudenbalch"],
+      ["FCE", "Eindhoven Blue", "EINDHOVN BLU", 46, "0055a4", "ffffff", 4600, "Jan Louwers Stadion"],
+      ["VIT", "Arnhem", "ARNHEM", 52, "ffd500", "111111", 21248, "Arnhem Dome"]
+    ]}
+  ]
+}

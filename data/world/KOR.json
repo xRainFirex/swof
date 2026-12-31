@@ -1,0 +1,23 @@
+{
+  "code": "KOR", "name": "SOUTH KOREA", "rank": 107, "coeff": 0.0, "conf": "AFC",
+  "flag": {"t": "h", "c": ["ffffff"], "dot": "0047a0"},
+  "cups": [{"id": "KORC", "name": "KOREAN CUP", "short": "KOREAN CUP", "venue": "Seoul World Cup Park", "cap": 66704}],
+  "leagues": [
+    {"id": "KOR1", "name": "KOREAN DIVISION 1", "short": "DIVISION 1", "tier": 1, "rounds": 3,
+     "fin": {"ticket": 10, "tv": 1500000, "tv_spread": 0.2, "run": [12000, 0.45], "prize": [1500000, 100000], "wage": 0.3, "value": 0.3, "com": 0.5, "crowd": 0.3},
+     "clubs": [
+      ["JEO", "Jeonju", "JEONJU", 62, "008c45", "ffd200", 42477, "Jeonju Stadium"],
+      ["ULS", "Ulsan", "ULSAN", 61, "0055a4", "ffd200", 37897, "Munsu"],
+      ["SEO", "Seoul", "SEOUL", 60, "e30613", "111111", 66704, "Seoul World Cup Park"],
+      ["POH", "Pohang", "POHANG", 59, "e30613", "111111", 17443, "Steelyard"],
+      ["DAE", "Daejeon", "DAEJEON", 58, "5c2d91", "008c45", 40535, "Daejeon Park"],
+      ["GAN", "Gangwon", "GANGWON", 57, "f58220", "14215c", 20000, "Chuncheon Stadium"],
+      ["GWA", "Gwangju", "GWANGJU", 57, "ffd200", "e30613", 10007, "Gwangju Park"],
+      ["INC", "Incheon", "INCHEON", 57, "0055a4", "111111", 20891, "Sungui"],
+      ["GIM", "Gimcheon", "GIMCHEON", 56, "e30613", "ffffff", 15000, "Gimcheon Stadium"],
+      ["JEJ", "Jeju", "JEJU", 56, "f58220", "111111", 29791, "Seogwipo"],
+      ["ANY", "Anyang", "ANYANG", 55, "5c2d91", "ffffff", 17143, "Anyang Stadium"],
+      ["BUC", "Bucheon", "BUCHEON", 54, "e30613", "111111", 34456, "Bucheon Stadium"]
+    ]}
+  ]
+}

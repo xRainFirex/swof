@@ -1,0 +1,263 @@
+{
+ "code": "SWZ",
+ "name": "ESWATINI",
+ "rank": 223,
+ "coeff": 0.0,
+ "conf": "CAF",
+ "bg": true,
+ "flag": {
+  "t": "h",
+  "c": [
+   "0055a4",
+   "ffd200",
+   "e30613",
+   "ffd200",
+   "0055a4"
+  ]
+ },
+ "cups": [
+  {
+   "id": "SWZC",
+   "name": "ESWATINI CUP",
+   "short": "ESWATINI CUP",
+   "venue": "Mbabane Stadium",
+   "cap": 4100
+  }
+ ],
+ "leagues": [
+  {
+   "id": "SWZ1",
+   "name": "ESWATINI DIVISION 1",
+   "short": "DIVISION 1",
+   "tier": 1,
+   "rounds": 3,
+   "down": 2,
+   "fin": {
+    "ticket": 5,
+    "tv": 39546,
+    "tv_spread": 0.2,
+    "run": [
+     500,
+     0.4
+    ],
+    "prize": [
+     19773,
+     2000
+    ],
+    "wage": 0.3,
+    "value": 0.19,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "MBA",
+     "Mbabane Red",
+     "MBABANE RED",
+     28,
+     "e30613",
+     "ffd200",
+     4100,
+     "Mbabane Stadium"
+    ],
+    [
+     "MBW",
+     "Mbabane Yellow",
+     "MBABANE YEL",
+     25,
+     "ffd200",
+     "111111",
+     2600,
+     "Mbabane Park"
+    ],
+    [
+     "MAN",
+     "Manzini Black",
+     "MANZINI BLA",
+     22,
+     "111111",
+     "ffd200",
+     2400,
+     "Manzini Stadium"
+    ],
+    [
+     "MAE",
+     "Manzini White",
+     "MANZINI WHI",
+     21,
+     "ffffff",
+     "111111",
+     2600,
+     "Manzini Park"
+    ],
+    [
+     "MBN",
+     "Mbabane Maroon",
+     "MBABANE MAR",
+     20,
+     "8b1a3c",
+     "111111",
+     2200,
+     "Mbabane Ground"
+    ],
+    [
+     "MAW",
+     "Manzini Yellow",
+     "MANZINI YEL",
+     16,
+     "ffd200",
+     "0055a4",
+     1200,
+     "Manzini Ground"
+    ],
+    [
+     "LOB",
+     "Lobamba Green",
+     "LOBAMBA GRE",
+     16,
+     "008c45",
+     "ffd200",
+     1400,
+     "Lobamba Stadium"
+    ],
+    [
+     "LOW",
+     "Lobamba Yellow",
+     "LOBAMBA YEL",
+     15,
+     "ffd200",
+     "111111",
+     900,
+     "Lobamba Park"
+    ],
+    [
+     "LOE",
+     "Lobamba White",
+     "LOBAMBA WHI",
+     13,
+     "ffffff",
+     "0055a4",
+     900,
+     "Lobamba Ground"
+    ],
+    [
+     "SIT",
+     "Siteki Blue",
+     "SITEKI BLUE",
+     13,
+     "0055a4",
+     "e30613",
+     800,
+     "Siteki Stadium"
+    ]
+   ]
+  },
+  {
+   "id": "SWZ2",
+   "name": "ESWATINI DIVISION 2",
+   "short": "DIVISION 2",
+   "tier": 2,
+   "rounds": 4,
+   "up": 2,
+   "fin": {
+    "ticket": 5,
+    "tv": 9886,
+    "tv_spread": 0.2,
+    "run": [
+     300,
+     0.4
+    ],
+    "prize": [
+     4943,
+     1000
+    ],
+    "wage": 0.3,
+    "value": 0.19,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "SIE",
+     "Siteki White",
+     "SITEKI WHI",
+     12,
+     "ffffff",
+     "111111",
+     900,
+     "Siteki Park"
+    ],
+    [
+     "PIG",
+     "Piggs Peak",
+     "PIGGS PEAK",
+     10,
+     "ffffff",
+     "e30613",
+     800,
+     "Piggs Peak Stadium"
+    ],
+    [
+     "SIN",
+     "Siteki Green",
+     "SITEKI GRE",
+     9,
+     "008c45",
+     "111111",
+     800,
+     "Siteki Ground"
+    ],
+    [
+     "NHL",
+     "Nhlangano",
+     "NHLANGANO",
+     6,
+     "008c45",
+     "e30613",
+     800,
+     "Nhlangano Stadium"
+    ],
+    [
+     "BIG",
+     "Big Bend",
+     "BIG BEND",
+     5,
+     "8b1a3c",
+     "0055a4",
+     800,
+     "Big Bend Stadium"
+    ],
+    [
+     "MAT",
+     "Matsapha",
+     "MATSAPHA",
+     3,
+     "ffffff",
+     "008c45",
+     800,
+     "Matsapha Stadium"
+    ],
+    [
+     "HLA",
+     "Hlathikulu",
+     "HLATHIKULU",
+     3,
+     "8b1a3c",
+     "ffffff",
+     800,
+     "Hlathikulu Stadium"
+    ],
+    [
+     "SIM",
+     "Simunye",
+     "SIMUNYE",
+     3,
+     "ffd200",
+     "0055a4",
+     800,
+     "Simunye Stadium"
+    ]
+   ]
+  }
+ ]
+}

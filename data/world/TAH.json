@@ -1,0 +1,261 @@
+{
+ "code": "TAH",
+ "name": "TAHITI",
+ "rank": 216,
+ "coeff": 0.0,
+ "conf": "OFC",
+ "bg": true,
+ "flag": {
+  "t": "h",
+  "c": [
+   "e30613",
+   "ffffff",
+   "e30613"
+  ]
+ },
+ "cups": [
+  {
+   "id": "TAHC",
+   "name": "TAHITI CUP",
+   "short": "TAHITI CUP",
+   "venue": "Papeete Stadium",
+   "cap": 3600
+  }
+ ],
+ "leagues": [
+  {
+   "id": "TAH1",
+   "name": "TAHITI DIVISION 1",
+   "short": "DIVISION 1",
+   "tier": 1,
+   "rounds": 3,
+   "down": 2,
+   "fin": {
+    "ticket": 5,
+    "tv": 49391,
+    "tv_spread": 0.2,
+    "run": [
+     617,
+     0.4
+    ],
+    "prize": [
+     24695,
+     2000
+    ],
+    "wage": 0.3,
+    "value": 0.19,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "PAP",
+     "Papeete Red",
+     "PAPEETE RED",
+     27,
+     "e30613",
+     "ffd200",
+     3600,
+     "Papeete Stadium"
+    ],
+    [
+     "PAE",
+     "Papeete Blue",
+     "PAPEETE BLUE",
+     27,
+     "0055a4",
+     "ffd200",
+     4700,
+     "Papeete Park"
+    ],
+    [
+     "PAW",
+     "Papeete Yellow",
+     "PAPEETE YEL",
+     27,
+     "ffd200",
+     "e30613",
+     4500,
+     "Papeete Ground"
+    ],
+    [
+     "FAA",
+     "Faaa White",
+     "FAAA WHI",
+     26,
+     "ffffff",
+     "111111",
+     3700,
+     "Faaa Stadium"
+    ],
+    [
+     "FAY",
+     "Faaa Sky",
+     "FAAA SKY",
+     25,
+     "6cb4e8",
+     "ffffff",
+     3600,
+     "Faaa Park"
+    ],
+    [
+     "FAE",
+     "Faaa Blue",
+     "FAAA BLUE",
+     21,
+     "0055a4",
+     "111111",
+     1800,
+     "Faaa Ground"
+    ],
+    [
+     "PUE",
+     "Punaauia Orange",
+     "PUNAAUIA ORA",
+     21,
+     "f58220",
+     "ffd200",
+     2100,
+     "Punaauia Park"
+    ],
+    [
+     "PUN",
+     "Punaauia Maroon",
+     "PUNAAUIA MAR",
+     18,
+     "8b1a3c",
+     "ffd200",
+     1300,
+     "Punaauia Stadium"
+    ],
+    [
+     "PIE",
+     "Pirae Orange",
+     "PIRAE ORA",
+     18,
+     "f58220",
+     "ffffff",
+     1700,
+     "Pirae Park"
+    ],
+    [
+     "PIR",
+     "Pirae Blue",
+     "PIRAE BLUE",
+     16,
+     "0055a4",
+     "ffd200",
+     1600,
+     "Pirae Stadium"
+    ]
+   ]
+  },
+  {
+   "id": "TAH2",
+   "name": "TAHITI DIVISION 2",
+   "short": "DIVISION 2",
+   "tier": 2,
+   "rounds": 4,
+   "up": 2,
+   "fin": {
+    "ticket": 5,
+    "tv": 12347,
+    "tv_spread": 0.2,
+    "run": [
+     300,
+     0.4
+    ],
+    "prize": [
+     6173,
+     1000
+    ],
+    "wage": 0.3,
+    "value": 0.19,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "ARU",
+     "Arue",
+     "ARUE",
+     14,
+     "ffffff",
+     "0055a4",
+     1200,
+     "Arue Stadium"
+    ],
+    [
+     "MAH",
+     "Mahina",
+     "MAHINA",
+     11,
+     "ffd200",
+     "e30613",
+     800,
+     "Mahina Stadium"
+    ],
+    [
+     "PPA",
+     "Papara",
+     "PAPARA",
+     11,
+     "008c45",
+     "ffffff",
+     800,
+     "Papara Stadium"
+    ],
+    [
+     "PAA",
+     "Paea",
+     "PAEA",
+     10,
+     "6cb4e8",
+     "0055a4",
+     800,
+     "Paea Stadium"
+    ],
+    [
+     "TAR",
+     "Taravao",
+     "TARAVAO",
+     6,
+     "14215c",
+     "008c45",
+     800,
+     "Taravao Stadium"
+    ],
+    [
+     "MOO",
+     "Moorea",
+     "MOOREA",
+     6,
+     "ffd200",
+     "ffffff",
+     800,
+     "Moorea Stadium"
+    ],
+    [
+     "BOR",
+     "Bora Bora",
+     "BORA BORA",
+     5,
+     "6cb4e8",
+     "0055a4",
+     800,
+     "Bora Bora Stadium"
+    ],
+    [
+     "RAI",
+     "Raiatea",
+     "RAIATEA",
+     3,
+     "ffffff",
+     "008c45",
+     800,
+     "Raiatea Stadium"
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,261 @@
+{
+ "code": "BRB",
+ "name": "BARBADOS",
+ "rank": 218,
+ "coeff": 0.0,
+ "conf": "CONCACAF",
+ "bg": true,
+ "flag": {
+  "t": "v",
+  "c": [
+   "0055a4",
+   "ffd200",
+   "0055a4"
+  ]
+ },
+ "cups": [
+  {
+   "id": "BRBC",
+   "name": "BARBADOS CUP",
+   "short": "BARBADOS CUP",
+   "venue": "Bridgetown Stadium",
+   "cap": 4200
+  }
+ ],
+ "leagues": [
+  {
+   "id": "BRB1",
+   "name": "BARBADOS DIVISION 1",
+   "short": "DIVISION 1",
+   "tier": 1,
+   "rounds": 3,
+   "down": 2,
+   "fin": {
+    "ticket": 5,
+    "tv": 39546,
+    "tv_spread": 0.2,
+    "run": [
+     500,
+     0.4
+    ],
+    "prize": [
+     19773,
+     2000
+    ],
+    "wage": 0.3,
+    "value": 0.19,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "BRI",
+     "Bridgetown Red",
+     "BRIDGET. RED",
+     28,
+     "e30613",
+     "111111",
+     4200,
+     "Bridgetown Stadium"
+    ],
+    [
+     "BRE",
+     "Bridgetown Orange",
+     "BRIDGET. ORA",
+     27,
+     "f58220",
+     "e30613",
+     3100,
+     "Bridgetown Park"
+    ],
+    [
+     "SPE",
+     "Speightstown Blue",
+     "SPEIGH. BLUE",
+     24,
+     "0055a4",
+     "111111",
+     3400,
+     "Speightstown Stadium"
+    ],
+    [
+     "BRK",
+     "Bridgetown Black",
+     "BRIDGET. BLA",
+     23,
+     "111111",
+     "e30613",
+     2500,
+     "Bridgetown Ground"
+    ],
+    [
+     "SPN",
+     "Speightstown Green",
+     "SPEIGHT. GRE",
+     22,
+     "008c45",
+     "ffffff",
+     2200,
+     "Speightstown Park"
+    ],
+    [
+     "SPY",
+     "Speightstown Sky",
+     "SPEIGHT. SKY",
+     20,
+     "6cb4e8",
+     "0055a4",
+     1900,
+     "Speightstown Ground"
+    ],
+    [
+     "OIS",
+     "Oistins Maroon",
+     "OISTINS MAR",
+     19,
+     "8b1a3c",
+     "e30613",
+     1700,
+     "Oistins Stadium"
+    ],
+    [
+     "OIY",
+     "Oistins Sky",
+     "OISTINS SKY",
+     16,
+     "6cb4e8",
+     "ffd200",
+     1500,
+     "Oistins Ground"
+    ],
+    [
+     "OIE",
+     "Oistins White",
+     "OISTINS WHI",
+     15,
+     "ffffff",
+     "e30613",
+     1300,
+     "Oistins Park"
+    ],
+    [
+     "HOL",
+     "Holetown Black",
+     "HOLETOWN BLA",
+     14,
+     "111111",
+     "008c45",
+     1200,
+     "Holetown Stadium"
+    ]
+   ]
+  },
+  {
+   "id": "BRB2",
+   "name": "BARBADOS DIVISION 2",
+   "short": "DIVISION 2",
+   "tier": 2,
+   "rounds": 4,
+   "up": 2,
+   "fin": {
+    "ticket": 5,
+    "tv": 9886,
+    "tv_spread": 0.2,
+    "run": [
+     300,
+     0.4
+    ],
+    "prize": [
+     4943,
+     1000
+    ],
+    "wage": 0.3,
+    "value": 0.19,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "BAT",
+     "Bathsheba",
+     "BATHSHEBA",
+     10,
+     "ffd200",
+     "0055a4",
+     800,
+     "Bathsheba Stadium"
+    ],
+    [
+     "HOW",
+     "Holetown Yellow",
+     "HOLETOWN YEL",
+     9,
+     "ffd200",
+     "111111",
+     800,
+     "Holetown Park"
+    ],
+    [
+     "SIX",
+     "Six Cross Roads",
+     "SIX CROSS R.",
+     7,
+     "6cb4e8",
+     "ffd200",
+     800,
+     "Six Cross Roads Stadium"
+    ],
+    [
+     "HOD",
+     "Holetown Red",
+     "HOLETOWN RED",
+     6,
+     "e30613",
+     "ffd200",
+     800,
+     "Holetown Ground"
+    ],
+    [
+     "WAR",
+     "Warrens",
+     "WARRENS",
+     6,
+     "6cb4e8",
+     "e30613",
+     800,
+     "Warrens Stadium"
+    ],
+    [
+     "STP",
+     "St Philip",
+     "ST PHILIP",
+     3,
+     "ffffff",
+     "e30613",
+     800,
+     "St Philip Stadium"
+    ],
+    [
+     "CHR",
+     "Christ Church",
+     "CHRIST CHUR.",
+     3,
+     "14215c",
+     "ffffff",
+     800,
+     "Christ Church Stadium"
+    ],
+    [
+     "STL",
+     "St Lucy",
+     "ST LUCY",
+     3,
+     "008c45",
+     "e30613",
+     800,
+     "St Lucy Stadium"
+    ]
+   ]
+  }
+ ]
+}

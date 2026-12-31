@@ -1,0 +1,300 @@
+{
+ "code": "FIJ",
+ "name": "FIJI",
+ "rank": 209,
+ "coeff": 0.0,
+ "conf": "OFC",
+ "bg": true,
+ "flag": {
+  "t": "h",
+  "c": [
+   "6cb4e8"
+  ],
+  "dot": "e30613"
+ },
+ "cups": [
+  {
+   "id": "FIJC",
+   "name": "FIJI CUP",
+   "short": "FIJI CUP",
+   "venue": "Suva Stadium",
+   "cap": 3700
+  }
+ ],
+ "leagues": [
+  {
+   "id": "FIJ1",
+   "name": "FIJI DIVISION 1",
+   "short": "DIVISION 1",
+   "tier": 1,
+   "rounds": 2,
+   "down": 2,
+   "fin": {
+    "ticket": 6,
+    "tv": 60750,
+    "tv_spread": 0.2,
+    "run": [
+     759,
+     0.4
+    ],
+    "prize": [
+     30375,
+     2430
+    ],
+    "wage": 0.3,
+    "value": 0.2,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "SUV",
+     "Suva Orange",
+     "SUVA ORA",
+     29,
+     "f58220",
+     "ffffff",
+     3700,
+     "Suva Stadium"
+    ],
+    [
+     "SUE",
+     "Suva Blue",
+     "SUVA BLUE",
+     29,
+     "0055a4",
+     "111111",
+     4300,
+     "Suva Park"
+    ],
+    [
+     "SUK",
+     "Suva Black",
+     "SUVA BLA",
+     28,
+     "111111",
+     "0055a4",
+     4400,
+     "Suva Ground"
+    ],
+    [
+     "LAY",
+     "Lautoka Navy",
+     "LAUTOKA NAVY",
+     28,
+     "14215c",
+     "e30613",
+     5000,
+     "Lautoka Park"
+    ],
+    [
+     "SUD",
+     "Suva Red",
+     "SUVA RED",
+     27,
+     "e30613",
+     "ffd200",
+     2600,
+     "Suva Arena"
+    ],
+    [
+     "LAU",
+     "Lautoka White",
+     "LAUTOKA WHI",
+     24,
+     "ffffff",
+     "ffd200",
+     2200,
+     "Lautoka Stadium"
+    ],
+    [
+     "LUT",
+     "Lautoka Sky",
+     "LAUTOKA SKY",
+     24,
+     "6cb4e8",
+     "ffd200",
+     3100,
+     "Lautoka Ground"
+    ],
+    [
+     "LAN",
+     "Lautoka Maroon",
+     "LAUTOKA MAR",
+     23,
+     "8b1a3c",
+     "ffd200",
+     2500,
+     "Lautoka Arena"
+    ],
+    [
+     "NAE",
+     "Nadi Orange",
+     "NADI ORA",
+     23,
+     "f58220",
+     "008c45",
+     2300,
+     "Nadi Park"
+    ],
+    [
+     "NAD",
+     "Nadi Blue",
+     "NADI BLUE",
+     20,
+     "0055a4",
+     "ffffff",
+     2500,
+     "Nadi Stadium"
+    ],
+    [
+     "NAY",
+     "Nadi Navy",
+     "NADI NAVY",
+     20,
+     "14215c",
+     "e30613",
+     1800,
+     "Nadi Ground"
+    ],
+    [
+     "LAB",
+     "Labasa Green",
+     "LABASA GRE",
+     19,
+     "008c45",
+     "e30613",
+     1800,
+     "Labasa Stadium"
+    ]
+   ]
+  },
+  {
+   "id": "FIJ2",
+   "name": "FIJI DIVISION 2",
+   "short": "DIVISION 2",
+   "tier": 2,
+   "rounds": 3,
+   "up": 2,
+   "fin": {
+    "ticket": 6,
+    "tv": 15187,
+    "tv_spread": 0.2,
+    "run": [
+     300,
+     0.4
+    ],
+    "prize": [
+     7593,
+     1000
+    ],
+    "wage": 0.3,
+    "value": 0.2,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "LAE",
+     "Labasa Orange",
+     "LABASA ORA",
+     17,
+     "f58220",
+     "e30613",
+     1100,
+     "Labasa Park"
+    ],
+    [
+     "LBA",
+     "Labasa Navy",
+     "LABASA NAVY",
+     14,
+     "14215c",
+     "ffd200",
+     900,
+     "Labasa Ground"
+    ],
+    [
+     "BAA",
+     "Ba",
+     "BA",
+     14,
+     "ffd200",
+     "0055a4",
+     1000,
+     "Ba Stadium"
+    ],
+    [
+     "REW",
+     "Rewa",
+     "REWA",
+     14,
+     "14215c",
+     "ffffff",
+     900,
+     "Rewa Stadium"
+    ],
+    [
+     "NAU",
+     "Nausori",
+     "NAUSORI",
+     12,
+     "6cb4e8",
+     "ffffff",
+     800,
+     "Nausori Stadium"
+    ],
+    [
+     "SAV",
+     "Savusavu",
+     "SAVUSAVU",
+     11,
+     "ffd200",
+     "0055a4",
+     800,
+     "Savusavu Stadium"
+    ],
+    [
+     "TAV",
+     "Tavua",
+     "TAVUA",
+     9,
+     "e30613",
+     "008c45",
+     800,
+     "Tavua Stadium"
+    ],
+    [
+     "NAV",
+     "Navua",
+     "NAVUA",
+     7,
+     "ffd200",
+     "e30613",
+     800,
+     "Navua Stadium"
+    ],
+    [
+     "SIG",
+     "Sigatoka",
+     "SIGATOKA",
+     7,
+     "14215c",
+     "0055a4",
+     800,
+     "Sigatoka Stadium"
+    ],
+    [
+     "RAK",
+     "Rakiraki",
+     "RAKIRAKI",
+     4,
+     "008c45",
+     "e30613",
+     800,
+     "Rakiraki Stadium"
+    ]
+   ]
+  }
+ ]
+}

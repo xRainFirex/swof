@@ -1,0 +1,240 @@
+{
+ "code": "AIA",
+ "name": "ANGUILLA",
+ "rank": 256,
+ "coeff": 0.0,
+ "conf": "CONCACAF",
+ "bg": true,
+ "flag": {
+  "t": "h",
+  "c": [
+   "14215c"
+  ],
+  "dot": "f58220"
+ },
+ "cups": [
+  {
+   "id": "AIAC",
+   "name": "ANGUILLA CUP",
+   "short": "ANGUILLA CUP",
+   "venue": "The Valley Stadium",
+   "cap": 800
+  }
+ ],
+ "leagues": [
+  {
+   "id": "AIA1",
+   "name": "ANGUILLA DIVISION 1",
+   "short": "DIVISION 1",
+   "tier": 1,
+   "rounds": 4,
+   "down": 1,
+   "fin": {
+    "ticket": 2,
+    "tv": 2250,
+    "tv_spread": 0.2,
+    "run": [
+     500,
+     0.4
+    ],
+    "prize": [
+     1125,
+     2000
+    ],
+    "wage": 0.3,
+    "value": 0.16,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "THE",
+     "The Valley Orange",
+     "THE VAL. ORA",
+     6,
+     "f58220",
+     "008c45",
+     800,
+     "The Valley Stadium"
+    ],
+    [
+     "THN",
+     "The Valley Maroon",
+     "THE VAL. MAR",
+     4,
+     "8b1a3c",
+     "e30613",
+     800,
+     "The Valley Park"
+    ],
+    [
+     "THW",
+     "The Valley Yellow",
+     "THE VAL. YEL",
+     3,
+     "ffd200",
+     "008c45",
+     800,
+     "The Valley Ground"
+    ],
+    [
+     "NOR",
+     "North Hill Blue",
+     "NORTH. BLUE",
+     3,
+     "0055a4",
+     "ffffff",
+     800,
+     "North Hill Stadium"
+    ],
+    [
+     "NOW",
+     "North Hill Yellow",
+     "NORTH H. YEL",
+     3,
+     "ffd200",
+     "ffffff",
+     800,
+     "North Hill Park"
+    ],
+    [
+     "NOE",
+     "North Hill Orange",
+     "NORTH H. ORA",
+     3,
+     "f58220",
+     "0055a4",
+     800,
+     "North Hill Ground"
+    ],
+    [
+     "SAN",
+     "Sandy Ground Black",
+     "SANDY G. BLA",
+     3,
+     "111111",
+     "ffd200",
+     800,
+     "Sandy Ground Stadium"
+    ],
+    [
+     "SAW",
+     "Sandy Ground Yellow",
+     "SANDY G. YEL",
+     3,
+     "ffd200",
+     "008c45",
+     800,
+     "Sandy Ground Park"
+    ]
+   ]
+  },
+  {
+   "id": "AIA2",
+   "name": "ANGUILLA DIVISION 2",
+   "short": "DIVISION 2",
+   "tier": 2,
+   "rounds": 4,
+   "up": 1,
+   "fin": {
+    "ticket": 2,
+    "tv": 562,
+    "tv_spread": 0.2,
+    "run": [
+     300,
+     0.4
+    ],
+    "prize": [
+     281,
+     1000
+    ],
+    "wage": 0.3,
+    "value": 0.16,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "ISL",
+     "Island Harbour Black",
+     "ISLAND. BLA",
+     3,
+     "111111",
+     "ffffff",
+     800,
+     "Island Harbour Stadium"
+    ],
+    [
+     "ISE",
+     "Island Harbour Blue",
+     "ISLAND. BLUE",
+     3,
+     "0055a4",
+     "ffffff",
+     800,
+     "Island Harbour Park"
+    ],
+    [
+     "BLO",
+     "Blowing Point",
+     "BLOWING POI.",
+     3,
+     "8b1a3c",
+     "0055a4",
+     800,
+     "Blowing Point Stadium"
+    ],
+    [
+     "EAS",
+     "East End",
+     "EAST END",
+     3,
+     "6cb4e8",
+     "0055a4",
+     800,
+     "East End Stadium"
+    ],
+    [
+     "WES",
+     "West End",
+     "WEST END",
+     3,
+     "008c45",
+     "0055a4",
+     800,
+     "West End Stadium"
+    ],
+    [
+     "STO",
+     "Stoney Ground",
+     "STONEY GROU.",
+     3,
+     "0055a4",
+     "111111",
+     800,
+     "Stoney Ground Stadium"
+    ],
+    [
+     "SOU",
+     "South Hill",
+     "SOUTH HILL",
+     3,
+     "ffffff",
+     "111111",
+     800,
+     "South Hill Stadium"
+    ],
+    [
+     "GEO",
+     "George Hill",
+     "GEORGE HILL",
+     3,
+     "6cb4e8",
+     "e30613",
+     800,
+     "George Hill Stadium"
+    ]
+   ]
+  }
+ ]
+}

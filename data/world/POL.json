@@ -1,0 +1,51 @@
+{
+  "code": "POL", "name": "POLAND", "rank": 13, "coeff": 37.1,
+  "flag": {"t": "h", "c": ["ffffff", "dc143c"]},
+  "cups": [{"id": "POLC", "name": "POLISH CUP", "short": "POLISH CUP", "venue": "Warsaw National Stadium", "cap": 58580}],
+  "leagues": [
+    {"id": "POL1", "name": "POLISH DIVISION 1", "short": "DIVISION 1", "tier": 1, "down": 3,
+     "fin": {"ticket": 12, "tv": 4000000, "run": [12000, 0.45], "prize": [2000000, 150000], "wage": 0.4, "value": 0.5, "com": 0.9, "crowd": 0.8},
+     "clubs": [
+      ["LPO", "Poznan Blue", "POZNAN BLUE", 67, "0055a4", "ffffff", 42837, "Bulgarska"],
+      ["RAK", "Czestochowa", "CZESTOCHOWA", 64, "e30613", "0055a4", 5500, "Czestochowa Stadium"],
+      ["JAG", "Bialystok", "BIALYSTOK", 64, "ffd200", "e30613", 22372, "Stadion Miejski Bialystok"],
+      ["POG", "Szczecin", "SZCZECIN", 62, "0055a4", "8b1a3c", 21163, "Stadion Miejski Szczecin"],
+      ["LEG", "Warsaw", "WARSAW", 68, "ffffff", "008c45", 31103, "Lazienkowska"],
+      ["GOR", "Zabrze", "ZABRZE", 60, "ffffff", "0055a4", 24563, "Stadion im. Ernesta Pohla"],
+      ["CRA", "Krakow", "KRAKOW", 58, "e30613", "ffffff", 15016, "Stadion im. Jozefa Pilsudskiego"],
+      ["GKS", "Katowice", "KATOWICE", 56, "ffd200", "008c45", 15048, "Arena Katowice"],
+      ["MOT", "Lublin", "LUBLIN", 56, "ffd200", "0055a4", 15247, "Arena Lublin"],
+      ["PIA", "Gliwice", "GLIWICE", 57, "0055a4", "e30613", 10037, "Stadion Miejski Gliwice"],
+      ["KOR", "Kielce", "KIELCE", 56, "ffd200", "e30613", 15550, "Kielce Arena"],
+      ["RAD", "Radom", "RADOM", 55, "008c45", "ffffff", 8840, "Stadion Miejski Radom"],
+      ["WID", "Lodz Red", "LODZ RED", 58, "e30613", "ffffff", 18018, "Stadion Widzewa"],
+      ["ZAG", "Lubin", "LUBIN", 56, "f37021", "008c45", 16068, "Lubin Arena"],
+      ["LGD", "Gdansk", "GDANSK", 56, "008c45", "ffffff", 41620, "Gdansk Arena"],
+      ["ARK", "Gdynia", "GDYNIA", 54, "ffd200", "0055a4", 15139, "Stadion Miejski Gdynia"],
+      ["WPL", "Plock", "PLOCK", 54, "0055a4", "ffffff", 12798, "Plock Stadium"],
+      ["TER", "Niecieza", "NIECIEZA", 53, "f37021", "111111", 4666, "Niecieza Stadium"]
+    ]},
+    {"id": "POL2", "name": "POLISH DIVISION 2", "short": "DIVISION 2", "tier": 2, "up": 2, "po": 4,
+     "fin": {"ticket": 6, "tv": 500000, "run": [3000, 0.5], "prize": [100000, 10000], "wage": 0.2, "value": 0.25, "com": 0.35, "crowd": 0.5},
+     "clubs": [
+      ["WIS", "Krakow Red", "KRAKOW RED", 56, "e30613", "ffffff", 33130, "Stadion Miejski Wisly"],
+      ["SLA", "Wroclaw", "WROCLAW", 55, "008c45", "ffffff", 42771, "Wroclaw Arena"],
+      ["PUS", "Niepolomice", "NIEPOLOMICE", 48, "008c45", "111111", 2118, "Stadion Puszczy"],
+      ["STM", "Mielec", "MIELEC", 50, "0055a4", "ffffff", 6864, "Stadion Miejski Mielec"],
+      ["RUC", "Chorzow", "CHORZOW", 50, "0055a4", "ffffff", 9300, "Stadion Ruchu"],
+      ["MIE", "Legnica", "LEGNICA", 48, "008c45", "0055a4", 6244, "Stadion Miejski Legnica"],
+      ["POW", "Warsaw Black", "WARSAW BLACK", 46, "111111", "ffffff", 7150, "Stadion Polonii"],
+      ["GLE", "Leczna", "LECZNA", 45, "008c45", "111111", 7464, "Stadion Gornika"],
+      ["ODR", "Opole", "OPOLE", 46, "0055a4", "e30613", 4700, "Stadion Odry"],
+      ["ZNI", "Pruszkow", "PRUSZKOW", 42, "e30613", "ffffff", 2000, "Stadion Znicza"],
+      ["STR", "Rzeszow", "RZESZOW", 44, "0055a4", "ffffff", 12000, "Stadion Miejski Rzeszow"],
+      ["LKS", "Lodz", "LODZ", 48, "e30613", "ffffff", 18029, "Stadion LKS"],
+      ["PGR", "Grodzisk", "GRODZISK", 42, "0055a4", "ffffff", 2000, "Stadion Miejski"],
+      ["CHR", "Glogow", "GLOGOW", 43, "f37021", "111111", 2800, "Stadion Chrobrego"],
+      ["WIE", "Nowa Huta", "NOWA HUTA", 46, "ffd200", "111111", 2000, "Stadion Wieczystej"],
+      ["POB", "Bytom", "BYTOM", 42, "0055a4", "e30613", 5500, "Stadion Polonii Bytom"],
+      ["TYC", "Tychy", "TYCHY", 44, "008c45", "e30613", 15150, "Stadion Miejski Tychy"],
+      ["WAR", "Poznan Green", "POZNAN GREEN", 44, "008c45", "ffffff", 4000, "Stadion Warty"]
+    ]}
+  ]
+}

@@ -1,0 +1,361 @@
+{
+ "code": "GUA",
+ "name": "GUATEMALA",
+ "rank": 148,
+ "coeff": 0.0,
+ "conf": "CONCACAF",
+ "bg": true,
+ "flag": {
+  "t": "v",
+  "c": [
+   "6cb4e8",
+   "ffffff",
+   "6cb4e8"
+  ]
+ },
+ "cups": [
+  {
+   "id": "GUAC",
+   "name": "GUATEMALA CUP",
+   "short": "GUATEMALA CU",
+   "venue": "Guatemala City Stadium",
+   "cap": 24800
+  }
+ ],
+ "leagues": [
+  {
+   "id": "GUA1",
+   "name": "GUATEMALA DIVISION 1",
+   "short": "DIVISION 1",
+   "tier": 1,
+   "rounds": 2,
+   "down": 2,
+   "fin": {
+    "ticket": 10,
+    "tv": 281250,
+    "tv_spread": 0.2,
+    "run": [
+     3515,
+     0.4
+    ],
+    "prize": [
+     140625,
+     11250
+    ],
+    "wage": 0.3,
+    "value": 0.22,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "GUA",
+     "Guatemala City Yellow",
+     "GUATEMA. YEL",
+     60,
+     "ffd200",
+     "ffffff",
+     24800,
+     "Guatemala City Stadium"
+    ],
+    [
+     "GUN",
+     "Guatemala City Maroon",
+     "GUATEMA. MAR",
+     59,
+     "8b1a3c",
+     "111111",
+     25500,
+     "Guatemala City Park"
+    ],
+    [
+     "GAT",
+     "Guatemala City Green",
+     "GUATEMA. GRE",
+     57,
+     "008c45",
+     "ffd200",
+     31300,
+     "Guatemala City Ground"
+    ],
+    [
+     "QUE",
+     "Quetzaltenango Black",
+     "QUETZAL. BLA",
+     56,
+     "111111",
+     "0055a4",
+     31400,
+     "Quetzaltenango Stadium"
+    ],
+    [
+     "QUY",
+     "Quetzaltenango Sky",
+     "QUETZAL. SKY",
+     56,
+     "6cb4e8",
+     "111111",
+     20900,
+     "Quetzaltenango Park"
+    ],
+    [
+     "GUK",
+     "Guatemala City Black",
+     "GUATEMA. BLA",
+     53,
+     "111111",
+     "0055a4",
+     18900,
+     "Guatemala City Arena"
+    ],
+    [
+     "QUN",
+     "Quetzaltenango Green",
+     "QUETZAL. GRE",
+     53,
+     "008c45",
+     "0055a4",
+     24500,
+     "Quetzaltenango Ground"
+    ],
+    [
+     "QET",
+     "Quetzaltenango Maroon",
+     "QUETZAL. MAR",
+     52,
+     "8b1a3c",
+     "0055a4",
+     28500,
+     "Quetzaltenango Arena"
+    ],
+    [
+     "ESC",
+     "Escuintla Blue",
+     "ESCUIN. BLUE",
+     51,
+     "0055a4",
+     "ffd200",
+     19000,
+     "Escuintla Stadium"
+    ],
+    [
+     "ESY",
+     "Escuintla Navy",
+     "ESCUIN. NAVY",
+     50,
+     "14215c",
+     "111111",
+     24700,
+     "Escuintla Park"
+    ],
+    [
+     "ESN",
+     "Escuintla Maroon",
+     "ESCUINT. MAR",
+     46,
+     "8b1a3c",
+     "111111",
+     24500,
+     "Escuintla Ground"
+    ],
+    [
+     "MIY",
+     "Mixco Sky",
+     "MIXCO SKY",
+     46,
+     "6cb4e8",
+     "111111",
+     21900,
+     "Mixco Ground"
+    ],
+    [
+     "ESE",
+     "Escuintla White",
+     "ESCUINT. WHI",
+     45,
+     "ffffff",
+     "111111",
+     14800,
+     "Escuintla Arena"
+    ],
+    [
+     "MIX",
+     "Mixco Maroon",
+     "MIXCO MAR",
+     45,
+     "8b1a3c",
+     "ffffff",
+     19700,
+     "Mixco Stadium"
+    ]
+   ]
+  },
+  {
+   "id": "GUA2",
+   "name": "GUATEMALA DIVISION 2",
+   "short": "DIVISION 2",
+   "tier": 2,
+   "rounds": 2,
+   "up": 2,
+   "fin": {
+    "ticket": 10,
+    "tv": 70312,
+    "tv_spread": 0.2,
+    "run": [
+     937,
+     0.4
+    ],
+    "prize": [
+     35156,
+     2812
+    ],
+    "wage": 0.3,
+    "value": 0.22,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "VIL",
+     "Villa Nueva",
+     "VILLA NUEVA",
+     45,
+     "ffd200",
+     "008c45",
+     22400,
+     "Villa Nueva Stadium"
+    ],
+    [
+     "MIE",
+     "Mixco Orange",
+     "MIXCO ORA",
+     44,
+     "f58220",
+     "e30613",
+     14600,
+     "Mixco Park"
+    ],
+    [
+     "COB",
+     "Coban",
+     "COBAN",
+     42,
+     "0055a4",
+     "ffd200",
+     12100,
+     "Coban Stadium"
+    ],
+    [
+     "MXC",
+     "Mixco Navy",
+     "MIXCO NAVY",
+     41,
+     "14215c",
+     "e30613",
+     11300,
+     "Mixco Arena"
+    ],
+    [
+     "MAZ",
+     "Mazatenango",
+     "MAZATENANGO",
+     40,
+     "14215c",
+     "ffd200",
+     10800,
+     "Mazatenango Stadium"
+    ],
+    [
+     "CHI",
+     "Chimaltenango",
+     "CHIMALTENAN.",
+     40,
+     "14215c",
+     "e30613",
+     13400,
+     "Chimaltenango Stadium"
+    ],
+    [
+     "HUE",
+     "Huehuetenango",
+     "HUEHUETENAN.",
+     38,
+     "f58220",
+     "008c45",
+     13900,
+     "Huehuetenango Stadium"
+    ],
+    [
+     "PUE",
+     "Puerto Barrios",
+     "PUERTO BARR.",
+     38,
+     "ffd200",
+     "0055a4",
+     9800,
+     "Puerto Barrios Stadium"
+    ],
+    [
+     "RET",
+     "Retalhuleu",
+     "RETALHULEU",
+     38,
+     "111111",
+     "ffffff",
+     13600,
+     "Retalhuleu Stadium"
+    ],
+    [
+     "ANT",
+     "Antigua",
+     "ANTIGUA",
+     37,
+     "14215c",
+     "ffd200",
+     8700,
+     "Antigua Stadium"
+    ],
+    [
+     "ZAC",
+     "Zacapa",
+     "ZACAPA",
+     36,
+     "008c45",
+     "ffd200",
+     14000,
+     "Zacapa Stadium"
+    ],
+    [
+     "JAL",
+     "Jalapa",
+     "JALAPA",
+     36,
+     "f58220",
+     "ffffff",
+     13000,
+     "Jalapa Stadium"
+    ],
+    [
+     "CHA",
+     "Chiquimula",
+     "CHIQUIMULA",
+     32,
+     "e30613",
+     "ffd200",
+     6700,
+     "Chiquimula Stadium"
+    ],
+    [
+     "MAL",
+     "Malacatan",
+     "MALACATAN",
+     32,
+     "ffffff",
+     "e30613",
+     9200,
+     "Malacatan Stadium"
+    ]
+   ]
+  }
+ ]
+}

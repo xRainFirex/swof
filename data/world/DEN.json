@@ -1,0 +1,39 @@
+{
+  "code": "DEN", "name": "DENMARK", "rank": 14, "coeff": 35.6,
+  "flag": {"t": "nordic", "c": ["c8102e", "ffffff"]},
+  "cups": [{"id": "DENC", "name": "DANISH CUP", "short": "DANISH CUP", "venue": "Faelledparken", "cap": 38065}],
+  "leagues": [
+    {"id": "DEN1", "name": "DANISH DIVISION 1", "short": "DIVISION 1", "tier": 1, "split": {"groups": [[1, 6], [7, 12]], "rounds": [2, 2]}, "down": 2,
+     "fin": {"ticket": 22, "tv": 4000000, "run": [12000, 0.45], "prize": [2000000, 200000], "wage": 0.45, "value": 0.6, "com": 0.9, "crowd": 0.75},
+     "clubs": [
+      ["FCK", "Copenhagen", "COPENHAGEN", 72, "ffffff", "0055a4", 38065, "Faelledparken"],
+      ["FCM", "Herning", "HERNING", 71, "111111", "e30613", 11800, "Herning Arena"],
+      ["BIF", "Brondby", "BRONDBY", 66, "ffd200", "0055a4", 28000, "Brondby Stadion"],
+      ["AGF", "Aarhus", "AARHUS", 63, "ffffff", "111111", 19433, "Aarhus Stadium"],
+      ["FCN", "Farum", "FARUM", 62, "e30613", "ffd200", 10300, "Farum Park"],
+      ["RFC", "Randers", "RANDERS", 58, "0055a4", "ffffff", 10300, "Randers Stadium"],
+      ["SIF", "Silkeborg", "SILKEBORG", 58, "e30613", "ffffff", 10000, "Silkeborg Park"],
+      ["VFF", "Viborg", "VIBORG", 56, "008c45", "ffffff", 9566, "Viborg Stadium"],
+      ["SJE", "Haderslev", "HADERSLEV", 54, "0055a4", "ffffff", 10000, "Haderslev Stadium"],
+      ["OB", "Odense", "ODENSE", 57, "0055a4", "ffffff", 15790, "Odense Stadium"],
+      ["VBK", "Vejle", "VEJLE", 55, "e30613", "ffffff", 10418, "Vejle Stadion"],
+      ["FRE", "Fredericia", "FREDERICIA", 52, "e30613", "ffffff", 4000, "Monjasa Park"]
+    ]},
+    {"id": "DEN2", "name": "DANISH DIVISION 2", "short": "DIVISION 2", "tier": 2, "split": {"groups": [[1, 6], [7, 12]], "rounds": [2, 2]}, "up": 2,
+     "fin": {"ticket": 10, "tv": 400000, "run": [2500, 0.5], "prize": [80000, 10000], "wage": 0.2, "value": 0.25, "com": 0.35, "crowd": 0.45},
+     "clubs": [
+      ["AAB", "Aalborg", "AALBORG", 56, "e30613", "ffffff", 13797, "Aalborg Stadium"],
+      ["LBK", "Lyngby", "LYNGBY", 54, "0055a4", "ffffff", 10000, "Lyngby Stadion"],
+      ["HVI", "Hvidovre", "HVIDOVRE", 48, "e30613", "0055a4", 12000, "Hvidovre Stadium"],
+      ["KOL", "Kolding", "KOLDING", 46, "0055a4", "ffffff", 10000, "Kolding Stadium"],
+      ["HOB", "Hobro", "HOBRO", 45, "ffd200", "0055a4", 7500, "Hobro Stadium"],
+      ["ACH", "Horsens", "HORSENS", 48, "ffd200", "111111", 10400, "Horsens Stadium"],
+      ["EFB", "Esbjerg", "ESBJERG", 48, "0055a4", "ffffff", 18000, "Esbjerg Stadium"],
+      ["B93", "Osterbro", "OSTERBRO", 42, "ffffff", "0055a4", 3000, "Osterbro Stadion"],
+      ["HIL", "Hillerod", "HILLEROD", 41, "e30613", "ffffff", 3000, "Hillerod Stadion"],
+      ["MID", "Middelfart", "MIDDELFART", 40, "0055a4", "ffffff", 2000, "Middelfart Stadion"],
+      ["AAF", "Aarhus Black", "AARHUS BLACK", 40, "111111", "ffffff", 2500, "Riisvangen Stadion"],
+      ["HBK", "Koge", "KOGE", 42, "111111", "0055a4", 4000, "Koge Stadium"]
+    ]}
+  ]
+}

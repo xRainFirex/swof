@@ -1,0 +1,21 @@
+{
+  "code": "KOS", "name": "KOSOVO", "rank": 48, "coeff": 8.0,
+  "flag": {"t": "h", "c": ["244aa5"], "dot": "d0a650"},
+  "cups": [{"id": "KOSC", "name": "KOSOVAN CUP", "short": "KOSOVAN CUP", "venue": "Fadil Vokrri Stadium", "cap": 13980}],
+  "leagues": [
+    {"id": "KOS1", "name": "KOSOVAN DIVISION 1", "short": "DIVISION 1", "tier": 1, "rounds": 4,
+     "fin": {"ticket": 3, "tv": 100000, "run": [1000, 0.5], "prize": [80000, 5000], "wage": 0.14, "value": 0.18, "com": 0.22, "crowd": 0.3},
+     "clubs": [
+      ["DRI", "Gjilan Green", "GJILAN GREEN", 40, "008c45", "ffffff", 5000, "Gjilan City Stadium"],
+      ["BAL", "Suhareka", "SUHAREKA", 42, "f37021", "111111", 8000, "Suhareka City Stadium"],
+      ["PRI", "Pristina", "PRISTINA", 38, "0055a4", "ffffff", 13980, "Fadil Vokrri Stadium"],
+      ["LLA", "Podujevo", "PODUJEVO", 35, "0055a4", "ffffff", 3000, "Zahir Pajaziti"],
+      ["MAL", "Malisheva", "MALISHEVA", 33, "e30613", "ffffff", 3000, "Liman Gegaj"],
+      ["GJI", "Gjilan Blue", "GJILAN BLUE", 35, "0055a4", "ffffff", 5000, "Gjilan City Stadium"],
+      ["DUK", "Klina", "KLINA", 33, "0055a4", "ffffff", 3000, "Klina City Stadium"],
+      ["FER", "Ferizaj", "FERIZAJ", 32, "0055a4", "ffffff", 3000, "Ismet Shabani"],
+      ["PRE", "Pristina Blue", "PRISTINA BLU", 30, "0055a4", "ffd200", 2000, "Rexhep Rexhepi"],
+      ["FEN", "Drenas", "DRENAS", 32, "e30613", "ffffff", 2000, "Rexhep Rexhepi"]
+    ]}
+  ]
+}

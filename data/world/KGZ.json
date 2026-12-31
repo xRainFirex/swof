@@ -1,0 +1,300 @@
+{
+ "code": "KGZ",
+ "name": "KYRGYZSTAN",
+ "rank": 162,
+ "coeff": 0.0,
+ "conf": "AFC",
+ "bg": true,
+ "flag": {
+  "t": "h",
+  "c": [
+   "e30613"
+  ],
+  "dot": "ffd200"
+ },
+ "cups": [
+  {
+   "id": "KGZC",
+   "name": "KYRGYZSTAN CUP",
+   "short": "KYRGYZSTAN C",
+   "venue": "Bishkek Stadium",
+   "cap": 13600
+  }
+ ],
+ "leagues": [
+  {
+   "id": "KGZ1",
+   "name": "KYRGYZSTAN DIVISION 1",
+   "short": "DIVISION 1",
+   "tier": 1,
+   "rounds": 2,
+   "down": 2,
+   "fin": {
+    "ticket": 9,
+    "tv": 219005,
+    "tv_spread": 0.2,
+    "run": [
+     2737,
+     0.4
+    ],
+    "prize": [
+     109502,
+     8760
+    ],
+    "wage": 0.3,
+    "value": 0.22,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "BIS",
+     "Bishkek White",
+     "BISHKEK WHI",
+     56,
+     "ffffff",
+     "008c45",
+     13600,
+     "Bishkek Stadium"
+    ],
+    [
+     "BIW",
+     "Bishkek Yellow",
+     "BISHKEK YEL",
+     51,
+     "ffd200",
+     "ffffff",
+     13000,
+     "Bishkek Ground"
+    ],
+    [
+     "OSE",
+     "Osh White",
+     "OSH WHI",
+     50,
+     "ffffff",
+     "ffd200",
+     15900,
+     "Osh Park"
+    ],
+    [
+     "BID",
+     "Bishkek Red",
+     "BISHKEK RED",
+     49,
+     "e30613",
+     "111111",
+     14800,
+     "Bishkek Park"
+    ],
+    [
+     "OSH",
+     "Osh Maroon",
+     "OSH MAR",
+     48,
+     "8b1a3c",
+     "008c45",
+     12400,
+     "Osh Stadium"
+    ],
+    [
+     "OSK",
+     "Osh Black",
+     "OSH BLA",
+     48,
+     "111111",
+     "0055a4",
+     11800,
+     "Osh Ground"
+    ],
+    [
+     "JAL",
+     "Jalal-Abad Maroon",
+     "JALAL-A. MAR",
+     47,
+     "8b1a3c",
+     "008c45",
+     8900,
+     "Jalal-Abad Stadium"
+    ],
+    [
+     "JAK",
+     "Jalal-Abad Black",
+     "JALAL-A. BLA",
+     45,
+     "111111",
+     "0055a4",
+     10600,
+     "Jalal-Abad Park"
+    ],
+    [
+     "KAR",
+     "Karakol Green",
+     "KARAKOL GRE",
+     43,
+     "008c45",
+     "111111",
+     9200,
+     "Karakol Stadium"
+    ],
+    [
+     "JAD",
+     "Jalal-Abad Red",
+     "JALAL-A. RED",
+     40,
+     "e30613",
+     "111111",
+     6300,
+     "Jalal-Abad Ground"
+    ],
+    [
+     "KAW",
+     "Karakol Yellow",
+     "KARAKOL YEL",
+     38,
+     "ffd200",
+     "ffffff",
+     7600,
+     "Karakol Park"
+    ],
+    [
+     "UZG",
+     "Uzgen",
+     "UZGEN",
+     38,
+     "ffffff",
+     "e30613",
+     8200,
+     "Uzgen Stadium"
+    ]
+   ]
+  },
+  {
+   "id": "KGZ2",
+   "name": "KYRGYZSTAN DIVISION 2",
+   "short": "DIVISION 2",
+   "tier": 2,
+   "rounds": 3,
+   "up": 2,
+   "fin": {
+    "ticket": 9,
+    "tv": 54751,
+    "tv_spread": 0.2,
+    "run": [
+     730,
+     0.4
+    ],
+    "prize": [
+     27375,
+     2190
+    ],
+    "wage": 0.3,
+    "value": 0.22,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "KAY",
+     "Karakol Sky",
+     "KARAKOL SKY",
+     37,
+     "6cb4e8",
+     "0055a4",
+     7900,
+     "Karakol Ground"
+    ],
+    [
+     "TOK",
+     "Tokmok",
+     "TOKMOK",
+     37,
+     "ffd200",
+     "0055a4",
+     7300,
+     "Tokmok Stadium"
+    ],
+    [
+     "TAL",
+     "Talas",
+     "TALAS",
+     37,
+     "ffd200",
+     "111111",
+     6200,
+     "Talas Stadium"
+    ],
+    [
+     "NAR",
+     "Naryn",
+     "NARYN",
+     36,
+     "6cb4e8",
+     "ffd200",
+     6700,
+     "Naryn Stadium"
+    ],
+    [
+     "KAA",
+     "Kara-Balta",
+     "KARA-BALTA",
+     33,
+     "f58220",
+     "e30613",
+     6100,
+     "Kara-Balta Stadium"
+    ],
+    [
+     "KAN",
+     "Kant",
+     "KANT",
+     29,
+     "6cb4e8",
+     "ffffff",
+     3900,
+     "Kant Stadium"
+    ],
+    [
+     "BAL",
+     "Balykchy",
+     "BALYKCHY",
+     29,
+     "6cb4e8",
+     "008c45",
+     3900,
+     "Balykchy Stadium"
+    ],
+    [
+     "KYZ",
+     "Kyzyl-Kiya",
+     "KYZYL-KIYA",
+     28,
+     "14215c",
+     "111111",
+     4900,
+     "Kyzyl-Kiya Stadium"
+    ],
+    [
+     "BAT",
+     "Batken",
+     "BATKEN",
+     26,
+     "111111",
+     "0055a4",
+     3900,
+     "Batken Stadium"
+    ],
+    [
+     "CHO",
+     "Cholpon-Ata",
+     "CHOLPON-ATA",
+     26,
+     "0055a4",
+     "008c45",
+     2900,
+     "Cholpon-Ata Stadium"
+    ]
+   ]
+  }
+ ]
+}

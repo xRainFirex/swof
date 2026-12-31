@@ -1,0 +1,260 @@
+{
+ "code": "BER",
+ "name": "BERMUDA",
+ "rank": 212,
+ "coeff": 0.0,
+ "conf": "CONCACAF",
+ "bg": true,
+ "flag": {
+  "t": "h",
+  "c": [
+   "e30613"
+  ],
+  "dot": "0055a4"
+ },
+ "cups": [
+  {
+   "id": "BERC",
+   "name": "BERMUDA CUP",
+   "short": "BERMUDA CUP",
+   "venue": "Hamilton Stadium",
+   "cap": 4000
+  }
+ ],
+ "leagues": [
+  {
+   "id": "BER1",
+   "name": "BERMUDA DIVISION 1",
+   "short": "DIVISION 1",
+   "tier": 1,
+   "rounds": 3,
+   "down": 2,
+   "fin": {
+    "ticket": 5,
+    "tv": 49391,
+    "tv_spread": 0.2,
+    "run": [
+     617,
+     0.4
+    ],
+    "prize": [
+     24695,
+     2000
+    ],
+    "wage": 0.3,
+    "value": 0.19,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "HAM",
+     "Hamilton Blue",
+     "HAMILT. BLUE",
+     27,
+     "0055a4",
+     "ffffff",
+     4000,
+     "Hamilton Stadium"
+    ],
+    [
+     "HAE",
+     "Hamilton Orange",
+     "HAMILTON ORA",
+     25,
+     "f58220",
+     "ffd200",
+     3600,
+     "Hamilton Park"
+    ],
+    [
+     "HAW",
+     "Hamilton Yellow",
+     "HAMILTON YEL",
+     23,
+     "ffd200",
+     "ffffff",
+     2500,
+     "Hamilton Ground"
+    ],
+    [
+     "STG",
+     "St George's Navy",
+     "ST GEO. NAVY",
+     22,
+     "14215c",
+     "ffffff",
+     2300,
+     "St George's Stadium"
+    ],
+    [
+     "STN",
+     "St George's Maroon",
+     "ST GEOR. MAR",
+     20,
+     "8b1a3c",
+     "0055a4",
+     2500,
+     "St George's Park"
+    ],
+    [
+     "STE",
+     "St George's Orange",
+     "ST GEOR. ORA",
+     20,
+     "f58220",
+     "0055a4",
+     2200,
+     "St George's Ground"
+    ],
+    [
+     "SOM",
+     "Somerset Orange",
+     "SOMERSET ORA",
+     19,
+     "f58220",
+     "e30613",
+     1800,
+     "Somerset Stadium"
+    ],
+    [
+     "SON",
+     "Somerset Maroon",
+     "SOMERSET MAR",
+     18,
+     "8b1a3c",
+     "e30613",
+     1300,
+     "Somerset Park"
+    ],
+    [
+     "SOE",
+     "Somerset Blue",
+     "SOMERS. BLUE",
+     16,
+     "0055a4",
+     "ffffff",
+     1700,
+     "Somerset Ground"
+    ],
+    [
+     "DEV",
+     "Devonshire Green",
+     "DEVONSH. GRE",
+     16,
+     "008c45",
+     "e30613",
+     1200,
+     "Devonshire Stadium"
+    ]
+   ]
+  },
+  {
+   "id": "BER2",
+   "name": "BERMUDA DIVISION 2",
+   "short": "DIVISION 2",
+   "tier": 2,
+   "rounds": 4,
+   "up": 2,
+   "fin": {
+    "ticket": 5,
+    "tv": 12347,
+    "tv_spread": 0.2,
+    "run": [
+     300,
+     0.4
+    ],
+    "prize": [
+     6173,
+     1000
+    ],
+    "wage": 0.3,
+    "value": 0.19,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "DED",
+     "Devonshire Red",
+     "DEVONSH. RED",
+     11,
+     "e30613",
+     "0055a4",
+     800,
+     "Devonshire Park"
+    ],
+    [
+     "DEE",
+     "Devonshire Blue",
+     "DEVONS. BLUE",
+     9,
+     "0055a4",
+     "111111",
+     800,
+     "Devonshire Ground"
+    ],
+    [
+     "PAG",
+     "Paget",
+     "PAGET",
+     9,
+     "ffffff",
+     "0055a4",
+     800,
+     "Paget Stadium"
+    ],
+    [
+     "PEM",
+     "Pembroke",
+     "PEMBROKE",
+     9,
+     "111111",
+     "e30613",
+     800,
+     "Pembroke Stadium"
+    ],
+    [
+     "SOU",
+     "Southampton",
+     "SOUTHAMPTON",
+     8,
+     "6cb4e8",
+     "ffffff",
+     800,
+     "Southampton Stadium"
+    ],
+    [
+     "WAR",
+     "Warwick",
+     "WARWICK",
+     7,
+     "8b1a3c",
+     "e30613",
+     800,
+     "Warwick Stadium"
+    ],
+    [
+     "SMI",
+     "Smith's",
+     "SMITH'S",
+     5,
+     "8b1a3c",
+     "0055a4",
+     800,
+     "Smith's Stadium"
+    ],
+    [
+     "SAN",
+     "Sandys",
+     "SANDYS",
+     3,
+     "008c45",
+     "111111",
+     800,
+     "Sandys Stadium"
+    ]
+   ]
+  }
+ ]
+}

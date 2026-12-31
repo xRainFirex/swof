@@ -1,0 +1,260 @@
+{
+ "code": "LCA",
+ "name": "ST LUCIA",
+ "rank": 234,
+ "coeff": 0.0,
+ "conf": "CONCACAF",
+ "bg": true,
+ "flag": {
+  "t": "h",
+  "c": [
+   "6cb4e8"
+  ],
+  "dot": "ffd200"
+ },
+ "cups": [
+  {
+   "id": "LCAC",
+   "name": "ST LUCIA CUP",
+   "short": "ST LUCIA CUP",
+   "venue": "Castries Park",
+   "cap": 2100
+  }
+ ],
+ "leagues": [
+  {
+   "id": "LCA1",
+   "name": "ST LUCIA DIVISION 1",
+   "short": "DIVISION 1",
+   "tier": 1,
+   "rounds": 3,
+   "down": 2,
+   "fin": {
+    "ticket": 4,
+    "tv": 18000,
+    "tv_spread": 0.2,
+    "run": [
+     500,
+     0.4
+    ],
+    "prize": [
+     9000,
+     2000
+    ],
+    "wage": 0.3,
+    "value": 0.18,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "CAE",
+     "Castries Blue",
+     "CASTRI. BLUE",
+     19,
+     "0055a4",
+     "ffd200",
+     2100,
+     "Castries Park"
+    ],
+    [
+     "CAS",
+     "Castries Green",
+     "CASTRIES GRE",
+     16,
+     "008c45",
+     "e30613",
+     1100,
+     "Castries Stadium"
+    ],
+    [
+     "VIE",
+     "Vieux Fort Navy",
+     "VIEUX. NAVY",
+     16,
+     "14215c",
+     "ffffff",
+     1300,
+     "Vieux Fort Stadium"
+    ],
+    [
+     "CAD",
+     "Castries Red",
+     "CASTRIES RED",
+     12,
+     "e30613",
+     "111111",
+     800,
+     "Castries Ground"
+    ],
+    [
+     "VID",
+     "Vieux Fort Red",
+     "VIEUX F. RED",
+     11,
+     "e30613",
+     "ffd200",
+     800,
+     "Vieux Fort Ground"
+    ],
+    [
+     "GRO",
+     "Gros Islet Sky",
+     "GROS IS. SKY",
+     10,
+     "6cb4e8",
+     "0055a4",
+     800,
+     "Gros Islet Stadium"
+    ],
+    [
+     "VIY",
+     "Vieux Fort Sky",
+     "VIEUX F. SKY",
+     9,
+     "6cb4e8",
+     "e30613",
+     800,
+     "Vieux Fort Park"
+    ],
+    [
+     "GRD",
+     "Gros Islet Red",
+     "GROS IS. RED",
+     9,
+     "e30613",
+     "008c45",
+     800,
+     "Gros Islet Park"
+    ],
+    [
+     "SOU",
+     "Soufriere Red",
+     "SOUFRIE. RED",
+     8,
+     "e30613",
+     "ffd200",
+     800,
+     "Soufriere Stadium"
+    ],
+    [
+     "SOE",
+     "Soufriere White",
+     "SOUFRIE. WHI",
+     6,
+     "ffffff",
+     "111111",
+     800,
+     "Soufriere Park"
+    ]
+   ]
+  },
+  {
+   "id": "LCA2",
+   "name": "ST LUCIA DIVISION 2",
+   "short": "DIVISION 2",
+   "tier": 2,
+   "rounds": 4,
+   "up": 2,
+   "fin": {
+    "ticket": 4,
+    "tv": 4500,
+    "tv_spread": 0.2,
+    "run": [
+     300,
+     0.4
+    ],
+    "prize": [
+     2250,
+     1000
+    ],
+    "wage": 0.3,
+    "value": 0.18,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "MIC",
+     "Micoud",
+     "MICOUD",
+     5,
+     "111111",
+     "0055a4",
+     800,
+     "Micoud Stadium"
+    ],
+    [
+     "DEN",
+     "Dennery",
+     "DENNERY",
+     3,
+     "f58220",
+     "008c45",
+     800,
+     "Dennery Stadium"
+    ],
+    [
+     "LAB",
+     "Laborie",
+     "LABORIE",
+     3,
+     "111111",
+     "008c45",
+     800,
+     "Laborie Stadium"
+    ],
+    [
+     "ANS",
+     "Anse la Raye",
+     "ANSE LA RAYE",
+     3,
+     "008c45",
+     "ffffff",
+     800,
+     "Anse la Raye Stadium"
+    ],
+    [
+     "CHO",
+     "Choiseul",
+     "CHOISEUL",
+     3,
+     "111111",
+     "e30613",
+     800,
+     "Choiseul Stadium"
+    ],
+    [
+     "CAN",
+     "Canaries",
+     "CANARIES",
+     3,
+     "008c45",
+     "ffffff",
+     800,
+     "Canaries Stadium"
+    ],
+    [
+     "BAB",
+     "Babonneau",
+     "BABONNEAU",
+     3,
+     "f58220",
+     "ffffff",
+     800,
+     "Babonneau Stadium"
+    ],
+    [
+     "MAR",
+     "Marchand",
+     "MARCHAND",
+     3,
+     "14215c",
+     "e30613",
+     800,
+     "Marchand Stadium"
+    ]
+   ]
+  }
+ ]
+}

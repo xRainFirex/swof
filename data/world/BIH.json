@@ -1,0 +1,23 @@
+{
+  "code": "BIH", "name": "BOSNIA-HERZEGOVINA", "rank": 31, "coeff": 20.5,
+  "flag": {"t": "h", "c": ["002395"], "dot": "fecb00"},
+  "cups": [{"id": "BIHC", "name": "BOSNIAN CUP", "short": "BOSNIAN CUP", "venue": "Asim Ferhatovic Hase", "cap": 34500}],
+  "leagues": [
+    {"id": "BIH1", "name": "BOSNIAN DIVISION 1", "short": "DIVISION 1", "tier": 1, "rounds": 3,
+     "fin": {"ticket": 4, "tv": 300000, "tv_spread": 0.3, "run": [2000, 0.5], "prize": [200000, 20000], "wage": 0.2, "value": 0.25, "com": 0.35, "crowd": 0.45},
+     "clubs": [
+      ["ZRI", "Mostar Red", "MOSTAR RED", 52, "e30613", "ffffff", 9000, "Stadion pod Bijelim Brijegom"],
+      ["BOR", "Banja Luka", "BANJA LUKA", 51, "e30613", "0055a4", 9730, "Gradski stadion Banja Luka"],
+      ["SAR", "Sarajevo", "SARAJEVO", 48, "8b1a3c", "ffffff", 34500, "Asim Ferhatovic Hase"],
+      ["ZEL", "Grbavica", "GRBAVICA", 47, "0055a4", "ffffff", 14000, "Grbavica"],
+      ["VEL", "Mostar", "MOSTAR", 46, "e30613", "ffffff", 7000, "Rodeni"],
+      ["SLO", "Doboj", "DOBOJ", 42, "0055a4", "ffffff", 5000, "Luke Stadium"],
+      ["SIR", "Siroki Brijeg", "SIROKI BRIJ.", 43, "0055a4", "ffffff", 7000, "Pecara"],
+      ["POS", "Posusje", "POSUSJE", 41, "0055a4", "ffffff", 3000, "Mokri Dolac"],
+      ["RAD", "Bijeljina", "BIJELJINA", 41, "0055a4", "ffffff", 6000, "Gradski stadion Bijeljina"],
+      ["RUD", "Prijedor", "PRIJEDOR", 40, "0055a4", "111111", 5000, "Gradski stadion Prijedor"],
+      ["IGM", "Konjic", "KONJIC", 40, "0055a4", "ffffff", 5000, "Gradski stadion Konjic"],
+      ["GOS", "Gabela", "GABELA", 38, "e30613", "ffffff", 3000, "Podavala"]
+    ]}
+  ]
+}

@@ -1,0 +1,400 @@
+{
+ "code": "CHI",
+ "name": "CHILE",
+ "rank": 117,
+ "coeff": 0.0,
+ "conf": "CONMEBOL",
+ "bg": true,
+ "flag": {
+  "t": "h",
+  "c": [
+   "ffffff",
+   "e30613"
+  ]
+ },
+ "cups": [
+  {
+   "id": "CHIC",
+   "name": "CHILE CUP",
+   "short": "CHILE CUP",
+   "venue": "Santiago Arena",
+   "cap": 43600
+  }
+ ],
+ "leagues": [
+  {
+   "id": "CHI1",
+   "name": "CHILE DIVISION 1",
+   "short": "DIVISION 1",
+   "tier": 1,
+   "rounds": 2,
+   "down": 2,
+   "fin": {
+    "ticket": 12,
+    "tv": 486000,
+    "tv_spread": 0.2,
+    "run": [
+     6075,
+     0.4
+    ],
+    "prize": [
+     243000,
+     19440
+    ],
+    "wage": 0.3,
+    "value": 0.24,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "SAE",
+     "Santiago Orange",
+     "SANTIAGO ORA",
+     72,
+     "f58220",
+     "ffffff",
+     43600,
+     "Santiago Arena"
+    ],
+    [
+     "SAD",
+     "Santiago Red",
+     "SANTIAGO RED",
+     71,
+     "e30613",
+     "008c45",
+     38100,
+     "Santiago Park"
+    ],
+    [
+     "SNT",
+     "Santiago Maroon",
+     "SANTIAGO MAR",
+     71,
+     "8b1a3c",
+     "008c45",
+     44200,
+     "Santiago Ground"
+    ],
+    [
+     "VAE",
+     "Valparaiso Blue",
+     "VALPAR. BLUE",
+     71,
+     "0055a4",
+     "e30613",
+     56100,
+     "Valparaiso Park"
+    ],
+    [
+     "SAN",
+     "Santiago Black",
+     "SANTIAGO BLA",
+     70,
+     "111111",
+     "0055a4",
+     38800,
+     "Santiago Stadium"
+    ],
+    [
+     "VAL",
+     "Valparaiso Black",
+     "VALPARA. BLA",
+     70,
+     "111111",
+     "ffd200",
+     32400,
+     "Valparaiso Stadium"
+    ],
+    [
+     "VLP",
+     "Valparaiso Orange",
+     "VALPARA. ORA",
+     68,
+     "f58220",
+     "ffd200",
+     36500,
+     "Valparaiso Ground"
+    ],
+    [
+     "CON",
+     "Concepcion Sky",
+     "CONCEPC. SKY",
+     68,
+     "6cb4e8",
+     "0055a4",
+     47400,
+     "Concepcion Stadium"
+    ],
+    [
+     "CNC",
+     "Concepcion Maroon",
+     "CONCEPC. MAR",
+     66,
+     "8b1a3c",
+     "ffd200",
+     27800,
+     "Concepcion Park"
+    ],
+    [
+     "COD",
+     "Concepcion Red",
+     "CONCEPC. RED",
+     66,
+     "e30613",
+     "008c45",
+     39100,
+     "Concepcion Ground"
+    ],
+    [
+     "VAY",
+     "Valparaiso Sky",
+     "VALPARA. SKY",
+     64,
+     "6cb4e8",
+     "008c45",
+     25900,
+     "Valparaiso Arena"
+    ],
+    [
+     "VNA",
+     "Vina del Mar Sky",
+     "VINA DE. SKY",
+     64,
+     "6cb4e8",
+     "e30613",
+     34100,
+     "Vina del Mar Ground"
+    ],
+    [
+     "ANT",
+     "Antofagasta",
+     "ANTOFAGASTA",
+     61,
+     "6cb4e8",
+     "0055a4",
+     31700,
+     "Antofagasta Stadium"
+    ],
+    [
+     "VIN",
+     "Vina del Mar Black",
+     "VINA DE. BLA",
+     60,
+     "111111",
+     "ffffff",
+     24200,
+     "Vina del Mar Stadium"
+    ],
+    [
+     "RAN",
+     "Rancagua",
+     "RANCAGUA",
+     60,
+     "e30613",
+     "111111",
+     39300,
+     "Rancagua Stadium"
+    ],
+    [
+     "VIY",
+     "Vina del Mar Navy",
+     "VINA D. NAVY",
+     59,
+     "14215c",
+     "ffffff",
+     30400,
+     "Vina del Mar Park"
+    ]
+   ]
+  },
+  {
+   "id": "CHI2",
+   "name": "CHILE DIVISION 2",
+   "short": "DIVISION 2",
+   "tier": 2,
+   "rounds": 2,
+   "up": 2,
+   "fin": {
+    "ticket": 12,
+    "tv": 121500,
+    "tv_spread": 0.2,
+    "run": [
+     1620,
+     0.4
+    ],
+    "prize": [
+     60750,
+     4860
+    ],
+    "wage": 0.3,
+    "value": 0.24,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "TEM",
+     "Temuco",
+     "TEMUCO",
+     59,
+     "ffd200",
+     "ffffff",
+     35700,
+     "Temuco Stadium"
+    ],
+    [
+     "TAL",
+     "Talca",
+     "TALCA",
+     58,
+     "ffd200",
+     "0055a4",
+     34300,
+     "Talca Stadium"
+    ],
+    [
+     "LAS",
+     "La Serena",
+     "LA SERENA",
+     56,
+     "e30613",
+     "ffd200",
+     22600,
+     "La Serena Stadium"
+    ],
+    [
+     "IQU",
+     "Iquique",
+     "IQUIQUE",
+     55,
+     "14215c",
+     "ffffff",
+     22200,
+     "Iquique Stadium"
+    ],
+    [
+     "COQ",
+     "Coquimbo",
+     "COQUIMBO",
+     55,
+     "8b1a3c",
+     "111111",
+     27600,
+     "Coquimbo Stadium"
+    ],
+    [
+     "OSO",
+     "Osorno",
+     "OSORNO",
+     55,
+     "111111",
+     "ffffff",
+     21800,
+     "Osorno Stadium"
+    ],
+    [
+     "PUE",
+     "Puerto Montt",
+     "PUERTO MONTT",
+     54,
+     "f58220",
+     "e30613",
+     25500,
+     "Puerto Montt Stadium"
+    ],
+    [
+     "CAL",
+     "Calama",
+     "CALAMA",
+     53,
+     "008c45",
+     "0055a4",
+     22000,
+     "Calama Stadium"
+    ],
+    [
+     "VAA",
+     "Valdivia",
+     "VALDIVIA",
+     51,
+     "8b1a3c",
+     "008c45",
+     28500,
+     "Valdivia Stadium"
+    ],
+    [
+     "ARI",
+     "Arica",
+     "ARICA",
+     51,
+     "ffffff",
+     "ffd200",
+     26200,
+     "Arica Stadium"
+    ],
+    [
+     "CHI",
+     "Chillan",
+     "CHILLAN",
+     49,
+     "6cb4e8",
+     "008c45",
+     20700,
+     "Chillan Stadium"
+    ],
+    [
+     "COP",
+     "Copiapo",
+     "COPIAPO",
+     49,
+     "ffd200",
+     "ffffff",
+     22600,
+     "Copiapo Stadium"
+    ],
+    [
+     "SNF",
+     "San Felipe",
+     "SAN FELIPE",
+     48,
+     "8b1a3c",
+     "111111",
+     14700,
+     "San Felipe Stadium"
+    ],
+    [
+     "QUI",
+     "Quillota",
+     "QUILLOTA",
+     47,
+     "f58220",
+     "008c45",
+     22400,
+     "Quillota Stadium"
+    ],
+    [
+     "TAO",
+     "Talcahuano",
+     "TALCAHUANO",
+     47,
+     "ffd200",
+     "ffffff",
+     24300,
+     "Talcahuano Stadium"
+    ],
+    [
+     "CUR",
+     "Curico",
+     "CURICO",
+     46,
+     "111111",
+     "008c45",
+     16300,
+     "Curico Stadium"
+    ]
+   ]
+  }
+ ]
+}

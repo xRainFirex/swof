@@ -1,0 +1,361 @@
+{
+ "code": "KEN",
+ "name": "KENYA",
+ "rank": 167,
+ "coeff": 0.0,
+ "conf": "CAF",
+ "bg": true,
+ "flag": {
+  "t": "h",
+  "c": [
+   "111111",
+   "e30613",
+   "008c45"
+  ]
+ },
+ "cups": [
+  {
+   "id": "KENC",
+   "name": "KENYA CUP",
+   "short": "KENYA CUP",
+   "venue": "Nairobi Stadium",
+   "cap": 24700
+  }
+ ],
+ "leagues": [
+  {
+   "id": "KEN1",
+   "name": "KENYA DIVISION 1",
+   "short": "DIVISION 1",
+   "tier": 1,
+   "rounds": 2,
+   "down": 2,
+   "fin": {
+    "ticket": 9,
+    "tv": 219005,
+    "tv_spread": 0.2,
+    "run": [
+     2737,
+     0.4
+    ],
+    "prize": [
+     109502,
+     8760
+    ],
+    "wage": 0.3,
+    "value": 0.22,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "NAI",
+     "Nairobi Navy",
+     "NAIROBI NAVY",
+     55,
+     "14215c",
+     "111111",
+     24700,
+     "Nairobi Stadium"
+    ],
+    [
+     "NAK",
+     "Nairobi Black",
+     "NAIROBI BLA",
+     54,
+     "111111",
+     "ffd200",
+     32700,
+     "Nairobi Ground"
+    ],
+    [
+     "NAE",
+     "Nairobi Blue",
+     "NAIROBI BLUE",
+     50,
+     "0055a4",
+     "ffffff",
+     16800,
+     "Nairobi Park"
+    ],
+    [
+     "MOE",
+     "Mombasa Blue",
+     "MOMBASA BLUE",
+     50,
+     "0055a4",
+     "ffffff",
+     17300,
+     "Mombasa Park"
+    ],
+    [
+     "NAN",
+     "Nairobi Green",
+     "NAIROBI GRE",
+     47,
+     "008c45",
+     "111111",
+     21200,
+     "Nairobi Arena"
+    ],
+    [
+     "MOM",
+     "Mombasa Red",
+     "MOMBASA RED",
+     47,
+     "e30613",
+     "ffd200",
+     23000,
+     "Mombasa Stadium"
+    ],
+    [
+     "MOY",
+     "Mombasa Navy",
+     "MOMBASA NAVY",
+     47,
+     "14215c",
+     "0055a4",
+     23900,
+     "Mombasa Ground"
+    ],
+    [
+     "MMB",
+     "Mombasa Sky",
+     "MOMBASA SKY",
+     47,
+     "6cb4e8",
+     "ffffff",
+     24900,
+     "Mombasa Arena"
+    ],
+    [
+     "KIS",
+     "Kisumu Maroon",
+     "KISUMU MAR",
+     46,
+     "8b1a3c",
+     "ffd200",
+     15100,
+     "Kisumu Stadium"
+    ],
+    [
+     "KIK",
+     "Kisumu Black",
+     "KISUMU BLA",
+     45,
+     "111111",
+     "e30613",
+     20000,
+     "Kisumu Park"
+    ],
+    [
+     "KIE",
+     "Kisumu Blue",
+     "KISUMU BLUE",
+     41,
+     "0055a4",
+     "008c45",
+     11500,
+     "Kisumu Ground"
+    ],
+    [
+     "NAY",
+     "Nakuru Navy",
+     "NAKURU NAVY",
+     41,
+     "14215c",
+     "e30613",
+     13200,
+     "Nakuru Stadium"
+    ],
+    [
+     "KSU",
+     "Kisumu White",
+     "KISUMU WHI",
+     40,
+     "ffffff",
+     "008c45",
+     13500,
+     "Kisumu Arena"
+    ],
+    [
+     "N10",
+     "Nakuru White",
+     "NAKURU WHI",
+     40,
+     "ffffff",
+     "0055a4",
+     16800,
+     "Nakuru Arena"
+    ]
+   ]
+  },
+  {
+   "id": "KEN2",
+   "name": "KENYA DIVISION 2",
+   "short": "DIVISION 2",
+   "tier": 2,
+   "rounds": 2,
+   "up": 2,
+   "fin": {
+    "ticket": 9,
+    "tv": 54751,
+    "tv_spread": 0.2,
+    "run": [
+     730,
+     0.4
+    ],
+    "prize": [
+     27375,
+     2190
+    ],
+    "wage": 0.3,
+    "value": 0.22,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "NAW",
+     "Nakuru Yellow",
+     "NAKURU YEL",
+     39,
+     "ffd200",
+     "008c45",
+     13400,
+     "Nakuru Park"
+    ],
+    [
+     "ELD",
+     "Eldoret",
+     "ELDORET",
+     38,
+     "f58220",
+     "e30613",
+     15800,
+     "Eldoret Stadium"
+    ],
+    [
+     "NKU",
+     "Nakuru Green",
+     "NAKURU GRE",
+     37,
+     "008c45",
+     "111111",
+     14700,
+     "Nakuru Ground"
+    ],
+    [
+     "THI",
+     "Thika",
+     "THIKA",
+     35,
+     "008c45",
+     "0055a4",
+     14300,
+     "Thika Stadium"
+    ],
+    [
+     "NYE",
+     "Nyeri",
+     "NYERI",
+     35,
+     "111111",
+     "0055a4",
+     13200,
+     "Nyeri Stadium"
+    ],
+    [
+     "MAC",
+     "Machakos",
+     "MACHAKOS",
+     34,
+     "0055a4",
+     "ffd200",
+     8000,
+     "Machakos Stadium"
+    ],
+    [
+     "KER",
+     "Kericho",
+     "KERICHO",
+     33,
+     "e30613",
+     "ffffff",
+     11700,
+     "Kericho Stadium"
+    ],
+    [
+     "KII",
+     "Kisii",
+     "KISII",
+     33,
+     "14215c",
+     "008c45",
+     12200,
+     "Kisii Stadium"
+    ],
+    [
+     "KAK",
+     "Kakamega",
+     "KAKAMEGA",
+     32,
+     "8b1a3c",
+     "e30613",
+     8200,
+     "Kakamega Stadium"
+    ],
+    [
+     "NAA",
+     "Naivasha",
+     "NAIVASHA",
+     32,
+     "ffd200",
+     "111111",
+     11100,
+     "Naivasha Stadium"
+    ],
+    [
+     "MER",
+     "Meru",
+     "MERU",
+     30,
+     "008c45",
+     "111111",
+     10400,
+     "Meru Stadium"
+    ],
+    [
+     "BUN",
+     "Bungoma",
+     "BUNGOMA",
+     30,
+     "111111",
+     "008c45",
+     6300,
+     "Bungoma Stadium"
+    ],
+    [
+     "MAL",
+     "Malindi",
+     "MALINDI",
+     29,
+     "f58220",
+     "e30613",
+     6200,
+     "Malindi Stadium"
+    ],
+    [
+     "GAR",
+     "Garissa",
+     "GARISSA",
+     29,
+     "ffd200",
+     "ffffff",
+     7700,
+     "Garissa Stadium"
+    ]
+   ]
+  }
+ ]
+}

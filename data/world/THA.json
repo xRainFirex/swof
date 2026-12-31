@@ -1,0 +1,403 @@
+{
+ "code": "THA",
+ "name": "THAILAND",
+ "rank": 165,
+ "coeff": 0.0,
+ "conf": "AFC",
+ "bg": true,
+ "flag": {
+  "t": "h",
+  "c": [
+   "e30613",
+   "ffffff",
+   "14215c",
+   "ffffff",
+   "e30613"
+  ]
+ },
+ "cups": [
+  {
+   "id": "THAC",
+   "name": "THAILAND CUP",
+   "short": "THAILAND CUP",
+   "venue": "Bangkok Park",
+   "cap": 23600
+  }
+ ],
+ "leagues": [
+  {
+   "id": "THA1",
+   "name": "THAILAND DIVISION 1",
+   "short": "DIVISION 1",
+   "tier": 1,
+   "rounds": 2,
+   "down": 2,
+   "fin": {
+    "ticket": 9,
+    "tv": 219005,
+    "tv_spread": 0.2,
+    "run": [
+     2737,
+     0.4
+    ],
+    "prize": [
+     109502,
+     8760
+    ],
+    "wage": 0.3,
+    "value": 0.22,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "BAY",
+     "Bangkok Navy",
+     "BANGKOK NAVY",
+     52,
+     "14215c",
+     "e30613",
+     23600,
+     "Bangkok Park"
+    ],
+    [
+     "BAN",
+     "Bangkok Black",
+     "BANGKOK BLA",
+     51,
+     "111111",
+     "ffffff",
+     22300,
+     "Bangkok Stadium"
+    ],
+    [
+     "BNG",
+     "Bangkok Green",
+     "BANGKOK GRE",
+     51,
+     "008c45",
+     "e30613",
+     23100,
+     "Bangkok Ground"
+    ],
+    [
+     "BAE",
+     "Bangkok White",
+     "BANGKOK WHI",
+     50,
+     "ffffff",
+     "e30613",
+     18300,
+     "Bangkok Arena"
+    ],
+    [
+     "CHY",
+     "Chiang Mai Navy",
+     "CHIANG. NAVY",
+     48,
+     "14215c",
+     "e30613",
+     24900,
+     "Chiang Mai Park"
+    ],
+    [
+     "CIA",
+     "Chiang Mai Sky",
+     "CHIANG. SKY",
+     48,
+     "6cb4e8",
+     "0055a4",
+     17800,
+     "Chiang Mai Arena"
+    ],
+    [
+     "NAK",
+     "Nakhon Ratchasima Sky",
+     "NAKHON. SKY",
+     48,
+     "6cb4e8",
+     "0055a4",
+     23300,
+     "Nakhon Ratchasima Stadium"
+    ],
+    [
+     "NAD",
+     "Nakhon Ratchasima Red",
+     "NAKHON. RED",
+     48,
+     "e30613",
+     "008c45",
+     21400,
+     "Nakhon Ratchasima Park"
+    ],
+    [
+     "CHI",
+     "Chiang Mai Orange",
+     "CHIANG. ORA",
+     47,
+     "f58220",
+     "ffd200",
+     18500,
+     "Chiang Mai Stadium"
+    ],
+    [
+     "CHE",
+     "Chiang Mai White",
+     "CHIANG. WHI",
+     47,
+     "ffffff",
+     "111111",
+     20600,
+     "Chiang Mai Ground"
+    ],
+    [
+     "NAW",
+     "Nakhon Ratchasima Yellow",
+     "NAKHON. YEL",
+     44,
+     "ffd200",
+     "008c45",
+     22600,
+     "Nakhon Ratchasima Ground"
+    ],
+    [
+     "KHE",
+     "Khon Kaen Orange",
+     "KHON KA. ORA",
+     44,
+     "f58220",
+     "ffffff",
+     14100,
+     "Khon Kaen Park"
+    ],
+    [
+     "UDO",
+     "Udon Thani",
+     "UDON THANI",
+     44,
+     "8b1a3c",
+     "008c45",
+     15500,
+     "Udon Thani Stadium"
+    ],
+    [
+     "KHO",
+     "Khon Kaen White",
+     "KHON KA. WHI",
+     43,
+     "ffffff",
+     "008c45",
+     14000,
+     "Khon Kaen Stadium"
+    ],
+    [
+     "CHO",
+     "Chonburi",
+     "CHONBURI",
+     42,
+     "111111",
+     "e30613",
+     17700,
+     "Chonburi Stadium"
+    ],
+    [
+     "KHY",
+     "Khon Kaen Sky",
+     "KHON KA. SKY",
+     39,
+     "6cb4e8",
+     "111111",
+     12200,
+     "Khon Kaen Ground"
+    ]
+   ]
+  },
+  {
+   "id": "THA2",
+   "name": "THAILAND DIVISION 2",
+   "short": "DIVISION 2",
+   "tier": 2,
+   "rounds": 2,
+   "up": 2,
+   "fin": {
+    "ticket": 9,
+    "tv": 54751,
+    "tv_spread": 0.2,
+    "run": [
+     730,
+     0.4
+    ],
+    "prize": [
+     27375,
+     2190
+    ],
+    "wage": 0.3,
+    "value": 0.22,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "HAT",
+     "Hat Yai",
+     "HAT YAI",
+     39,
+     "6cb4e8",
+     "008c45",
+     13000,
+     "Hat Yai Stadium"
+    ],
+    [
+     "BUR",
+     "Buriram",
+     "BURIRAM",
+     37,
+     "6cb4e8",
+     "111111",
+     10200,
+     "Buriram Stadium"
+    ],
+    [
+     "PAT",
+     "Pattaya",
+     "PATTAYA",
+     37,
+     "e30613",
+     "008c45",
+     14600,
+     "Pattaya Stadium"
+    ],
+    [
+     "SUP",
+     "Suphanburi",
+     "SUPHANBURI",
+     37,
+     "ffd200",
+     "008c45",
+     10700,
+     "Suphanburi Stadium"
+    ],
+    [
+     "PHU",
+     "Phuket",
+     "PHUKET",
+     36,
+     "e30613",
+     "ffd200",
+     14100,
+     "Phuket Stadium"
+    ],
+    [
+     "RAT",
+     "Ratchaburi",
+     "RATCHABURI",
+     36,
+     "ffffff",
+     "e30613",
+     12600,
+     "Ratchaburi Stadium"
+    ],
+    [
+     "NAM",
+     "Nakhon Pathom",
+     "NAKHON PATH.",
+     35,
+     "8b1a3c",
+     "0055a4",
+     9400,
+     "Nakhon Pathom Stadium"
+    ],
+    [
+     "UBO",
+     "Ubon Ratchathani",
+     "UBON RATCHA.",
+     34,
+     "008c45",
+     "e30613",
+     9700,
+     "Ubon Ratchathani Stadium"
+    ],
+    [
+     "RAY",
+     "Rayong",
+     "RAYONG",
+     32,
+     "ffffff",
+     "008c45",
+     7400,
+     "Rayong Stadium"
+    ],
+    [
+     "LAM",
+     "Lampang",
+     "LAMPANG",
+     32,
+     "ffffff",
+     "008c45",
+     9600,
+     "Lampang Stadium"
+    ],
+    [
+     "C10",
+     "Chiang Rai",
+     "CHIANG RAI",
+     31,
+     "f58220",
+     "111111",
+     6900,
+     "Chiang Rai Stadium"
+    ],
+    [
+     "NON",
+     "Nonthaburi",
+     "NONTHABURI",
+     30,
+     "f58220",
+     "ffffff",
+     8700,
+     "Nonthaburi Stadium"
+    ],
+    [
+     "PAI",
+     "Pathum Thani",
+     "PATHUM THANI",
+     29,
+     "14215c",
+     "ffd200",
+     6300,
+     "Pathum Thani Stadium"
+    ],
+    [
+     "SAM",
+     "Samut Prakan",
+     "SAMUT PRAKAN",
+     28,
+     "6cb4e8",
+     "ffffff",
+     5100,
+     "Samut Prakan Stadium"
+    ],
+    [
+     "SUK",
+     "Sukhothai",
+     "SUKHOTHAI",
+     27,
+     "008c45",
+     "ffd200",
+     7800,
+     "Sukhothai Stadium"
+    ],
+    [
+     "PRA",
+     "Prachuap",
+     "PRACHUAP",
+     26,
+     "6cb4e8",
+     "ffd200",
+     5600,
+     "Prachuap Stadium"
+    ]
+   ]
+  }
+ ]
+}

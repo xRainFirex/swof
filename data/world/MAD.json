@@ -1,0 +1,301 @@
+{
+ "code": "MAD",
+ "name": "MADAGASCAR",
+ "rank": 172,
+ "coeff": 0.0,
+ "conf": "CAF",
+ "bg": true,
+ "flag": {
+  "t": "h",
+  "c": [
+   "e30613",
+   "008c45"
+  ],
+  "dot": "ffffff"
+ },
+ "cups": [
+  {
+   "id": "MADC",
+   "name": "MADAGASCAR CUP",
+   "short": "MADAGASCAR C",
+   "venue": "Antananarivo Stadium",
+   "cap": 15100
+  }
+ ],
+ "leagues": [
+  {
+   "id": "MAD1",
+   "name": "MADAGASCAR DIVISION 1",
+   "short": "DIVISION 1",
+   "tier": 1,
+   "rounds": 2,
+   "down": 2,
+   "fin": {
+    "ticket": 8,
+    "tv": 191664,
+    "tv_spread": 0.2,
+    "run": [
+     2395,
+     0.4
+    ],
+    "prize": [
+     95832,
+     7666
+    ],
+    "wage": 0.3,
+    "value": 0.22,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "ANT",
+     "Antananarivo Blue",
+     "ANTANA. BLUE",
+     52,
+     "0055a4",
+     "e30613",
+     15100,
+     "Antananarivo Stadium"
+    ],
+    [
+     "ANY",
+     "Antananarivo Sky",
+     "ANTANAN. SKY",
+     46,
+     "6cb4e8",
+     "ffd200",
+     10400,
+     "Antananarivo Park"
+    ],
+    [
+     "ANN",
+     "Antananarivo Maroon",
+     "ANTANAN. MAR",
+     46,
+     "8b1a3c",
+     "e30613",
+     7500,
+     "Antananarivo Ground"
+    ],
+    [
+     "TOA",
+     "Toamasina Red",
+     "TOAMASI. RED",
+     46,
+     "e30613",
+     "0055a4",
+     8000,
+     "Toamasina Stadium"
+    ],
+    [
+     "TOW",
+     "Toamasina Yellow",
+     "TOAMASI. YEL",
+     45,
+     "ffd200",
+     "111111",
+     9700,
+     "Toamasina Ground"
+    ],
+    [
+     "ATS",
+     "Antsirabe Sky",
+     "ANTSIRA. SKY",
+     44,
+     "6cb4e8",
+     "ffd200",
+     8800,
+     "Antsirabe Park"
+    ],
+    [
+     "ANW",
+     "Antsirabe Yellow",
+     "ANTSIRA. YEL",
+     43,
+     "ffd200",
+     "ffffff",
+     6500,
+     "Antsirabe Stadium"
+    ],
+    [
+     "TOE",
+     "Toamasina White",
+     "TOAMASI. WHI",
+     42,
+     "ffffff",
+     "111111",
+     6300,
+     "Toamasina Park"
+    ],
+    [
+     "FIK",
+     "Fianarantsoa Black",
+     "FIANARA. BLA",
+     39,
+     "111111",
+     "ffffff",
+     6200,
+     "Fianarantsoa Park"
+    ],
+    [
+     "A10",
+     "Antsirabe Maroon",
+     "ANTSIRA. MAR",
+     38,
+     "8b1a3c",
+     "111111",
+     9100,
+     "Antsirabe Ground"
+    ],
+    [
+     "FIA",
+     "Fianarantsoa Red",
+     "FIANARA. RED",
+     38,
+     "e30613",
+     "0055a4",
+     7900,
+     "Fianarantsoa Stadium"
+    ],
+    [
+     "FIN",
+     "Fianarantsoa Green",
+     "FIANARA. GRE",
+     38,
+     "008c45",
+     "111111",
+     6700,
+     "Fianarantsoa Ground"
+    ]
+   ]
+  },
+  {
+   "id": "MAD2",
+   "name": "MADAGASCAR DIVISION 2",
+   "short": "DIVISION 2",
+   "tier": 2,
+   "rounds": 3,
+   "up": 2,
+   "fin": {
+    "ticket": 8,
+    "tv": 47916,
+    "tv_spread": 0.2,
+    "run": [
+     638,
+     0.4
+    ],
+    "prize": [
+     23958,
+     1916
+    ],
+    "wage": 0.3,
+    "value": 0.22,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "MAH",
+     "Mahajanga",
+     "MAHAJANGA",
+     38,
+     "111111",
+     "e30613",
+     5400,
+     "Mahajanga Stadium"
+    ],
+    [
+     "TOL",
+     "Toliara",
+     "TOLIARA",
+     34,
+     "14215c",
+     "0055a4",
+     5100,
+     "Toliara Stadium"
+    ],
+    [
+     "ANA",
+     "Antsiranana",
+     "ANTSIRANANA",
+     31,
+     "111111",
+     "ffd200",
+     4700,
+     "Antsiranana Stadium"
+    ],
+    [
+     "MOR",
+     "Morondava",
+     "MORONDAVA",
+     31,
+     "14215c",
+     "111111",
+     6000,
+     "Morondava Stadium"
+    ],
+    [
+     "AMA",
+     "Ambatondrazaka",
+     "AMBATONDRAZ.",
+     31,
+     "14215c",
+     "008c45",
+     5000,
+     "Ambatondrazaka Stadium"
+    ],
+    [
+     "AMB",
+     "Ambovombe",
+     "AMBOVOMBE",
+     30,
+     "8b1a3c",
+     "e30613",
+     5200,
+     "Ambovombe Stadium"
+    ],
+    [
+     "NOS",
+     "Nosy Be",
+     "NOSY BE",
+     27,
+     "0055a4",
+     "111111",
+     3500,
+     "Nosy Be Stadium"
+    ],
+    [
+     "MAN",
+     "Manakara",
+     "MANAKARA",
+     26,
+     "14215c",
+     "111111",
+     3800,
+     "Manakara Stadium"
+    ],
+    [
+     "SAM",
+     "Sambava",
+     "SAMBAVA",
+     25,
+     "6cb4e8",
+     "ffd200",
+     2900,
+     "Sambava Stadium"
+    ],
+    [
+     "FOR",
+     "Fort Dauphin",
+     "FORT DAUPHIN",
+     24,
+     "008c45",
+     "0055a4",
+     3400,
+     "Fort Dauphin Stadium"
+    ]
+   ]
+  }
+ ]
+}

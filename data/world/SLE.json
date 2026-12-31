@@ -1,0 +1,301 @@
+{
+ "code": "SLE",
+ "name": "SIERRA LEONE",
+ "rank": 187,
+ "coeff": 0.0,
+ "conf": "CAF",
+ "bg": true,
+ "flag": {
+  "t": "h",
+  "c": [
+   "008c45",
+   "ffffff",
+   "0055a4"
+  ]
+ },
+ "cups": [
+  {
+   "id": "SLEC",
+   "name": "SIERRA LEONE CUP",
+   "short": "SIERRA LEONE",
+   "venue": "Freetown Stadium",
+   "cap": 9500
+  }
+ ],
+ "leagues": [
+  {
+   "id": "SLE1",
+   "name": "SIERRA LEONE DIVISION 1",
+   "short": "DIVISION 1",
+   "tier": 1,
+   "rounds": 2,
+   "down": 2,
+   "fin": {
+    "ticket": 8,
+    "tv": 144000,
+    "tv_spread": 0.2,
+    "run": [
+     1800,
+     0.4
+    ],
+    "prize": [
+     72000,
+     5760
+    ],
+    "wage": 0.3,
+    "value": 0.21,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "FRE",
+     "Freetown Red",
+     "FREETOWN RED",
+     44,
+     "e30613",
+     "008c45",
+     9500,
+     "Freetown Stadium"
+    ],
+    [
+     "FRY",
+     "Freetown Navy",
+     "FREETO. NAVY",
+     44,
+     "14215c",
+     "0055a4",
+     10400,
+     "Freetown Park"
+    ],
+    [
+     "FEE",
+     "Freetown White",
+     "FREETOWN WHI",
+     41,
+     "ffffff",
+     "0055a4",
+     6900,
+     "Freetown Ground"
+    ],
+    [
+     "BOS",
+     "Bo Sky",
+     "BO SKY",
+     41,
+     "6cb4e8",
+     "111111",
+     10800,
+     "Bo Park"
+    ],
+    [
+     "BOM",
+     "Bo Maroon",
+     "BO MAR",
+     39,
+     "8b1a3c",
+     "0055a4",
+     8800,
+     "Bo Stadium"
+    ],
+    [
+     "F10",
+     "Freetown Sky",
+     "FREETOWN SKY",
+     38,
+     "6cb4e8",
+     "008c45",
+     7700,
+     "Freetown Arena"
+    ],
+    [
+     "BOW",
+     "Bo White",
+     "BO WHI",
+     37,
+     "ffffff",
+     "008c45",
+     7100,
+     "Bo Ground"
+    ],
+    [
+     "BOB",
+     "Bo Black",
+     "BO BLA",
+     36,
+     "111111",
+     "e30613",
+     6500,
+     "Bo Arena"
+    ],
+    [
+     "KEN",
+     "Kenema Maroon",
+     "KENEMA MAR",
+     35,
+     "8b1a3c",
+     "ffffff",
+     7700,
+     "Kenema Stadium"
+    ],
+    [
+     "MAE",
+     "Makeni White",
+     "MAKENI WHI",
+     33,
+     "ffffff",
+     "111111",
+     4900,
+     "Makeni Park"
+    ],
+    [
+     "KEE",
+     "Kenema Orange",
+     "KENEMA ORA",
+     32,
+     "f58220",
+     "111111",
+     3900,
+     "Kenema Ground"
+    ],
+    [
+     "KEY",
+     "Kenema Sky",
+     "KENEMA SKY",
+     31,
+     "6cb4e8",
+     "ffffff",
+     6100,
+     "Kenema Park"
+    ]
+   ]
+  },
+  {
+   "id": "SLE2",
+   "name": "SIERRA LEONE DIVISION 2",
+   "short": "DIVISION 2",
+   "tier": 2,
+   "rounds": 3,
+   "up": 2,
+   "fin": {
+    "ticket": 8,
+    "tv": 36000,
+    "tv_spread": 0.2,
+    "run": [
+     480,
+     0.4
+    ],
+    "prize": [
+     18000,
+     1440
+    ],
+    "wage": 0.3,
+    "value": 0.21,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "MAN",
+     "Makeni Maroon",
+     "MAKENI MAR",
+     31,
+     "8b1a3c",
+     "0055a4",
+     4500,
+     "Makeni Ground"
+    ],
+    [
+     "MAK",
+     "Makeni Yellow",
+     "MAKENI YEL",
+     30,
+     "ffd200",
+     "ffffff",
+     3200,
+     "Makeni Stadium"
+    ],
+    [
+     "KOI",
+     "Koidu",
+     "KOIDU",
+     29,
+     "008c45",
+     "0055a4",
+     4800,
+     "Koidu Stadium"
+    ],
+    [
+     "KAB",
+     "Kabala",
+     "KABALA",
+     24,
+     "8b1a3c",
+     "ffffff",
+     3100,
+     "Kabala Stadium"
+    ],
+    [
+     "LUN",
+     "Lunsar",
+     "LUNSAR",
+     23,
+     "008c45",
+     "ffffff",
+     2200,
+     "Lunsar Stadium"
+    ],
+    [
+     "POR",
+     "Port Loko",
+     "PORT LOKO",
+     23,
+     "ffffff",
+     "111111",
+     2500,
+     "Port Loko Stadium"
+    ],
+    [
+     "WAT",
+     "Waterloo",
+     "WATERLOO",
+     21,
+     "ffffff",
+     "111111",
+     2100,
+     "Waterloo Stadium"
+    ],
+    [
+     "KAI",
+     "Kailahun",
+     "KAILAHUN",
+     21,
+     "e30613",
+     "111111",
+     1600,
+     "Kailahun Stadium"
+    ],
+    [
+     "MAG",
+     "Magburaka",
+     "MAGBURAKA",
+     19,
+     "14215c",
+     "ffd200",
+     1300,
+     "Magburaka Stadium"
+    ],
+    [
+     "BON",
+     "Bonthe",
+     "BONTHE",
+     16,
+     "ffffff",
+     "0055a4",
+     1500,
+     "Bonthe Stadium"
+    ]
+   ]
+  }
+ ]
+}

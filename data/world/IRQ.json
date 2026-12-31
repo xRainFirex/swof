@@ -1,0 +1,361 @@
+{
+ "code": "IRQ",
+ "name": "IRAQ",
+ "rank": 121,
+ "coeff": 0.0,
+ "conf": "AFC",
+ "bg": true,
+ "flag": {
+  "t": "h",
+  "c": [
+   "e30613",
+   "ffffff",
+   "111111"
+  ]
+ },
+ "cups": [
+  {
+   "id": "IRQC",
+   "name": "IRAQ CUP",
+   "short": "IRAQ CUP",
+   "venue": "Baghdad Park",
+   "cap": 44200
+  }
+ ],
+ "leagues": [
+  {
+   "id": "IRQ1",
+   "name": "IRAQ DIVISION 1",
+   "short": "DIVISION 1",
+   "tier": 1,
+   "rounds": 2,
+   "down": 2,
+   "fin": {
+    "ticket": 12,
+    "tv": 486000,
+    "tv_spread": 0.2,
+    "run": [
+     6075,
+     0.4
+    ],
+    "prize": [
+     243000,
+     19440
+    ],
+    "wage": 0.3,
+    "value": 0.24,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "BAK",
+     "Baghdad Black",
+     "BAGHDAD BLA",
+     73,
+     "111111",
+     "ffffff",
+     44200,
+     "Baghdad Park"
+    ],
+    [
+     "BAE",
+     "Baghdad Orange",
+     "BAGHDAD ORA",
+     71,
+     "f58220",
+     "0055a4",
+     36500,
+     "Baghdad Arena"
+    ],
+    [
+     "BAS",
+     "Basra Red",
+     "BASRA RED",
+     70,
+     "e30613",
+     "ffd200",
+     51000,
+     "Basra Stadium"
+    ],
+    [
+     "BAG",
+     "Baghdad Blue",
+     "BAGHDAD BLUE",
+     69,
+     "0055a4",
+     "ffd200",
+     32600,
+     "Baghdad Stadium"
+    ],
+    [
+     "BAN",
+     "Baghdad Green",
+     "BAGHDAD GRE",
+     68,
+     "008c45",
+     "0055a4",
+     53200,
+     "Baghdad Ground"
+    ],
+    [
+     "BSR",
+     "Basra White",
+     "BASRA WHI",
+     67,
+     "ffffff",
+     "ffd200",
+     47500,
+     "Basra Ground"
+    ],
+    [
+     "B10",
+     "Basra Sky",
+     "BASRA SKY",
+     67,
+     "6cb4e8",
+     "e30613",
+     35300,
+     "Basra Arena"
+    ],
+    [
+     "BAY",
+     "Basra Navy",
+     "BASRA NAVY",
+     65,
+     "14215c",
+     "008c45",
+     31800,
+     "Basra Park"
+    ],
+    [
+     "MOY",
+     "Mosul Navy",
+     "MOSUL NAVY",
+     65,
+     "14215c",
+     "e30613",
+     37100,
+     "Mosul Park"
+    ],
+    [
+     "MOD",
+     "Mosul Red",
+     "MOSUL RED",
+     64,
+     "e30613",
+     "ffffff",
+     27500,
+     "Mosul Ground"
+    ],
+    [
+     "MOS",
+     "Mosul Blue",
+     "MOSUL BLUE",
+     61,
+     "0055a4",
+     "111111",
+     41900,
+     "Mosul Stadium"
+    ],
+    [
+     "ERN",
+     "Erbil Maroon",
+     "ERBIL MAR",
+     61,
+     "8b1a3c",
+     "e30613",
+     33200,
+     "Erbil Park"
+    ],
+    [
+     "ERB",
+     "Erbil Orange",
+     "ERBIL ORA",
+     59,
+     "f58220",
+     "e30613",
+     37000,
+     "Erbil Stadium"
+    ],
+    [
+     "KAR",
+     "Karbala",
+     "KARBALA",
+     59,
+     "14215c",
+     "111111",
+     29700,
+     "Karbala Stadium"
+    ]
+   ]
+  },
+  {
+   "id": "IRQ2",
+   "name": "IRAQ DIVISION 2",
+   "short": "DIVISION 2",
+   "tier": 2,
+   "rounds": 2,
+   "up": 2,
+   "fin": {
+    "ticket": 12,
+    "tv": 121500,
+    "tv_spread": 0.2,
+    "run": [
+     1620,
+     0.4
+    ],
+    "prize": [
+     60750,
+     4860
+    ],
+    "wage": 0.3,
+    "value": 0.24,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "ERE",
+     "Erbil Blue",
+     "ERBIL BLUE",
+     58,
+     "0055a4",
+     "008c45",
+     23000,
+     "Erbil Ground"
+    ],
+    [
+     "NAJ",
+     "Najaf",
+     "NAJAF",
+     57,
+     "6cb4e8",
+     "111111",
+     37900,
+     "Najaf Stadium"
+    ],
+    [
+     "KIR",
+     "Kirkuk",
+     "KIRKUK",
+     56,
+     "ffd200",
+     "ffffff",
+     27700,
+     "Kirkuk Stadium"
+    ],
+    [
+     "SUL",
+     "Sulaymaniyah",
+     "SULAYMANIYAH",
+     55,
+     "008c45",
+     "ffd200",
+     25200,
+     "Sulaymaniyah Stadium"
+    ],
+    [
+     "HIL",
+     "Hillah",
+     "HILLAH",
+     53,
+     "008c45",
+     "ffffff",
+     26400,
+     "Hillah Stadium"
+    ],
+    [
+     "DUH",
+     "Duhok",
+     "DUHOK",
+     53,
+     "14215c",
+     "111111",
+     22900,
+     "Duhok Stadium"
+    ],
+    [
+     "NAS",
+     "Nasiriyah",
+     "NASIRIYAH",
+     52,
+     "f58220",
+     "008c45",
+     29200,
+     "Nasiriyah Stadium"
+    ],
+    [
+     "RAM",
+     "Ramadi",
+     "RAMADI",
+     51,
+     "6cb4e8",
+     "ffffff",
+     16700,
+     "Ramadi Stadium"
+    ],
+    [
+     "KUT",
+     "Kut",
+     "KUT",
+     51,
+     "8b1a3c",
+     "ffffff",
+     29000,
+     "Kut Stadium"
+    ],
+    [
+     "SAM",
+     "Samawah",
+     "SAMAWAH",
+     51,
+     "ffffff",
+     "0055a4",
+     19900,
+     "Samawah Stadium"
+    ],
+    [
+     "AMA",
+     "Amarah",
+     "AMARAH",
+     47,
+     "ffffff",
+     "e30613",
+     19100,
+     "Amarah Stadium"
+    ],
+    [
+     "DIW",
+     "Diwaniyah",
+     "DIWANIYAH",
+     47,
+     "6cb4e8",
+     "0055a4",
+     24100,
+     "Diwaniyah Stadium"
+    ],
+    [
+     "ZAK",
+     "Zakho",
+     "ZAKHO",
+     45,
+     "e30613",
+     "0055a4",
+     13500,
+     "Zakho Stadium"
+    ],
+    [
+     "BAQ",
+     "Baqubah",
+     "BAQUBAH",
+     44,
+     "0055a4",
+     "008c45",
+     21200,
+     "Baqubah Stadium"
+    ]
+   ]
+  }
+ ]
+}

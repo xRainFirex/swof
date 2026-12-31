@@ -1,0 +1,301 @@
+{
+ "code": "GAB",
+ "name": "GABON",
+ "rank": 151,
+ "coeff": 0.0,
+ "conf": "CAF",
+ "bg": true,
+ "flag": {
+  "t": "h",
+  "c": [
+   "008c45",
+   "ffd200",
+   "0055a4"
+  ]
+ },
+ "cups": [
+  {
+   "id": "GABC",
+   "name": "GABON CUP",
+   "short": "GABON CUP",
+   "venue": "Libreville Park",
+   "cap": 13600
+  }
+ ],
+ "leagues": [
+  {
+   "id": "GAB1",
+   "name": "GABON DIVISION 1",
+   "short": "DIVISION 1",
+   "tier": 1,
+   "rounds": 2,
+   "down": 2,
+   "fin": {
+    "ticket": 10,
+    "tv": 281250,
+    "tv_spread": 0.2,
+    "run": [
+     3515,
+     0.4
+    ],
+    "prize": [
+     140625,
+     11250
+    ],
+    "wage": 0.3,
+    "value": 0.22,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "LIE",
+     "Libreville White",
+     "LIBREVI. WHI",
+     59,
+     "ffffff",
+     "e30613",
+     13600,
+     "Libreville Park"
+    ],
+    [
+     "LIB",
+     "Libreville Navy",
+     "LIBREV. NAVY",
+     58,
+     "14215c",
+     "0055a4",
+     15400,
+     "Libreville Stadium"
+    ],
+    [
+     "LID",
+     "Libreville Red",
+     "LIBREVI. RED",
+     56,
+     "e30613",
+     "ffffff",
+     14600,
+     "Libreville Ground"
+    ],
+    [
+     "POR",
+     "Port-Gentil Sky",
+     "PORT-GE. SKY",
+     55,
+     "6cb4e8",
+     "0055a4",
+     18100,
+     "Port-Gentil Stadium"
+    ],
+    [
+     "LIN",
+     "Libreville Maroon",
+     "LIBREVI. MAR",
+     53,
+     "8b1a3c",
+     "ffd200",
+     18000,
+     "Libreville Arena"
+    ],
+    [
+     "POE",
+     "Port-Gentil Orange",
+     "PORT-GE. ORA",
+     51,
+     "f58220",
+     "008c45",
+     9300,
+     "Port-Gentil Park"
+    ],
+    [
+     "POW",
+     "Port-Gentil Yellow",
+     "PORT-GE. YEL",
+     51,
+     "ffd200",
+     "008c45",
+     13800,
+     "Port-Gentil Ground"
+    ],
+    [
+     "FRW",
+     "Franceville Yellow",
+     "FRANCEV. YEL",
+     50,
+     "ffd200",
+     "e30613",
+     14100,
+     "Franceville Park"
+    ],
+    [
+     "FRY",
+     "Franceville Navy",
+     "FRANCE. NAVY",
+     48,
+     "14215c",
+     "ffffff",
+     11200,
+     "Franceville Ground"
+    ],
+    [
+     "OYE",
+     "Oyem Sky",
+     "OYEM SKY",
+     48,
+     "6cb4e8",
+     "ffffff",
+     12700,
+     "Oyem Stadium"
+    ],
+    [
+     "POK",
+     "Port-Gentil Black",
+     "PORT-GE. BLA",
+     47,
+     "111111",
+     "0055a4",
+     7800,
+     "Port-Gentil Arena"
+    ],
+    [
+     "FRA",
+     "Franceville Black",
+     "FRANCEV. BLA",
+     46,
+     "111111",
+     "ffd200",
+     11700,
+     "Franceville Stadium"
+    ]
+   ]
+  },
+  {
+   "id": "GAB2",
+   "name": "GABON DIVISION 2",
+   "short": "DIVISION 2",
+   "tier": 2,
+   "rounds": 3,
+   "up": 2,
+   "fin": {
+    "ticket": 10,
+    "tv": 70312,
+    "tv_spread": 0.2,
+    "run": [
+     937,
+     0.4
+    ],
+    "prize": [
+     35156,
+     2812
+    ],
+    "wage": 0.3,
+    "value": 0.22,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "OEM",
+     "Oyem White",
+     "OYEM WHI",
+     44,
+     "ffffff",
+     "ffd200",
+     11100,
+     "Oyem Park"
+    ],
+    [
+     "OYK",
+     "Oyem Black",
+     "OYEM BLA",
+     44,
+     "111111",
+     "ffffff",
+     8900,
+     "Oyem Ground"
+    ],
+    [
+     "MOU",
+     "Mouila",
+     "MOUILA",
+     42,
+     "f58220",
+     "ffffff",
+     7400,
+     "Mouila Stadium"
+    ],
+    [
+     "TCH",
+     "Tchibanga",
+     "TCHIBANGA",
+     39,
+     "f58220",
+     "ffd200",
+     6700,
+     "Tchibanga Stadium"
+    ],
+    [
+     "MOA",
+     "Moanda",
+     "MOANDA",
+     38,
+     "f58220",
+     "008c45",
+     7300,
+     "Moanda Stadium"
+    ],
+    [
+     "LAM",
+     "Lambarene",
+     "LAMBARENE",
+     36,
+     "e30613",
+     "0055a4",
+     4600,
+     "Lambarene Stadium"
+    ],
+    [
+     "OWE",
+     "Owendo",
+     "OWENDO",
+     35,
+     "111111",
+     "e30613",
+     5200,
+     "Owendo Stadium"
+    ],
+    [
+     "MAK",
+     "Makokou",
+     "MAKOKOU",
+     34,
+     "14215c",
+     "e30613",
+     7100,
+     "Makokou Stadium"
+    ],
+    [
+     "KOU",
+     "Koulamoutou",
+     "KOULAMOUTOU",
+     33,
+     "8b1a3c",
+     "111111",
+     5500,
+     "Koulamoutou Stadium"
+    ],
+    [
+     "BIT",
+     "Bitam",
+     "BITAM",
+     33,
+     "ffffff",
+     "e30613",
+     4600,
+     "Bitam Stadium"
+    ]
+   ]
+  }
+ ]
+}

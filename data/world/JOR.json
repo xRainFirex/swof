@@ -1,0 +1,362 @@
+{
+ "code": "JOR",
+ "name": "JORDAN",
+ "rank": 126,
+ "coeff": 0.0,
+ "conf": "AFC",
+ "bg": true,
+ "flag": {
+  "t": "h",
+  "c": [
+   "111111",
+   "ffffff",
+   "008c45"
+  ],
+  "dot": "e30613"
+ },
+ "cups": [
+  {
+   "id": "JORC",
+   "name": "JORDAN CUP",
+   "short": "JORDAN CUP",
+   "venue": "Amman Stadium",
+   "cap": 48600
+  }
+ ],
+ "leagues": [
+  {
+   "id": "JOR1",
+   "name": "JORDAN DIVISION 1",
+   "short": "DIVISION 1",
+   "tier": 1,
+   "rounds": 2,
+   "down": 2,
+   "fin": {
+    "ticket": 11,
+    "tv": 439002,
+    "tv_spread": 0.2,
+    "run": [
+     5487,
+     0.4
+    ],
+    "prize": [
+     219501,
+     17560
+    ],
+    "wage": 0.3,
+    "value": 0.24,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "AMM",
+     "Amman Green",
+     "AMMAN GRE",
+     70,
+     "008c45",
+     "ffd200",
+     48600,
+     "Amman Stadium"
+    ],
+    [
+     "AME",
+     "Amman Orange",
+     "AMMAN ORA",
+     69,
+     "f58220",
+     "008c45",
+     42100,
+     "Amman Park"
+    ],
+    [
+     "AMY",
+     "Amman Sky",
+     "AMMAN SKY",
+     67,
+     "6cb4e8",
+     "0055a4",
+     37600,
+     "Amman Ground"
+    ],
+    [
+     "AMW",
+     "Amman Yellow",
+     "AMMAN YEL",
+     67,
+     "ffd200",
+     "111111",
+     44400,
+     "Amman Arena"
+    ],
+    [
+     "ZAR",
+     "Zarqa Sky",
+     "ZARQA SKY",
+     66,
+     "6cb4e8",
+     "008c45",
+     35500,
+     "Zarqa Stadium"
+    ],
+    [
+     "AMD",
+     "Amman Red",
+     "AMMAN RED",
+     65,
+     "e30613",
+     "008c45",
+     34500,
+     "Amman Field"
+    ],
+    [
+     "ZAY",
+     "Zarqa Navy",
+     "ZARQA NAVY",
+     62,
+     "14215c",
+     "111111",
+     40000,
+     "Zarqa Field"
+    ],
+    [
+     "ZAN",
+     "Zarqa Green",
+     "ZARQA GRE",
+     61,
+     "008c45",
+     "ffffff",
+     30600,
+     "Zarqa Park"
+    ],
+    [
+     "IRB",
+     "Irbid Navy",
+     "IRBID NAVY",
+     61,
+     "14215c",
+     "e30613",
+     23900,
+     "Irbid Stadium"
+    ],
+    [
+     "ZAK",
+     "Zarqa Black",
+     "ZARQA BLA",
+     60,
+     "111111",
+     "e30613",
+     37000,
+     "Zarqa Ground"
+    ],
+    [
+     "IRD",
+     "Irbid Red",
+     "IRBID RED",
+     60,
+     "e30613",
+     "0055a4",
+     37800,
+     "Irbid Ground"
+    ],
+    [
+     "ZRQ",
+     "Zarqa Maroon",
+     "ZARQA MAR",
+     59,
+     "8b1a3c",
+     "008c45",
+     36300,
+     "Zarqa Arena"
+    ],
+    [
+     "RUS",
+     "Russeifa Green",
+     "RUSSEIFA GRE",
+     58,
+     "008c45",
+     "ffffff",
+     27400,
+     "Russeifa Stadium"
+    ],
+    [
+     "IRE",
+     "Irbid Blue",
+     "IRBID BLUE",
+     57,
+     "0055a4",
+     "e30613",
+     25600,
+     "Irbid Park"
+    ]
+   ]
+  },
+  {
+   "id": "JOR2",
+   "name": "JORDAN DIVISION 2",
+   "short": "DIVISION 2",
+   "tier": 2,
+   "rounds": 2,
+   "up": 2,
+   "fin": {
+    "ticket": 11,
+    "tv": 109750,
+    "tv_spread": 0.2,
+    "run": [
+     1463,
+     0.4
+    ],
+    "prize": [
+     54875,
+     4390
+    ],
+    "wage": 0.3,
+    "value": 0.24,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "RUY",
+     "Russeifa Navy",
+     "RUSSEI. NAVY",
+     56,
+     "14215c",
+     "e30613",
+     27900,
+     "Russeifa Ground"
+    ],
+    [
+     "IBI",
+     "Irbid Orange",
+     "IRBID ORA",
+     55,
+     "f58220",
+     "008c45",
+     22800,
+     "Irbid Arena"
+    ],
+    [
+     "RUE",
+     "Russeifa Blue",
+     "RUSSEI. BLUE",
+     53,
+     "0055a4",
+     "111111",
+     24700,
+     "Russeifa Park"
+    ],
+    [
+     "RUW",
+     "Russeifa Yellow",
+     "RUSSEIFA YEL",
+     52,
+     "ffd200",
+     "0055a4",
+     18900,
+     "Russeifa Arena"
+    ],
+    [
+     "SAL",
+     "Salt",
+     "SALT",
+     52,
+     "ffffff",
+     "e30613",
+     28600,
+     "Salt Stadium"
+    ],
+    [
+     "AQA",
+     "Aqaba",
+     "AQABA",
+     51,
+     "0055a4",
+     "ffffff",
+     29900,
+     "Aqaba Stadium"
+    ],
+    [
+     "JER",
+     "Jerash",
+     "JERASH",
+     48,
+     "8b1a3c",
+     "ffffff",
+     23100,
+     "Jerash Stadium"
+    ],
+    [
+     "KAR",
+     "Karak",
+     "KARAK",
+     48,
+     "ffffff",
+     "111111",
+     23900,
+     "Karak Stadium"
+    ],
+    [
+     "MAD",
+     "Madaba",
+     "MADABA",
+     47,
+     "e30613",
+     "ffd200",
+     17800,
+     "Madaba Stadium"
+    ],
+    [
+     "MAF",
+     "Mafraq",
+     "MAFRAQ",
+     47,
+     "0055a4",
+     "e30613",
+     24400,
+     "Mafraq Stadium"
+    ],
+    [
+     "MAA",
+     "Ma'an",
+     "MA'AN",
+     46,
+     "f58220",
+     "ffd200",
+     20500,
+     "Ma'an Stadium"
+    ],
+    [
+     "TAF",
+     "Tafilah",
+     "TAFILAH",
+     46,
+     "14215c",
+     "0055a4",
+     23400,
+     "Tafilah Stadium"
+    ],
+    [
+     "RAM",
+     "Ramtha",
+     "RAMTHA",
+     46,
+     "f58220",
+     "111111",
+     16100,
+     "Ramtha Stadium"
+    ],
+    [
+     "AJL",
+     "Ajloun",
+     "AJLOUN",
+     45,
+     "14215c",
+     "111111",
+     17800,
+     "Ajloun Stadium"
+    ]
+   ]
+  }
+ ]
+}

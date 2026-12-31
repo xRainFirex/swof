@@ -1,0 +1,31 @@
+{
+  "code": "BRA", "name": "BRAZIL", "rank": 101, "coeff": 0.0, "conf": "CONMEBOL",
+  "flag": {"t": "h", "c": ["009c3b"], "dot": "ffdf00"},
+  "cups": [{"id": "BRAC", "name": "BRAZILIAN CUP", "short": "BRAZIL CUP", "venue": "Maracana", "cap": 78838}],
+  "leagues": [
+    {"id": "BRA1", "name": "BRAZILIAN DIVISION 1", "short": "DIVISION 1", "tier": 1,
+     "fin": {"ticket": 15, "tv": 15000000, "tv_spread": 0.5, "run": [40000, 0.45], "prize": [6000000, 500000], "wage": 0.45, "value": 0.7, "com": 0.9, "crowd": 0.75},
+     "clubs": [
+      ["FLA", "Rio Red", "RIO RED", 80, "e30613", "111111", 78838, "Maracana"],
+      ["PAL", "Sao Paulo Green", "SAO PAULO GR", 80, "006437", "ffffff", 43713, "Perdizes Arena"],
+      ["BOT", "Botafogo", "BOTAFOGO", 75, "111111", "ffffff", 46931, "Engenho de Dentro"],
+      ["FLU", "Laranjeiras", "LARANJEIRAS", 74, "7a1e2c", "008c45", 78838, "Maracana"],
+      ["CRU", "Belo Horizonte Blue", "B.HORIZ BLUE", 74, "0055a4", "ffffff", 61846, "Pampulha"],
+      ["SAO", "Morumbi", "MORUMBI", 74, "ffffff", "e30613", 66795, "Morumbi"],
+      ["COR", "Itaquera", "ITAQUERA", 74, "ffffff", "111111", 47605, "Itaquera Arena"],
+      ["CAM", "Belo Horizonte Black", "B.HORIZ BLK", 73, "111111", "ffffff", 46000, "Vista Alegre Arena"],
+      ["INT", "Porto Alegre Red", "P.ALEGRE RED", 72, "e30613", "ffffff", 50128, "Beira-Rio"],
+      ["GRE", "Porto Alegre Blue", "P.ALEGRE BLU", 71, "0d80bf", "111111", 55662, "Humaita Arena"],
+      ["BAH", "Salvador", "SALVADOR", 70, "0055a4", "e30613", 47907, "Fonte Nova"],
+      ["VAS", "Sao Januario", "SAO JANUARIO", 70, "ffffff", "111111", 21880, "Sao Januario"],
+      ["SAN", "Santos", "SANTOS", 70, "ffffff", "111111", 16068, "Vila Belmiro"],
+      ["RBB", "Braganca", "BRAGANCA", 69, "ffffff", "e30613", 17022, "Braganca Stadium"],
+      ["CAP", "Curitiba Red", "CURITIBA RED", 67, "e30613", "111111", 42372, "Baixada Arena"],
+      ["MIR", "Mirassol", "MIRASSOL", 64, "ffd200", "008c45", 15000, "Mirassol Stadium"],
+      ["VIT", "Salvador Red", "SALVADOR RED", 64, "e30613", "111111", 35632, "Canabrava"],
+      ["CFC", "Curitiba", "CURITIBA", 64, "ffffff", "008c45", 40502, "Alto da Gloria"],
+      ["CHA", "Chapeco", "CHAPECO", 60, "008c45", "ffffff", 22600, "Chapeco Arena"],
+      ["REM", "Belem", "BELEM", 60, "14215c", "ffffff", 13792, "Belem Stadium"]
+    ]}
+  ]
+}

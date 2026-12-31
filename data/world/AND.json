@@ -1,0 +1,21 @@
+{
+  "code": "AND", "name": "ANDORRA", "rank": 55, "coeff": 3.0,
+  "flag": {"t": "v", "c": ["10069f", "fedf00", "d50032"]},
+  "cups": [{"id": "ANDC", "name": "ANDORRAN CUP", "short": "ANDORRAN CUP", "venue": "Estadi Nacional", "cap": 3306}],
+  "leagues": [
+    {"id": "AND1", "name": "ANDORRAN DIVISION 1", "short": "DIVISION 1", "tier": 1, "split": {"groups": [[1, 5], [6, 10]], "rounds": [2, 2]},
+     "fin": {"ticket": 3, "tv": 60000, "run": [300, 0.5], "prize": [20000, 2000], "wage": 0.1, "value": 0.1, "com": 0.15, "crowd": 0.08},
+     "clubs": [
+      ["ICE", "Escaldes Blue", "ESCALDES BLU", 20, "0055a4", "ffffff", 800, "Estadi Nacional"],
+      ["ACE", "Escaldes Red", "ESCALDES RED", 18, "e30613", "ffffff", 800, "Estadi Nacional"],
+      ["USC", "Santa Coloma", "SANTA COLOMA", 17, "ffd200", "0055a4", 800, "Estadi Comunal d'Aixovall"],
+      ["PAS", "Pas de la Casa", "PAS DE CASA", 16, "0055a4", "ffffff", 800, "Estadi Comunal d'Aixovall"],
+      ["ORD", "Ordino", "ORDINO", 16, "e30613", "ffffff", 800, "Estadi Comunal d'Aixovall"],
+      ["PEN", "Andorra la Vella", "ANDORRA VELL", 15, "e30613", "ffffff", 800, "Estadi Comunal d'Aixovall"],
+      ["ESP", "Encamp", "ENCAMP", 13, "008c45", "ffffff", 800, "Estadi Comunal d'Aixovall"],
+      ["CAR", "Sant Julia", "SANT JULIA", 13, "0055a4", "ffffff", 800, "Estadi Comunal d'Aixovall"],
+      ["MAS", "La Massana", "LA MASSANA", 12, "0055a4", "ffffff", 800, "Estadi Comunal d'Aixovall"],
+      ["ENG", "Engordany", "ENGORDANY", 14, "e30613", "ffffff", 800, "Estadi Comunal d'Aixovall"]
+    ]}
+  ]
+}

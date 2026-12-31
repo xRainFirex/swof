@@ -1,0 +1,21 @@
+{
+  "code": "GEO", "name": "GEORGIA", "rank": 38, "coeff": 15.0,
+  "flag": {"t": "cross", "c": ["ffffff", "ff0000"]},
+  "cups": [{"id": "GEOC", "name": "GEORGIAN CUP", "short": "GEORGIAN CUP", "venue": "Tbilisi National Arena", "cap": 54202}],
+  "leagues": [
+    {"id": "GEO1", "name": "GEORGIAN DIVISION 1", "short": "DIVISION 1", "tier": 1, "rounds": 4,
+     "fin": {"ticket": 3, "tv": 250000, "tv_spread": 0.3, "run": [1500, 0.5], "prize": [150000, 15000], "wage": 0.18, "value": 0.25, "com": 0.3, "crowd": 0.35},
+     "clubs": [
+      ["DTB", "Tbilisi", "TBILISI", 48, "ffffff", "0055a4", 54202, "Tbilisi National Arena"],
+      ["IBE", "Tbilisi Red", "TBILISI RED", 46, "e30613", "ffffff", 4000, "Mikheil Meskhi Stadium"],
+      ["TOR", "Kutaisi", "KUTAISI", 45, "111111", "ffffff", 14700, "Ramaz Shengelia Stadium"],
+      ["DIL", "Gori", "GORI", 44, "0055a4", "ffffff", 5000, "Tengiz Burjanadze Stadium"],
+      ["DBT", "Batumi", "BATUMI", 46, "0055a4", "ffffff", 20000, "Batumi Arena"],
+      ["KOL", "Poti", "POTI", 40, "ffd200", "0055a4", 6000, "Phazisi Stadium"],
+      ["SAM", "Tskaltubo", "TSKALTUBO", 40, "e30613", "ffffff", 2500, "26 May Stadium"],
+      ["SPA", "Rustavi", "RUSTAVI", 38, "0055a4", "ffffff", 2000, "Spaeri Stadium"],
+      ["GAG", "Gagra", "GAGRA", 40, "0055a4", "ffffff", 2000, "Mikheil Meskhi Stadium"],
+      ["TEL", "Telavi", "TELAVI", 39, "e30613", "ffffff", 3000, "Telavi Stadium"]
+    ]}
+  ]
+}

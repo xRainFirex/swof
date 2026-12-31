@@ -1,0 +1,304 @@
+{
+ "code": "SUR",
+ "name": "SURINAME",
+ "rank": 159,
+ "coeff": 0.0,
+ "conf": "CONCACAF",
+ "bg": true,
+ "flag": {
+  "t": "h",
+  "c": [
+   "008c45",
+   "ffffff",
+   "e30613",
+   "ffffff",
+   "008c45"
+  ],
+  "dot": "ffd200"
+ },
+ "cups": [
+  {
+   "id": "SURC",
+   "name": "SURINAME CUP",
+   "short": "SURINAME CUP",
+   "venue": "Paramaribo Park",
+   "cap": 17100
+  }
+ ],
+ "leagues": [
+  {
+   "id": "SUR1",
+   "name": "SURINAME DIVISION 1",
+   "short": "DIVISION 1",
+   "tier": 1,
+   "rounds": 2,
+   "down": 2,
+   "fin": {
+    "ticket": 9,
+    "tv": 219005,
+    "tv_spread": 0.2,
+    "run": [
+     2737,
+     0.4
+    ],
+    "prize": [
+     109502,
+     8760
+    ],
+    "wage": 0.3,
+    "value": 0.22,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "PAK",
+     "Paramaribo Black",
+     "PARAMAR. BLA",
+     53,
+     "111111",
+     "ffffff",
+     17100,
+     "Paramaribo Park"
+    ],
+    [
+     "PAR",
+     "Paramaribo Maroon",
+     "PARAMAR. MAR",
+     52,
+     "8b1a3c",
+     "008c45",
+     15300,
+     "Paramaribo Stadium"
+    ],
+    [
+     "PAN",
+     "Paramaribo Green",
+     "PARAMAR. GRE",
+     52,
+     "008c45",
+     "0055a4",
+     15800,
+     "Paramaribo Ground"
+    ],
+    [
+     "PAY",
+     "Paramaribo Sky",
+     "PARAMAR. SKY",
+     51,
+     "6cb4e8",
+     "e30613",
+     16000,
+     "Paramaribo Arena"
+    ],
+    [
+     "LEL",
+     "Lelydorp Yellow",
+     "LELYDORP YEL",
+     49,
+     "ffd200",
+     "e30613",
+     11700,
+     "Lelydorp Stadium"
+    ],
+    [
+     "LED",
+     "Lelydorp Red",
+     "LELYDORP RED",
+     45,
+     "e30613",
+     "ffd200",
+     10200,
+     "Lelydorp Park"
+    ],
+    [
+     "LEE",
+     "Lelydorp Orange",
+     "LELYDORP ORA",
+     43,
+     "f58220",
+     "008c45",
+     7900,
+     "Lelydorp Ground"
+    ],
+    [
+     "LLY",
+     "Lelydorp White",
+     "LELYDORP WHI",
+     42,
+     "ffffff",
+     "0055a4",
+     10900,
+     "Lelydorp Arena"
+    ],
+    [
+     "NIE",
+     "Nieuw Nickerie Orange",
+     "NIEUW N. ORA",
+     42,
+     "f58220",
+     "0055a4",
+     9100,
+     "Nieuw Nickerie Stadium"
+    ],
+    [
+     "MOE",
+     "Moengo Orange",
+     "MOENGO ORA",
+     40,
+     "f58220",
+     "e30613",
+     8900,
+     "Moengo Stadium"
+    ],
+    [
+     "NIK",
+     "Nieuw Nickerie Black",
+     "NIEUW N. BLA",
+     39,
+     "111111",
+     "008c45",
+     8600,
+     "Nieuw Nickerie Park"
+    ],
+    [
+     "MON",
+     "Moengo Maroon",
+     "MOENGO MAR",
+     39,
+     "8b1a3c",
+     "008c45",
+     7500,
+     "Moengo Park"
+    ]
+   ]
+  },
+  {
+   "id": "SUR2",
+   "name": "SURINAME DIVISION 2",
+   "short": "DIVISION 2",
+   "tier": 2,
+   "rounds": 3,
+   "up": 2,
+   "fin": {
+    "ticket": 9,
+    "tv": 54751,
+    "tv_spread": 0.2,
+    "run": [
+     730,
+     0.4
+    ],
+    "prize": [
+     27375,
+     2190
+    ],
+    "wage": 0.3,
+    "value": 0.22,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "NEU",
+     "Nieuw Nickerie White",
+     "NIEUW N. WHI",
+     38,
+     "ffffff",
+     "111111",
+     7400,
+     "Nieuw Nickerie Ground"
+    ],
+    [
+     "MOK",
+     "Moengo Black",
+     "MOENGO BLA",
+     37,
+     "111111",
+     "e30613",
+     8100,
+     "Moengo Ground"
+    ],
+    [
+     "WAG",
+     "Wageningen",
+     "WAGENINGEN",
+     36,
+     "f58220",
+     "ffd200",
+     7200,
+     "Wageningen Stadium"
+    ],
+    [
+     "GRO",
+     "Groningen",
+     "GRONINGEN",
+     34,
+     "f58220",
+     "e30613",
+     5900,
+     "Groningen Stadium"
+    ],
+    [
+     "ALB",
+     "Albina",
+     "ALBINA",
+     32,
+     "8b1a3c",
+     "008c45",
+     5800,
+     "Albina Stadium"
+    ],
+    [
+     "ONV",
+     "Onverwacht",
+     "ONVERWACHT",
+     31,
+     "008c45",
+     "0055a4",
+     4200,
+     "Onverwacht Stadium"
+    ],
+    [
+     "MEE",
+     "Meerzorg",
+     "MEERZORG",
+     30,
+     "ffd200",
+     "0055a4",
+     4300,
+     "Meerzorg Stadium"
+    ],
+    [
+     "BRO",
+     "Brokopondo",
+     "BROKOPONDO",
+     29,
+     "008c45",
+     "ffffff",
+     3100,
+     "Brokopondo Stadium"
+    ],
+    [
+     "TOT",
+     "Totness",
+     "TOTNESS",
+     29,
+     "6cb4e8",
+     "ffd200",
+     3700,
+     "Totness Stadium"
+    ],
+    [
+     "MAR",
+     "Marienburg",
+     "MARIENBURG",
+     27,
+     "008c45",
+     "e30613",
+     4500,
+     "Marienburg Stadium"
+    ]
+   ]
+  }
+ ]
+}

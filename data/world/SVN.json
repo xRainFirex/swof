@@ -1,0 +1,21 @@
+{
+  "code": "SVN", "name": "SLOVENIA", "rank": 28, "coeff": 25.0,
+  "flag": {"t": "h", "c": ["ffffff", "0000ff", "ff0000"]},
+  "cups": [{"id": "SVNC", "name": "SLOVENIAN CUP", "short": "SLOVENIAN CUP", "venue": "Stozice Stadium", "cap": 16038}],
+  "leagues": [
+    {"id": "SVN1", "name": "SLOVENIAN DIVISION 1", "short": "DIVISION 1", "tier": 1, "rounds": 4,
+     "fin": {"ticket": 6, "tv": 400000, "tv_spread": 0.3, "run": [2500, 0.5], "prize": [250000, 25000], "wage": 0.22, "value": 0.3, "com": 0.4, "crowd": 0.4},
+     "clubs": [
+      ["OLI", "Ljubljana", "LJUBLJANA", 56, "008c45", "ffffff", 16038, "Stozice Stadium"],
+      ["CEL", "Celje", "CELJE", 56, "ffd200", "0055a4", 13059, "Stadion Z'dezele"],
+      ["MAR", "Maribor", "MARIBOR", 55, "5c2d91", "ffffff", 11709, "Ljudski vrt"],
+      ["KOP", "Koper", "KOPER", 50, "ffd200", "0055a4", 4047, "Bonifika Stadium"],
+      ["BRA", "Siska", "SISKA", 45, "ffd200", "111111", 2000, "Sportni park Siska"],
+      ["MUR", "Murska Sobota", "MURSKA SOB.", 47, "111111", "ffffff", 4506, "Fazanerija"],
+      ["RAD", "Radomlje", "RADOMLJE", 43, "ffd200", "0055a4", 2000, "Sportni park Domzale"],
+      ["PRI", "Ajdovscina", "AJDOVSCINA", 42, "e30613", "ffffff", 2500, "Stadion Ajdovscina"],
+      ["ALU", "Kidricevo", "KIDRICEVO", 42, "0055a4", "ffffff", 2000, "Sportni park Kidricevo"],
+      ["DOM", "Domzale", "DOMZALE", 45, "ffd200", "0055a4", 3100, "Sportni park Domzale"]
+    ]}
+  ]
+}

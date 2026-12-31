@@ -1,0 +1,23 @@
+{
+  "code": "MKD", "name": "NORTH MACEDONIA", "rank": 51, "coeff": 6.5,
+  "flag": {"t": "h", "c": ["d20000"], "dot": "ffe600"},
+  "cups": [{"id": "MKDC", "name": "MACEDONIAN CUP", "short": "MKD CUP", "venue": "Tose Proeski Arena", "cap": 33460}],
+  "leagues": [
+    {"id": "MKD1", "name": "MACEDONIAN DIVISION 1", "short": "DIVISION 1", "tier": 1, "rounds": 3,
+     "fin": {"ticket": 2, "tv": 100000, "run": [800, 0.5], "prize": [60000, 5000], "wage": 0.13, "value": 0.16, "com": 0.2, "crowd": 0.25},
+     "clubs": [
+      ["SHK", "Tetovo", "TETOVO", 38, "e30613", "111111", 15000, "Tetovo Arena"],
+      ["VAR", "Skopje", "SKOPJE", 36, "e30613", "111111", 33460, "Tose Proeski Arena"],
+      ["STR", "Struga", "STRUGA", 35, "0055a4", "ffffff", 3000, "Gradska Plaza"],
+      ["SHU", "Cair", "CAIR", 34, "0055a4", "ffffff", 5000, "Cair Stadium"],
+      ["RAB", "Skopje Red", "SKOPJE RED", 32, "e30613", "ffffff", 33460, "Tose Proeski Arena"],
+      ["TIK", "Kavadarci", "KAVADARCI", 31, "e30613", "ffffff", 5000, "Gradski stadion Kavadarci"],
+      ["SIL", "Kratovo", "KRATOVO", 31, "0055a4", "ffffff", 6000, "Gradski stadion Kratovo"],
+      ["BRE", "Strumica", "STRUMICA", 31, "e30613", "ffffff", 6000, "Mladost Stadium"],
+      ["MGP", "Gorce Petrov", "GORCE PETROV", 30, "e30613", "ffffff", 3000, "Gorce Petrov Stadium"],
+      ["BAS", "Kumanovo", "KUMANOVO", 30, "e30613", "ffffff", 3000, "Gradski stadion Kumanovo"],
+      ["PEL", "Bitola", "BITOLA", 31, "008c45", "ffffff", 7000, "Tumbe Kafe"],
+      ["VOS", "Ohrid", "OHRID", 29, "0055a4", "ffffff", 2000, "Ohrid City Stadium"]
+    ]}
+  ]
+}

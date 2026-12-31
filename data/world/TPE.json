@@ -1,0 +1,300 @@
+{
+ "code": "TPE",
+ "name": "CHINESE TAIPEI",
+ "rank": 207,
+ "coeff": 0.0,
+ "conf": "AFC",
+ "bg": true,
+ "flag": {
+  "t": "h",
+  "c": [
+   "e30613"
+  ],
+  "dot": "0055a4"
+ },
+ "cups": [
+  {
+   "id": "TPEC",
+   "name": "CHINESE TAIPEI CUP",
+   "short": "CHINESE TAIP",
+   "venue": "Taipei Stadium",
+   "cap": 5300
+  }
+ ],
+ "leagues": [
+  {
+   "id": "TPE1",
+   "name": "CHINESE TAIPEI DIVISION 1",
+   "short": "DIVISION 1",
+   "tier": 1,
+   "rounds": 2,
+   "down": 2,
+   "fin": {
+    "ticket": 6,
+    "tv": 60750,
+    "tv_spread": 0.2,
+    "run": [
+     759,
+     0.4
+    ],
+    "prize": [
+     30375,
+     2430
+    ],
+    "wage": 0.3,
+    "value": 0.2,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "TAI",
+     "Taipei Yellow",
+     "TAIPEI YEL",
+     31,
+     "ffd200",
+     "0055a4",
+     5300,
+     "Taipei Stadium"
+    ],
+    [
+     "TAK",
+     "Taipei Black",
+     "TAIPEI BLA",
+     29,
+     "111111",
+     "e30613",
+     3500,
+     "Taipei Park"
+    ],
+    [
+     "KAO",
+     "Kaohsiung Navy",
+     "KAOHSI. NAVY",
+     28,
+     "14215c",
+     "0055a4",
+     3800,
+     "Kaohsiung Stadium"
+    ],
+    [
+     "TAE",
+     "Taipei White",
+     "TAIPEI WHI",
+     27,
+     "ffffff",
+     "111111",
+     4500,
+     "Taipei Ground"
+    ],
+    [
+     "KOH",
+     "Kaohsiung Orange",
+     "KAOHSIU. ORA",
+     27,
+     "f58220",
+     "0055a4",
+     4600,
+     "Kaohsiung Ground"
+    ],
+    [
+     "KAE",
+     "Kaohsiung Blue",
+     "KAOHSI. BLUE",
+     26,
+     "0055a4",
+     "111111",
+     2600,
+     "Kaohsiung Park"
+    ],
+    [
+     "T10",
+     "Taichung Black",
+     "TAICHUNG BLA",
+     25,
+     "111111",
+     "ffffff",
+     3700,
+     "Taichung Park"
+    ],
+    [
+     "TIC",
+     "Taichung White",
+     "TAICHUNG WHI",
+     21,
+     "ffffff",
+     "ffd200",
+     2200,
+     "Taichung Stadium"
+    ],
+    [
+     "TIN",
+     "Tainan Black",
+     "TAINAN BLA",
+     20,
+     "111111",
+     "008c45",
+     1700,
+     "Tainan Stadium"
+    ],
+    [
+     "T11",
+     "Tainan Blue",
+     "TAINAN BLUE",
+     20,
+     "0055a4",
+     "008c45",
+     1400,
+     "Tainan Park"
+    ],
+    [
+     "TAY",
+     "Taichung Sky",
+     "TAICHUNG SKY",
+     19,
+     "6cb4e8",
+     "008c45",
+     1500,
+     "Taichung Ground"
+    ],
+    [
+     "TAN",
+     "Tainan Maroon",
+     "TAINAN MAR",
+     18,
+     "8b1a3c",
+     "ffffff",
+     1200,
+     "Tainan Ground"
+    ]
+   ]
+  },
+  {
+   "id": "TPE2",
+   "name": "CHINESE TAIPEI DIVISION 2",
+   "short": "DIVISION 2",
+   "tier": 2,
+   "rounds": 3,
+   "up": 2,
+   "fin": {
+    "ticket": 6,
+    "tv": 15187,
+    "tv_spread": 0.2,
+    "run": [
+     300,
+     0.4
+    ],
+    "prize": [
+     7593,
+     1000
+    ],
+    "wage": 0.3,
+    "value": 0.2,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "TAO",
+     "Taoyuan",
+     "TAOYUAN",
+     16,
+     "f58220",
+     "ffd200",
+     1000,
+     "Taoyuan Stadium"
+    ],
+    [
+     "HSI",
+     "Hsinchu",
+     "HSINCHU",
+     15,
+     "008c45",
+     "e30613",
+     1100,
+     "Hsinchu Stadium"
+    ],
+    [
+     "KEE",
+     "Keelung",
+     "KEELUNG",
+     15,
+     "111111",
+     "0055a4",
+     1400,
+     "Keelung Stadium"
+    ],
+    [
+     "CHI",
+     "Chiayi",
+     "CHIAYI",
+     11,
+     "111111",
+     "e30613",
+     800,
+     "Chiayi Stadium"
+    ],
+    [
+     "HUA",
+     "Hualien",
+     "HUALIEN",
+     10,
+     "ffffff",
+     "0055a4",
+     800,
+     "Hualien Stadium"
+    ],
+    [
+     "PIN",
+     "Pingtung",
+     "PINGTUNG",
+     10,
+     "ffd200",
+     "0055a4",
+     800,
+     "Pingtung Stadium"
+    ],
+    [
+     "TAG",
+     "Taitung",
+     "TAITUNG",
+     8,
+     "008c45",
+     "e30613",
+     800,
+     "Taitung Stadium"
+    ],
+    [
+     "YIL",
+     "Yilan",
+     "YILAN",
+     8,
+     "8b1a3c",
+     "008c45",
+     800,
+     "Yilan Stadium"
+    ],
+    [
+     "CHA",
+     "Changhua",
+     "CHANGHUA",
+     5,
+     "f58220",
+     "008c45",
+     800,
+     "Changhua Stadium"
+    ],
+    [
+     "MIA",
+     "Miaoli",
+     "MIAOLI",
+     5,
+     "008c45",
+     "0055a4",
+     800,
+     "Miaoli Stadium"
+    ]
+   ]
+  }
+ ]
+}

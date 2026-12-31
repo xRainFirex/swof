@@ -1,0 +1,240 @@
+{
+ "code": "GUM",
+ "name": "GUAM",
+ "rank": 247,
+ "coeff": 0.0,
+ "conf": "AFC",
+ "bg": true,
+ "flag": {
+  "t": "h",
+  "c": [
+   "14215c"
+  ],
+  "dot": "e30613"
+ },
+ "cups": [
+  {
+   "id": "GUMC",
+   "name": "GUAM CUP",
+   "short": "GUAM CUP",
+   "venue": "Hagatna Park",
+   "cap": 900
+  }
+ ],
+ "leagues": [
+  {
+   "id": "GUM1",
+   "name": "GUAM DIVISION 1",
+   "short": "DIVISION 1",
+   "tier": 1,
+   "rounds": 4,
+   "down": 1,
+   "fin": {
+    "ticket": 3,
+    "tv": 9216,
+    "tv_spread": 0.2,
+    "run": [
+     500,
+     0.4
+    ],
+    "prize": [
+     4608,
+     2000
+    ],
+    "wage": 0.3,
+    "value": 0.17,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "HAE",
+     "Hagatna White",
+     "HAGATNA WHI",
+     12,
+     "ffffff",
+     "ffd200",
+     900,
+     "Hagatna Park"
+    ],
+    [
+     "HAG",
+     "Hagatna Black",
+     "HAGATNA BLA",
+     11,
+     "111111",
+     "008c45",
+     800,
+     "Hagatna Stadium"
+    ],
+    [
+     "HAW",
+     "Hagatna Yellow",
+     "HAGATNA YEL",
+     7,
+     "ffd200",
+     "008c45",
+     800,
+     "Hagatna Ground"
+    ],
+    [
+     "DEN",
+     "Dededo Maroon",
+     "DEDEDO MAR",
+     7,
+     "8b1a3c",
+     "0055a4",
+     800,
+     "Dededo Park"
+    ],
+    [
+     "DED",
+     "Dededo Navy",
+     "DEDEDO NAVY",
+     6,
+     "14215c",
+     "ffd200",
+     800,
+     "Dededo Stadium"
+    ],
+    [
+     "DEE",
+     "Dededo White",
+     "DEDEDO WHI",
+     3,
+     "ffffff",
+     "008c45",
+     800,
+     "Dededo Ground"
+    ],
+    [
+     "TAM",
+     "Tamuning Red",
+     "TAMUNING RED",
+     3,
+     "e30613",
+     "111111",
+     800,
+     "Tamuning Stadium"
+    ],
+    [
+     "TAW",
+     "Tamuning Yellow",
+     "TAMUNING YEL",
+     3,
+     "ffd200",
+     "ffffff",
+     800,
+     "Tamuning Park"
+    ]
+   ]
+  },
+  {
+   "id": "GUM2",
+   "name": "GUAM DIVISION 2",
+   "short": "DIVISION 2",
+   "tier": 2,
+   "rounds": 4,
+   "up": 1,
+   "fin": {
+    "ticket": 3,
+    "tv": 2304,
+    "tv_spread": 0.2,
+    "run": [
+     300,
+     0.4
+    ],
+    "prize": [
+     1152,
+     1000
+    ],
+    "wage": 0.3,
+    "value": 0.17,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "YIG",
+     "Yigo Yellow",
+     "YIGO YEL",
+     3,
+     "ffd200",
+     "0055a4",
+     800,
+     "Yigo Stadium"
+    ],
+    [
+     "YIK",
+     "Yigo Black",
+     "YIGO BLA",
+     3,
+     "111111",
+     "008c45",
+     800,
+     "Yigo Park"
+    ],
+    [
+     "MAN",
+     "Mangilao",
+     "MANGILAO",
+     3,
+     "f58220",
+     "e30613",
+     800,
+     "Mangilao Stadium"
+    ],
+    [
+     "BAR",
+     "Barrigada",
+     "BARRIGADA",
+     3,
+     "0055a4",
+     "ffffff",
+     800,
+     "Barrigada Stadium"
+    ],
+    [
+     "AGA",
+     "Agana Heights",
+     "AGANA HEIGH.",
+     3,
+     "008c45",
+     "ffd200",
+     800,
+     "Agana Heights Stadium"
+    ],
+    [
+     "SAN",
+     "Santa Rita",
+     "SANTA RITA",
+     3,
+     "111111",
+     "ffffff",
+     800,
+     "Santa Rita Stadium"
+    ],
+    [
+     "TAL",
+     "Talofofo",
+     "TALOFOFO",
+     3,
+     "14215c",
+     "e30613",
+     800,
+     "Talofofo Stadium"
+    ],
+    [
+     "YON",
+     "Yona",
+     "YONA",
+     3,
+     "111111",
+     "ffffff",
+     800,
+     "Yona Stadium"
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,362 @@
+{
+ "code": "HON",
+ "name": "HONDURAS",
+ "rank": 132,
+ "coeff": 0.0,
+ "conf": "CONCACAF",
+ "bg": true,
+ "flag": {
+  "t": "h",
+  "c": [
+   "0055a4",
+   "ffffff",
+   "0055a4"
+  ],
+  "dot": "0055a4"
+ },
+ "cups": [
+  {
+   "id": "HONC",
+   "name": "HONDURAS CUP",
+   "short": "HONDURAS CUP",
+   "venue": "Tegucigalpa Stadium",
+   "cap": 38500
+  }
+ ],
+ "leagues": [
+  {
+   "id": "HON1",
+   "name": "HONDURAS DIVISION 1",
+   "short": "DIVISION 1",
+   "tier": 1,
+   "rounds": 2,
+   "down": 2,
+   "fin": {
+    "ticket": 11,
+    "tv": 395135,
+    "tv_spread": 0.2,
+    "run": [
+     4939,
+     0.4
+    ],
+    "prize": [
+     197567,
+     15805
+    ],
+    "wage": 0.3,
+    "value": 0.23,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "TEG",
+     "Tegucigalpa Blue",
+     "TEGUCI. BLUE",
+     68,
+     "0055a4",
+     "e30613",
+     38500,
+     "Tegucigalpa Stadium"
+    ],
+    [
+     "TEW",
+     "Tegucigalpa Yellow",
+     "TEGUCIG. YEL",
+     66,
+     "ffd200",
+     "008c45",
+     33300,
+     "Tegucigalpa Arena"
+    ],
+    [
+     "TEY",
+     "Tegucigalpa Sky",
+     "TEGUCIG. SKY",
+     65,
+     "6cb4e8",
+     "111111",
+     43300,
+     "Tegucigalpa Park"
+    ],
+    [
+     "TED",
+     "Tegucigalpa Red",
+     "TEGUCIG. RED",
+     65,
+     "e30613",
+     "ffd200",
+     37200,
+     "Tegucigalpa Ground"
+    ],
+    [
+     "TEK",
+     "Tegucigalpa Black",
+     "TEGUCIG. BLA",
+     64,
+     "111111",
+     "ffd200",
+     28100,
+     "Tegucigalpa Field"
+    ],
+    [
+     "SAN",
+     "San Pedro Sula Navy",
+     "SAN PE. NAVY",
+     62,
+     "14215c",
+     "008c45",
+     38400,
+     "San Pedro Sula Stadium"
+    ],
+    [
+     "SAD",
+     "San Pedro Sula Red",
+     "SAN PED. RED",
+     59,
+     "e30613",
+     "008c45",
+     24300,
+     "San Pedro Sula Field"
+    ],
+    [
+     "SNP",
+     "San Pedro Sula Maroon",
+     "SAN PED. MAR",
+     58,
+     "8b1a3c",
+     "ffffff",
+     33100,
+     "San Pedro Sula Park"
+    ],
+    [
+     "S10",
+     "San Pedro Sula Green",
+     "SAN PED. GRE",
+     58,
+     "008c45",
+     "ffffff",
+     26300,
+     "San Pedro Sula Ground"
+    ],
+    [
+     "SAW",
+     "San Pedro Sula Yellow",
+     "SAN PED. YEL",
+     58,
+     "ffd200",
+     "008c45",
+     32700,
+     "San Pedro Sula Arena"
+    ],
+    [
+     "LAN",
+     "La Ceiba Maroon",
+     "LA CEIBA MAR",
+     56,
+     "8b1a3c",
+     "008c45",
+     20300,
+     "La Ceiba Arena"
+    ],
+    [
+     "LAC",
+     "La Ceiba Red",
+     "LA CEIBA RED",
+     55,
+     "e30613",
+     "ffffff",
+     20000,
+     "La Ceiba Stadium"
+    ],
+    [
+     "CHO",
+     "Choloma Green",
+     "CHOLOMA GRE",
+     55,
+     "008c45",
+     "ffd200",
+     24500,
+     "Choloma Stadium"
+    ],
+    [
+     "LAE",
+     "La Ceiba Blue",
+     "LA CEI. BLUE",
+     54,
+     "0055a4",
+     "ffffff",
+     28400,
+     "La Ceiba Park"
+    ]
+   ]
+  },
+  {
+   "id": "HON2",
+   "name": "HONDURAS DIVISION 2",
+   "short": "DIVISION 2",
+   "tier": 2,
+   "rounds": 2,
+   "up": 2,
+   "fin": {
+    "ticket": 11,
+    "tv": 98783,
+    "tv_spread": 0.2,
+    "run": [
+     1317,
+     0.4
+    ],
+    "prize": [
+     49391,
+     3951
+    ],
+    "wage": 0.3,
+    "value": 0.23,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "LAY",
+     "La Ceiba Sky",
+     "LA CEIBA SKY",
+     54,
+     "6cb4e8",
+     "ffd200",
+     26500,
+     "La Ceiba Ground"
+    ],
+    [
+     "CHE",
+     "Choloma Orange",
+     "CHOLOMA ORA",
+     53,
+     "f58220",
+     "ffd200",
+     32400,
+     "Choloma Park"
+    ],
+    [
+     "ELP",
+     "El Progreso",
+     "EL PROGRESO",
+     51,
+     "e30613",
+     "0055a4",
+     28800,
+     "El Progreso Stadium"
+    ],
+    [
+     "CHY",
+     "Choloma Sky",
+     "CHOLOMA SKY",
+     48,
+     "6cb4e8",
+     "008c45",
+     25900,
+     "Choloma Ground"
+    ],
+    [
+     "COL",
+     "Choloma Blue",
+     "CHOLOMA BLUE",
+     48,
+     "0055a4",
+     "e30613",
+     18400,
+     "Choloma Arena"
+    ],
+    [
+     "PUE",
+     "Puerto Cortes",
+     "PUERTO CORT.",
+     48,
+     "0055a4",
+     "e30613",
+     15400,
+     "Puerto Cortes Stadium"
+    ],
+    [
+     "COM",
+     "Comayagua",
+     "COMAYAGUA",
+     46,
+     "ffd200",
+     "111111",
+     18600,
+     "Comayagua Stadium"
+    ],
+    [
+     "DAN",
+     "Danli",
+     "DANLI",
+     46,
+     "ffffff",
+     "ffd200",
+     24400,
+     "Danli Stadium"
+    ],
+    [
+     "SIG",
+     "Siguatepeque",
+     "SIGUATEPEQUE",
+     46,
+     "14215c",
+     "008c45",
+     20000,
+     "Siguatepeque Stadium"
+    ],
+    [
+     "CHA",
+     "Choluteca",
+     "CHOLUTECA",
+     45,
+     "0055a4",
+     "e30613",
+     22600,
+     "Choluteca Stadium"
+    ],
+    [
+     "JUT",
+     "Juticalpa",
+     "JUTICALPA",
+     44,
+     "f58220",
+     "0055a4",
+     21000,
+     "Juticalpa Stadium"
+    ],
+    [
+     "TEL",
+     "Tela",
+     "TELA",
+     42,
+     "14215c",
+     "111111",
+     11900,
+     "Tela Stadium"
+    ],
+    [
+     "SNT",
+     "Santa Rosa de Copan",
+     "SANTA ROSA.",
+     41,
+     "0055a4",
+     "ffffff",
+     13100,
+     "Santa Rosa de Copan Stadium"
+    ],
+    [
+     "OLA",
+     "Olanchito",
+     "OLANCHITO",
+     39,
+     "ffffff",
+     "e30613",
+     14500,
+     "Olanchito Stadium"
+    ]
+   ]
+  }
+ ]
+}

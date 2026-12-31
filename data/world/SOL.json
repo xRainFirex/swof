@@ -1,0 +1,261 @@
+{
+ "code": "SOL",
+ "name": "SOLOMON ISLANDS",
+ "rank": 210,
+ "coeff": 0.0,
+ "conf": "OFC",
+ "bg": true,
+ "flag": {
+  "t": "h",
+  "c": [
+   "0055a4",
+   "ffd200",
+   "008c45"
+  ]
+ },
+ "cups": [
+  {
+   "id": "SOLC",
+   "name": "SOLOMON ISLANDS CUP",
+   "short": "SOLOMON ISLA",
+   "venue": "Honiara Stadium",
+   "cap": 5400
+  }
+ ],
+ "leagues": [
+  {
+   "id": "SOL1",
+   "name": "SOLOMON ISLANDS DIVISION 1",
+   "short": "DIVISION 1",
+   "tier": 1,
+   "rounds": 3,
+   "down": 2,
+   "fin": {
+    "ticket": 6,
+    "tv": 60750,
+    "tv_spread": 0.2,
+    "run": [
+     759,
+     0.4
+    ],
+    "prize": [
+     30375,
+     2430
+    ],
+    "wage": 0.3,
+    "value": 0.2,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "HON",
+     "Honiara Black",
+     "HONIARA BLA",
+     31,
+     "111111",
+     "008c45",
+     5400,
+     "Honiara Stadium"
+    ],
+    [
+     "HNI",
+     "Honiara Green",
+     "HONIARA GRE",
+     28,
+     "008c45",
+     "ffffff",
+     3700,
+     "Honiara Park"
+    ],
+    [
+     "HOE",
+     "Honiara Blue",
+     "HONIARA BLUE",
+     26,
+     "0055a4",
+     "e30613",
+     3800,
+     "Honiara Ground"
+    ],
+    [
+     "AUE",
+     "Auki Blue",
+     "AUKI BLUE",
+     26,
+     "0055a4",
+     "ffffff",
+     2400,
+     "Auki Park"
+    ],
+    [
+     "AUK",
+     "Auki Red",
+     "AUKI RED",
+     24,
+     "e30613",
+     "ffffff",
+     3500,
+     "Auki Stadium"
+    ],
+    [
+     "AUY",
+     "Auki Sky",
+     "AUKI SKY",
+     24,
+     "6cb4e8",
+     "111111",
+     3600,
+     "Auki Ground"
+    ],
+    [
+     "GIZ",
+     "Gizo Maroon",
+     "GIZO MAR",
+     23,
+     "8b1a3c",
+     "ffffff",
+     3000,
+     "Gizo Stadium"
+    ],
+    [
+     "GIN",
+     "Gizo Green",
+     "GIZO GRE",
+     21,
+     "008c45",
+     "0055a4",
+     2700,
+     "Gizo Park"
+    ],
+    [
+     "NOR",
+     "Noro Blue",
+     "NORO BLUE",
+     20,
+     "0055a4",
+     "ffd200",
+     1600,
+     "Noro Stadium"
+    ],
+    [
+     "GIY",
+     "Gizo Navy",
+     "GIZO NAVY",
+     18,
+     "14215c",
+     "ffffff",
+     1900,
+     "Gizo Ground"
+    ]
+   ]
+  },
+  {
+   "id": "SOL2",
+   "name": "SOLOMON ISLANDS DIVISION 2",
+   "short": "DIVISION 2",
+   "tier": 2,
+   "rounds": 4,
+   "up": 2,
+   "fin": {
+    "ticket": 6,
+    "tv": 15187,
+    "tv_spread": 0.2,
+    "run": [
+     300,
+     0.4
+    ],
+    "prize": [
+     7593,
+     1000
+    ],
+    "wage": 0.3,
+    "value": 0.2,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "NOY",
+     "Noro Navy",
+     "NORO NAVY",
+     15,
+     "14215c",
+     "0055a4",
+     1100,
+     "Noro Ground"
+    ],
+    [
+     "NON",
+     "Noro Maroon",
+     "NORO MAR",
+     13,
+     "8b1a3c",
+     "ffffff",
+     1000,
+     "Noro Park"
+    ],
+    [
+     "TUL",
+     "Tulagi",
+     "TULAGI",
+     13,
+     "8b1a3c",
+     "ffffff",
+     800,
+     "Tulagi Stadium"
+    ],
+    [
+     "KIR",
+     "Kirakira",
+     "KIRAKIRA",
+     12,
+     "e30613",
+     "ffd200",
+     800,
+     "Kirakira Stadium"
+    ],
+    [
+     "LAT",
+     "Lata",
+     "LATA",
+     11,
+     "e30613",
+     "111111",
+     800,
+     "Lata Stadium"
+    ],
+    [
+     "BUA",
+     "Buala",
+     "BUALA",
+     9,
+     "ffd200",
+     "008c45",
+     800,
+     "Buala Stadium"
+    ],
+    [
+     "MUN",
+     "Munda",
+     "MUNDA",
+     5,
+     "ffffff",
+     "e30613",
+     800,
+     "Munda Stadium"
+    ],
+    [
+     "TAR",
+     "Taro",
+     "TARO",
+     4,
+     "008c45",
+     "0055a4",
+     800,
+     "Taro Stadium"
+    ]
+   ]
+  }
+ ]
+}

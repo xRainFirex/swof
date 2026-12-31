@@ -1,0 +1,27 @@
+{
+  "code": "BUL", "name": "BULGARIA", "rank": 26, "coeff": 26.5,
+  "flag": {"t": "h", "c": ["ffffff", "00966e", "d62612"]},
+  "cups": [{"id": "BULC", "name": "BULGARIAN CUP", "short": "BULGARIAN CUP", "venue": "Vasil Levski National Stadium", "cap": 43230}],
+  "leagues": [
+    {"id": "BUL1", "name": "BULGARIAN DIVISION 1", "short": "DIVISION 1", "tier": 1, "split": {"groups": [[1, 4], [5, 8], [9, 16]], "rounds": [2, 2, 1]},
+     "fin": {"ticket": 6, "tv": 800000, "tv_spread": 0.5, "run": [4000, 0.45], "prize": [500000, 40000], "wage": 0.28, "value": 0.35, "com": 0.5, "crowd": 0.4},
+     "clubs": [
+      ["LUD", "Razgrad", "RAZGRAD", 64, "008c45", "ffffff", 10442, "Razgrad Arena"],
+      ["LEV", "Sofia Blue", "SOFIA BLUE", 56, "0055a4", "ffffff", 25000, "Georgi Asparuhov"],
+      ["CSK", "Sofia Red", "SOFIA RED", 57, "e30613", "ffffff", 18495, "Borisova Garden"],
+      ["CHM", "Varna", "VARNA", 50, "0055a4", "ffffff", 8250, "Ticha Stadium"],
+      ["LPL", "Plovdiv Black", "PLOVDIV BLK", 48, "111111", "e30613", 13220, "Lokomotiv Stadium"],
+      ["BPL", "Plovdiv Yellow", "PLOVDIV YEL", 48, "ffd200", "111111", 18777, "Hristo Botev Stadium"],
+      ["ARD", "Kardzhali", "KARDZHALI", 47, "0055a4", "ffffff", 15000, "Arena Arda"],
+      ["SLA", "Sofia White", "SOFIA WHITE", 46, "ffffff", "111111", 15992, "Slavia Stadium"],
+      ["BER", "Stara Zagora", "STARA ZAGORA", 45, "008c45", "ffffff", 12128, "Beroe Stadium"],
+      ["SPV", "Varna Yellow", "VARNA YELLOW", 43, "0055a4", "ffd200", 3000, "Spartak Stadium"],
+      ["SEP", "Dragalevtsi", "DRAGALEVTSI", 43, "e30613", "ffffff", 5000, "Dragalevtsi Stadium"],
+      ["LSO", "Nadezhda", "NADEZHDA", 45, "e30613", "111111", 22000, "Lokomotiv Stadium Sofia"],
+      ["C48", "Bistritsa", "BISTRITSA", 48, "e30613", "ffffff", 3500, "Bistritsa Stadium"],
+      ["BVR", "Vratsa", "VRATSA", 43, "ffffff", "e30613", 12500, "Hristo Botev Vratsa"],
+      ["DOB", "Dobrich", "DOBRICH", 42, "ffd200", "008c45", 12500, "Druzhba Stadium"],
+      ["MON", "Montana", "MONTANA", 42, "0055a4", "e30613", 8000, "Ogosta Stadium"]
+    ]}
+  ]
+}

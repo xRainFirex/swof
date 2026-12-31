@@ -1,0 +1,75 @@
+# Builds an unsigned iPhone app on one of GitHub's Macs. Only runs when started
+# by hand (Actions > iPhone test build > Run workflow), as Mac time is limited.
+# The .ipa has no Apple signature: Sideloadly signs it when installing.
+name: iPhone test build
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+env:
+  GODOT: 4.7.2
+
+jobs:
+  build:
+    runs-on: macos-26
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: Get Godot and its iOS template
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/godot" && cd "$RUNNER_TEMP/godot"
+          base="https://github.com/godotengine/godot-builds/releases/download/${GODOT}-stable"
+          app="Godot_v${GODOT}-stable_macos.universal.zip"
+          tpz="Godot_v${GODOT}-stable_export_templates.tpz"
+          for f in "$app" "$tpz" SHA512-SUMS.txt; do
+            curl -fsSL --retry 3 -O "$base/$f"
+          done
+          grep -F -e "$app" -e "$tpz" SHA512-SUMS.txt > wanted.txt
+          test "$(wc -l < wanted.txt)" -eq 2
+          shasum -a 512 -c wanted.txt
+          unzip -q "$app"
+          dest="$HOME/Library/Application Support/Godot/export_templates/${GODOT}.stable"
+          mkdir -p "$dest"
+          unzip -q -j "$tpz" templates/ios.zip templates/version.txt -d "$dest"
+          rm "$tpz"
+          echo "GODOT_BIN=$RUNNER_TEMP/godot/Godot.app/Contents/MacOS/Godot" >> "$GITHUB_ENV"
+
+      - name: Import the project
+        run: '"$GODOT_BIN" --headless --path . --import'
+
+      - name: Export the Xcode project
+        run: |
+          mkdir -p builds/ios
+          "$GODOT_BIN" --headless --path . --export-release iOS builds/ios/swof.ipa
+          test -d builds/ios/swof.xcodeproj
+
+      - name: Build the app without signing
+        run: |
+          set -euo pipefail
+          xcodebuild -version
+          xcodebuild build -quiet \
+            -project builds/ios/swof.xcodeproj -scheme swof \
+            -configuration Release -destination 'generic/platform=iOS' \
+            -derivedDataPath "$RUNNER_TEMP/xcode" \
+            CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY=""
+
+      - name: Pack the .ipa
+        run: |
+          set -euo pipefail
+          app="$(find "$RUNNER_TEMP/xcode/Build/Products/Release-iphoneos" -maxdepth 1 -name '*.app' | head -1)"
+          test -n "$app"
+          mkdir -p "$RUNNER_TEMP/ipa/Payload"
+          cp -R "$app" "$RUNNER_TEMP/ipa/Payload/"
+          cd "$RUNNER_TEMP/ipa" && zip -qry "$GITHUB_WORKSPACE/SWOF-unsigned.ipa" Payload
+
+      - uses: actions/upload-artifact@v6
+        with:
+          name: SWOF-iphone
+          path: SWOF-unsigned.ipa
+          retention-days: 14
+          if-no-files-found: error

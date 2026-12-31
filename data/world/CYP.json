@@ -1,0 +1,25 @@
+{
+  "code": "CYP", "name": "CYPRUS", "rank": 18, "coeff": 31.5,
+  "flag": {"t": "h", "c": ["ffffff"], "dot": "d57800"},
+  "cups": [{"id": "CYPC", "name": "CYPRIOT CUP", "short": "CYPRIOT CUP", "venue": "GSP Stadium", "cap": 22859}],
+  "leagues": [
+    {"id": "CYP1", "name": "CYPRIOT DIVISION 1", "short": "DIVISION 1", "tier": 1, "split": {"groups": [[1, 6], [7, 14]], "rounds": [2, 1]},
+     "fin": {"ticket": 12, "tv": 1500000, "tv_spread": 0.4, "run": [6000, 0.45], "prize": [800000, 60000], "wage": 0.35, "value": 0.4, "com": 0.6, "crowd": 0.45},
+     "clubs": [
+      ["PAF", "Pafos", "PAFOS", 60, "0055a4", "ffffff", 9300, "Stelios Kyriakides"],
+      ["APO", "Nicosia Yellow", "NICOSIA YEL", 60, "ffd200", "0055a4", 22859, "GSP Stadium"],
+      ["ARI", "Limassol Green", "LIMASSOL GRN", 57, "008c45", "111111", 10700, "Limassol Stadium"],
+      ["AEK", "Larnaca", "LARNACA", 57, "ffd200", "008c45", 7400, "Larnaca Arena"],
+      ["OMO", "Nicosia Green", "NICOSIA GRN", 60, "008c45", "ffffff", 22859, "GSP Stadium"],
+      ["APL", "Limassol Blue", "LIMASSOL BLU", 55, "0055a4", "ffffff", 10700, "Limassol Stadium"],
+      ["ANO", "Famagusta", "FAMAGUSTA", 52, "0055a4", "ffffff", 7400, "Antonis Papadopoulos"],
+      ["AEL", "Limassol Yellow", "LIMASSOL YEL", 50, "ffd200", "0055a4", 10700, "Limassol Stadium"],
+      ["ETH", "Achna", "ACHNA", 46, "e30613", "008c45", 7000, "Dasaki Stadium"],
+      ["OAR", "Aradippou", "ARADIPPOU", 44, "008c45", "ffffff", 3000, "Aradippou Stadium"],
+      ["ENP", "Paralimni", "PARALIMNI", 44, "e30613", "0055a4", 5800, "Tasos Markou"],
+      ["AKR", "Chlorakas", "CHLORAKAS", 43, "e30613", "ffffff", 2000, "Chlorakas Stadium"],
+      ["OLY", "Nicosia Black", "NICOSIA BLK", 45, "111111", "008c45", 22859, "GSP Stadium"],
+      ["KRA", "Ypsonas", "YPSONAS", 44, "0055a4", "ffd200", 3000, "Ypsonas Municipal"]
+    ]}
+  ]
+}

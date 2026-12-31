@@ -1,0 +1,240 @@
+{
+ "code": "VIR",
+ "name": "US VIRGIN ISLANDS",
+ "rank": 250,
+ "coeff": 0.0,
+ "conf": "CONCACAF",
+ "bg": true,
+ "flag": {
+  "t": "h",
+  "c": [
+   "ffffff"
+  ],
+  "dot": "ffd200"
+ },
+ "cups": [
+  {
+   "id": "VIRC",
+   "name": "US VIRGIN ISLANDS CUP",
+   "short": "US VIRGIN IS",
+   "venue": "Charlotte Amalie Stadium",
+   "cap": 800
+  }
+ ],
+ "leagues": [
+  {
+   "id": "VIR1",
+   "name": "US VIRGIN ISLANDS DIVISION 1",
+   "short": "DIVISION 1",
+   "tier": 1,
+   "rounds": 4,
+   "down": 1,
+   "fin": {
+    "ticket": 2,
+    "tv": 6173,
+    "tv_spread": 0.2,
+    "run": [
+     500,
+     0.4
+    ],
+    "prize": [
+     3086,
+     2000
+    ],
+    "wage": 0.3,
+    "value": 0.17,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "CHA",
+     "Charlotte Amalie Green",
+     "CHARLOT. GRE",
+     12,
+     "008c45",
+     "111111",
+     800,
+     "Charlotte Amalie Stadium"
+    ],
+    [
+     "CHW",
+     "Charlotte Amalie Yellow",
+     "CHARLOT. YEL",
+     7,
+     "ffd200",
+     "e30613",
+     800,
+     "Charlotte Amalie Park"
+    ],
+    [
+     "CHE",
+     "Charlotte Amalie Orange",
+     "CHARLOT. ORA",
+     7,
+     "f58220",
+     "ffd200",
+     800,
+     "Charlotte Amalie Ground"
+    ],
+    [
+     "CHR",
+     "Christiansted Sky",
+     "CHRISTI. SKY",
+     5,
+     "6cb4e8",
+     "ffffff",
+     800,
+     "Christiansted Stadium"
+    ],
+    [
+     "CRI",
+     "Christiansted Orange",
+     "CHRISTI. ORA",
+     3,
+     "f58220",
+     "ffd200",
+     800,
+     "Christiansted Park"
+    ],
+    [
+     "CHK",
+     "Christiansted Black",
+     "CHRISTI. BLA",
+     3,
+     "111111",
+     "008c45",
+     800,
+     "Christiansted Ground"
+    ],
+    [
+     "FRE",
+     "Frederiksted White",
+     "FREDERI. WHI",
+     3,
+     "ffffff",
+     "ffd200",
+     800,
+     "Frederiksted Stadium"
+    ],
+    [
+     "FRN",
+     "Frederiksted Green",
+     "FREDERI. GRE",
+     3,
+     "008c45",
+     "111111",
+     800,
+     "Frederiksted Park"
+    ]
+   ]
+  },
+  {
+   "id": "VIR2",
+   "name": "US VIRGIN ISLANDS DIVISION 2",
+   "short": "DIVISION 2",
+   "tier": 2,
+   "rounds": 4,
+   "up": 1,
+   "fin": {
+    "ticket": 2,
+    "tv": 1543,
+    "tv_spread": 0.2,
+    "run": [
+     300,
+     0.4
+    ],
+    "prize": [
+     771,
+     1000
+    ],
+    "wage": 0.3,
+    "value": 0.17,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "CRU",
+     "Cruz Bay Navy",
+     "CRUZ B. NAVY",
+     3,
+     "14215c",
+     "111111",
+     800,
+     "Cruz Bay Stadium"
+    ],
+    [
+     "CRY",
+     "Cruz Bay Sky",
+     "CRUZ BAY SKY",
+     3,
+     "6cb4e8",
+     "008c45",
+     800,
+     "Cruz Bay Park"
+    ],
+    [
+     "COR",
+     "Coral Bay",
+     "CORAL BAY",
+     3,
+     "8b1a3c",
+     "0055a4",
+     800,
+     "Coral Bay Stadium"
+    ],
+    [
+     "KIN",
+     "Kingshill",
+     "KINGSHILL",
+     3,
+     "0055a4",
+     "e30613",
+     800,
+     "Kingshill Stadium"
+    ],
+    [
+     "TUT",
+     "Tutu",
+     "TUTU",
+     3,
+     "e30613",
+     "111111",
+     800,
+     "Tutu Stadium"
+    ],
+    [
+     "BOV",
+     "Bovoni",
+     "BOVONI",
+     3,
+     "111111",
+     "008c45",
+     800,
+     "Bovoni Stadium"
+    ],
+    [
+     "EST",
+     "Estate Thomas",
+     "ESTATE THOM.",
+     3,
+     "ffd200",
+     "e30613",
+     800,
+     "Estate Thomas Stadium"
+    ],
+    [
+     "GRO",
+     "Grove Place",
+     "GROVE PLACE",
+     3,
+     "ffffff",
+     "e30613",
+     800,
+     "Grove Place Stadium"
+    ]
+   ]
+  }
+ ]
+}

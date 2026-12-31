@@ -1,0 +1,41 @@
+{
+  "code": "ARG", "name": "ARGENTINA", "rank": 102, "coeff": 0.0, "conf": "CONMEBOL",
+  "flag": {"t": "h", "c": ["74acdf", "ffffff", "74acdf"], "dot": "f6b40e"},
+  "cups": [{"id": "ARGC", "name": "ARGENTINE CUP", "short": "ARGENTINA CP", "venue": "Chateau Carreras", "cap": 57000}],
+  "leagues": [
+    {"id": "ARG1", "name": "ARGENTINE DIVISION 1", "short": "DIVISION 1", "tier": 1, "rounds": 1,
+     "fin": {"ticket": 8, "tv": 3000000, "tv_spread": 0.6, "run": [15000, 0.45], "prize": [2000000, 150000], "wage": 0.25, "value": 0.55, "com": 0.6, "crowd": 0.85},
+     "clubs": [
+      ["RIV", "Nunez", "NUNEZ", 79, "ffffff", "e30613", 85018, "Figueroa Alcorta"],
+      ["BOC", "La Boca", "LA BOCA", 78, "0055a4", "ffd200", 54000, "Brandsen Street"],
+      ["RAC", "Avellaneda Sky", "AVELLAN. SKY", 74, "6cb4e8", "ffffff", 51389, "Avellaneda Cylinder"],
+      ["IND", "Avellaneda Red", "AVELLAN. RED", 70, "e30613", "ffffff", 42069, "Alsina Street"],
+      ["VEL", "Liniers", "LINIERS", 70, "ffffff", "0055a4", 49540, "Liniers Stadium"],
+      ["EST", "La Plata Red", "LA PLATA RED", 70, "e30613", "ffffff", 30018, "1 y 57"],
+      ["TAL", "Cordoba Blue", "CORDOBA BLUE", 70, "14215c", "ffffff", 57000, "Chateau Carreras"],
+      ["LAN", "Lanus", "LANUS", 69, "7a1e2c", "ffffff", 47027, "Lanus Stadium"],
+      ["ROS", "Rosario Blue", "ROSARIO BLUE", 69, "0055a4", "ffd200", 41654, "Arroyito"],
+      ["SLO", "Boedo", "BOEDO", 68, "0055a4", "e30613", 47964, "Bajo Flores"],
+      ["ARJ", "La Paternal", "LA PATERNAL", 67, "e30613", "ffffff", 26000, "La Paternal Stadium"],
+      ["HUR", "Parque Patricios", "PQ PATRICIOS", 66, "ffffff", "e30613", 48314, "Parque Patricios Ground"],
+      ["BEL", "Cordoba Sky", "CORDOBA SKY", 66, "6cb4e8", "ffffff", 30000, "Alberdi"],
+      ["NOB", "Rosario Red", "ROSARIO RED", 65, "e30613", "111111", 42000, "Parque Independencia"],
+      ["DYJ", "Varela", "VARELA", 65, "ffd200", "008c45", 18000, "Varela Stadium"],
+      ["GOD", "Godoy Cruz", "GODOY CRUZ", 65, "0055a4", "ffffff", 15000, "Godoy Cruz Stadium"],
+      ["GLP", "La Plata Blue", "LA PLATA BLU", 64, "ffffff", "14215c", 24544, "El Bosque"],
+      ["UNI", "Santa Fe", "SANTA FE", 64, "e30613", "ffffff", 22852, "15 de Abril"],
+      ["PLA", "Vicente Lopez", "V. LOPEZ", 63, "ffffff", "7a1e2c", 28530, "Saavedra"],
+      ["TIG", "Tigre", "TIGRE", 63, "0055a4", "e30613", 26282, "Victoria"],
+      ["INS", "Cordoba Red", "CORDOBA RED", 63, "e30613", "ffffff", 25000, "Alta Cordoba"],
+      ["ATU", "Tucuman", "TUCUMAN", 63, "6cb4e8", "ffffff", 35200, "Tucuman Stadium"],
+      ["BAN", "Banfield", "BANFIELD", 62, "008c45", "ffffff", 34901, "Pena"],
+      ["IRI", "Mendoza Blue", "MENDOZA BLUE", 62, "0055a4", "ffffff", 24000, "Parque San Martin"],
+      ["BAR", "Barracas", "BARRACAS", 61, "e30613", "ffffff", 4400, "Barracas Stadium"],
+      ["CCO", "Santiago", "SANTIAGO", 61, "111111", "ffffff", 30000, "Madre de Ciudades"],
+      ["SAR", "Junin", "JUNIN", 60, "008c45", "ffffff", 22000, "Junin Stadium"],
+      ["ALD", "Mar del Plata", "MAR D. PLATA", 59, "008c45", "ffd200", 35000, "Mar del Plata Stadium"],
+      ["GME", "Mendoza White", "MENDOZA WHT", 59, "ffffff", "111111", 11500, "Mendoza Park"],
+      ["ERC", "Rio Cuarto", "RIO CUARTO", 58, "ffffff", "e30613", 14000, "Rio Cuarto Stadium"]
+    ]}
+  ]
+}

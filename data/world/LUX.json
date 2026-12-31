@@ -1,0 +1,27 @@
+{
+  "code": "LUX", "name": "LUXEMBOURG", "rank": 53, "coeff": 5.5,
+  "flag": {"t": "h", "c": ["ed2939", "ffffff", "00a1de"]},
+  "cups": [{"id": "LUXC", "name": "LUXEMBOURG CUP", "short": "LUX CUP", "venue": "Stade de Luxembourg", "cap": 9386}],
+  "leagues": [
+    {"id": "LUX1", "name": "LUXEMBOURG DIVISION 1", "short": "DIVISION 1", "tier": 1,
+     "fin": {"ticket": 10, "tv": 50000, "run": [600, 0.5], "prize": [40000, 3000], "wage": 0.12, "value": 0.14, "com": 0.2, "crowd": 0.15},
+     "clubs": [
+      ["DIF", "Differdange", "DIFFERDANGE", 33, "e30613", "ffd200", 2400, "Stade du Thillenberg"],
+      ["SWI", "Hesperange", "HESPERANGE", 31, "008c45", "ffffff", 3000, "Stade Alphonse Theis"],
+      ["PRO", "Niederkorn", "NIEDERKORN", 30, "ffd200", "111111", 2800, "Stade Jos Haupert"],
+      ["DUD", "Dudelange", "DUDELANGE", 31, "e30613", "ffffff", 4500, "Stade Jos Nosbaum"],
+      ["RAC", "Luxembourg", "LUXEMBOURG", 28, "0055a4", "ffffff", 9386, "Stade de Luxembourg"],
+      ["UNA", "Strassen", "STRASSEN", 27, "0055a4", "ffffff", 2000, "Stade Jean Wirtz"],
+      ["ROS", "Rosport", "ROSPORT", 25, "0055a4", "ffffff", 1000, "Stade Victor Wagner"],
+      ["JEU", "Esch Black", "ESCH BLACK", 28, "111111", "ffffff", 5400, "Stade de la Frontiere"],
+      ["WIL", "Wiltz", "WILTZ", 25, "111111", "ffffff", 2000, "Stade Gaston Reiff"],
+      ["MON", "Mondorf", "MONDORF", 25, "e30613", "ffffff", 3600, "Stade John Grun"],
+      ["ROD", "Petange", "PETANGE", 25, "0055a4", "ffffff", 2400, "Stade Municipal Petange"],
+      ["HOS", "Hostert", "HOSTERT", 23, "0055a4", "ffffff", 1000, "Stade Hostert"],
+      ["FOL", "Esch Red", "ESCH RED", 27, "e30613", "ffffff", 5400, "Stade Emile Mayrisch"],
+      ["MER", "Mersch", "MERSCH", 23, "0055a4", "ffffff", 1000, "Stade Mersch"],
+      ["KAE", "Kaerjeng", "KAERJENG", 23, "0055a4", "ffffff", 1500, "Stade um Dribbel"],
+      ["RDG", "Rodange", "RODANGE", 23, "0055a4", "ffffff", 3400, "Stade Jean Jacoby"]
+    ]}
+  ]
+}

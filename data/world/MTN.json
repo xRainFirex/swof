@@ -1,0 +1,303 @@
+{
+ "code": "MTN",
+ "name": "MAURITANIA",
+ "rank": 185,
+ "coeff": 0.0,
+ "conf": "CAF",
+ "bg": true,
+ "flag": {
+  "t": "h",
+  "c": [
+   "e30613",
+   "008c45",
+   "008c45",
+   "e30613"
+  ],
+  "dot": "ffd200"
+ },
+ "cups": [
+  {
+   "id": "MTNC",
+   "name": "MAURITANIA CUP",
+   "short": "MAURITANIA C",
+   "venue": "Nouakchott Stadium",
+   "cap": 10600
+  }
+ ],
+ "leagues": [
+  {
+   "id": "MTN1",
+   "name": "MAURITANIA DIVISION 1",
+   "short": "DIVISION 1",
+   "tier": 1,
+   "rounds": 2,
+   "down": 2,
+   "fin": {
+    "ticket": 8,
+    "tv": 144000,
+    "tv_spread": 0.2,
+    "run": [
+     1800,
+     0.4
+    ],
+    "prize": [
+     72000,
+     5760
+    ],
+    "wage": 0.3,
+    "value": 0.21,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "NOU",
+     "Nouakchott Blue",
+     "NOUAKC. BLUE",
+     47,
+     "0055a4",
+     "111111",
+     10600,
+     "Nouakchott Stadium"
+    ],
+    [
+     "NOY",
+     "Nouakchott Navy",
+     "NOUAKC. NAVY",
+     45,
+     "14215c",
+     "ffd200",
+     12200,
+     "Nouakchott Park"
+    ],
+    [
+     "NON",
+     "Nouakchott Maroon",
+     "NOUAKCH. MAR",
+     45,
+     "8b1a3c",
+     "e30613",
+     10400,
+     "Nouakchott Ground"
+    ],
+    [
+     "N10",
+     "Nouadhibou Sky",
+     "NOUADHI. SKY",
+     42,
+     "6cb4e8",
+     "ffd200",
+     11300,
+     "Nouadhibou Stadium"
+    ],
+    [
+     "N11",
+     "Nouadhibou Navy",
+     "NOUADH. NAVY",
+     40,
+     "14215c",
+     "0055a4",
+     8600,
+     "Nouadhibou Park"
+    ],
+    [
+     "NUA",
+     "Nouakchott Green",
+     "NOUAKCH. GRE",
+     39,
+     "008c45",
+     "111111",
+     6100,
+     "Nouakchott Arena"
+    ],
+    [
+     "N12",
+     "Nouadhibou Maroon",
+     "NOUADHI. MAR",
+     37,
+     "8b1a3c",
+     "008c45",
+     6900,
+     "Nouadhibou Arena"
+    ],
+    [
+     "ROS",
+     "Rosso Sky",
+     "ROSSO SKY",
+     37,
+     "6cb4e8",
+     "008c45",
+     6400,
+     "Rosso Stadium"
+    ],
+    [
+     "NOE",
+     "Nouadhibou Orange",
+     "NOUADHI. ORA",
+     36,
+     "f58220",
+     "ffffff",
+     7400,
+     "Nouadhibou Ground"
+    ],
+    [
+     "ROW",
+     "Rosso Yellow",
+     "ROSSO YEL",
+     35,
+     "ffd200",
+     "e30613",
+     6500,
+     "Rosso Park"
+    ],
+    [
+     "ROE",
+     "Rosso Orange",
+     "ROSSO ORA",
+     32,
+     "f58220",
+     "111111",
+     4200,
+     "Rosso Ground"
+    ],
+    [
+     "KIF",
+     "Kiffa Orange",
+     "KIFFA ORA",
+     32,
+     "f58220",
+     "e30613",
+     5300,
+     "Kiffa Stadium"
+    ]
+   ]
+  },
+  {
+   "id": "MTN2",
+   "name": "MAURITANIA DIVISION 2",
+   "short": "DIVISION 2",
+   "tier": 2,
+   "rounds": 3,
+   "up": 2,
+   "fin": {
+    "ticket": 8,
+    "tv": 36000,
+    "tv_spread": 0.2,
+    "run": [
+     480,
+     0.4
+    ],
+    "prize": [
+     18000,
+     1440
+    ],
+    "wage": 0.3,
+    "value": 0.21,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "KIE",
+     "Kiffa Blue",
+     "KIFFA BLUE",
+     31,
+     "0055a4",
+     "ffd200",
+     3500,
+     "Kiffa Park"
+    ],
+    [
+     "KFF",
+     "Kiffa White",
+     "KIFFA WHI",
+     31,
+     "ffffff",
+     "0055a4",
+     4500,
+     "Kiffa Ground"
+    ],
+    [
+     "KAE",
+     "Kaedi",
+     "KAEDI",
+     27,
+     "111111",
+     "008c45",
+     3400,
+     "Kaedi Stadium"
+    ],
+    [
+     "ZOU",
+     "Zouerat",
+     "ZOUERAT",
+     26,
+     "ffffff",
+     "ffd200",
+     2600,
+     "Zouerat Stadium"
+    ],
+    [
+     "ATA",
+     "Atar",
+     "ATAR",
+     26,
+     "0055a4",
+     "ffd200",
+     2800,
+     "Atar Stadium"
+    ],
+    [
+     "SEL",
+     "Selibaby",
+     "SELIBABY",
+     24,
+     "0055a4",
+     "ffd200",
+     3700,
+     "Selibaby Stadium"
+    ],
+    [
+     "ALE",
+     "Aleg",
+     "ALEG",
+     23,
+     "111111",
+     "ffd200",
+     3100,
+     "Aleg Stadium"
+    ],
+    [
+     "NEM",
+     "Nema",
+     "NEMA",
+     22,
+     "8b1a3c",
+     "e30613",
+     2800,
+     "Nema Stadium"
+    ],
+    [
+     "AKJ",
+     "Akjoujt",
+     "AKJOUJT",
+     22,
+     "008c45",
+     "e30613",
+     3000,
+     "Akjoujt Stadium"
+    ],
+    [
+     "TID",
+     "Tidjikja",
+     "TIDJIKJA",
+     17,
+     "14215c",
+     "0055a4",
+     1600,
+     "Tidjikja Stadium"
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,402 @@
+{
+ "code": "URU",
+ "name": "URUGUAY",
+ "rank": 111,
+ "coeff": 0.0,
+ "conf": "CONMEBOL",
+ "bg": true,
+ "flag": {
+  "t": "h",
+  "c": [
+   "ffffff",
+   "6cb4e8",
+   "ffffff",
+   "6cb4e8"
+  ]
+ },
+ "cups": [
+  {
+   "id": "URUC",
+   "name": "URUGUAY CUP",
+   "short": "URUGUAY CUP",
+   "venue": "Montevideo Ground",
+   "cap": 47900
+  }
+ ],
+ "leagues": [
+  {
+   "id": "URU1",
+   "name": "URUGUAY DIVISION 1",
+   "short": "DIVISION 1",
+   "tier": 1,
+   "rounds": 2,
+   "down": 2,
+   "fin": {
+    "ticket": 13,
+    "tv": 646866,
+    "tv_spread": 0.2,
+    "run": [
+     8085,
+     0.4
+    ],
+    "prize": [
+     323433,
+     25874
+    ],
+    "wage": 0.3,
+    "value": 0.25,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "MNT",
+     "Montevideo Maroon",
+     "MONTEVI. MAR",
+     80,
+     "8b1a3c",
+     "008c45",
+     47900,
+     "Montevideo Ground"
+    ],
+    [
+     "MON",
+     "Montevideo Yellow",
+     "MONTEVI. YEL",
+     78,
+     "ffd200",
+     "111111",
+     61600,
+     "Montevideo Stadium"
+    ],
+    [
+     "MOE",
+     "Montevideo Blue",
+     "MONTEV. BLUE",
+     78,
+     "0055a4",
+     "008c45",
+     40400,
+     "Montevideo Arena"
+    ],
+    [
+     "SAL",
+     "Salto Orange",
+     "SALTO ORA",
+     78,
+     "f58220",
+     "008c45",
+     43600,
+     "Salto Stadium"
+    ],
+    [
+     "SAY",
+     "Salto Navy",
+     "SALTO NAVY",
+     78,
+     "14215c",
+     "111111",
+     55300,
+     "Salto Ground"
+    ],
+    [
+     "MOY",
+     "Montevideo Navy",
+     "MONTEV. NAVY",
+     77,
+     "14215c",
+     "008c45",
+     50900,
+     "Montevideo Park"
+    ],
+    [
+     "SAW",
+     "Salto Yellow",
+     "SALTO YEL",
+     77,
+     "ffd200",
+     "ffffff",
+     51300,
+     "Salto Park"
+    ],
+    [
+     "SAK",
+     "Salto Black",
+     "SALTO BLA",
+     77,
+     "111111",
+     "008c45",
+     39900,
+     "Salto Arena"
+    ],
+    [
+     "PAY",
+     "Paysandu Black",
+     "PAYSANDU BLA",
+     75,
+     "111111",
+     "0055a4",
+     54500,
+     "Paysandu Stadium"
+    ],
+    [
+     "PAE",
+     "Paysandu Orange",
+     "PAYSANDU ORA",
+     73,
+     "f58220",
+     "ffd200",
+     58900,
+     "Paysandu Ground"
+    ],
+    [
+     "P10",
+     "Paysandu White",
+     "PAYSANDU WHI",
+     73,
+     "ffffff",
+     "ffd200",
+     62000,
+     "Paysandu Arena"
+    ],
+    [
+     "PYS",
+     "Paysandu Navy",
+     "PAYSAN. NAVY",
+     71,
+     "14215c",
+     "e30613",
+     32000,
+     "Paysandu Park"
+    ],
+    [
+     "LAN",
+     "Las Piedras Green",
+     "LAS PIE. GRE",
+     71,
+     "008c45",
+     "0055a4",
+     42700,
+     "Las Piedras Park"
+    ],
+    [
+     "LAS",
+     "Las Piedras Blue",
+     "LAS PI. BLUE",
+     70,
+     "0055a4",
+     "ffffff",
+     53500,
+     "Las Piedras Stadium"
+    ],
+    [
+     "LAY",
+     "Las Piedras Sky",
+     "LAS PIE. SKY",
+     68,
+     "6cb4e8",
+     "008c45",
+     51800,
+     "Las Piedras Arena"
+    ],
+    [
+     "RIV",
+     "Rivera",
+     "RIVERA",
+     68,
+     "e30613",
+     "ffffff",
+     39200,
+     "Rivera Stadium"
+    ]
+   ]
+  },
+  {
+   "id": "URU2",
+   "name": "URUGUAY DIVISION 2",
+   "short": "DIVISION 2",
+   "tier": 2,
+   "rounds": 2,
+   "up": 2,
+   "fin": {
+    "ticket": 13,
+    "tv": 161716,
+    "tv_spread": 0.2,
+    "run": [
+     2156,
+     0.4
+    ],
+    "prize": [
+     80858,
+     6468
+    ],
+    "wage": 0.3,
+    "value": 0.25,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "LAK",
+     "Las Piedras Black",
+     "LAS PIE. BLA",
+     66,
+     "111111",
+     "e30613",
+     45300,
+     "Las Piedras Ground"
+    ],
+    [
+     "MAL",
+     "Maldonado",
+     "MALDONADO",
+     66,
+     "8b1a3c",
+     "ffffff",
+     45800,
+     "Maldonado Stadium"
+    ],
+    [
+     "TAC",
+     "Tacuarembo",
+     "TACUAREMBO",
+     64,
+     "8b1a3c",
+     "111111",
+     42800,
+     "Tacuarembo Stadium"
+    ],
+    [
+     "MEL",
+     "Melo",
+     "MELO",
+     64,
+     "6cb4e8",
+     "111111",
+     37900,
+     "Melo Stadium"
+    ],
+    [
+     "FLO",
+     "Florida",
+     "FLORIDA",
+     62,
+     "111111",
+     "e30613",
+     25900,
+     "Florida Stadium"
+    ],
+    [
+     "MER",
+     "Mercedes",
+     "MERCEDES",
+     61,
+     "ffffff",
+     "0055a4",
+     35600,
+     "Mercedes Stadium"
+    ],
+    [
+     "ART",
+     "Artigas",
+     "ARTIGAS",
+     61,
+     "14215c",
+     "111111",
+     29500,
+     "Artigas Stadium"
+    ],
+    [
+     "COL",
+     "Colonia",
+     "COLONIA",
+     61,
+     "008c45",
+     "e30613",
+     37400,
+     "Colonia Stadium"
+    ],
+    [
+     "MIN",
+     "Minas",
+     "MINAS",
+     60,
+     "ffd200",
+     "ffffff",
+     36300,
+     "Minas Stadium"
+    ],
+    [
+     "ROC",
+     "Rocha",
+     "ROCHA",
+     60,
+     "ffd200",
+     "e30613",
+     30700,
+     "Rocha Stadium"
+    ],
+    [
+     "SAN",
+     "San Jose",
+     "SAN JOSE",
+     59,
+     "111111",
+     "ffffff",
+     30200,
+     "San Jose Stadium"
+    ],
+    [
+     "DUR",
+     "Durazno",
+     "DURAZNO",
+     58,
+     "111111",
+     "ffffff",
+     32400,
+     "Durazno Stadium"
+    ],
+    [
+     "TRE",
+     "Treinta y Tres",
+     "TREINTA Y T.",
+     58,
+     "f58220",
+     "ffffff",
+     22200,
+     "Treinta y Tres Stadium"
+    ],
+    [
+     "CAN",
+     "Canelones",
+     "CANELONES",
+     56,
+     "e30613",
+     "111111",
+     23000,
+     "Canelones Stadium"
+    ],
+    [
+     "FRA",
+     "Fray Bentos",
+     "FRAY BENTOS",
+     54,
+     "6cb4e8",
+     "ffd200",
+     19100,
+     "Fray Bentos Stadium"
+    ],
+    [
+     "TRI",
+     "Trinidad",
+     "TRINIDAD",
+     53,
+     "ffd200",
+     "0055a4",
+     21800,
+     "Trinidad Stadium"
+    ]
+   ]
+  }
+ ]
+}

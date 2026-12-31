@@ -1,0 +1,23 @@
+{
+  "code": "AUS", "name": "AUSTRALIA", "rank": 108, "coeff": 0.0, "conf": "AFC",
+  "flag": {"t": "h", "c": ["012169"], "dot": "ffffff"},
+  "cups": [{"id": "AUSC", "name": "AUSTRALIAN CUP", "short": "AUSTRAL. CUP", "venue": "Melbourne Rectangle", "cap": 30050}],
+  "leagues": [
+    {"id": "AUS1", "name": "AUSTRALIAN DIVISION 1", "short": "DIVISION 1", "tier": 1,
+     "fin": {"ticket": 20, "tv": 1000000, "tv_spread": 0.2, "run": [12000, 0.45], "prize": [1000000, 80000], "wage": 0.35, "value": 0.25, "com": 0.45, "crowd": 0.35},
+     "clubs": [
+      ["MCY", "Melbourne Sky", "MELB. SKY", 55, "6cb4e8", "ffffff", 30050, "Melbourne Rectangle"],
+      ["MVC", "Melbourne Blue", "MELB. BLUE", 55, "14215c", "ffffff", 30050, "Melbourne Rectangle"],
+      ["SYD", "Sydney", "SYDNEY", 55, "6cb4e8", "14215c", 42500, "Moore Park"],
+      ["WSW", "Parramatta", "PARRAMATTA", 53, "e30613", "111111", 30000, "Parramatta Stadium"],
+      ["AKL", "Auckland", "AUCKLAND", 53, "111111", "6cb4e8", 25000, "Mount Smart"],
+      ["ADL", "Adelaide", "ADELAIDE", 52, "e30613", "ffd200", 16500, "Hindmarsh"],
+      ["CCM", "Gosford", "GOSFORD", 51, "ffd200", "14215c", 20059, "Gosford Ground"],
+      ["BRI", "Brisbane", "BRISBANE", 50, "f58220", "ffffff", 52500, "Milton Ground"],
+      ["WEL", "Wellington", "WELLINGTON", 50, "ffd200", "111111", 34500, "Wellington Stadium"],
+      ["MAC", "Campbelltown", "CAMPBELLTOWN", 50, "111111", "c39e6d", 17500, "Campbelltown Stadium"],
+      ["NEW", "Newcastle", "NEWCASTLE", 50, "ffd200", "0055a4", 30000, "Broadmeadow"],
+      ["PER", "Perth", "PERTH", 49, "5c2d91", "f58220", 20500, "Perth Rectangle"]
+    ]}
+  ]
+}

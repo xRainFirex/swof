@@ -1,0 +1,304 @@
+{
+ "code": "TOG",
+ "name": "TOGO",
+ "rank": 179,
+ "coeff": 0.0,
+ "conf": "CAF",
+ "bg": true,
+ "flag": {
+  "t": "h",
+  "c": [
+   "008c45",
+   "ffd200",
+   "008c45",
+   "ffd200",
+   "008c45"
+  ],
+  "dot": "e30613"
+ },
+ "cups": [
+  {
+   "id": "TOGC",
+   "name": "TOGO CUP",
+   "short": "TOGO CUP",
+   "venue": "Lome Park",
+   "cap": 10500
+  }
+ ],
+ "leagues": [
+  {
+   "id": "TOG1",
+   "name": "TOGO DIVISION 1",
+   "short": "DIVISION 1",
+   "tier": 1,
+   "rounds": 2,
+   "down": 2,
+   "fin": {
+    "ticket": 8,
+    "tv": 166698,
+    "tv_spread": 0.2,
+    "run": [
+     2083,
+     0.4
+    ],
+    "prize": [
+     83349,
+     6667
+    ],
+    "wage": 0.3,
+    "value": 0.21,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "LOY",
+     "Lome Navy",
+     "LOME NAVY",
+     49,
+     "14215c",
+     "ffffff",
+     10500,
+     "Lome Park"
+    ],
+    [
+     "LOM",
+     "Lome Blue",
+     "LOME BLUE",
+     45,
+     "0055a4",
+     "ffffff",
+     8800,
+     "Lome Stadium"
+    ],
+    [
+     "LOE",
+     "Lome White",
+     "LOME WHI",
+     45,
+     "ffffff",
+     "0055a4",
+     11400,
+     "Lome Ground"
+    ],
+    [
+     "LON",
+     "Lome Green",
+     "LOME GRE",
+     45,
+     "008c45",
+     "0055a4",
+     8300,
+     "Lome Arena"
+    ],
+    [
+     "SON",
+     "Sokode Green",
+     "SOKODE GRE",
+     43,
+     "008c45",
+     "ffd200",
+     11900,
+     "Sokode Ground"
+    ],
+    [
+     "SOD",
+     "Sokode Red",
+     "SOKODE RED",
+     41,
+     "e30613",
+     "008c45",
+     6000,
+     "Sokode Park"
+    ],
+    [
+     "SOK",
+     "Sokode Maroon",
+     "SOKODE MAR",
+     40,
+     "8b1a3c",
+     "e30613",
+     9300,
+     "Sokode Stadium"
+    ],
+    [
+     "SOY",
+     "Sokode Navy",
+     "SOKODE NAVY",
+     37,
+     "14215c",
+     "0055a4",
+     5100,
+     "Sokode Arena"
+    ],
+    [
+     "KAR",
+     "Kara Blue",
+     "KARA BLUE",
+     37,
+     "0055a4",
+     "e30613",
+     8200,
+     "Kara Stadium"
+    ],
+    [
+     "KAW",
+     "Kara Yellow",
+     "KARA YEL",
+     37,
+     "ffd200",
+     "ffffff",
+     8200,
+     "Kara Park"
+    ],
+    [
+     "KPA",
+     "Kpalime Blue",
+     "KPALIME BLUE",
+     36,
+     "0055a4",
+     "008c45",
+     8000,
+     "Kpalime Stadium"
+    ],
+    [
+     "KAE",
+     "Kara Orange",
+     "KARA ORA",
+     33,
+     "f58220",
+     "ffffff",
+     4500,
+     "Kara Ground"
+    ]
+   ]
+  },
+  {
+   "id": "TOG2",
+   "name": "TOGO DIVISION 2",
+   "short": "DIVISION 2",
+   "tier": 2,
+   "rounds": 3,
+   "up": 2,
+   "fin": {
+    "ticket": 8,
+    "tv": 41674,
+    "tv_spread": 0.2,
+    "run": [
+     555,
+     0.4
+    ],
+    "prize": [
+     20837,
+     1666
+    ],
+    "wage": 0.3,
+    "value": 0.21,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "KPN",
+     "Kpalime Maroon",
+     "KPALIME MAR",
+     32,
+     "8b1a3c",
+     "0055a4",
+     5400,
+     "Kpalime Park"
+    ],
+    [
+     "KPD",
+     "Kpalime Red",
+     "KPALIME RED",
+     31,
+     "e30613",
+     "008c45",
+     5800,
+     "Kpalime Ground"
+    ],
+    [
+     "DAP",
+     "Dapaong",
+     "DAPAONG",
+     30,
+     "0055a4",
+     "111111",
+     4300,
+     "Dapaong Stadium"
+    ],
+    [
+     "ATA",
+     "Atakpame",
+     "ATAKPAME",
+     28,
+     "e30613",
+     "ffd200",
+     5000,
+     "Atakpame Stadium"
+    ],
+    [
+     "BAS",
+     "Bassar",
+     "BASSAR",
+     28,
+     "6cb4e8",
+     "ffffff",
+     3300,
+     "Bassar Stadium"
+    ],
+    [
+     "ANE",
+     "Aneho",
+     "ANEHO",
+     26,
+     "8b1a3c",
+     "ffd200",
+     4400,
+     "Aneho Stadium"
+    ],
+    [
+     "MAN",
+     "Mango",
+     "MANGO",
+     26,
+     "e30613",
+     "ffffff",
+     3000,
+     "Mango Stadium"
+    ],
+    [
+     "TSE",
+     "Tsevie",
+     "TSEVIE",
+     25,
+     "111111",
+     "ffd200",
+     2700,
+     "Tsevie Stadium"
+    ],
+    [
+     "NOT",
+     "Notse",
+     "NOTSE",
+     23,
+     "e30613",
+     "008c45",
+     3100,
+     "Notse Stadium"
+    ],
+    [
+     "VOG",
+     "Vogan",
+     "VOGAN",
+     20,
+     "008c45",
+     "ffffff",
+     2600,
+     "Vogan Stadium"
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,302 @@
+{
+ "code": "RWA",
+ "name": "RWANDA",
+ "rank": 191,
+ "coeff": 0.0,
+ "conf": "CAF",
+ "bg": true,
+ "flag": {
+  "t": "h",
+  "c": [
+   "6cb4e8",
+   "6cb4e8",
+   "ffd200",
+   "008c45"
+  ]
+ },
+ "cups": [
+  {
+   "id": "RWAC",
+   "name": "RWANDA CUP",
+   "short": "RWANDA CUP",
+   "venue": "Kigali Stadium",
+   "cap": 7100
+  }
+ ],
+ "leagues": [
+  {
+   "id": "RWA1",
+   "name": "RWANDA DIVISION 1",
+   "short": "DIVISION 1",
+   "tier": 1,
+   "rounds": 2,
+   "down": 2,
+   "fin": {
+    "ticket": 7,
+    "tv": 123461,
+    "tv_spread": 0.2,
+    "run": [
+     1543,
+     0.4
+    ],
+    "prize": [
+     61730,
+     4938
+    ],
+    "wage": 0.3,
+    "value": 0.21,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "KIG",
+     "Kigali Maroon",
+     "KIGALI MAR",
+     41,
+     "8b1a3c",
+     "111111",
+     7100,
+     "Kigali Stadium"
+    ],
+    [
+     "KIW",
+     "Kigali Yellow",
+     "KIGALI YEL",
+     41,
+     "ffd200",
+     "0055a4",
+     6800,
+     "Kigali Park"
+    ],
+    [
+     "KIE",
+     "Kigali White",
+     "KIGALI WHI",
+     38,
+     "ffffff",
+     "008c45",
+     5100,
+     "Kigali Ground"
+    ],
+    [
+     "HUY",
+     "Huye Black",
+     "HUYE BLA",
+     36,
+     "111111",
+     "0055a4",
+     8400,
+     "Huye Stadium"
+    ],
+    [
+     "HUE",
+     "Huye Blue",
+     "HUYE BLUE",
+     36,
+     "0055a4",
+     "111111",
+     7200,
+     "Huye Park"
+    ],
+    [
+     "RUB",
+     "Rubavu Sky",
+     "RUBAVU SKY",
+     36,
+     "6cb4e8",
+     "ffffff",
+     8200,
+     "Rubavu Stadium"
+    ],
+    [
+     "HYE",
+     "Huye Navy",
+     "HUYE NAVY",
+     35,
+     "14215c",
+     "0055a4",
+     5500,
+     "Huye Ground"
+    ],
+    [
+     "RUE",
+     "Rubavu Blue",
+     "RUBAVU BLUE",
+     33,
+     "0055a4",
+     "111111",
+     4400,
+     "Rubavu Park"
+    ],
+    [
+     "MUS",
+     "Musanze Black",
+     "MUSANZE BLA",
+     32,
+     "111111",
+     "008c45",
+     4900,
+     "Musanze Stadium"
+    ],
+    [
+     "RBA",
+     "Rubavu White",
+     "RUBAVU WHI",
+     30,
+     "ffffff",
+     "ffd200",
+     5400,
+     "Rubavu Ground"
+    ],
+    [
+     "MUH",
+     "Muhanga",
+     "MUHANGA",
+     28,
+     "111111",
+     "ffd200",
+     3100,
+     "Muhanga Stadium"
+    ],
+    [
+     "MUE",
+     "Musanze Blue",
+     "MUSANZE BLUE",
+     27,
+     "0055a4",
+     "ffd200",
+     4000,
+     "Musanze Park"
+    ]
+   ]
+  },
+  {
+   "id": "RWA2",
+   "name": "RWANDA DIVISION 2",
+   "short": "DIVISION 2",
+   "tier": 2,
+   "rounds": 3,
+   "up": 2,
+   "fin": {
+    "ticket": 7,
+    "tv": 30865,
+    "tv_spread": 0.2,
+    "run": [
+     411,
+     0.4
+    ],
+    "prize": [
+     15432,
+     1234
+    ],
+    "wage": 0.3,
+    "value": 0.21,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "MUW",
+     "Musanze Yellow",
+     "MUSANZE YEL",
+     26,
+     "ffd200",
+     "008c45",
+     2700,
+     "Musanze Ground"
+    ],
+    [
+     "GIC",
+     "Gicumbi",
+     "GICUMBI",
+     26,
+     "f58220",
+     "e30613",
+     3000,
+     "Gicumbi Stadium"
+    ],
+    [
+     "KAR",
+     "Karongi",
+     "KARONGI",
+     25,
+     "e30613",
+     "0055a4",
+     2600,
+     "Karongi Stadium"
+    ],
+    [
+     "RUS",
+     "Rusizi",
+     "RUSIZI",
+     24,
+     "111111",
+     "0055a4",
+     2100,
+     "Rusizi Stadium"
+    ],
+    [
+     "NYA",
+     "Nyagatare",
+     "NYAGATARE",
+     24,
+     "14215c",
+     "111111",
+     3600,
+     "Nyagatare Stadium"
+    ],
+    [
+     "KAY",
+     "Kayonza",
+     "KAYONZA",
+     22,
+     "6cb4e8",
+     "ffffff",
+     3000,
+     "Kayonza Stadium"
+    ],
+    [
+     "RWA",
+     "Rwamagana",
+     "RWAMAGANA",
+     21,
+     "e30613",
+     "111111",
+     2300,
+     "Rwamagana Stadium"
+    ],
+    [
+     "NGO",
+     "Ngoma",
+     "NGOMA",
+     17,
+     "8b1a3c",
+     "0055a4",
+     1500,
+     "Ngoma Stadium"
+    ],
+    [
+     "NAN",
+     "Nyanza",
+     "NYANZA",
+     15,
+     "0055a4",
+     "111111",
+     1400,
+     "Nyanza Stadium"
+    ],
+    [
+     "BUG",
+     "Bugesera",
+     "BUGESERA",
+     13,
+     "ffd200",
+     "0055a4",
+     800,
+     "Bugesera Stadium"
+    ]
+   ]
+  }
+ ]
+}

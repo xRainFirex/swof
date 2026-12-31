@@ -1,0 +1,360 @@
+{
+ "code": "ZAM",
+ "name": "ZAMBIA",
+ "rank": 146,
+ "coeff": 0.0,
+ "conf": "CAF",
+ "bg": true,
+ "flag": {
+  "t": "h",
+  "c": [
+   "008c45"
+  ],
+  "dot": "f58220"
+ },
+ "cups": [
+  {
+   "id": "ZAMC",
+   "name": "ZAMBIA CUP",
+   "short": "ZAMBIA CUP",
+   "venue": "Lusaka Ground",
+   "cap": 38600
+  }
+ ],
+ "leagues": [
+  {
+   "id": "ZAM1",
+   "name": "ZAMBIA DIVISION 1",
+   "short": "DIVISION 1",
+   "tier": 1,
+   "rounds": 2,
+   "down": 2,
+   "fin": {
+    "ticket": 10,
+    "tv": 316368,
+    "tv_spread": 0.2,
+    "run": [
+     3954,
+     0.4
+    ],
+    "prize": [
+     158184,
+     12654
+    ],
+    "wage": 0.3,
+    "value": 0.23,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "LUD",
+     "Lusaka Red",
+     "LUSAKA RED",
+     61,
+     "e30613",
+     "ffd200",
+     38600,
+     "Lusaka Ground"
+    ],
+    [
+     "LUS",
+     "Lusaka Orange",
+     "LUSAKA ORA",
+     59,
+     "f58220",
+     "ffffff",
+     30400,
+     "Lusaka Stadium"
+    ],
+    [
+     "LUK",
+     "Lusaka Black",
+     "LUSAKA BLA",
+     58,
+     "111111",
+     "e30613",
+     27600,
+     "Lusaka Park"
+    ],
+    [
+     "NDW",
+     "Ndola Yellow",
+     "NDOLA YEL",
+     57,
+     "ffd200",
+     "111111",
+     36600,
+     "Ndola Park"
+    ],
+    [
+     "NDK",
+     "Ndola Black",
+     "NDOLA BLA",
+     57,
+     "111111",
+     "008c45",
+     30400,
+     "Ndola Arena"
+    ],
+    [
+     "LUN",
+     "Lusaka Maroon",
+     "LUSAKA MAR",
+     56,
+     "8b1a3c",
+     "ffffff",
+     24200,
+     "Lusaka Arena"
+    ],
+    [
+     "NDO",
+     "Ndola Red",
+     "NDOLA RED",
+     56,
+     "e30613",
+     "ffffff",
+     22300,
+     "Ndola Stadium"
+    ],
+    [
+     "NDE",
+     "Ndola Orange",
+     "NDOLA ORA",
+     55,
+     "f58220",
+     "e30613",
+     31000,
+     "Ndola Ground"
+    ],
+    [
+     "KIT",
+     "Kitwe White",
+     "KITWE WHI",
+     55,
+     "ffffff",
+     "ffd200",
+     35300,
+     "Kitwe Stadium"
+    ],
+    [
+     "KIW",
+     "Kitwe Yellow",
+     "KITWE YEL",
+     52,
+     "ffd200",
+     "ffffff",
+     17900,
+     "Kitwe Ground"
+    ],
+    [
+     "KAN",
+     "Kabwe Green",
+     "KABWE GRE",
+     51,
+     "008c45",
+     "0055a4",
+     26200,
+     "Kabwe Park"
+    ],
+    [
+     "KIE",
+     "Kitwe Orange",
+     "KITWE ORA",
+     50,
+     "f58220",
+     "ffd200",
+     17600,
+     "Kitwe Park"
+    ],
+    [
+     "KIY",
+     "Kitwe Navy",
+     "KITWE NAVY",
+     50,
+     "14215c",
+     "e30613",
+     21800,
+     "Kitwe Arena"
+    ],
+    [
+     "KAB",
+     "Kabwe Black",
+     "KABWE BLA",
+     48,
+     "111111",
+     "ffd200",
+     22500,
+     "Kabwe Stadium"
+    ]
+   ]
+  },
+  {
+   "id": "ZAM2",
+   "name": "ZAMBIA DIVISION 2",
+   "short": "DIVISION 2",
+   "tier": 2,
+   "rounds": 2,
+   "up": 2,
+   "fin": {
+    "ticket": 10,
+    "tv": 79092,
+    "tv_spread": 0.2,
+    "run": [
+     1054,
+     0.4
+    ],
+    "prize": [
+     39546,
+     3163
+    ],
+    "wage": 0.3,
+    "value": 0.23,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "KAD",
+     "Kabwe Red",
+     "KABWE RED",
+     48,
+     "e30613",
+     "ffd200",
+     18900,
+     "Kabwe Ground"
+    ],
+    [
+     "MUF",
+     "Mufulira",
+     "MUFULIRA",
+     47,
+     "ffd200",
+     "0055a4",
+     17500,
+     "Mufulira Stadium"
+    ],
+    [
+     "KBW",
+     "Kabwe Maroon",
+     "KABWE MAR",
+     46,
+     "8b1a3c",
+     "008c45",
+     19100,
+     "Kabwe Arena"
+    ],
+    [
+     "CHI",
+     "Chingola",
+     "CHINGOLA",
+     45,
+     "ffd200",
+     "e30613",
+     15600,
+     "Chingola Stadium"
+    ],
+    [
+     "LIV",
+     "Livingstone",
+     "LIVINGSTONE",
+     44,
+     "ffd200",
+     "008c45",
+     19500,
+     "Livingstone Stadium"
+    ],
+    [
+     "LUA",
+     "Luanshya",
+     "LUANSHYA",
+     43,
+     "14215c",
+     "ffffff",
+     15800,
+     "Luanshya Stadium"
+    ],
+    [
+     "KAS",
+     "Kasama",
+     "KASAMA",
+     43,
+     "e30613",
+     "111111",
+     16900,
+     "Kasama Stadium"
+    ],
+    [
+     "CHA",
+     "Chipata",
+     "CHIPATA",
+     42,
+     "e30613",
+     "0055a4",
+     18400,
+     "Chipata Stadium"
+    ],
+    [
+     "SOL",
+     "Solwezi",
+     "SOLWEZI",
+     42,
+     "8b1a3c",
+     "008c45",
+     19400,
+     "Solwezi Stadium"
+    ],
+    [
+     "MAZ",
+     "Mazabuka",
+     "MAZABUKA",
+     38,
+     "f58220",
+     "008c45",
+     11200,
+     "Mazabuka Stadium"
+    ],
+    [
+     "MAN",
+     "Mansa",
+     "MANSA",
+     36,
+     "8b1a3c",
+     "ffffff",
+     9300,
+     "Mansa Stadium"
+    ],
+    [
+     "MON",
+     "Mongu",
+     "MONGU",
+     36,
+     "0055a4",
+     "e30613",
+     11600,
+     "Mongu Stadium"
+    ],
+    [
+     "KAL",
+     "Kalulushi",
+     "KALULUSHI",
+     35,
+     "8b1a3c",
+     "e30613",
+     13400,
+     "Kalulushi Stadium"
+    ],
+    [
+     "CHE",
+     "Chililabombwe",
+     "CHILILABOMB.",
+     33,
+     "f58220",
+     "111111",
+     7200,
+     "Chililabombwe Stadium"
+    ]
+   ]
+  }
+ ]
+}

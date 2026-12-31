@@ -1,0 +1,27 @@
+{
+  "code": "ROU", "name": "ROMANIA", "rank": 24, "coeff": 28.0,
+  "flag": {"t": "v", "c": ["002b7f", "fcd116", "ce1126"]},
+  "cups": [{"id": "ROUC", "name": "ROMANIAN CUP", "short": "ROMANIAN CUP", "venue": "Arena Nationala", "cap": 55634}],
+  "leagues": [
+    {"id": "ROU1", "name": "ROMANIAN DIVISION 1", "short": "DIVISION 1", "tier": 1, "split": {"groups": [[1, 6], [7, 16]], "rounds": [2, 1], "halve": true},
+     "fin": {"ticket": 8, "tv": 1500000, "tv_spread": 0.4, "run": [6000, 0.45], "prize": [800000, 60000], "wage": 0.3, "value": 0.4, "com": 0.6, "crowd": 0.45},
+     "clubs": [
+      ["FCSB", "Bucharest", "BUCHAREST", 62, "e30613", "0055a4", 55634, "Arena Nationala"],
+      ["CFR", "Cluj Claret", "CLUJ CLARET", 60, "8b1a3c", "ffffff", 23500, "Dr. Constantin Radulescu"],
+      ["UCV", "Craiova", "CRAIOVA", 58, "0055a4", "ffffff", 30983, "Ion Oblemenco"],
+      ["RAP", "Giulesti", "GIULESTI", 57, "8b1a3c", "ffffff", 14047, "Giulesti"],
+      ["DIN", "Floreasca", "FLOREASCA", 56, "e30613", "ffffff", 55634, "Arena Nationala"],
+      ["UCL", "Cluj Black", "CLUJ BLACK", 55, "111111", "ffffff", 30201, "Cluj Arena"],
+      ["FAR", "Constanta", "CONSTANTA", 54, "0055a4", "ffffff", 4554, "Viitorul"],
+      ["PET", "Ploiesti", "PLOIESTI", 52, "ffd200", "0055a4", 15073, "Ilie Oana"],
+      ["OTE", "Galati", "GALATI", 50, "e30613", "ffffff", 13500, "Otelul"],
+      ["UTA", "Arad", "ARAD", 50, "e30613", "ffffff", 12700, "Francisc von Neuman"],
+      ["HER", "Sibiu", "SIBIU", 50, "e30613", "111111", 12363, "Municipal Sibiu"],
+      ["BOT", "Botosani", "BOTOSANI", 48, "e30613", "0055a4", 7782, "Municipal Botosani"],
+      ["SLO", "Slobozia", "SLOBOZIA", 45, "0055a4", "ffffff", 5000, "1 Mai"],
+      ["CSI", "Miercurea Ciuc", "MIERCUREA C.", 45, "e30613", "ffffff", 3000, "Municipal Miercurea Ciuc"],
+      ["MET", "Pantelimon", "PANTELIMON", 44, "0055a4", "ffffff", 2000, "Pantelimon Stadium"],
+      ["ARG", "Pitesti", "PITESTI", 48, "5c2d91", "ffffff", 15000, "Nicolae Dobrin"]
+    ]}
+  ]
+}

@@ -1,0 +1,400 @@
+{
+ "code": "IDN",
+ "name": "INDONESIA",
+ "rank": 166,
+ "coeff": 0.0,
+ "conf": "AFC",
+ "bg": true,
+ "flag": {
+  "t": "h",
+  "c": [
+   "e30613",
+   "ffffff"
+  ]
+ },
+ "cups": [
+  {
+   "id": "IDNC",
+   "name": "INDONESIA CUP",
+   "short": "INDONESIA CU",
+   "venue": "Jakarta Ground",
+   "cap": 24500
+  }
+ ],
+ "leagues": [
+  {
+   "id": "IDN1",
+   "name": "INDONESIA DIVISION 1",
+   "short": "DIVISION 1",
+   "tier": 1,
+   "rounds": 2,
+   "down": 2,
+   "fin": {
+    "ticket": 9,
+    "tv": 219005,
+    "tv_spread": 0.2,
+    "run": [
+     2737,
+     0.4
+    ],
+    "prize": [
+     109502,
+     8760
+    ],
+    "wage": 0.3,
+    "value": 0.22,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "JAN",
+     "Jakarta Green",
+     "JAKARTA GRE",
+     54,
+     "008c45",
+     "0055a4",
+     24500,
+     "Jakarta Ground"
+    ],
+    [
+     "JAD",
+     "Jakarta Red",
+     "JAKARTA RED",
+     53,
+     "e30613",
+     "ffffff",
+     31700,
+     "Jakarta Park"
+    ],
+    [
+     "JAK",
+     "Jakarta Black",
+     "JAKARTA BLA",
+     52,
+     "111111",
+     "008c45",
+     29000,
+     "Jakarta Stadium"
+    ],
+    [
+     "SUE",
+     "Surabaya White",
+     "SURABAYA WHI",
+     51,
+     "ffffff",
+     "0055a4",
+     29700,
+     "Surabaya Park"
+    ],
+    [
+     "SUK",
+     "Surabaya Black",
+     "SURABAYA BLA",
+     50,
+     "111111",
+     "ffd200",
+     19900,
+     "Surabaya Ground"
+    ],
+    [
+     "JAW",
+     "Jakarta Yellow",
+     "JAKARTA YEL",
+     49,
+     "ffd200",
+     "0055a4",
+     16800,
+     "Jakarta Arena"
+    ],
+    [
+     "SUR",
+     "Surabaya Maroon",
+     "SURABAYA MAR",
+     49,
+     "8b1a3c",
+     "111111",
+     26700,
+     "Surabaya Stadium"
+    ],
+    [
+     "BAN",
+     "Bandung Navy",
+     "BANDUNG NAVY",
+     46,
+     "14215c",
+     "008c45",
+     16100,
+     "Bandung Stadium"
+    ],
+    [
+     "BAE",
+     "Bandung White",
+     "BANDUNG WHI",
+     45,
+     "ffffff",
+     "e30613",
+     16300,
+     "Bandung Park"
+    ],
+    [
+     "MEN",
+     "Medan Maroon",
+     "MEDAN MAR",
+     45,
+     "8b1a3c",
+     "111111",
+     14500,
+     "Medan Park"
+    ],
+    [
+     "MEE",
+     "Medan White",
+     "MEDAN WHI",
+     45,
+     "ffffff",
+     "008c45",
+     19600,
+     "Medan Ground"
+    ],
+    [
+     "SUD",
+     "Surabaya Red",
+     "SURABAYA RED",
+     44,
+     "e30613",
+     "ffffff",
+     17400,
+     "Surabaya Arena"
+    ],
+    [
+     "BAY",
+     "Bandung Sky",
+     "BANDUNG SKY",
+     42,
+     "6cb4e8",
+     "111111",
+     19400,
+     "Bandung Ground"
+    ],
+    [
+     "MED",
+     "Medan Sky",
+     "MEDAN SKY",
+     41,
+     "6cb4e8",
+     "008c45",
+     14900,
+     "Medan Stadium"
+    ],
+    [
+     "PAL",
+     "Palembang",
+     "PALEMBANG",
+     41,
+     "f58220",
+     "ffd200",
+     15400,
+     "Palembang Stadium"
+    ],
+    [
+     "SEM",
+     "Semarang",
+     "SEMARANG",
+     39,
+     "111111",
+     "ffffff",
+     12500,
+     "Semarang Stadium"
+    ]
+   ]
+  },
+  {
+   "id": "IDN2",
+   "name": "INDONESIA DIVISION 2",
+   "short": "DIVISION 2",
+   "tier": 2,
+   "rounds": 2,
+   "up": 2,
+   "fin": {
+    "ticket": 9,
+    "tv": 54751,
+    "tv_spread": 0.2,
+    "run": [
+     730,
+     0.4
+    ],
+    "prize": [
+     27375,
+     2190
+    ],
+    "wage": 0.3,
+    "value": 0.22,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "MAK",
+     "Makassar",
+     "MAKASSAR",
+     37,
+     "111111",
+     "e30613",
+     15800,
+     "Makassar Stadium"
+    ],
+    [
+     "YOG",
+     "Yogyakarta",
+     "YOGYAKARTA",
+     37,
+     "8b1a3c",
+     "ffd200",
+     14400,
+     "Yogyakarta Stadium"
+    ],
+    [
+     "DEN",
+     "Denpasar",
+     "DENPASAR",
+     37,
+     "0055a4",
+     "e30613",
+     13100,
+     "Denpasar Stadium"
+    ],
+    [
+     "MAL",
+     "Malang",
+     "MALANG",
+     36,
+     "ffffff",
+     "ffd200",
+     12200,
+     "Malang Stadium"
+    ],
+    [
+     "JAY",
+     "Jayapura",
+     "JAYAPURA",
+     35,
+     "6cb4e8",
+     "e30613",
+     12600,
+     "Jayapura Stadium"
+    ],
+    [
+     "PEK",
+     "Pekanbaru",
+     "PEKANBARU",
+     34,
+     "8b1a3c",
+     "e30613",
+     9200,
+     "Pekanbaru Stadium"
+    ],
+    [
+     "BAL",
+     "Balikpapan",
+     "BALIKPAPAN",
+     34,
+     "008c45",
+     "0055a4",
+     11700,
+     "Balikpapan Stadium"
+    ],
+    [
+     "PAD",
+     "Padang",
+     "PADANG",
+     33,
+     "e30613",
+     "111111",
+     9600,
+     "Padang Stadium"
+    ],
+    [
+     "SAM",
+     "Samarinda",
+     "SAMARINDA",
+     32,
+     "14215c",
+     "0055a4",
+     9400,
+     "Samarinda Stadium"
+    ],
+    [
+     "BEK",
+     "Bekasi",
+     "BEKASI",
+     32,
+     "e30613",
+     "0055a4",
+     8500,
+     "Bekasi Stadium"
+    ],
+    [
+     "TAN",
+     "Tangerang",
+     "TANGERANG",
+     31,
+     "111111",
+     "ffd200",
+     8200,
+     "Tangerang Stadium"
+    ],
+    [
+     "SOL",
+     "Solo",
+     "SOLO",
+     30,
+     "008c45",
+     "0055a4",
+     5900,
+     "Solo Stadium"
+    ],
+    [
+     "BOG",
+     "Bogor",
+     "BOGOR",
+     28,
+     "14215c",
+     "ffd200",
+     5500,
+     "Bogor Stadium"
+    ],
+    [
+     "KED",
+     "Kediri",
+     "KEDIRI",
+     28,
+     "111111",
+     "e30613",
+     6600,
+     "Kediri Stadium"
+    ],
+    [
+     "BAH",
+     "Banda Aceh",
+     "BANDA ACEH",
+     26,
+     "6cb4e8",
+     "e30613",
+     5500,
+     "Banda Aceh Stadium"
+    ],
+    [
+     "MAD",
+     "Madura",
+     "MADURA",
+     25,
+     "6cb4e8",
+     "ffffff",
+     5600,
+     "Madura Stadium"
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+  "code": "BLR", "name": "BELARUS", "rank": 39, "coeff": 14.0,
+  "flag": {"t": "h", "c": ["c8313e", "c8313e", "4aa657"]},
+  "cups": [{"id": "BLRC", "name": "BELARUSIAN CUP", "short": "BLR CUP", "venue": "Dinamo Stadium Minsk", "cap": 22246}],
+  "leagues": [
+    {"id": "BLR1", "name": "BELARUSIAN DIVISION 1", "short": "DIVISION 1", "tier": 1,
+     "fin": {"ticket": 3, "tv": 300000, "tv_spread": 0.3, "run": [2000, 0.5], "prize": [150000, 15000], "wage": 0.2, "value": 0.22, "com": 0.3, "crowd": 0.3},
+     "clubs": [
+      ["DMI", "Minsk Blue", "MINSK BLUE", 46, "0055a4", "ffffff", 22246, "Dinamo Stadium Minsk"],
+      ["BAT", "Borisov", "BORISOV", 46, "ffd200", "0055a4", 13126, "Borisov Arena"],
+      ["NEM", "Grodno", "GRODNO", 42, "008c45", "ffffff", 8500, "Neman Stadium"],
+      ["TOR", "Zhodino", "ZHODINO", 42, "111111", "ffffff", 6524, "Torpedo Stadium"],
+      ["SHA", "Soligorsk", "SOLIGORSK", 43, "f37021", "111111", 4200, "Stroitel Stadium"],
+      ["ISL", "Borovlyany", "BOROVLYANY", 40, "0055a4", "ffffff", 3000, "FC Minsk Stadium"],
+      ["DBR", "Brest", "BREST", 42, "0055a4", "ffffff", 10060, "OSK Brestskiy"],
+      ["GOM", "Gomel", "GOMEL", 40, "008c45", "ffffff", 14307, "Central Stadium Gomel"],
+      ["SLM", "Mozyr", "MOZYR", 40, "e30613", "ffffff", 5300, "Yunost Stadium"],
+      ["VIT", "Vitebsk", "VITEBSK", 39, "e30613", "ffffff", 8144, "Central Sportkomplex"],
+      ["MIN", "Minsk Red", "MINSK RED", 39, "e30613", "0055a4", 3000, "FC Minsk Stadium"],
+      ["ARS", "Dzerzhinsk", "DZERZHINSK", 38, "e30613", "ffffff", 3000, "Arsenal Stadium"],
+      ["NAF", "Novopolotsk", "NOVOPOLOTSK", 37, "0055a4", "ffffff", 5000, "Atlant Stadium"],
+      ["MOL", "Molodechno", "MOLODECHNO", 36, "e30613", "ffffff", 5000, "City Stadium"],
+      ["SLU", "Slutsk", "SLUTSK", 37, "0055a4", "ffffff", 1896, "City Stadium Slutsk"],
+      ["MLV", "Vitebsk Blue", "VITEBSK BLUE", 36, "0055a4", "ffffff", 2000, "Central Sportkomplex"]
+    ]}
+  ]
+}

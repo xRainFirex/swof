@@ -1,0 +1,261 @@
+{
+ "code": "VIN",
+ "name": "ST VINCENT",
+ "rank": 230,
+ "coeff": 0.0,
+ "conf": "CONCACAF",
+ "bg": true,
+ "flag": {
+  "t": "v",
+  "c": [
+   "0055a4",
+   "ffd200",
+   "008c45"
+  ]
+ },
+ "cups": [
+  {
+   "id": "VINC",
+   "name": "ST VINCENT CUP",
+   "short": "ST VINCENT C",
+   "venue": "Kingstown Stadium",
+   "cap": 2000
+  }
+ ],
+ "leagues": [
+  {
+   "id": "VIN1",
+   "name": "ST VINCENT DIVISION 1",
+   "short": "DIVISION 1",
+   "tier": 1,
+   "rounds": 3,
+   "down": 2,
+   "fin": {
+    "ticket": 4,
+    "tv": 23958,
+    "tv_spread": 0.2,
+    "run": [
+     500,
+     0.4
+    ],
+    "prize": [
+     11979,
+     2000
+    ],
+    "wage": 0.3,
+    "value": 0.18,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "KIN",
+     "Kingstown Orange",
+     "KINGSTO. ORA",
+     21,
+     "f58220",
+     "ffffff",
+     2000,
+     "Kingstown Stadium"
+    ],
+    [
+     "KIE",
+     "Kingstown Blue",
+     "KINGST. BLUE",
+     20,
+     "0055a4",
+     "e30613",
+     1700,
+     "Kingstown Park"
+    ],
+    [
+     "KNG",
+     "Kingstown Green",
+     "KINGSTO. GRE",
+     16,
+     "008c45",
+     "ffffff",
+     1600,
+     "Kingstown Ground"
+    ],
+    [
+     "GEY",
+     "Georgetown Navy",
+     "GEORGE. NAVY",
+     15,
+     "14215c",
+     "111111",
+     1500,
+     "Georgetown Ground"
+    ],
+    [
+     "GEO",
+     "Georgetown Maroon",
+     "GEORGET. MAR",
+     14,
+     "8b1a3c",
+     "ffffff",
+     800,
+     "Georgetown Stadium"
+    ],
+    [
+     "GEK",
+     "Georgetown Black",
+     "GEORGET. BLA",
+     14,
+     "111111",
+     "ffd200",
+     1200,
+     "Georgetown Park"
+    ],
+    [
+     "BAR",
+     "Barrouallie Sky",
+     "BARROUA. SKY",
+     11,
+     "6cb4e8",
+     "111111",
+     800,
+     "Barrouallie Stadium"
+    ],
+    [
+     "BAD",
+     "Barrouallie Red",
+     "BARROUA. RED",
+     10,
+     "e30613",
+     "ffd200",
+     800,
+     "Barrouallie Park"
+    ],
+    [
+     "LAY",
+     "Layou Navy",
+     "LAYOU NAVY",
+     6,
+     "14215c",
+     "ffd200",
+     800,
+     "Layou Stadium"
+    ],
+    [
+     "CAL",
+     "Calliaqua",
+     "CALLIAQUA",
+     6,
+     "14215c",
+     "ffd200",
+     800,
+     "Calliaqua Stadium"
+    ]
+   ]
+  },
+  {
+   "id": "VIN2",
+   "name": "ST VINCENT DIVISION 2",
+   "short": "DIVISION 2",
+   "tier": 2,
+   "rounds": 4,
+   "up": 2,
+   "fin": {
+    "ticket": 4,
+    "tv": 5989,
+    "tv_spread": 0.2,
+    "run": [
+     300,
+     0.4
+    ],
+    "prize": [
+     2994,
+     1000
+    ],
+    "wage": 0.3,
+    "value": 0.18,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "CHA",
+     "Chateaubelair",
+     "CHATEAUBELA.",
+     5,
+     "ffd200",
+     "008c45",
+     800,
+     "Chateaubelair Stadium"
+    ],
+    [
+     "LAE",
+     "Layou White",
+     "LAYOU WHI",
+     4,
+     "ffffff",
+     "008c45",
+     800,
+     "Layou Park"
+    ],
+    [
+     "POR",
+     "Port Elizabeth",
+     "PORT ELIZAB.",
+     3,
+     "6cb4e8",
+     "ffffff",
+     800,
+     "Port Elizabeth Stadium"
+    ],
+    [
+     "MES",
+     "Mesopotamia",
+     "MESOPOTAMIA",
+     3,
+     "14215c",
+     "ffd200",
+     800,
+     "Mesopotamia Stadium"
+    ],
+    [
+     "BEQ",
+     "Bequia",
+     "BEQUIA",
+     3,
+     "111111",
+     "e30613",
+     800,
+     "Bequia Stadium"
+    ],
+    [
+     "UNI",
+     "Union Island",
+     "UNION ISLAND",
+     3,
+     "ffd200",
+     "e30613",
+     800,
+     "Union Island Stadium"
+    ],
+    [
+     "CLI",
+     "Clifton",
+     "CLIFTON",
+     3,
+     "ffffff",
+     "e30613",
+     800,
+     "Clifton Stadium"
+    ],
+    [
+     "SIO",
+     "Sion Hill",
+     "SION HILL",
+     3,
+     "6cb4e8",
+     "ffd200",
+     800,
+     "Sion Hill Stadium"
+    ]
+   ]
+  }
+ ]
+}

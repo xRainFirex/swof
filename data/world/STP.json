@@ -1,0 +1,262 @@
+{
+ "code": "STP",
+ "name": "SAO TOME AND PRINCIPE",
+ "rank": 241,
+ "coeff": 0.0,
+ "conf": "CAF",
+ "bg": true,
+ "flag": {
+  "t": "h",
+  "c": [
+   "008c45",
+   "ffd200",
+   "008c45"
+  ],
+  "dot": "e30613"
+ },
+ "cups": [
+  {
+   "id": "STPC",
+   "name": "SAO TOME AND PRINCIPE CUP",
+   "short": "STP CUP",
+   "venue": "Sao Tome Stadium",
+   "cap": 1800
+  }
+ ],
+ "leagues": [
+  {
+   "id": "STP1",
+   "name": "SAO TOME AND PRINCIPE DIVISION 1",
+   "short": "DIVISION 1",
+   "tier": 1,
+   "rounds": 3,
+   "down": 2,
+   "fin": {
+    "ticket": 3,
+    "tv": 13122,
+    "tv_spread": 0.2,
+    "run": [
+     500,
+     0.4
+    ],
+    "prize": [
+     6561,
+     2000
+    ],
+    "wage": 0.3,
+    "value": 0.18,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "SAO",
+     "Sao Tome Black",
+     "SAO TOME BLA",
+     17,
+     "111111",
+     "0055a4",
+     1800,
+     "Sao Tome Stadium"
+    ],
+    [
+     "SAE",
+     "Sao Tome Blue",
+     "SAO TO. BLUE",
+     12,
+     "0055a4",
+     "008c45",
+     900,
+     "Sao Tome Park"
+    ],
+    [
+     "SOT",
+     "Sao Tome Orange",
+     "SAO TOME ORA",
+     11,
+     "f58220",
+     "111111",
+     800,
+     "Sao Tome Ground"
+    ],
+    [
+     "SNT",
+     "Santo Antonio Green",
+     "SANTO A. GRE",
+     9,
+     "008c45",
+     "e30613",
+     800,
+     "Santo Antonio Park"
+    ],
+    [
+     "SAN",
+     "Santo Antonio Blue",
+     "SANTO. BLUE",
+     8,
+     "0055a4",
+     "008c45",
+     800,
+     "Santo Antonio Stadium"
+    ],
+    [
+     "NEV",
+     "Neves Yellow",
+     "NEVES YEL",
+     8,
+     "ffd200",
+     "111111",
+     800,
+     "Neves Stadium"
+    ],
+    [
+     "SAY",
+     "Santo Antonio Sky",
+     "SANTO A. SKY",
+     5,
+     "6cb4e8",
+     "ffd200",
+     800,
+     "Santo Antonio Ground"
+    ],
+    [
+     "NEE",
+     "Neves White",
+     "NEVES WHI",
+     5,
+     "ffffff",
+     "ffd200",
+     800,
+     "Neves Ground"
+    ],
+    [
+     "NEY",
+     "Neves Navy",
+     "NEVES NAVY",
+     3,
+     "14215c",
+     "0055a4",
+     800,
+     "Neves Park"
+    ],
+    [
+     "S10",
+     "Santana Navy",
+     "SANTANA NAVY",
+     3,
+     "14215c",
+     "0055a4",
+     800,
+     "Santana Stadium"
+    ]
+   ]
+  },
+  {
+   "id": "STP2",
+   "name": "SAO TOME AND PRINCIPE DIVISION 2",
+   "short": "DIVISION 2",
+   "tier": 2,
+   "rounds": 4,
+   "up": 2,
+   "fin": {
+    "ticket": 3,
+    "tv": 3280,
+    "tv_spread": 0.2,
+    "run": [
+     300,
+     0.4
+    ],
+    "prize": [
+     1640,
+     1000
+    ],
+    "wage": 0.3,
+    "value": 0.18,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "SAD",
+     "Santana Red",
+     "SANTANA RED",
+     3,
+     "e30613",
+     "008c45",
+     800,
+     "Santana Park"
+    ],
+    [
+     "SAW",
+     "Santana Yellow",
+     "SANTANA YEL",
+     3,
+     "ffd200",
+     "e30613",
+     800,
+     "Santana Ground"
+    ],
+    [
+     "TRI",
+     "Trindade",
+     "TRINDADE",
+     3,
+     "ffd200",
+     "e30613",
+     800,
+     "Trindade Stadium"
+    ],
+    [
+     "GUA",
+     "Guadalupe",
+     "GUADALUPE",
+     3,
+     "14215c",
+     "ffffff",
+     800,
+     "Guadalupe Stadium"
+    ],
+    [
+     "ANG",
+     "Angolares",
+     "ANGOLARES",
+     3,
+     "6cb4e8",
+     "008c45",
+     800,
+     "Angolares Stadium"
+    ],
+    [
+     "POR",
+     "Porto Alegre",
+     "PORTO ALEGRE",
+     3,
+     "14215c",
+     "e30613",
+     800,
+     "Porto Alegre Stadium"
+    ],
+    [
+     "PAN",
+     "Pantufo",
+     "PANTUFO",
+     3,
+     "ffd200",
+     "0055a4",
+     800,
+     "Pantufo Stadium"
+    ],
+    [
+     "MAD",
+     "Madalena",
+     "MADALENA",
+     3,
+     "ffffff",
+     "0055a4",
+     800,
+     "Madalena Stadium"
+    ]
+   ]
+  }
+ ]
+}

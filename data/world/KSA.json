@@ -1,0 +1,29 @@
+{
+  "code": "KSA", "name": "SAUDI ARABIA", "rank": 106, "coeff": 0.0, "conf": "AFC",
+  "flag": {"t": "h", "c": ["006c35"], "dot": "ffffff"},
+  "cups": [{"id": "KSAC", "name": "SAUDI CUP", "short": "SAUDI CUP", "venue": "Jeddah Sports City", "cap": 62345}],
+  "leagues": [
+    {"id": "KSA1", "name": "SAUDI DIVISION 1", "short": "DIVISION 1", "tier": 1,
+     "fin": {"ticket": 10, "tv": 12000000, "tv_spread": 0.6, "run": [40000, 0.4], "prize": [4000000, 300000], "wage": 1.1, "value": 0.6, "com": 1.0, "crowd": 0.25},
+     "clubs": [
+      ["HIL", "Riyadh Blue", "RIYADH BLUE", 76, "0055a4", "ffffff", 26000, "Riyadh Arena"],
+      ["NAS", "Riyadh Yellow", "RIYADH YEL", 75, "ffd200", "0055a4", 25000, "Riyadh Park"],
+      ["ITT", "Jeddah Yellow", "JEDDAH YEL", 74, "ffd200", "111111", 62345, "Jeddah Sports City"],
+      ["AHL", "Jeddah Green", "JEDDAH GREEN", 74, "008c45", "ffffff", 62345, "Jeddah Sports City"],
+      ["QAD", "Khobar", "KHOBAR", 70, "e30613", "ffd200", 15000, "Khobar Stadium"],
+      ["SHA", "Riyadh White", "RIYADH WHITE", 66, "ffffff", "111111", 22500, "Malaz Stadium"],
+      ["ETT", "Dammam", "DAMMAM", 66, "008c45", "e30613", 35000, "Dammam Stadium"],
+      ["TAA", "Buraidah", "BURAIDAH", 64, "ffd200", "111111", 25000, "Buraidah Stadium"],
+      ["NEO", "Neom", "NEOM", 62, "111111", "ffd200", 10000, "Neom Stadium"],
+      ["FAT", "Hofuf", "HOFUF", 61, "0055a4", "ffffff", 26000, "Hofuf Stadium"],
+      ["KHA", "Saihat", "SAIHAT", 61, "ffd200", "008c45", 15000, "Saihat Stadium"],
+      ["FAY", "Majmaah", "MAJMAAH", 60, "f58220", "0055a4", 7000, "Majmaah Stadium"],
+      ["RIY", "Riyadh Red", "RIYADH RED", 59, "e30613", "ffffff", 15000, "Riyadh Club Ground"],
+      ["DAM", "Khamis", "KHAMIS", 59, "e30613", "ffd200", 20000, "Abha Stadium"],
+      ["KHO", "Ar Rass", "AR RASS", 58, "e30613", "ffffff", 8000, "Ar Rass Stadium"],
+      ["OKH", "Najran", "NAJRAN", 58, "008c45", "ffd200", 12000, "Najran Stadium"],
+      ["HAZ", "Ar Rass Blue", "AR RASS BLUE", 57, "0055a4", "ffffff", 8000, "Ar Rass Stadium"],
+      ["NAJ", "Unaizah", "UNAIZAH", 56, "0055a4", "ffd200", 10000, "Unaizah Stadium"]
+    ]}
+  ]
+}

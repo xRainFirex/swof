@@ -1,0 +1,361 @@
+{
+ "code": "BOL",
+ "name": "BOLIVIA",
+ "rank": 141,
+ "coeff": 0.0,
+ "conf": "CONMEBOL",
+ "bg": true,
+ "flag": {
+  "t": "h",
+  "c": [
+   "e30613",
+   "ffd200",
+   "008c45"
+  ]
+ },
+ "cups": [
+  {
+   "id": "BOLC",
+   "name": "BOLIVIA CUP",
+   "short": "BOLIVIA CUP",
+   "venue": "La Paz Stadium",
+   "cap": 40800
+  }
+ ],
+ "leagues": [
+  {
+   "id": "BOL1",
+   "name": "BOLIVIA DIVISION 1",
+   "short": "DIVISION 1",
+   "tier": 1,
+   "rounds": 2,
+   "down": 2,
+   "fin": {
+    "ticket": 10,
+    "tv": 316368,
+    "tv_spread": 0.2,
+    "run": [
+     3954,
+     0.4
+    ],
+    "prize": [
+     158184,
+     12654
+    ],
+    "wage": 0.3,
+    "value": 0.23,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "LAP",
+     "La Paz Orange",
+     "LA PAZ ORA",
+     63,
+     "f58220",
+     "0055a4",
+     40800,
+     "La Paz Stadium"
+    ],
+    [
+     "LAE",
+     "La Paz White",
+     "LA PAZ WHI",
+     60,
+     "ffffff",
+     "ffd200",
+     36600,
+     "La Paz Park"
+    ],
+    [
+     "LAW",
+     "La Paz Yellow",
+     "LA PAZ YEL",
+     60,
+     "ffd200",
+     "0055a4",
+     31800,
+     "La Paz Ground"
+    ],
+    [
+     "LAY",
+     "La Paz Sky",
+     "LA PAZ SKY",
+     59,
+     "6cb4e8",
+     "008c45",
+     30900,
+     "La Paz Arena"
+    ],
+    [
+     "SAY",
+     "Santa Cruz Navy",
+     "SANTA. NAVY",
+     56,
+     "14215c",
+     "e30613",
+     34100,
+     "Santa Cruz Arena"
+    ],
+    [
+     "SAN",
+     "Santa Cruz Red",
+     "SANTA C. RED",
+     55,
+     "e30613",
+     "ffffff",
+     19800,
+     "Santa Cruz Stadium"
+    ],
+    [
+     "SAW",
+     "Santa Cruz Yellow",
+     "SANTA C. YEL",
+     55,
+     "ffd200",
+     "e30613",
+     23000,
+     "Santa Cruz Ground"
+    ],
+    [
+     "SNT",
+     "Santa Cruz Maroon",
+     "SANTA C. MAR",
+     54,
+     "8b1a3c",
+     "ffffff",
+     20900,
+     "Santa Cruz Park"
+    ],
+    [
+     "CON",
+     "Cochabamba Maroon",
+     "COCHABA. MAR",
+     53,
+     "8b1a3c",
+     "ffd200",
+     20500,
+     "Cochabamba Arena"
+    ],
+    [
+     "ELA",
+     "El Alto White",
+     "EL ALTO WHI",
+     52,
+     "ffffff",
+     "e30613",
+     26100,
+     "El Alto Stadium"
+    ],
+    [
+     "COC",
+     "Cochabamba Sky",
+     "COCHABA. SKY",
+     51,
+     "6cb4e8",
+     "008c45",
+     21300,
+     "Cochabamba Stadium"
+    ],
+    [
+     "COK",
+     "Cochabamba Black",
+     "COCHABA. BLA",
+     50,
+     "111111",
+     "e30613",
+     28200,
+     "Cochabamba Park"
+    ],
+    [
+     "COE",
+     "Cochabamba White",
+     "COCHABA. WHI",
+     49,
+     "ffffff",
+     "e30613",
+     27900,
+     "Cochabamba Ground"
+    ],
+    [
+     "ELW",
+     "El Alto Yellow",
+     "EL ALTO YEL",
+     49,
+     "ffd200",
+     "111111",
+     25500,
+     "El Alto Ground"
+    ]
+   ]
+  },
+  {
+   "id": "BOL2",
+   "name": "BOLIVIA DIVISION 2",
+   "short": "DIVISION 2",
+   "tier": 2,
+   "rounds": 2,
+   "up": 2,
+   "fin": {
+    "ticket": 10,
+    "tv": 79092,
+    "tv_spread": 0.2,
+    "run": [
+     1054,
+     0.4
+    ],
+    "prize": [
+     39546,
+     3163
+    ],
+    "wage": 0.3,
+    "value": 0.23,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "ELY",
+     "El Alto Sky",
+     "EL ALTO SKY",
+     48,
+     "6cb4e8",
+     "e30613",
+     16000,
+     "El Alto Arena"
+    ],
+    [
+     "ELE",
+     "El Alto Orange",
+     "EL ALTO ORA",
+     46,
+     "f58220",
+     "008c45",
+     17300,
+     "El Alto Park"
+    ],
+    [
+     "ORU",
+     "Oruro",
+     "ORURO",
+     46,
+     "14215c",
+     "ffffff",
+     18800,
+     "Oruro Stadium"
+    ],
+    [
+     "SUC",
+     "Sucre",
+     "SUCRE",
+     45,
+     "ffd200",
+     "0055a4",
+     22800,
+     "Sucre Stadium"
+    ],
+    [
+     "TAR",
+     "Tarija",
+     "TARIJA",
+     44,
+     "0055a4",
+     "ffffff",
+     16700,
+     "Tarija Stadium"
+    ],
+    [
+     "COB",
+     "Cobija",
+     "COBIJA",
+     43,
+     "008c45",
+     "e30613",
+     15900,
+     "Cobija Stadium"
+    ],
+    [
+     "POT",
+     "Potosi",
+     "POTOSI",
+     41,
+     "111111",
+     "ffd200",
+     10900,
+     "Potosi Stadium"
+    ],
+    [
+     "TRI",
+     "Trinidad",
+     "TRINIDAD",
+     41,
+     "6cb4e8",
+     "008c45",
+     17200,
+     "Trinidad Stadium"
+    ],
+    [
+     "RIB",
+     "Riberalta",
+     "RIBERALTA",
+     40,
+     "0055a4",
+     "111111",
+     11700,
+     "Riberalta Stadium"
+    ],
+    [
+     "YAC",
+     "Yacuiba",
+     "YACUIBA",
+     39,
+     "8b1a3c",
+     "111111",
+     15300,
+     "Yacuiba Stadium"
+    ],
+    [
+     "MON",
+     "Montero",
+     "MONTERO",
+     38,
+     "ffd200",
+     "e30613",
+     14200,
+     "Montero Stadium"
+    ],
+    [
+     "QUI",
+     "Quillacollo",
+     "QUILLACOLLO",
+     36,
+     "e30613",
+     "111111",
+     9400,
+     "Quillacollo Stadium"
+    ],
+    [
+     "VIL",
+     "Villazon",
+     "VILLAZON",
+     36,
+     "8b1a3c",
+     "e30613",
+     13800,
+     "Villazon Stadium"
+    ],
+    [
+     "WAR",
+     "Warnes",
+     "WARNES",
+     34,
+     "ffd200",
+     "008c45",
+     11600,
+     "Warnes Stadium"
+    ]
+   ]
+  }
+ ]
+}

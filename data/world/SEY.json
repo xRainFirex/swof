@@ -1,0 +1,263 @@
+{
+ "code": "SEY",
+ "name": "SEYCHELLES",
+ "rank": 242,
+ "coeff": 0.0,
+ "conf": "CAF",
+ "bg": true,
+ "flag": {
+  "t": "h",
+  "c": [
+   "0055a4",
+   "ffd200",
+   "e30613",
+   "ffffff",
+   "008c45"
+  ]
+ },
+ "cups": [
+  {
+   "id": "SEYC",
+   "name": "SEYCHELLES CUP",
+   "short": "SEYCHELLES C",
+   "venue": "Victoria Stadium",
+   "cap": 800
+  }
+ ],
+ "leagues": [
+  {
+   "id": "SEY1",
+   "name": "SEYCHELLES DIVISION 1",
+   "short": "DIVISION 1",
+   "tier": 1,
+   "rounds": 3,
+   "down": 2,
+   "fin": {
+    "ticket": 3,
+    "tv": 13122,
+    "tv_spread": 0.2,
+    "run": [
+     500,
+     0.4
+    ],
+    "prize": [
+     6561,
+     2000
+    ],
+    "wage": 0.3,
+    "value": 0.18,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "VIC",
+     "Victoria Sky",
+     "VICTORIA SKY",
+     13,
+     "6cb4e8",
+     "008c45",
+     800,
+     "Victoria Stadium"
+    ],
+    [
+     "VIE",
+     "Victoria White",
+     "VICTORIA WHI",
+     11,
+     "ffffff",
+     "e30613",
+     800,
+     "Victoria Park"
+    ],
+    [
+     "VIK",
+     "Victoria Black",
+     "VICTORIA BLA",
+     11,
+     "111111",
+     "0055a4",
+     800,
+     "Victoria Ground"
+    ],
+    [
+     "ANS",
+     "Anse Boileau Green",
+     "ANSE BO. GRE",
+     11,
+     "008c45",
+     "ffffff",
+     800,
+     "Anse Boileau Stadium"
+    ],
+    [
+     "ANE",
+     "Anse Boileau White",
+     "ANSE BO. WHI",
+     11,
+     "ffffff",
+     "0055a4",
+     800,
+     "Anse Boileau Park"
+    ],
+    [
+     "BEA",
+     "Beau Vallon Sky",
+     "BEAU VA. SKY",
+     7,
+     "6cb4e8",
+     "ffffff",
+     800,
+     "Beau Vallon Stadium"
+    ],
+    [
+     "ANY",
+     "Anse Boileau Navy",
+     "ANSE B. NAVY",
+     6,
+     "14215c",
+     "e30613",
+     800,
+     "Anse Boileau Ground"
+    ],
+    [
+     "BAU",
+     "Beau Vallon White",
+     "BEAU VA. WHI",
+     5,
+     "ffffff",
+     "e30613",
+     800,
+     "Beau Vallon Ground"
+    ],
+    [
+     "BEE",
+     "Beau Vallon Blue",
+     "BEAU V. BLUE",
+     3,
+     "0055a4",
+     "e30613",
+     800,
+     "Beau Vallon Park"
+    ],
+    [
+     "TAK",
+     "Takamaka Navy",
+     "TAKAMA. NAVY",
+     3,
+     "14215c",
+     "e30613",
+     800,
+     "Takamaka Stadium"
+    ]
+   ]
+  },
+  {
+   "id": "SEY2",
+   "name": "SEYCHELLES DIVISION 2",
+   "short": "DIVISION 2",
+   "tier": 2,
+   "rounds": 4,
+   "up": 2,
+   "fin": {
+    "ticket": 3,
+    "tv": 3280,
+    "tv_spread": 0.2,
+    "run": [
+     300,
+     0.4
+    ],
+    "prize": [
+     1640,
+     1000
+    ],
+    "wage": 0.3,
+    "value": 0.18,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "TAE",
+     "Takamaka Blue",
+     "TAKAMA. BLUE",
+     3,
+     "0055a4",
+     "e30613",
+     800,
+     "Takamaka Park"
+    ],
+    [
+     "TAN",
+     "Takamaka Green",
+     "TAKAMAKA GRE",
+     3,
+     "008c45",
+     "0055a4",
+     800,
+     "Takamaka Ground"
+    ],
+    [
+     "BAI",
+     "Baie Lazare",
+     "BAIE LAZARE",
+     3,
+     "ffffff",
+     "0055a4",
+     800,
+     "Baie Lazare Stadium"
+    ],
+    [
+     "ASE",
+     "Anse Royale",
+     "ANSE ROYALE",
+     3,
+     "ffffff",
+     "e30613",
+     800,
+     "Anse Royale Stadium"
+    ],
+    [
+     "CAS",
+     "Cascade",
+     "CASCADE",
+     3,
+     "f58220",
+     "ffd200",
+     800,
+     "Cascade Stadium"
+    ],
+    [
+     "LAD",
+     "La Digue",
+     "LA DIGUE",
+     3,
+     "f58220",
+     "008c45",
+     800,
+     "La Digue Stadium"
+    ],
+    [
+     "PRA",
+     "Praslin",
+     "PRASLIN",
+     3,
+     "ffd200",
+     "e30613",
+     800,
+     "Praslin Stadium"
+    ],
+    [
+     "MON",
+     "Mont Fleuri",
+     "MONT FLEURI",
+     3,
+     "111111",
+     "0055a4",
+     800,
+     "Mont Fleuri Stadium"
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,300 @@
+{
+ "code": "HKG",
+ "name": "HONG KONG",
+ "rank": 193,
+ "coeff": 0.0,
+ "conf": "AFC",
+ "bg": true,
+ "flag": {
+  "t": "h",
+  "c": [
+   "e30613"
+  ],
+  "dot": "ffffff"
+ },
+ "cups": [
+  {
+   "id": "HKGC",
+   "name": "HONG KONG CUP",
+   "short": "HONG KONG CU",
+   "venue": "Hong Kong Island Stadium",
+   "cap": 10500
+  }
+ ],
+ "leagues": [
+  {
+   "id": "HKG1",
+   "name": "HONG KONG DIVISION 1",
+   "short": "DIVISION 1",
+   "tier": 1,
+   "rounds": 2,
+   "down": 2,
+   "fin": {
+    "ticket": 7,
+    "tv": 104976,
+    "tv_spread": 0.2,
+    "run": [
+     1312,
+     0.4
+    ],
+    "prize": [
+     52488,
+     4199
+    ],
+    "wage": 0.3,
+    "value": 0.2,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "HON",
+     "Hong Kong Island White",
+     "HONG KO. WHI",
+     42,
+     "ffffff",
+     "008c45",
+     10500,
+     "Hong Kong Island Stadium"
+    ],
+    [
+     "KOW",
+     "Kowloon Red",
+     "KOWLOON RED",
+     38,
+     "e30613",
+     "ffffff",
+     9100,
+     "Kowloon Stadium"
+    ],
+    [
+     "HNG",
+     "Hong Kong Island Maroon",
+     "HONG KO. MAR",
+     37,
+     "8b1a3c",
+     "0055a4",
+     5300,
+     "Hong Kong Island Park"
+    ],
+    [
+     "HOE",
+     "Hong Kong Island Orange",
+     "HONG KO. ORA",
+     34,
+     "f58220",
+     "008c45",
+     7000,
+     "Hong Kong Island Ground"
+    ],
+    [
+     "KOE",
+     "Kowloon Orange",
+     "KOWLOON ORA",
+     34,
+     "f58220",
+     "0055a4",
+     6100,
+     "Kowloon Ground"
+    ],
+    [
+     "KOK",
+     "Kowloon Black",
+     "KOWLOON BLA",
+     33,
+     "111111",
+     "008c45",
+     6100,
+     "Kowloon Park"
+    ],
+    [
+     "SHA",
+     "Sha Tin Yellow",
+     "SHA TIN YEL",
+     32,
+     "ffd200",
+     "008c45",
+     4400,
+     "Sha Tin Stadium"
+    ],
+    [
+     "SHK",
+     "Sha Tin Black",
+     "SHA TIN BLA",
+     29,
+     "111111",
+     "008c45",
+     2900,
+     "Sha Tin Ground"
+    ],
+    [
+     "SHE",
+     "Sha Tin White",
+     "SHA TIN WHI",
+     28,
+     "ffffff",
+     "ffd200",
+     4100,
+     "Sha Tin Park"
+    ],
+    [
+     "TSU",
+     "Tsuen Wan Green",
+     "TSUEN W. GRE",
+     26,
+     "008c45",
+     "ffd200",
+     3800,
+     "Tsuen Wan Stadium"
+    ],
+    [
+     "TSN",
+     "Tsuen Wan Maroon",
+     "TSUEN W. MAR",
+     26,
+     "8b1a3c",
+     "ffffff",
+     3100,
+     "Tsuen Wan Park"
+    ],
+    [
+     "TSK",
+     "Tsuen Wan Black",
+     "TSUEN W. BLA",
+     24,
+     "111111",
+     "ffd200",
+     3700,
+     "Tsuen Wan Ground"
+    ]
+   ]
+  },
+  {
+   "id": "HKG2",
+   "name": "HONG KONG DIVISION 2",
+   "short": "DIVISION 2",
+   "tier": 2,
+   "rounds": 3,
+   "up": 2,
+   "fin": {
+    "ticket": 7,
+    "tv": 26244,
+    "tv_spread": 0.2,
+    "run": [
+     349,
+     0.4
+    ],
+    "prize": [
+     13122,
+     1049
+    ],
+    "wage": 0.3,
+    "value": 0.2,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "TUE",
+     "Tuen Mun",
+     "TUEN MUN",
+     24,
+     "14215c",
+     "111111",
+     2700,
+     "Tuen Mun Stadium"
+    ],
+    [
+     "YUE",
+     "Yuen Long",
+     "YUEN LONG",
+     24,
+     "f58220",
+     "ffffff",
+     3500,
+     "Yuen Long Stadium"
+    ],
+    [
+     "KWA",
+     "Kwai Tsing",
+     "KWAI TSING",
+     22,
+     "111111",
+     "008c45",
+     2300,
+     "Kwai Tsing Stadium"
+    ],
+    [
+     "WAN",
+     "Wan Chai",
+     "WAN CHAI",
+     20,
+     "ffd200",
+     "111111",
+     2400,
+     "Wan Chai Stadium"
+    ],
+    [
+     "TAI",
+     "Tai Po",
+     "TAI PO",
+     19,
+     "6cb4e8",
+     "008c45",
+     2200,
+     "Tai Po Stadium"
+    ],
+    [
+     "SAI",
+     "Sai Kung",
+     "SAI KUNG",
+     19,
+     "008c45",
+     "111111",
+     1700,
+     "Sai Kung Stadium"
+    ],
+    [
+     "SOU",
+     "Southern",
+     "SOUTHERN",
+     17,
+     "14215c",
+     "008c45",
+     1400,
+     "Southern Stadium"
+    ],
+    [
+     "WON",
+     "Wong Tai Sin",
+     "WONG TAI SIN",
+     16,
+     "e30613",
+     "111111",
+     900,
+     "Wong Tai Sin Stadium"
+    ],
+    [
+     "EAS",
+     "Eastern",
+     "EASTERN",
+     15,
+     "f58220",
+     "0055a4",
+     1200,
+     "Eastern Stadium"
+    ],
+    [
+     "SHO",
+     "Sham Shui Po",
+     "SHAM SHUI PO",
+     14,
+     "f58220",
+     "ffffff",
+     900,
+     "Sham Shui Po Stadium"
+    ]
+   ]
+  }
+ ]
+}

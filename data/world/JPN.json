@@ -1,0 +1,31 @@
+{
+  "code": "JPN", "name": "JAPAN", "rank": 105, "coeff": 0.0, "conf": "AFC",
+  "flag": {"t": "h", "c": ["ffffff"], "dot": "bc002d"},
+  "cups": [{"id": "JPNC", "name": "JAPANESE CUP", "short": "JAPANESE CUP", "venue": "Tokyo National Stadium", "cap": 67750}],
+  "leagues": [
+    {"id": "JPN1", "name": "JAPANESE DIVISION 1", "short": "DIVISION 1", "tier": 1,
+     "fin": {"ticket": 25, "tv": 4000000, "tv_spread": 0.2, "run": [30000, 0.45], "prize": [3000000, 200000], "wage": 0.4, "value": 0.35, "com": 1.0, "crowd": 0.5},
+     "clubs": [
+      ["KOB", "Kobe", "KOBE", 65, "7a1e2c", "ffffff", 30132, "Misaki Park"],
+      ["HIR", "Hiroshima", "HIROSHIMA", 65, "5c2d91", "ffffff", 28520, "Hiroshima Peace Park"],
+      ["KAS", "Kashima", "KASHIMA", 64, "b5121b", "111111", 40728, "Kashima Stadium"],
+      ["URA", "Urawa", "URAWA", 64, "e30613", "111111", 63700, "Saitama Stadium"],
+      ["KAW", "Kawasaki", "KAWASAKI", 63, "0055a4", "111111", 26827, "Todoroki"],
+      ["YOK", "Yokohama", "YOKOHAMA", 63, "0055a4", "ffffff", 72327, "Yokohama International"],
+      ["KSW", "Kashiwa", "KASHIWA", 62, "ffd200", "111111", 15349, "Hitachidai"],
+      ["MAC", "Machida", "MACHIDA", 62, "14215c", "ffffff", 15320, "Nozuta Park"],
+      ["GAM", "Suita", "SUITA", 62, "0055a4", "111111", 39694, "Suita Stadium"],
+      ["KYO", "Kyoto", "KYOTO", 61, "5c2d91", "ffffff", 21623, "Kameoka Stadium"],
+      ["FCT", "Tokyo Blue", "TOKYO BLUE", 61, "0055a4", "e30613", 49970, "Chofu Stadium"],
+      ["CER", "Osaka", "OSAKA", 60, "e5007e", "14215c", 24481, "Nagai Park"],
+      ["NAG", "Nagoya", "NAGOYA", 60, "e30613", "ffd200", 42000, "Mizuho Stadium"],
+      ["FUK", "Fukuoka", "FUKUOKA", 59, "14215c", "ffffff", 21562, "Hakatanomori"],
+      ["SHI", "Shimizu", "SHIMIZU", 59, "f58220", "14215c", 19594, "Nihondaira"],
+      ["VER", "Tokyo Green", "TOKYO GREEN", 58, "008c45", "ffffff", 49970, "Chofu Stadium"],
+      ["CHB", "Chiba", "CHIBA", 58, "ffd200", "008c45", 19781, "Soga Stadium"],
+      ["OKA", "Okayama", "OKAYAMA", 57, "7a1e2c", "ffffff", 15479, "Okayama Park"],
+      ["NGS", "Nagasaki", "NAGASAKI", 57, "0055a4", "f58220", 20000, "Nagasaki Stadium"],
+      ["MIT", "Mito", "MITO", 56, "0055a4", "e30613", 10152, "Kasahara Park"]
+    ]}
+  ]
+}

@@ -1,0 +1,301 @@
+{
+ "code": "GNB",
+ "name": "GUINEA-BISSAU",
+ "rank": 180,
+ "coeff": 0.0,
+ "conf": "CAF",
+ "bg": true,
+ "flag": {
+  "t": "h",
+  "c": [
+   "ffd200",
+   "008c45"
+  ],
+  "dot": "e30613"
+ },
+ "cups": [
+  {
+   "id": "GNBC",
+   "name": "GUINEA-BISSAU CUP",
+   "short": "GUINEA-BISSA",
+   "venue": "Bissau Stadium",
+   "cap": 10400
+  }
+ ],
+ "leagues": [
+  {
+   "id": "GNB1",
+   "name": "GUINEA-BISSAU DIVISION 1",
+   "short": "DIVISION 1",
+   "tier": 1,
+   "rounds": 2,
+   "down": 2,
+   "fin": {
+    "ticket": 8,
+    "tv": 166698,
+    "tv_spread": 0.2,
+    "run": [
+     2083,
+     0.4
+    ],
+    "prize": [
+     83349,
+     6667
+    ],
+    "wage": 0.3,
+    "value": 0.21,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "BIS",
+     "Bissau Green",
+     "BISSAU GRE",
+     50,
+     "008c45",
+     "ffffff",
+     10400,
+     "Bissau Stadium"
+    ],
+    [
+     "BID",
+     "Bissau Red",
+     "BISSAU RED",
+     47,
+     "e30613",
+     "008c45",
+     11000,
+     "Bissau Ground"
+    ],
+    [
+     "BIY",
+     "Bissau Sky",
+     "BISSAU SKY",
+     46,
+     "6cb4e8",
+     "ffffff",
+     8400,
+     "Bissau Park"
+    ],
+    [
+     "BIN",
+     "Bissau Maroon",
+     "BISSAU MAR",
+     44,
+     "8b1a3c",
+     "0055a4",
+     10500,
+     "Bissau Arena"
+    ],
+    [
+     "BAK",
+     "Bafata Black",
+     "BAFATA BLA",
+     44,
+     "111111",
+     "ffd200",
+     9000,
+     "Bafata Park"
+    ],
+    [
+     "BAF",
+     "Bafata Maroon",
+     "BAFATA MAR",
+     42,
+     "8b1a3c",
+     "ffd200",
+     7400,
+     "Bafata Stadium"
+    ],
+    [
+     "BAE",
+     "Bafata Orange",
+     "BAFATA ORA",
+     40,
+     "f58220",
+     "0055a4",
+     5800,
+     "Bafata Arena"
+    ],
+    [
+     "BAD",
+     "Bafata Red",
+     "BAFATA RED",
+     39,
+     "e30613",
+     "008c45",
+     6100,
+     "Bafata Ground"
+    ],
+    [
+     "GAB",
+     "Gabu Orange",
+     "GABU ORA",
+     38,
+     "f58220",
+     "111111",
+     8800,
+     "Gabu Stadium"
+    ],
+    [
+     "GAE",
+     "Gabu White",
+     "GABU WHI",
+     37,
+     "ffffff",
+     "ffd200",
+     7400,
+     "Gabu Ground"
+    ],
+    [
+     "BIW",
+     "Bissora Yellow",
+     "BISSORA YEL",
+     35,
+     "ffd200",
+     "008c45",
+     4900,
+     "Bissora Park"
+    ],
+    [
+     "GAW",
+     "Gabu Yellow",
+     "GABU YEL",
+     34,
+     "ffd200",
+     "0055a4",
+     5000,
+     "Gabu Park"
+    ]
+   ]
+  },
+  {
+   "id": "GNB2",
+   "name": "GUINEA-BISSAU DIVISION 2",
+   "short": "DIVISION 2",
+   "tier": 2,
+   "rounds": 3,
+   "up": 2,
+   "fin": {
+    "ticket": 8,
+    "tv": 41674,
+    "tv_spread": 0.2,
+    "run": [
+     555,
+     0.4
+    ],
+    "prize": [
+     20837,
+     1666
+    ],
+    "wage": 0.3,
+    "value": 0.21,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "BSS",
+     "Bissora Maroon",
+     "BISSORA MAR",
+     33,
+     "8b1a3c",
+     "ffd200",
+     7000,
+     "Bissora Stadium"
+    ],
+    [
+     "B10",
+     "Bissora Green",
+     "BISSORA GRE",
+     33,
+     "008c45",
+     "0055a4",
+     5300,
+     "Bissora Ground"
+    ],
+    [
+     "BOL",
+     "Bolama",
+     "BOLAMA",
+     31,
+     "6cb4e8",
+     "111111",
+     3500,
+     "Bolama Stadium"
+    ],
+    [
+     "CAC",
+     "Cacheu",
+     "CACHEU",
+     27,
+     "8b1a3c",
+     "e30613",
+     3500,
+     "Cacheu Stadium"
+    ],
+    [
+     "CAT",
+     "Catio",
+     "CATIO",
+     26,
+     "f58220",
+     "ffffff",
+     4000,
+     "Catio Stadium"
+    ],
+    [
+     "FAR",
+     "Farim",
+     "FARIM",
+     26,
+     "0055a4",
+     "008c45",
+     2700,
+     "Farim Stadium"
+    ],
+    [
+     "MAN",
+     "Mansoa",
+     "MANSOA",
+     26,
+     "f58220",
+     "111111",
+     4300,
+     "Mansoa Stadium"
+    ],
+    [
+     "BUB",
+     "Buba",
+     "BUBA",
+     25,
+     "ffffff",
+     "111111",
+     4000,
+     "Buba Stadium"
+    ],
+    [
+     "CAN",
+     "Canchungo",
+     "CANCHUNGO",
+     24,
+     "8b1a3c",
+     "ffffff",
+     3300,
+     "Canchungo Stadium"
+    ],
+    [
+     "QUI",
+     "Quinhamel",
+     "QUINHAMEL",
+     20,
+     "8b1a3c",
+     "008c45",
+     2200,
+     "Quinhamel Stadium"
+    ]
+   ]
+  }
+ ]
+}

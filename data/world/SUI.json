@@ -1,0 +1,37 @@
+{
+  "code": "SUI", "name": "SWITZERLAND", "rank": 16, "coeff": 33.4,
+  "flag": {"t": "cross", "c": ["da291c", "ffffff"], "small": true},
+  "cups": [{"id": "SUIC", "name": "SWISS CUP", "short": "SWISS CUP", "venue": "Wankdorf Stadium", "cap": 31783}],
+  "leagues": [
+    {"id": "SUI1", "name": "SWISS DIVISION 1", "short": "DIVISION 1", "tier": 1, "rounds": 3, "split": {"groups": [[1, 6], [7, 12]], "rounds": [1, 1]}, "down": 1,
+     "fin": {"ticket": 25, "tv": 3000000, "run": [12000, 0.45], "prize": [2000000, 200000], "wage": 0.5, "value": 0.6, "com": 1.0, "crowd": 0.75},
+     "clubs": [
+      ["BAS", "Basel", "BASEL", 68, "e30613", "0055a4", 38512, "St. Jakob-Park"],
+      ["SER", "Geneva", "GENEVA", 62, "8b1a3c", "ffffff", 30084, "Stade de Geneve"],
+      ["YB", "Bern", "BERN", 69, "ffd200", "111111", 31783, "Wankdorf Stadium"],
+      ["LUG", "Lugano", "LUGANO", 63, "111111", "ffffff", 6330, "Cornaredo Stadium"],
+      ["LAU", "Lausanne", "LAUSANNE", 58, "0055a4", "ffffff", 12000, "Stade de la Tuiliere"],
+      ["LUZ", "Lucerne", "LUCERNE", 58, "0055a4", "ffffff", 16800, "Allmend"],
+      ["STG", "St. Gallen", "ST. GALLEN", 58, "008c45", "ffffff", 19694, "Winkeln"],
+      ["ZUR", "Zurich", "ZURICH", 59, "ffffff", "0055a4", 26104, "Letzigrund"],
+      ["SIO", "Sion", "SION", 57, "ffffff", "e30613", 14283, "Stade Tourbillon"],
+      ["GCZ", "Zurich Blue", "ZURICH BLUE", 56, "0055a4", "ffffff", 26104, "Letzigrund"],
+      ["WIN", "Winterthur", "WINTERTHUR", 53, "e30613", "ffffff", 8550, "Schutzenwiese"],
+      ["THU", "Thun", "THUN", 54, "e30613", "ffffff", 10000, "Stockhorn Arena"]
+    ]},
+    {"id": "SUI2", "name": "SWISS DIVISION 2", "short": "DIVISION 2", "tier": 2, "rounds": 4, "up": 1,
+     "fin": {"ticket": 12, "tv": 300000, "run": [2500, 0.5], "prize": [60000, 5000], "wage": 0.25, "value": 0.25, "com": 0.35, "crowd": 0.4},
+     "clubs": [
+      ["YVE", "Yverdon", "YVERDON", 50, "008c45", "ffffff", 6600, "Stade Municipal"],
+      ["AAR", "Aarau", "AARAU", 48, "e30613", "ffffff", 9249, "Brugglifeld"],
+      ["VAD", "Vaduz", "VADUZ", 48, "e30613", "ffffff", 5873, "Rheinpark Stadion"],
+      ["WIL", "Wil", "WIL", 44, "e30613", "ffffff", 6010, "Bergholz"],
+      ["XAM", "Neuchatel", "NEUCHATEL", 46, "e30613", "111111", 12000, "Stade de la Maladiere"],
+      ["BEL", "Bellinzona", "BELLINZONA", 44, "e30613", "ffffff", 5000, "Stadio Comunale"],
+      ["SLO", "Ouchy", "OUCHY", 43, "0055a4", "ffffff", 12000, "Stade de la Tuiliere"],
+      ["ECA", "Carouge", "CAROUGE", 42, "0055a4", "ffffff", 3000, "Stade de la Fontenette"],
+      ["NYO", "Nyon", "NYON", 42, "e30613", "ffffff", 3000, "Stade de Colovray"],
+      ["RAP", "Rapperswil", "RAPPERSWIL", 42, "0055a4", "ffffff", 2500, "Stadion Grunfeld"]
+    ]}
+  ]
+}

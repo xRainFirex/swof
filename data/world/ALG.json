@@ -1,0 +1,401 @@
+{
+ "code": "ALG",
+ "name": "ALGERIA",
+ "rank": 127,
+ "coeff": 0.0,
+ "conf": "CAF",
+ "bg": true,
+ "flag": {
+  "t": "v",
+  "c": [
+   "008c45",
+   "ffffff"
+  ],
+  "dot": "e30613"
+ },
+ "cups": [
+  {
+   "id": "ALGC",
+   "name": "ALGERIA CUP",
+   "short": "ALGERIA CUP",
+   "venue": "Algiers Park",
+   "cap": 38200
+  }
+ ],
+ "leagues": [
+  {
+   "id": "ALG1",
+   "name": "ALGERIA DIVISION 1",
+   "short": "DIVISION 1",
+   "tier": 1,
+   "rounds": 2,
+   "down": 2,
+   "fin": {
+    "ticket": 11,
+    "tv": 439002,
+    "tv_spread": 0.2,
+    "run": [
+     5487,
+     0.4
+    ],
+    "prize": [
+     219501,
+     17560
+    ],
+    "wage": 0.3,
+    "value": 0.24,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "ALK",
+     "Algiers Black",
+     "ALGIERS BLA",
+     71,
+     "111111",
+     "0055a4",
+     38200,
+     "Algiers Park"
+    ],
+    [
+     "ALG",
+     "Algiers Navy",
+     "ALGIERS NAVY",
+     69,
+     "14215c",
+     "111111",
+     48500,
+     "Algiers Stadium"
+    ],
+    [
+     "ALD",
+     "Algiers Red",
+     "ALGIERS RED",
+     67,
+     "e30613",
+     "ffffff",
+     31500,
+     "Algiers Ground"
+    ],
+    [
+     "ORA",
+     "Oran Orange",
+     "ORAN ORA",
+     65,
+     "f58220",
+     "ffd200",
+     31900,
+     "Oran Stadium"
+    ],
+    [
+     "ORE",
+     "Oran Blue",
+     "ORAN BLUE",
+     65,
+     "0055a4",
+     "ffd200",
+     41200,
+     "Oran Ground"
+    ],
+    [
+     "ALN",
+     "Algiers Green",
+     "ALGIERS GRE",
+     64,
+     "008c45",
+     "ffd200",
+     41200,
+     "Algiers Arena"
+    ],
+    [
+     "ORN",
+     "Oran Green",
+     "ORAN GRE",
+     64,
+     "008c45",
+     "0055a4",
+     43500,
+     "Oran Park"
+    ],
+    [
+     "CON",
+     "Constantine Green",
+     "CONSTAN. GRE",
+     62,
+     "008c45",
+     "e30613",
+     42500,
+     "Constantine Stadium"
+    ],
+    [
+     "ANA",
+     "Annaba Green",
+     "ANNABA GRE",
+     61,
+     "008c45",
+     "111111",
+     37100,
+     "Annaba Park"
+    ],
+    [
+     "ANE",
+     "Annaba White",
+     "ANNABA WHI",
+     61,
+     "ffffff",
+     "ffd200",
+     31700,
+     "Annaba Ground"
+    ],
+    [
+     "ORY",
+     "Oran Sky",
+     "ORAN SKY",
+     60,
+     "6cb4e8",
+     "008c45",
+     41800,
+     "Oran Arena"
+    ],
+    [
+     "COY",
+     "Constantine Navy",
+     "CONSTA. NAVY",
+     59,
+     "14215c",
+     "008c45",
+     31300,
+     "Constantine Park"
+    ],
+    [
+     "COE",
+     "Constantine White",
+     "CONSTAN. WHI",
+     59,
+     "ffffff",
+     "ffd200",
+     40000,
+     "Constantine Ground"
+    ],
+    [
+     "ANN",
+     "Annaba Black",
+     "ANNABA BLA",
+     58,
+     "111111",
+     "e30613",
+     26400,
+     "Annaba Stadium"
+    ],
+    [
+     "BLI",
+     "Blida",
+     "BLIDA",
+     57,
+     "ffd200",
+     "0055a4",
+     20800,
+     "Blida Stadium"
+    ],
+    [
+     "BAT",
+     "Batna",
+     "BATNA",
+     56,
+     "ffffff",
+     "008c45",
+     35900,
+     "Batna Stadium"
+    ]
+   ]
+  },
+  {
+   "id": "ALG2",
+   "name": "ALGERIA DIVISION 2",
+   "short": "DIVISION 2",
+   "tier": 2,
+   "rounds": 2,
+   "up": 2,
+   "fin": {
+    "ticket": 11,
+    "tv": 109750,
+    "tv_spread": 0.2,
+    "run": [
+     1463,
+     0.4
+    ],
+    "prize": [
+     54875,
+     4390
+    ],
+    "wage": 0.3,
+    "value": 0.24,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "SET",
+     "Setif",
+     "SETIF",
+     55,
+     "f58220",
+     "ffd200",
+     22500,
+     "Setif Stadium"
+    ],
+    [
+     "TLE",
+     "Tlemcen",
+     "TLEMCEN",
+     55,
+     "f58220",
+     "111111",
+     34800,
+     "Tlemcen Stadium"
+    ],
+    [
+     "BIS",
+     "Biskra",
+     "BISKRA",
+     55,
+     "0055a4",
+     "008c45",
+     31200,
+     "Biskra Stadium"
+    ],
+    [
+     "BEJ",
+     "Bejaia",
+     "BEJAIA",
+     54,
+     "ffffff",
+     "008c45",
+     28400,
+     "Bejaia Stadium"
+    ],
+    [
+     "TIZ",
+     "Tizi Ouzou",
+     "TIZI OUZOU",
+     52,
+     "008c45",
+     "111111",
+     28800,
+     "Tizi Ouzou Stadium"
+    ],
+    [
+     "SID",
+     "Sidi Bel Abbes",
+     "SIDI BEL AB.",
+     52,
+     "14215c",
+     "111111",
+     23800,
+     "Sidi Bel Abbes Stadium"
+    ],
+    [
+     "CHL",
+     "Chlef",
+     "CHLEF",
+     51,
+     "6cb4e8",
+     "111111",
+     25700,
+     "Chlef Stadium"
+    ],
+    [
+     "MOS",
+     "Mostaganem",
+     "MOSTAGANEM",
+     50,
+     "ffd200",
+     "ffffff",
+     23000,
+     "Mostaganem Stadium"
+    ],
+    [
+     "SKI",
+     "Skikda",
+     "SKIKDA",
+     50,
+     "111111",
+     "008c45",
+     17200,
+     "Skikda Stadium"
+    ],
+    [
+     "MED",
+     "Medea",
+     "MEDEA",
+     49,
+     "111111",
+     "ffd200",
+     17300,
+     "Medea Stadium"
+    ],
+    [
+     "TIA",
+     "Tiaret",
+     "TIARET",
+     47,
+     "008c45",
+     "e30613",
+     22500,
+     "Tiaret Stadium"
+    ],
+    [
+     "JIJ",
+     "Jijel",
+     "JIJEL",
+     47,
+     "14215c",
+     "111111",
+     16900,
+     "Jijel Stadium"
+    ],
+    [
+     "BOR",
+     "Bordj Bou Arreridj",
+     "BORDJ BOU A.",
+     45,
+     "ffffff",
+     "0055a4",
+     19100,
+     "Bordj Bou Arreridj Stadium"
+    ],
+    [
+     "ELE",
+     "El Eulma",
+     "EL EULMA",
+     45,
+     "111111",
+     "ffd200",
+     23600,
+     "El Eulma Stadium"
+    ],
+    [
+     "OUA",
+     "Ouargla",
+     "OUARGLA",
+     43,
+     "8b1a3c",
+     "111111",
+     18300,
+     "Ouargla Stadium"
+    ],
+    [
+     "KHE",
+     "Khenchela",
+     "KHENCHELA",
+     43,
+     "0055a4",
+     "008c45",
+     13700,
+     "Khenchela Stadium"
+    ]
+   ]
+  }
+ ]
+}

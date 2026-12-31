@@ -1,0 +1,361 @@
+{
+ "code": "SLV",
+ "name": "EL SALVADOR",
+ "rank": 155,
+ "coeff": 0.0,
+ "conf": "CONCACAF",
+ "bg": true,
+ "flag": {
+  "t": "h",
+  "c": [
+   "0055a4",
+   "ffffff",
+   "0055a4"
+  ]
+ },
+ "cups": [
+  {
+   "id": "SLVC",
+   "name": "EL SALVADOR CUP",
+   "short": "EL SALVADOR ",
+   "venue": "San Salvador Stadium",
+   "cap": 23000
+  }
+ ],
+ "leagues": [
+  {
+   "id": "SLV1",
+   "name": "EL SALVADOR DIVISION 1",
+   "short": "DIVISION 1",
+   "tier": 1,
+   "rounds": 2,
+   "down": 2,
+   "fin": {
+    "ticket": 9,
+    "tv": 248831,
+    "tv_spread": 0.2,
+    "run": [
+     3110,
+     0.4
+    ],
+    "prize": [
+     124415,
+     9953
+    ],
+    "wage": 0.3,
+    "value": 0.22,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "SAN",
+     "San Salvador Orange",
+     "SAN SAL. ORA",
+     57,
+     "f58220",
+     "111111",
+     23000,
+     "San Salvador Stadium"
+    ],
+    [
+     "SAE",
+     "San Salvador White",
+     "SAN SAL. WHI",
+     56,
+     "ffffff",
+     "ffd200",
+     26400,
+     "San Salvador Ground"
+    ],
+    [
+     "SNS",
+     "San Salvador Maroon",
+     "SAN SAL. MAR",
+     54,
+     "8b1a3c",
+     "111111",
+     27600,
+     "San Salvador Park"
+    ],
+    [
+     "SAY",
+     "San Salvador Sky",
+     "SAN SAL. SKY",
+     54,
+     "6cb4e8",
+     "0055a4",
+     29100,
+     "San Salvador Field"
+    ],
+    [
+     "S10",
+     "San Salvador Green",
+     "SAN SAL. GRE",
+     53,
+     "008c45",
+     "e30613",
+     20100,
+     "San Salvador Arena"
+    ],
+    [
+     "SAD",
+     "Santa Ana Red",
+     "SANTA A. RED",
+     52,
+     "e30613",
+     "ffd200",
+     25200,
+     "Santa Ana Park"
+    ],
+    [
+     "SNT",
+     "Santa Ana White",
+     "SANTA A. WHI",
+     49,
+     "ffffff",
+     "008c45",
+     19700,
+     "Santa Ana Stadium"
+    ],
+    [
+     "S11",
+     "Santa Ana Orange",
+     "SANTA A. ORA",
+     49,
+     "f58220",
+     "008c45",
+     16500,
+     "Santa Ana Ground"
+    ],
+    [
+     "SAK",
+     "Santa Ana Black",
+     "SANTA A. BLA",
+     49,
+     "111111",
+     "e30613",
+     26700,
+     "Santa Ana Field"
+    ],
+    [
+     "S12",
+     "Santa Ana Blue",
+     "SANTA. BLUE",
+     48,
+     "0055a4",
+     "ffffff",
+     22400,
+     "Santa Ana Arena"
+    ],
+    [
+     "SNM",
+     "San Miguel Black",
+     "SAN MIG. BLA",
+     46,
+     "111111",
+     "e30613",
+     16800,
+     "San Miguel Stadium"
+    ],
+    [
+     "S15",
+     "San Miguel Red",
+     "SAN MIG. RED",
+     45,
+     "e30613",
+     "ffd200",
+     23400,
+     "San Miguel Arena"
+    ],
+    [
+     "S13",
+     "San Miguel Navy",
+     "SAN MI. NAVY",
+     44,
+     "14215c",
+     "e30613",
+     14800,
+     "San Miguel Park"
+    ],
+    [
+     "SOY",
+     "Soyapango Red",
+     "SOYAPAN. RED",
+     44,
+     "e30613",
+     "111111",
+     22500,
+     "Soyapango Stadium"
+    ]
+   ]
+  },
+  {
+   "id": "SLV2",
+   "name": "EL SALVADOR DIVISION 2",
+   "short": "DIVISION 2",
+   "tier": 2,
+   "rounds": 2,
+   "up": 2,
+   "fin": {
+    "ticket": 9,
+    "tv": 62207,
+    "tv_spread": 0.2,
+    "run": [
+     829,
+     0.4
+    ],
+    "prize": [
+     31103,
+     2488
+    ],
+    "wage": 0.3,
+    "value": 0.22,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "SOE",
+     "Soyapango White",
+     "SOYAPAN. WHI",
+     42,
+     "ffffff",
+     "ffd200",
+     16600,
+     "Soyapango Arena"
+    ],
+    [
+     "S14",
+     "San Miguel Green",
+     "SAN MIG. GRE",
+     41,
+     "008c45",
+     "ffffff",
+     12800,
+     "San Miguel Ground"
+    ],
+    [
+     "S16",
+     "Soyapango Navy",
+     "SOYAPA. NAVY",
+     41,
+     "14215c",
+     "008c45",
+     12600,
+     "Soyapango Ground"
+    ],
+    [
+     "SAA",
+     "Santa Tecla",
+     "SANTA TECLA",
+     41,
+     "008c45",
+     "0055a4",
+     15800,
+     "Santa Tecla Stadium"
+    ],
+    [
+     "SYA",
+     "Soyapango Sky",
+     "SOYAPAN. SKY",
+     40,
+     "6cb4e8",
+     "111111",
+     15900,
+     "Soyapango Park"
+    ],
+    [
+     "USU",
+     "Usulutan",
+     "USULUTAN",
+     40,
+     "ffffff",
+     "0055a4",
+     17000,
+     "Usulutan Stadium"
+    ],
+    [
+     "SON",
+     "Sonsonate",
+     "SONSONATE",
+     36,
+     "14215c",
+     "e30613",
+     13800,
+     "Sonsonate Stadium"
+    ],
+    [
+     "AHU",
+     "Ahuachapan",
+     "AHUACHAPAN",
+     36,
+     "f58220",
+     "0055a4",
+     8500,
+     "Ahuachapan Stadium"
+    ],
+    [
+     "CHA",
+     "Chalatenango",
+     "CHALATENANGO",
+     34,
+     "008c45",
+     "ffd200",
+     10400,
+     "Chalatenango Stadium"
+    ],
+    [
+     "LAU",
+     "La Union",
+     "LA UNION",
+     34,
+     "f58220",
+     "008c45",
+     8300,
+     "La Union Stadium"
+    ],
+    [
+     "ZAC",
+     "Zacatecoluca",
+     "ZACATECOLUCA",
+     33,
+     "ffffff",
+     "008c45",
+     8500,
+     "Zacatecoluca Stadium"
+    ],
+    [
+     "APO",
+     "Apopa",
+     "APOPA",
+     30,
+     "111111",
+     "e30613",
+     7800,
+     "Apopa Stadium"
+    ],
+    [
+     "COJ",
+     "Cojutepeque",
+     "COJUTEPEQUE",
+     29,
+     "8b1a3c",
+     "008c45",
+     7500,
+     "Cojutepeque Stadium"
+    ],
+    [
+     "SNV",
+     "San Vicente",
+     "SAN VICENTE",
+     29,
+     "f58220",
+     "0055a4",
+     6700,
+     "San Vicente Stadium"
+    ]
+   ]
+  }
+ ]
+}

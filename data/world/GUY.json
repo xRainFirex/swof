@@ -1,0 +1,261 @@
+{
+ "code": "GUY",
+ "name": "GUYANA",
+ "rank": 203,
+ "coeff": 0.0,
+ "conf": "CONCACAF",
+ "bg": true,
+ "flag": {
+  "t": "h",
+  "c": [
+   "008c45",
+   "ffd200",
+   "e30613"
+  ]
+ },
+ "cups": [
+  {
+   "id": "GUYC",
+   "name": "GUYANA CUP",
+   "short": "GUYANA CUP",
+   "venue": "Georgetown Stadium",
+   "cap": 5900
+  }
+ ],
+ "leagues": [
+  {
+   "id": "GUY1",
+   "name": "GUYANA DIVISION 1",
+   "short": "DIVISION 1",
+   "tier": 1,
+   "rounds": 3,
+   "down": 2,
+   "fin": {
+    "ticket": 6,
+    "tv": 73728,
+    "tv_spread": 0.2,
+    "run": [
+     921,
+     0.4
+    ],
+    "prize": [
+     36864,
+     2949
+    ],
+    "wage": 0.3,
+    "value": 0.2,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "GEO",
+     "Georgetown Red",
+     "GEORGET. RED",
+     36,
+     "e30613",
+     "008c45",
+     5900,
+     "Georgetown Stadium"
+    ],
+    [
+     "GEE",
+     "Georgetown Blue",
+     "GEORGE. BLUE",
+     33,
+     "0055a4",
+     "ffd200",
+     4300,
+     "Georgetown Park"
+    ],
+    [
+     "LIE",
+     "Linden Orange",
+     "LINDEN ORA",
+     31,
+     "f58220",
+     "0055a4",
+     5800,
+     "Linden Park"
+    ],
+    [
+     "GEN",
+     "Georgetown Green",
+     "GEORGET. GRE",
+     30,
+     "008c45",
+     "111111",
+     5300,
+     "Georgetown Ground"
+    ],
+    [
+     "LIN",
+     "Linden Maroon",
+     "LINDEN MAR",
+     29,
+     "8b1a3c",
+     "ffd200",
+     4600,
+     "Linden Stadium"
+    ],
+    [
+     "LND",
+     "Linden Green",
+     "LINDEN GRE",
+     25,
+     "008c45",
+     "0055a4",
+     2900,
+     "Linden Ground"
+    ],
+    [
+     "NEW",
+     "New Amsterdam Yellow",
+     "NEW AMS. YEL",
+     24,
+     "ffd200",
+     "ffffff",
+     3700,
+     "New Amsterdam Stadium"
+    ],
+    [
+     "ANA",
+     "Anna Regina Maroon",
+     "ANNA RE. MAR",
+     22,
+     "8b1a3c",
+     "ffd200",
+     2200,
+     "Anna Regina Park"
+    ],
+    [
+     "NEY",
+     "New Amsterdam Navy",
+     "NEW AM. NAVY",
+     21,
+     "14215c",
+     "0055a4",
+     1700,
+     "New Amsterdam Park"
+    ],
+    [
+     "ANN",
+     "Anna Regina Sky",
+     "ANNA RE. SKY",
+     19,
+     "6cb4e8",
+     "0055a4",
+     1800,
+     "Anna Regina Stadium"
+    ]
+   ]
+  },
+  {
+   "id": "GUY2",
+   "name": "GUYANA DIVISION 2",
+   "short": "DIVISION 2",
+   "tier": 2,
+   "rounds": 4,
+   "up": 2,
+   "fin": {
+    "ticket": 6,
+    "tv": 18432,
+    "tv_spread": 0.2,
+    "run": [
+     300,
+     0.4
+    ],
+    "prize": [
+     9216,
+     1000
+    ],
+    "wage": 0.3,
+    "value": 0.2,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "BAR",
+     "Bartica",
+     "BARTICA",
+     19,
+     "008c45",
+     "0055a4",
+     2200,
+     "Bartica Stadium"
+    ],
+    [
+     "ROS",
+     "Rose Hall",
+     "ROSE HALL",
+     15,
+     "e30613",
+     "008c45",
+     1300,
+     "Rose Hall Stadium"
+    ],
+    [
+     "COR",
+     "Corriverton",
+     "CORRIVERTON",
+     14,
+     "f58220",
+     "ffd200",
+     1200,
+     "Corriverton Stadium"
+    ],
+    [
+     "MAH",
+     "Mahaica",
+     "MAHAICA",
+     13,
+     "f58220",
+     "008c45",
+     900,
+     "Mahaica Stadium"
+    ],
+    [
+     "PAR",
+     "Parika",
+     "PARIKA",
+     13,
+     "ffffff",
+     "111111",
+     800,
+     "Parika Stadium"
+    ],
+    [
+     "LET",
+     "Lethem",
+     "LETHEM",
+     10,
+     "14215c",
+     "0055a4",
+     800,
+     "Lethem Stadium"
+    ],
+    [
+     "SKE",
+     "Skeldon",
+     "SKELDON",
+     7,
+     "f58220",
+     "0055a4",
+     800,
+     "Skeldon Stadium"
+    ],
+    [
+     "VRE",
+     "Vreed en Hoop",
+     "VREED EN HO.",
+     5,
+     "ffffff",
+     "0055a4",
+     800,
+     "Vreed en Hoop Stadium"
+    ]
+   ]
+  }
+ ]
+}

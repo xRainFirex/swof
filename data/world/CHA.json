@@ -1,0 +1,261 @@
+{
+ "code": "CHA",
+ "name": "CHAD",
+ "rank": 222,
+ "coeff": 0.0,
+ "conf": "CAF",
+ "bg": true,
+ "flag": {
+  "t": "v",
+  "c": [
+   "0055a4",
+   "ffd200",
+   "e30613"
+  ]
+ },
+ "cups": [
+  {
+   "id": "CHAC",
+   "name": "CHAD CUP",
+   "short": "CHAD CUP",
+   "venue": "N'Djamena Stadium",
+   "cap": 4800
+  }
+ ],
+ "leagues": [
+  {
+   "id": "CHA1",
+   "name": "CHAD DIVISION 1",
+   "short": "DIVISION 1",
+   "tier": 1,
+   "rounds": 3,
+   "down": 2,
+   "fin": {
+    "ticket": 5,
+    "tv": 39546,
+    "tv_spread": 0.2,
+    "run": [
+     500,
+     0.4
+    ],
+    "prize": [
+     19773,
+     2000
+    ],
+    "wage": 0.3,
+    "value": 0.19,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "NDJ",
+     "N'Djamena Maroon",
+     "N'DJAME. MAR",
+     28,
+     "8b1a3c",
+     "ffffff",
+     4800,
+     "N'Djamena Stadium"
+    ],
+    [
+     "NDN",
+     "N'Djamena Green",
+     "N'DJAME. GRE",
+     23,
+     "008c45",
+     "0055a4",
+     2100,
+     "N'Djamena Park"
+    ],
+    [
+     "MOU",
+     "Moundou Blue",
+     "MOUNDOU BLUE",
+     23,
+     "0055a4",
+     "111111",
+     2000,
+     "Moundou Stadium"
+    ],
+    [
+     "NDE",
+     "N'Djamena Orange",
+     "N'DJAME. ORA",
+     22,
+     "f58220",
+     "e30613",
+     2700,
+     "N'Djamena Ground"
+    ],
+    [
+     "MOY",
+     "Moundou Navy",
+     "MOUNDOU NAVY",
+     20,
+     "14215c",
+     "008c45",
+     2100,
+     "Moundou Park"
+    ],
+    [
+     "MOK",
+     "Moundou Black",
+     "MOUNDOU BLA",
+     18,
+     "111111",
+     "ffffff",
+     1600,
+     "Moundou Ground"
+    ],
+    [
+     "ABE",
+     "Abeche Red",
+     "ABECHE RED",
+     18,
+     "e30613",
+     "ffd200",
+     1900,
+     "Abeche Stadium"
+    ],
+    [
+     "AEC",
+     "Abeche Blue",
+     "ABECHE BLUE",
+     16,
+     "0055a4",
+     "111111",
+     1100,
+     "Abeche Park"
+    ],
+    [
+     "SAR",
+     "Sarh White",
+     "SARH WHI",
+     13,
+     "ffffff",
+     "0055a4",
+     800,
+     "Sarh Stadium"
+    ],
+    [
+     "KEL",
+     "Kelo",
+     "KELO",
+     11,
+     "ffd200",
+     "0055a4",
+     800,
+     "Kelo Stadium"
+    ]
+   ]
+  },
+  {
+   "id": "CHA2",
+   "name": "CHAD DIVISION 2",
+   "short": "DIVISION 2",
+   "tier": 2,
+   "rounds": 4,
+   "up": 2,
+   "fin": {
+    "ticket": 5,
+    "tv": 9886,
+    "tv_spread": 0.2,
+    "run": [
+     300,
+     0.4
+    ],
+    "prize": [
+     4943,
+     1000
+    ],
+    "wage": 0.3,
+    "value": 0.19,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "SAE",
+     "Sarh Blue",
+     "SARH BLUE",
+     10,
+     "0055a4",
+     "ffffff",
+     800,
+     "Sarh Park"
+    ],
+    [
+     "AMT",
+     "Am Timan",
+     "AM TIMAN",
+     10,
+     "6cb4e8",
+     "0055a4",
+     800,
+     "Am Timan Stadium"
+    ],
+    [
+     "PAL",
+     "Pala",
+     "PALA",
+     9,
+     "6cb4e8",
+     "008c45",
+     800,
+     "Pala Stadium"
+    ],
+    [
+     "BON",
+     "Bongor",
+     "BONGOR",
+     7,
+     "e30613",
+     "111111",
+     800,
+     "Bongor Stadium"
+    ],
+    [
+     "DOB",
+     "Doba",
+     "DOBA",
+     6,
+     "ffffff",
+     "111111",
+     800,
+     "Doba Stadium"
+    ],
+    [
+     "MON",
+     "Mongo",
+     "MONGO",
+     3,
+     "ffd200",
+     "ffffff",
+     800,
+     "Mongo Stadium"
+    ],
+    [
+     "ATI",
+     "Ati",
+     "ATI",
+     3,
+     "8b1a3c",
+     "008c45",
+     800,
+     "Ati Stadium"
+    ],
+    [
+     "FAY",
+     "Faya",
+     "FAYA",
+     3,
+     "111111",
+     "e30613",
+     800,
+     "Faya Stadium"
+    ]
+   ]
+  }
+ ]
+}

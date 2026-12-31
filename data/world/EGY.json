@@ -1,0 +1,401 @@
+{
+ "code": "EGY",
+ "name": "EGYPT",
+ "rank": 122,
+ "coeff": 0.0,
+ "conf": "CAF",
+ "bg": true,
+ "flag": {
+  "t": "h",
+  "c": [
+   "e30613",
+   "ffffff",
+   "111111"
+  ]
+ },
+ "cups": [
+  {
+   "id": "EGYC",
+   "name": "EGYPT CUP",
+   "short": "EGYPT CUP",
+   "venue": "Cairo Stadium",
+   "cap": 38700
+  }
+ ],
+ "leagues": [
+  {
+   "id": "EGY1",
+   "name": "EGYPT DIVISION 1",
+   "short": "DIVISION 1",
+   "tier": 1,
+   "rounds": 2,
+   "down": 2,
+   "fin": {
+    "ticket": 12,
+    "tv": 486000,
+    "tv_spread": 0.2,
+    "run": [
+     6075,
+     0.4
+    ],
+    "prize": [
+     243000,
+     19440
+    ],
+    "wage": 0.3,
+    "value": 0.24,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "CAI",
+     "Cairo Green",
+     "CAIRO GRE",
+     75,
+     "008c45",
+     "0055a4",
+     38700,
+     "Cairo Stadium"
+    ],
+    [
+     "CAE",
+     "Cairo White",
+     "CAIRO WHI",
+     72,
+     "ffffff",
+     "0055a4",
+     45700,
+     "Cairo Park"
+    ],
+    [
+     "CAK",
+     "Cairo Black",
+     "CAIRO BLA",
+     72,
+     "111111",
+     "008c45",
+     37600,
+     "Cairo Arena"
+    ],
+    [
+     "ALE",
+     "Alexandria Red",
+     "ALEXAND. RED",
+     70,
+     "e30613",
+     "008c45",
+     42600,
+     "Alexandria Stadium"
+    ],
+    [
+     "ALN",
+     "Alexandria Maroon",
+     "ALEXAND. MAR",
+     69,
+     "8b1a3c",
+     "e30613",
+     34800,
+     "Alexandria Park"
+    ],
+    [
+     "ALK",
+     "Alexandria Black",
+     "ALEXAND. BLA",
+     69,
+     "111111",
+     "ffffff",
+     38700,
+     "Alexandria Ground"
+    ],
+    [
+     "CAY",
+     "Cairo Sky",
+     "CAIRO SKY",
+     68,
+     "6cb4e8",
+     "ffffff",
+     29400,
+     "Cairo Ground"
+    ],
+    [
+     "GIZ",
+     "Giza Black",
+     "GIZA BLA",
+     67,
+     "111111",
+     "008c45",
+     36000,
+     "Giza Stadium"
+    ],
+    [
+     "AEX",
+     "Alexandria Orange",
+     "ALEXAND. ORA",
+     64,
+     "f58220",
+     "ffd200",
+     28900,
+     "Alexandria Arena"
+    ],
+    [
+     "GIW",
+     "Giza Yellow",
+     "GIZA YEL",
+     64,
+     "ffd200",
+     "e30613",
+     44400,
+     "Giza Park"
+    ],
+    [
+     "GIN",
+     "Giza Maroon",
+     "GIZA MAR",
+     63,
+     "8b1a3c",
+     "ffd200",
+     26200,
+     "Giza Ground"
+    ],
+    [
+     "POR",
+     "Port Said White",
+     "PORT SA. WHI",
+     63,
+     "ffffff",
+     "ffd200",
+     31200,
+     "Port Said Stadium"
+    ],
+    [
+     "POE",
+     "Port Said Blue",
+     "PORT S. BLUE",
+     62,
+     "0055a4",
+     "ffffff",
+     26700,
+     "Port Said Park"
+    ],
+    [
+     "PON",
+     "Port Said Maroon",
+     "PORT SA. MAR",
+     62,
+     "8b1a3c",
+     "e30613",
+     36600,
+     "Port Said Ground"
+    ],
+    [
+     "ISM",
+     "Ismailia",
+     "ISMAILIA",
+     62,
+     "14215c",
+     "ffd200",
+     27700,
+     "Ismailia Stadium"
+    ],
+    [
+     "MAN",
+     "Mansoura",
+     "MANSOURA",
+     59,
+     "8b1a3c",
+     "ffd200",
+     22700,
+     "Mansoura Stadium"
+    ]
+   ]
+  },
+  {
+   "id": "EGY2",
+   "name": "EGYPT DIVISION 2",
+   "short": "DIVISION 2",
+   "tier": 2,
+   "rounds": 2,
+   "up": 2,
+   "fin": {
+    "ticket": 12,
+    "tv": 121500,
+    "tv_spread": 0.2,
+    "run": [
+     1620,
+     0.4
+    ],
+    "prize": [
+     60750,
+     4860
+    ],
+    "wage": 0.3,
+    "value": 0.24,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "SUE",
+     "Suez",
+     "SUEZ",
+     58,
+     "14215c",
+     "111111",
+     38600,
+     "Suez Stadium"
+    ],
+    [
+     "TAN",
+     "Tanta",
+     "TANTA",
+     58,
+     "111111",
+     "008c45",
+     30100,
+     "Tanta Stadium"
+    ],
+    [
+     "ASW",
+     "Aswan",
+     "ASWAN",
+     57,
+     "14215c",
+     "ffd200",
+     22100,
+     "Aswan Stadium"
+    ],
+    [
+     "ZAG",
+     "Zagazig",
+     "ZAGAZIG",
+     55,
+     "14215c",
+     "e30613",
+     25700,
+     "Zagazig Stadium"
+    ],
+    [
+     "LUX",
+     "Luxor",
+     "LUXOR",
+     54,
+     "111111",
+     "008c45",
+     29300,
+     "Luxor Stadium"
+    ],
+    [
+     "ASY",
+     "Asyut",
+     "ASYUT",
+     53,
+     "ffd200",
+     "111111",
+     23000,
+     "Asyut Stadium"
+    ],
+    [
+     "MIN",
+     "Minya",
+     "MINYA",
+     53,
+     "ffd200",
+     "008c45",
+     30000,
+     "Minya Stadium"
+    ],
+    [
+     "SOH",
+     "Sohag",
+     "SOHAG",
+     53,
+     "6cb4e8",
+     "008c45",
+     25200,
+     "Sohag Stadium"
+    ],
+    [
+     "DAM",
+     "Damietta",
+     "DAMIETTA",
+     52,
+     "ffd200",
+     "ffffff",
+     20800,
+     "Damietta Stadium"
+    ],
+    [
+     "FAI",
+     "Faiyum",
+     "FAIYUM",
+     52,
+     "ffd200",
+     "008c45",
+     28000,
+     "Faiyum Stadium"
+    ],
+    [
+     "HUR",
+     "Hurghada",
+     "HURGHADA",
+     51,
+     "ffffff",
+     "0055a4",
+     18700,
+     "Hurghada Stadium"
+    ],
+    [
+     "ELM",
+     "El Mahalla",
+     "EL MAHALLA",
+     51,
+     "6cb4e8",
+     "e30613",
+     29500,
+     "El Mahalla Stadium"
+    ],
+    [
+     "KAF",
+     "Kafr El Sheikh",
+     "KAFR EL SHE.",
+     50,
+     "ffffff",
+     "008c45",
+     22100,
+     "Kafr El Sheikh Stadium"
+    ],
+    [
+     "BEN",
+     "Beni Suef",
+     "BENI SUEF",
+     49,
+     "ffd200",
+     "e30613",
+     20800,
+     "Beni Suef Stadium"
+    ],
+    [
+     "BAN",
+     "Banha",
+     "BANHA",
+     49,
+     "111111",
+     "e30613",
+     17200,
+     "Banha Stadium"
+    ],
+    [
+     "SHA",
+     "Sharm El Sheikh",
+     "SHARM EL SH.",
+     46,
+     "008c45",
+     "0055a4",
+     19600,
+     "Sharm El Sheikh Stadium"
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,301 @@
+{
+ "code": "MWI",
+ "name": "MALAWI",
+ "rank": 195,
+ "coeff": 0.0,
+ "conf": "CAF",
+ "bg": true,
+ "flag": {
+  "t": "h",
+  "c": [
+   "111111",
+   "e30613",
+   "008c45"
+  ]
+ },
+ "cups": [
+  {
+   "id": "MWIC",
+   "name": "MALAWI CUP",
+   "short": "MALAWI CUP",
+   "venue": "Lilongwe Park",
+   "cap": 8300
+  }
+ ],
+ "leagues": [
+  {
+   "id": "MWI1",
+   "name": "MALAWI DIVISION 1",
+   "short": "DIVISION 1",
+   "tier": 1,
+   "rounds": 2,
+   "down": 2,
+   "fin": {
+    "ticket": 7,
+    "tv": 104976,
+    "tv_spread": 0.2,
+    "run": [
+     1312,
+     0.4
+    ],
+    "prize": [
+     52488,
+     4199
+    ],
+    "wage": 0.3,
+    "value": 0.2,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "LIN",
+     "Lilongwe Maroon",
+     "LILONGWE MAR",
+     39,
+     "8b1a3c",
+     "111111",
+     8300,
+     "Lilongwe Park"
+    ],
+    [
+     "BLA",
+     "Blantyre Sky",
+     "BLANTYRE SKY",
+     38,
+     "6cb4e8",
+     "0055a4",
+     8400,
+     "Blantyre Stadium"
+    ],
+    [
+     "LIL",
+     "Lilongwe Green",
+     "LILONGWE GRE",
+     37,
+     "008c45",
+     "0055a4",
+     6600,
+     "Lilongwe Stadium"
+    ],
+    [
+     "LIE",
+     "Lilongwe Blue",
+     "LILONG. BLUE",
+     37,
+     "0055a4",
+     "e30613",
+     6900,
+     "Lilongwe Ground"
+    ],
+    [
+     "BLD",
+     "Blantyre Red",
+     "BLANTYRE RED",
+     37,
+     "e30613",
+     "0055a4",
+     6600,
+     "Blantyre Park"
+    ],
+    [
+     "BLE",
+     "Blantyre White",
+     "BLANTYRE WHI",
+     33,
+     "ffffff",
+     "ffd200",
+     5300,
+     "Blantyre Ground"
+    ],
+    [
+     "MZU",
+     "Mzuzu White",
+     "MZUZU WHI",
+     33,
+     "ffffff",
+     "008c45",
+     4100,
+     "Mzuzu Stadium"
+    ],
+    [
+     "MZW",
+     "Mzuzu Yellow",
+     "MZUZU YEL",
+     33,
+     "ffd200",
+     "e30613",
+     3900,
+     "Mzuzu Park"
+    ],
+    [
+     "MZY",
+     "Mzuzu Navy",
+     "MZUZU NAVY",
+     30,
+     "14215c",
+     "e30613",
+     3900,
+     "Mzuzu Ground"
+    ],
+    [
+     "ZOY",
+     "Zomba Sky",
+     "ZOMBA SKY",
+     29,
+     "6cb4e8",
+     "111111",
+     3800,
+     "Zomba Park"
+    ],
+    [
+     "ZOM",
+     "Zomba Red",
+     "ZOMBA RED",
+     28,
+     "e30613",
+     "0055a4",
+     3700,
+     "Zomba Stadium"
+    ],
+    [
+     "ZOE",
+     "Zomba Orange",
+     "ZOMBA ORA",
+     25,
+     "f58220",
+     "ffffff",
+     3800,
+     "Zomba Ground"
+    ]
+   ]
+  },
+  {
+   "id": "MWI2",
+   "name": "MALAWI DIVISION 2",
+   "short": "DIVISION 2",
+   "tier": 2,
+   "rounds": 3,
+   "up": 2,
+   "fin": {
+    "ticket": 7,
+    "tv": 26244,
+    "tv_spread": 0.2,
+    "run": [
+     349,
+     0.4
+    ],
+    "prize": [
+     13122,
+     1049
+    ],
+    "wage": 0.3,
+    "value": 0.2,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "MAN",
+     "Mangochi",
+     "MANGOCHI",
+     24,
+     "111111",
+     "e30613",
+     2300,
+     "Mangochi Stadium"
+    ],
+    [
+     "SAL",
+     "Salima",
+     "SALIMA",
+     24,
+     "111111",
+     "0055a4",
+     2100,
+     "Salima Stadium"
+    ],
+    [
+     "KAS",
+     "Kasungu",
+     "KASUNGU",
+     23,
+     "14215c",
+     "ffd200",
+     3100,
+     "Kasungu Stadium"
+    ],
+    [
+     "KAR",
+     "Karonga",
+     "KARONGA",
+     20,
+     "0055a4",
+     "008c45",
+     2200,
+     "Karonga Stadium"
+    ],
+    [
+     "NKH",
+     "Nkhotakota",
+     "NKHOTAKOTA",
+     20,
+     "f58220",
+     "ffd200",
+     1500,
+     "Nkhotakota Stadium"
+    ],
+    [
+     "LIW",
+     "Liwonde",
+     "LIWONDE",
+     19,
+     "008c45",
+     "e30613",
+     2100,
+     "Liwonde Stadium"
+    ],
+    [
+     "DED",
+     "Dedza",
+     "DEDZA",
+     17,
+     "111111",
+     "0055a4",
+     1200,
+     "Dedza Stadium"
+    ],
+    [
+     "BAL",
+     "Balaka",
+     "BALAKA",
+     16,
+     "0055a4",
+     "e30613",
+     1100,
+     "Balaka Stadium"
+    ],
+    [
+     "NSA",
+     "Nsanje",
+     "NSANJE",
+     16,
+     "ffffff",
+     "e30613",
+     1400,
+     "Nsanje Stadium"
+    ],
+    [
+     "MUL",
+     "Mulanje",
+     "MULANJE",
+     15,
+     "8b1a3c",
+     "ffd200",
+     1200,
+     "Mulanje Stadium"
+    ]
+   ]
+  }
+ ]
+}

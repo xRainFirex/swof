@@ -1,0 +1,300 @@
+{
+ "code": "NEP",
+ "name": "NEPAL",
+ "rank": 214,
+ "coeff": 0.0,
+ "conf": "AFC",
+ "bg": true,
+ "flag": {
+  "t": "h",
+  "c": [
+   "e30613"
+  ],
+  "dot": "0055a4"
+ },
+ "cups": [
+  {
+   "id": "NEPC",
+   "name": "NEPAL CUP",
+   "short": "NEPAL CUP",
+   "venue": "Kathmandu Stadium",
+   "cap": 3100
+  }
+ ],
+ "leagues": [
+  {
+   "id": "NEP1",
+   "name": "NEPAL DIVISION 1",
+   "short": "DIVISION 1",
+   "tier": 1,
+   "rounds": 2,
+   "down": 2,
+   "fin": {
+    "ticket": 5,
+    "tv": 49391,
+    "tv_spread": 0.2,
+    "run": [
+     617,
+     0.4
+    ],
+    "prize": [
+     24695,
+     2000
+    ],
+    "wage": 0.3,
+    "value": 0.19,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "KAT",
+     "Kathmandu Navy",
+     "KATHMA. NAVY",
+     26,
+     "14215c",
+     "ffffff",
+     3100,
+     "Kathmandu Stadium"
+    ],
+    [
+     "KAK",
+     "Kathmandu Black",
+     "KATHMAN. BLA",
+     26,
+     "111111",
+     "0055a4",
+     2900,
+     "Kathmandu Ground"
+    ],
+    [
+     "KAW",
+     "Kathmandu Yellow",
+     "KATHMAN. YEL",
+     24,
+     "ffd200",
+     "111111",
+     2700,
+     "Kathmandu Park"
+    ],
+    [
+     "POK",
+     "Pokhara Maroon",
+     "POKHARA MAR",
+     24,
+     "8b1a3c",
+     "ffffff",
+     3000,
+     "Pokhara Stadium"
+    ],
+    [
+     "PKH",
+     "Pokhara Black",
+     "POKHARA BLA",
+     24,
+     "111111",
+     "ffffff",
+     2500,
+     "Pokhara Ground"
+    ],
+    [
+     "POY",
+     "Pokhara Navy",
+     "POKHARA NAVY",
+     22,
+     "14215c",
+     "111111",
+     3000,
+     "Pokhara Park"
+    ],
+    [
+     "LAN",
+     "Lalitpur Green",
+     "LALITPUR GRE",
+     22,
+     "008c45",
+     "ffffff",
+     2200,
+     "Lalitpur Park"
+    ],
+    [
+     "LAE",
+     "Lalitpur Orange",
+     "LALITPUR ORA",
+     20,
+     "f58220",
+     "e30613",
+     1600,
+     "Lalitpur Ground"
+    ],
+    [
+     "BIR",
+     "Biratnagar Yellow",
+     "BIRATNA. YEL",
+     20,
+     "ffd200",
+     "0055a4",
+     1700,
+     "Biratnagar Stadium"
+    ],
+    [
+     "LAL",
+     "Lalitpur Sky",
+     "LALITPUR SKY",
+     19,
+     "6cb4e8",
+     "ffffff",
+     1900,
+     "Lalitpur Stadium"
+    ],
+    [
+     "BIY",
+     "Biratnagar Navy",
+     "BIRATN. NAVY",
+     15,
+     "14215c",
+     "0055a4",
+     1300,
+     "Biratnagar Park"
+    ],
+    [
+     "BIJ",
+     "Birgunj",
+     "BIRGUNJ",
+     14,
+     "f58220",
+     "ffd200",
+     800,
+     "Birgunj Stadium"
+    ]
+   ]
+  },
+  {
+   "id": "NEP2",
+   "name": "NEPAL DIVISION 2",
+   "short": "DIVISION 2",
+   "tier": 2,
+   "rounds": 3,
+   "up": 2,
+   "fin": {
+    "ticket": 5,
+    "tv": 12347,
+    "tv_spread": 0.2,
+    "run": [
+     300,
+     0.4
+    ],
+    "prize": [
+     6173,
+     1000
+    ],
+    "wage": 0.3,
+    "value": 0.19,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "BID",
+     "Biratnagar Red",
+     "BIRATNA. RED",
+     13,
+     "e30613",
+     "ffd200",
+     800,
+     "Biratnagar Ground"
+    ],
+    [
+     "BHA",
+     "Bharatpur",
+     "BHARATPUR",
+     13,
+     "ffd200",
+     "ffffff",
+     800,
+     "Bharatpur Stadium"
+    ],
+    [
+     "DHA",
+     "Dharan",
+     "DHARAN",
+     12,
+     "0055a4",
+     "111111",
+     900,
+     "Dharan Stadium"
+    ],
+    [
+     "BUT",
+     "Butwal",
+     "BUTWAL",
+     11,
+     "ffd200",
+     "ffffff",
+     800,
+     "Butwal Stadium"
+    ],
+    [
+     "HET",
+     "Hetauda",
+     "HETAUDA",
+     7,
+     "ffd200",
+     "0055a4",
+     800,
+     "Hetauda Stadium"
+    ],
+    [
+     "JAN",
+     "Janakpur",
+     "JANAKPUR",
+     7,
+     "ffffff",
+     "0055a4",
+     800,
+     "Janakpur Stadium"
+    ],
+    [
+     "ITA",
+     "Itahari",
+     "ITAHARI",
+     7,
+     "8b1a3c",
+     "ffffff",
+     800,
+     "Itahari Stadium"
+    ],
+    [
+     "BHR",
+     "Bhaktapur",
+     "BHAKTAPUR",
+     6,
+     "14215c",
+     "e30613",
+     800,
+     "Bhaktapur Stadium"
+    ],
+    [
+     "NEP",
+     "Nepalgunj",
+     "NEPALGUNJ",
+     5,
+     "111111",
+     "0055a4",
+     800,
+     "Nepalgunj Stadium"
+    ],
+    [
+     "DHI",
+     "Dhangadhi",
+     "DHANGADHI",
+     3,
+     "0055a4",
+     "ffd200",
+     800,
+     "Dhangadhi Stadium"
+    ]
+   ]
+  }
+ ]
+}

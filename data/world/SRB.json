@@ -1,0 +1,27 @@
+{
+  "code": "SRB", "name": "SERBIA", "rank": 20, "coeff": 30.5,
+  "flag": {"t": "h", "c": ["c6363c", "0c4076", "ffffff"]},
+  "cups": [{"id": "SRBC", "name": "SERBIAN CUP", "short": "SERBIAN CUP", "venue": "Belgrade Stadium", "cap": 51755}],
+  "leagues": [
+    {"id": "SRB1", "name": "SERBIAN DIVISION 1", "short": "DIVISION 1", "tier": 1, "split": {"groups": [[1, 8], [9, 16]], "rounds": [1, 1]},
+     "fin": {"ticket": 8, "tv": 1200000, "tv_spread": 0.8, "run": [5000, 0.45], "prize": [700000, 50000], "wage": 0.3, "value": 0.5, "com": 0.6, "crowd": 0.55},
+     "clubs": [
+      ["CZV", "Belgrade Red", "BELGRADE RED", 70, "e30613", "ffffff", 51755, "Belgrade Stadium"],
+      ["PAR", "Belgrade Black", "BELGRADE BLK", 64, "111111", "ffffff", 29775, "Humska"],
+      ["VOJ", "Novi Sad", "NOVI SAD", 55, "e30613", "ffffff", 14458, "Karadjordje Stadium"],
+      ["TSC", "Backa Topola", "BACKA TOPOLA", 55, "0055a4", "ffffff", 4500, "Topola Arena"],
+      ["CUK", "Cukarica", "CUKARICA", 52, "111111", "ffd200", 4070, "Cukaricki Stadium"],
+      ["NPZ", "Novi Pazar", "NOVI PAZAR", 48, "e30613", "ffffff", 12000, "Novi Pazar City Stadium"],
+      ["RNI", "Nis", "NIS", 48, "e30613", "0055a4", 18151, "Cair Stadium"],
+      ["ZEL", "Pancevo", "PANCEVO", 46, "0055a4", "ffffff", 3500, "Stadion SC Mladost"],
+      ["OFK", "Karaburma", "KARABURMA", 46, "0055a4", "ffffff", 13900, "Omladinski Stadium"],
+      ["SPA", "Subotica", "SUBOTICA", 47, "0055a4", "ffffff", 13000, "Subotica City Stadium"],
+      ["IMT", "Novi Beograd", "NOVI BEOGRAD", 44, "0055a4", "ffffff", 3000, "Lagator Stadium"],
+      ["MLA", "Lucani", "LUCANI", 45, "e30613", "ffffff", 8000, "Mladost Stadium"],
+      ["RKG", "Kragujevac", "KRAGUJEVAC", 45, "e30613", "ffffff", 15100, "Cika Daca Stadium"],
+      ["JAV", "Ivanjica", "IVANJICA", 43, "0055a4", "ffffff", 3000, "Ivanjica Stadium"],
+      ["NAP", "Krusevac", "KRUSEVAC", 45, "e30613", "ffffff", 10331, "Mladost Stadium Krusevac"],
+      ["RSU", "Surdulica", "SURDULICA", 43, "0055a4", "ffffff", 3312, "Surdulica City Stadium"]
+    ]}
+  ]
+}

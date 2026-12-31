@@ -1,0 +1,301 @@
+{
+ "code": "BOT",
+ "name": "BOTSWANA",
+ "rank": 206,
+ "coeff": 0.0,
+ "conf": "CAF",
+ "bg": true,
+ "flag": {
+  "t": "h",
+  "c": [
+   "6cb4e8",
+   "111111",
+   "6cb4e8"
+  ]
+ },
+ "cups": [
+  {
+   "id": "BOTC",
+   "name": "BOTSWANA CUP",
+   "short": "BOTSWANA CUP",
+   "venue": "Gaborone Park",
+   "cap": 5200
+  }
+ ],
+ "leagues": [
+  {
+   "id": "BOT1",
+   "name": "BOTSWANA DIVISION 1",
+   "short": "DIVISION 1",
+   "tier": 1,
+   "rounds": 2,
+   "down": 2,
+   "fin": {
+    "ticket": 6,
+    "tv": 73728,
+    "tv_spread": 0.2,
+    "run": [
+     921,
+     0.4
+    ],
+    "prize": [
+     36864,
+     2949
+    ],
+    "wage": 0.3,
+    "value": 0.2,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "GAW",
+     "Gaborone Yellow",
+     "GABORONE YEL",
+     33,
+     "ffd200",
+     "0055a4",
+     5200,
+     "Gaborone Park"
+    ],
+    [
+     "GAB",
+     "Gaborone Maroon",
+     "GABORONE MAR",
+     32,
+     "8b1a3c",
+     "ffd200",
+     5100,
+     "Gaborone Stadium"
+    ],
+    [
+     "GAN",
+     "Gaborone Green",
+     "GABORONE GRE",
+     32,
+     "008c45",
+     "e30613",
+     6500,
+     "Gaborone Arena"
+    ],
+    [
+     "GAY",
+     "Gaborone Sky",
+     "GABORONE SKY",
+     29,
+     "6cb4e8",
+     "ffd200",
+     4100,
+     "Gaborone Ground"
+    ],
+    [
+     "FRA",
+     "Francistown Yellow",
+     "FRANCIS. YEL",
+     27,
+     "ffd200",
+     "0055a4",
+     3000,
+     "Francistown Stadium"
+    ],
+    [
+     "FRN",
+     "Francistown Green",
+     "FRANCIS. GRE",
+     27,
+     "008c45",
+     "111111",
+     4400,
+     "Francistown Ground"
+    ],
+    [
+     "FRD",
+     "Francistown Red",
+     "FRANCIS. RED",
+     27,
+     "e30613",
+     "111111",
+     3700,
+     "Francistown Arena"
+    ],
+    [
+     "FRE",
+     "Francistown Orange",
+     "FRANCIS. ORA",
+     26,
+     "f58220",
+     "0055a4",
+     3000,
+     "Francistown Park"
+    ],
+    [
+     "MOK",
+     "Molepolole Black",
+     "MOLEPOL. BLA",
+     25,
+     "111111",
+     "ffffff",
+     3900,
+     "Molepolole Park"
+    ],
+    [
+     "MOE",
+     "Molepolole Blue",
+     "MOLEPO. BLUE",
+     23,
+     "0055a4",
+     "111111",
+     2100,
+     "Molepolole Ground"
+    ],
+    [
+     "MOL",
+     "Molepolole Navy",
+     "MOLEPO. NAVY",
+     22,
+     "14215c",
+     "008c45",
+     2900,
+     "Molepolole Stadium"
+    ],
+    [
+     "MAU",
+     "Maun Sky",
+     "MAUN SKY",
+     20,
+     "6cb4e8",
+     "e30613",
+     1500,
+     "Maun Stadium"
+    ]
+   ]
+  },
+  {
+   "id": "BOT2",
+   "name": "BOTSWANA DIVISION 2",
+   "short": "DIVISION 2",
+   "tier": 2,
+   "rounds": 3,
+   "up": 2,
+   "fin": {
+    "ticket": 6,
+    "tv": 18432,
+    "tv_spread": 0.2,
+    "run": [
+     300,
+     0.4
+    ],
+    "prize": [
+     9216,
+     1000
+    ],
+    "wage": 0.3,
+    "value": 0.2,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "MAK",
+     "Maun Black",
+     "MAUN BLA",
+     19,
+     "111111",
+     "008c45",
+     2100,
+     "Maun Park"
+    ],
+    [
+     "MAE",
+     "Maun White",
+     "MAUN WHI",
+     18,
+     "ffffff",
+     "ffd200",
+     2100,
+     "Maun Ground"
+    ],
+    [
+     "MOG",
+     "Mogoditshane",
+     "MOGODITSHANE",
+     18,
+     "008c45",
+     "ffffff",
+     1400,
+     "Mogoditshane Stadium"
+    ],
+    [
+     "SEL",
+     "Selebi-Phikwe",
+     "SELEBI-PHIK.",
+     17,
+     "111111",
+     "008c45",
+     1600,
+     "Selebi-Phikwe Stadium"
+    ],
+    [
+     "SER",
+     "Serowe",
+     "SEROWE",
+     15,
+     "ffd200",
+     "ffffff",
+     900,
+     "Serowe Stadium"
+    ],
+    [
+     "KAN",
+     "Kanye",
+     "KANYE",
+     14,
+     "14215c",
+     "111111",
+     800,
+     "Kanye Stadium"
+    ],
+    [
+     "MAH",
+     "Mahalapye",
+     "MAHALAPYE",
+     13,
+     "6cb4e8",
+     "ffffff",
+     1100,
+     "Mahalapye Stadium"
+    ],
+    [
+     "PAL",
+     "Palapye",
+     "PALAPYE",
+     13,
+     "14215c",
+     "ffd200",
+     800,
+     "Palapye Stadium"
+    ],
+    [
+     "LOB",
+     "Lobatse",
+     "LOBATSE",
+     10,
+     "008c45",
+     "0055a4",
+     800,
+     "Lobatse Stadium"
+    ],
+    [
+     "JWA",
+     "Jwaneng",
+     "JWANENG",
+     8,
+     "6cb4e8",
+     "e30613",
+     800,
+     "Jwaneng Stadium"
+    ]
+   ]
+  }
+ ]
+}

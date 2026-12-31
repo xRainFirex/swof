@@ -1,0 +1,15 @@
+name = "swof-cloud-save"
+main = "src/index.js"
+compatibility_date = "2026-09-01"
+
+# The save files. Create the bucket once with
+#   npx wrangler r2 bucket create swof-saves
+[[r2_buckets]]
+binding = "SAVES"
+bucket_name = "swof-saves"
+
+[vars]
+# Sent by the game in the X-SWOF-Key header (CloudSave.APP_KEY in
+# core/cloud_save.gd). Not a real secret (it's inside the app), it just stops
+# random traffic. The players' cloud codes are what protect their saves.
+APP_KEY = "swof-7f3c9a21"

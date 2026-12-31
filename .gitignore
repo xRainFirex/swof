@@ -1,0 +1,24 @@
+# Godot 4+ specific ignores
+.godot/
+/android/
+
+# Built games and the real-name data packs
+/builds/
+/private/
+
+# Signing keys, passwords and local accounts: never upload these
+*.keystore
+*.jks
+*.p12
+*.pem
+*.mobileprovision
+export_credentials.cfg
+.env*
+.dev.vars*
+.wrangler/
+node_modules/
+/.claude/settings.local.json
+
+*.apk
+*.aab
+*.ipa

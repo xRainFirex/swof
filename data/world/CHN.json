@@ -1,0 +1,400 @@
+{
+ "code": "CHN",
+ "name": "CHINA",
+ "rank": 137,
+ "coeff": 0.0,
+ "conf": "AFC",
+ "bg": true,
+ "flag": {
+  "t": "h",
+  "c": [
+   "e30613"
+  ],
+  "dot": "ffd200"
+ },
+ "cups": [
+  {
+   "id": "CHNC",
+   "name": "CHINA CUP",
+   "short": "CHINA CUP",
+   "venue": "Beijing Stadium",
+   "cap": 42900
+  }
+ ],
+ "leagues": [
+  {
+   "id": "CHN1",
+   "name": "CHINA DIVISION 1",
+   "short": "DIVISION 1",
+   "tier": 1,
+   "rounds": 2,
+   "down": 2,
+   "fin": {
+    "ticket": 10,
+    "tv": 354294,
+    "tv_spread": 0.2,
+    "run": [
+     4428,
+     0.4
+    ],
+    "prize": [
+     177147,
+     14171
+    ],
+    "wage": 0.3,
+    "value": 0.23,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "BEI",
+     "Beijing Red",
+     "BEIJING RED",
+     64,
+     "e30613",
+     "111111",
+     42900,
+     "Beijing Stadium"
+    ],
+    [
+     "BEE",
+     "Beijing Orange",
+     "BEIJING ORA",
+     63,
+     "f58220",
+     "008c45",
+     39400,
+     "Beijing Park"
+    ],
+    [
+     "SHA",
+     "Shanghai Yellow",
+     "SHANGHAI YEL",
+     62,
+     "ffd200",
+     "ffffff",
+     40300,
+     "Shanghai Stadium"
+    ],
+    [
+     "SHE",
+     "Shanghai White",
+     "SHANGHAI WHI",
+     62,
+     "ffffff",
+     "0055a4",
+     24700,
+     "Shanghai Park"
+    ],
+    [
+     "GUA",
+     "Guangzhou",
+     "GUANGZHOU",
+     61,
+     "e30613",
+     "ffffff",
+     26600,
+     "Guangzhou Stadium"
+    ],
+    [
+     "SHN",
+     "Shenzhen",
+     "SHENZHEN",
+     59,
+     "0055a4",
+     "008c45",
+     26100,
+     "Shenzhen Stadium"
+    ],
+    [
+     "CHE",
+     "Chengdu",
+     "CHENGDU",
+     59,
+     "6cb4e8",
+     "ffffff",
+     33600,
+     "Chengdu Stadium"
+    ],
+    [
+     "TIA",
+     "Tianjin",
+     "TIANJIN",
+     58,
+     "14215c",
+     "0055a4",
+     23200,
+     "Tianjin Stadium"
+    ],
+    [
+     "CHO",
+     "Chongqing",
+     "CHONGQING",
+     58,
+     "ffffff",
+     "e30613",
+     21600,
+     "Chongqing Stadium"
+    ],
+    [
+     "HAN",
+     "Hangzhou",
+     "HANGZHOU",
+     55,
+     "ffd200",
+     "111111",
+     19300,
+     "Hangzhou Stadium"
+    ],
+    [
+     "WUH",
+     "Wuhan",
+     "WUHAN",
+     54,
+     "e30613",
+     "ffffff",
+     32700,
+     "Wuhan Stadium"
+    ],
+    [
+     "XIA",
+     "Xi'an",
+     "XI'AN",
+     53,
+     "111111",
+     "e30613",
+     24700,
+     "Xi'an Stadium"
+    ],
+    [
+     "DAL",
+     "Dalian",
+     "DALIAN",
+     53,
+     "0055a4",
+     "e30613",
+     20400,
+     "Dalian Stadium"
+    ],
+    [
+     "NAN",
+     "Nanjing",
+     "NANJING",
+     52,
+     "6cb4e8",
+     "ffd200",
+     23700,
+     "Nanjing Stadium"
+    ],
+    [
+     "QIN",
+     "Qingdao",
+     "QINGDAO",
+     52,
+     "111111",
+     "ffd200",
+     24500,
+     "Qingdao Stadium"
+    ],
+    [
+     "SHG",
+     "Shenyang",
+     "SHENYANG",
+     51,
+     "8b1a3c",
+     "0055a4",
+     23000,
+     "Shenyang Stadium"
+    ]
+   ]
+  },
+  {
+   "id": "CHN2",
+   "name": "CHINA DIVISION 2",
+   "short": "DIVISION 2",
+   "tier": 2,
+   "rounds": 2,
+   "up": 2,
+   "fin": {
+    "ticket": 10,
+    "tv": 88573,
+    "tv_spread": 0.2,
+    "run": [
+     1180,
+     0.4
+    ],
+    "prize": [
+     44286,
+     3542
+    ],
+    "wage": 0.3,
+    "value": 0.23,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "ZHE",
+     "Zhengzhou",
+     "ZHENGZHOU",
+     50,
+     "111111",
+     "ffd200",
+     16500,
+     "Zhengzhou Stadium"
+    ],
+    [
+     "CHA",
+     "Changchun",
+     "CHANGCHUN",
+     49,
+     "6cb4e8",
+     "ffffff",
+     17200,
+     "Changchun Stadium"
+    ],
+    [
+     "JIN",
+     "Jinan",
+     "JINAN",
+     47,
+     "008c45",
+     "e30613",
+     21200,
+     "Jinan Stadium"
+    ],
+    [
+     "KUN",
+     "Kunming",
+     "KUNMING",
+     47,
+     "e30613",
+     "0055a4",
+     22600,
+     "Kunming Stadium"
+    ],
+    [
+     "SHI",
+     "Shijiazhuang",
+     "SHIJIAZHUANG",
+     47,
+     "f58220",
+     "ffd200",
+     21200,
+     "Shijiazhuang Stadium"
+    ],
+    [
+     "CAN",
+     "Changsha",
+     "CHANGSHA",
+     46,
+     "6cb4e8",
+     "008c45",
+     14900,
+     "Changsha Stadium"
+    ],
+    [
+     "HAR",
+     "Harbin",
+     "HARBIN",
+     46,
+     "008c45",
+     "ffffff",
+     16500,
+     "Harbin Stadium"
+    ],
+    [
+     "TAI",
+     "Taiyuan",
+     "TAIYUAN",
+     46,
+     "f58220",
+     "ffd200",
+     21700,
+     "Taiyuan Stadium"
+    ],
+    [
+     "HEF",
+     "Hefei",
+     "HEFEI",
+     45,
+     "6cb4e8",
+     "008c45",
+     21600,
+     "Hefei Stadium"
+    ],
+    [
+     "NAG",
+     "Nanning",
+     "NANNING",
+     45,
+     "8b1a3c",
+     "ffffff",
+     17400,
+     "Nanning Stadium"
+    ],
+    [
+     "XIN",
+     "Xiamen",
+     "XIAMEN",
+     42,
+     "e30613",
+     "ffd200",
+     20600,
+     "Xiamen Stadium"
+    ],
+    [
+     "SUZ",
+     "Suzhou",
+     "SUZHOU",
+     41,
+     "111111",
+     "e30613",
+     14400,
+     "Suzhou Stadium"
+    ],
+    [
+     "WUX",
+     "Wuxi",
+     "WUXI",
+     39,
+     "e30613",
+     "ffd200",
+     11600,
+     "Wuxi Stadium"
+    ],
+    [
+     "MEI",
+     "Meizhou",
+     "MEIZHOU",
+     39,
+     "008c45",
+     "111111",
+     16000,
+     "Meizhou Stadium"
+    ],
+    [
+     "CAU",
+     "Cangzhou",
+     "CANGZHOU",
+     38,
+     "6cb4e8",
+     "ffd200",
+     9100,
+     "Cangzhou Stadium"
+    ],
+    [
+     "YAN",
+     "Yanbian",
+     "YANBIAN",
+     36,
+     "0055a4",
+     "e30613",
+     12900,
+     "Yanbian Stadium"
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,301 @@
+{
+ "code": "TRI",
+ "name": "TRINIDAD AND TOBAGO",
+ "rank": 160,
+ "coeff": 0.0,
+ "conf": "CONCACAF",
+ "bg": true,
+ "flag": {
+  "t": "h",
+  "c": [
+   "e30613",
+   "111111",
+   "e30613"
+  ]
+ },
+ "cups": [
+  {
+   "id": "TRIC",
+   "name": "TRINIDAD AND TOBAGO CUP",
+   "short": "TRI CUP",
+   "venue": "Port of Spain Park",
+   "cap": 15800
+  }
+ ],
+ "leagues": [
+  {
+   "id": "TRI1",
+   "name": "TRINIDAD AND TOBAGO DIVISION 1",
+   "short": "DIVISION 1",
+   "tier": 1,
+   "rounds": 2,
+   "down": 2,
+   "fin": {
+    "ticket": 9,
+    "tv": 219005,
+    "tv_spread": 0.2,
+    "run": [
+     2737,
+     0.4
+    ],
+    "prize": [
+     109502,
+     8760
+    ],
+    "wage": 0.3,
+    "value": 0.22,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "POK",
+     "Port of Spain Black",
+     "PORT OF. BLA",
+     53,
+     "111111",
+     "e30613",
+     15800,
+     "Port of Spain Park"
+    ],
+    [
+     "POR",
+     "Port of Spain Green",
+     "PORT OF. GRE",
+     51,
+     "008c45",
+     "111111",
+     9800,
+     "Port of Spain Stadium"
+    ],
+    [
+     "SAN",
+     "San Fernando Blue",
+     "SAN FE. BLUE",
+     50,
+     "0055a4",
+     "008c45",
+     10800,
+     "San Fernando Stadium"
+    ],
+    [
+     "POE",
+     "Port of Spain White",
+     "PORT OF. WHI",
+     49,
+     "ffffff",
+     "e30613",
+     14100,
+     "Port of Spain Ground"
+    ],
+    [
+     "CHA",
+     "Chaguanas Yellow",
+     "CHAGUAN. YEL",
+     46,
+     "ffd200",
+     "0055a4",
+     13600,
+     "Chaguanas Stadium"
+    ],
+    [
+     "SNF",
+     "San Fernando Maroon",
+     "SAN FER. MAR",
+     45,
+     "8b1a3c",
+     "008c45",
+     7900,
+     "San Fernando Park"
+    ],
+    [
+     "SAY",
+     "San Fernando Sky",
+     "SAN FER. SKY",
+     45,
+     "6cb4e8",
+     "111111",
+     8600,
+     "San Fernando Ground"
+    ],
+    [
+     "CHD",
+     "Chaguanas Red",
+     "CHAGUAN. RED",
+     45,
+     "e30613",
+     "008c45",
+     12300,
+     "Chaguanas Park"
+    ],
+    [
+     "CHE",
+     "Chaguanas Orange",
+     "CHAGUAN. ORA",
+     45,
+     "f58220",
+     "0055a4",
+     10800,
+     "Chaguanas Ground"
+    ],
+    [
+     "ARI",
+     "Arima Yellow",
+     "ARIMA YEL",
+     45,
+     "ffd200",
+     "008c45",
+     12400,
+     "Arima Stadium"
+    ],
+    [
+     "ARE",
+     "Arima White",
+     "ARIMA WHI",
+     41,
+     "ffffff",
+     "ffd200",
+     6900,
+     "Arima Park"
+    ],
+    [
+     "ARD",
+     "Arima Red",
+     "ARIMA RED",
+     40,
+     "e30613",
+     "0055a4",
+     9400,
+     "Arima Ground"
+    ]
+   ]
+  },
+  {
+   "id": "TRI2",
+   "name": "TRINIDAD AND TOBAGO DIVISION 2",
+   "short": "DIVISION 2",
+   "tier": 2,
+   "rounds": 3,
+   "up": 2,
+   "fin": {
+    "ticket": 9,
+    "tv": 54751,
+    "tv_spread": 0.2,
+    "run": [
+     730,
+     0.4
+    ],
+    "prize": [
+     27375,
+     2190
+    ],
+    "wage": 0.3,
+    "value": 0.22,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "POI",
+     "Point Fortin",
+     "POINT FORTIN",
+     37,
+     "14215c",
+     "ffd200",
+     6700,
+     "Point Fortin Stadium"
+    ],
+    [
+     "SCA",
+     "Scarborough",
+     "SCARBOROUGH",
+     35,
+     "008c45",
+     "0055a4",
+     6600,
+     "Scarborough Stadium"
+    ],
+    [
+     "COU",
+     "Couva",
+     "COUVA",
+     34,
+     "008c45",
+     "0055a4",
+     7100,
+     "Couva Stadium"
+    ],
+    [
+     "SAE",
+     "Sangre Grande",
+     "SANGRE GRAN.",
+     34,
+     "ffd200",
+     "e30613",
+     7200,
+     "Sangre Grande Stadium"
+    ],
+    [
+     "TUN",
+     "Tunapuna",
+     "TUNAPUNA",
+     34,
+     "0055a4",
+     "ffffff",
+     5800,
+     "Tunapuna Stadium"
+    ],
+    [
+     "DIE",
+     "Diego Martin",
+     "DIEGO MARTIN",
+     33,
+     "6cb4e8",
+     "ffd200",
+     4700,
+     "Diego Martin Stadium"
+    ],
+    [
+     "PRI",
+     "Princes Town",
+     "PRINCES TOWN",
+     31,
+     "14215c",
+     "008c45",
+     5000,
+     "Princes Town Stadium"
+    ],
+    [
+     "SIP",
+     "Siparia",
+     "SIPARIA",
+     29,
+     "008c45",
+     "111111",
+     5400,
+     "Siparia Stadium"
+    ],
+    [
+     "RIO",
+     "Rio Claro",
+     "RIO CLARO",
+     29,
+     "f58220",
+     "008c45",
+     3000,
+     "Rio Claro Stadium"
+    ],
+    [
+     "PEN",
+     "Penal",
+     "PENAL",
+     28,
+     "0055a4",
+     "111111",
+     4800,
+     "Penal Stadium"
+    ]
+   ]
+  }
+ ]
+}

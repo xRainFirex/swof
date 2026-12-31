@@ -1,0 +1,301 @@
+{
+ "code": "YEM",
+ "name": "YEMEN",
+ "rank": 194,
+ "coeff": 0.0,
+ "conf": "AFC",
+ "bg": true,
+ "flag": {
+  "t": "h",
+  "c": [
+   "e30613",
+   "ffffff",
+   "111111"
+  ]
+ },
+ "cups": [
+  {
+   "id": "YEMC",
+   "name": "YEMEN CUP",
+   "short": "YEMEN CUP",
+   "venue": "Sana'a Ground",
+   "cap": 6300
+  }
+ ],
+ "leagues": [
+  {
+   "id": "YEM1",
+   "name": "YEMEN DIVISION 1",
+   "short": "DIVISION 1",
+   "tier": 1,
+   "rounds": 2,
+   "down": 2,
+   "fin": {
+    "ticket": 7,
+    "tv": 104976,
+    "tv_spread": 0.2,
+    "run": [
+     1312,
+     0.4
+    ],
+    "prize": [
+     52488,
+     4199
+    ],
+    "wage": 0.3,
+    "value": 0.2,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "SAD",
+     "Sana'a Red",
+     "SANA'A RED",
+     39,
+     "e30613",
+     "008c45",
+     6300,
+     "Sana'a Ground"
+    ],
+    [
+     "SAN",
+     "Sana'a Green",
+     "SANA'A GRE",
+     37,
+     "008c45",
+     "e30613",
+     7600,
+     "Sana'a Stadium"
+    ],
+    [
+     "SAE",
+     "Sana'a Orange",
+     "SANA'A ORA",
+     37,
+     "f58220",
+     "ffffff",
+     7200,
+     "Sana'a Park"
+    ],
+    [
+     "ADE",
+     "Aden Red",
+     "ADEN RED",
+     35,
+     "e30613",
+     "ffd200",
+     4800,
+     "Aden Stadium"
+    ],
+    [
+     "AEN",
+     "Aden Blue",
+     "ADEN BLUE",
+     34,
+     "0055a4",
+     "111111",
+     5700,
+     "Aden Park"
+    ],
+    [
+     "TAI",
+     "Taiz Sky",
+     "TAIZ SKY",
+     33,
+     "6cb4e8",
+     "ffd200",
+     6800,
+     "Taiz Stadium"
+    ],
+    [
+     "TAW",
+     "Taiz Yellow",
+     "TAIZ YEL",
+     33,
+     "ffd200",
+     "e30613",
+     4200,
+     "Taiz Park"
+    ],
+    [
+     "A10",
+     "Aden Orange",
+     "ADEN ORA",
+     30,
+     "f58220",
+     "0055a4",
+     3400,
+     "Aden Ground"
+    ],
+    [
+     "TAD",
+     "Taiz Red",
+     "TAIZ RED",
+     29,
+     "e30613",
+     "111111",
+     4600,
+     "Taiz Ground"
+    ],
+    [
+     "HOD",
+     "Hodeidah Red",
+     "HODEIDAH RED",
+     28,
+     "e30613",
+     "ffffff",
+     4700,
+     "Hodeidah Stadium"
+    ],
+    [
+     "HOY",
+     "Hodeidah Navy",
+     "HODEID. NAVY",
+     28,
+     "14215c",
+     "ffffff",
+     4600,
+     "Hodeidah Park"
+    ],
+    [
+     "IBB",
+     "Ibb",
+     "IBB",
+     26,
+     "f58220",
+     "e30613",
+     3800,
+     "Ibb Stadium"
+    ]
+   ]
+  },
+  {
+   "id": "YEM2",
+   "name": "YEMEN DIVISION 2",
+   "short": "DIVISION 2",
+   "tier": 2,
+   "rounds": 3,
+   "up": 2,
+   "fin": {
+    "ticket": 7,
+    "tv": 26244,
+    "tv_spread": 0.2,
+    "run": [
+     349,
+     0.4
+    ],
+    "prize": [
+     13122,
+     1049
+    ],
+    "wage": 0.3,
+    "value": 0.2,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "HDE",
+     "Hodeidah Sky",
+     "HODEIDAH SKY",
+     25,
+     "6cb4e8",
+     "ffffff",
+     2300,
+     "Hodeidah Ground"
+    ],
+    [
+     "MUK",
+     "Mukalla",
+     "MUKALLA",
+     24,
+     "f58220",
+     "ffffff",
+     2400,
+     "Mukalla Stadium"
+    ],
+    [
+     "DHA",
+     "Dhamar",
+     "DHAMAR",
+     23,
+     "0055a4",
+     "ffffff",
+     2200,
+     "Dhamar Stadium"
+    ],
+    [
+     "SAY",
+     "Sayun",
+     "SAYUN",
+     23,
+     "ffd200",
+     "ffffff",
+     2300,
+     "Sayun Stadium"
+    ],
+    [
+     "ZIN",
+     "Zinjibar",
+     "ZINJIBAR",
+     21,
+     "ffd200",
+     "e30613",
+     2700,
+     "Zinjibar Stadium"
+    ],
+    [
+     "MAR",
+     "Marib",
+     "MARIB",
+     21,
+     "ffffff",
+     "111111",
+     2200,
+     "Marib Stadium"
+    ],
+    [
+     "HAJ",
+     "Hajjah",
+     "HAJJAH",
+     19,
+     "0055a4",
+     "e30613",
+     2000,
+     "Hajjah Stadium"
+    ],
+    [
+     "AMR",
+     "Amran",
+     "AMRAN",
+     16,
+     "008c45",
+     "e30613",
+     1400,
+     "Amran Stadium"
+    ],
+    [
+     "LAH",
+     "Lahij",
+     "LAHIJ",
+     14,
+     "e30613",
+     "008c45",
+     1000,
+     "Lahij Stadium"
+    ],
+    [
+     "ALB",
+     "Al Bayda",
+     "AL BAYDA",
+     12,
+     "8b1a3c",
+     "0055a4",
+     800,
+     "Al Bayda Stadium"
+    ]
+   ]
+  }
+ ]
+}

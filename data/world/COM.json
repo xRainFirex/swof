@@ -1,0 +1,262 @@
+{
+ "code": "COM",
+ "name": "COMOROS",
+ "rank": 192,
+ "coeff": 0.0,
+ "conf": "CAF",
+ "bg": true,
+ "flag": {
+  "t": "h",
+  "c": [
+   "ffd200",
+   "ffffff",
+   "e30613",
+   "0055a4"
+  ]
+ },
+ "cups": [
+  {
+   "id": "COMC",
+   "name": "COMOROS CUP",
+   "short": "COMOROS CUP",
+   "venue": "Moroni Stadium",
+   "cap": 7200
+  }
+ ],
+ "leagues": [
+  {
+   "id": "COM1",
+   "name": "COMOROS DIVISION 1",
+   "short": "DIVISION 1",
+   "tier": 1,
+   "rounds": 3,
+   "down": 2,
+   "fin": {
+    "ticket": 7,
+    "tv": 123461,
+    "tv_spread": 0.2,
+    "run": [
+     1543,
+     0.4
+    ],
+    "prize": [
+     61730,
+     4938
+    ],
+    "wage": 0.3,
+    "value": 0.21,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "MOR",
+     "Moroni Green",
+     "MORONI GRE",
+     41,
+     "008c45",
+     "ffffff",
+     7200,
+     "Moroni Stadium"
+    ],
+    [
+     "MOY",
+     "Moroni Navy",
+     "MORONI NAVY",
+     39,
+     "14215c",
+     "111111",
+     9700,
+     "Moroni Park"
+    ],
+    [
+     "MOW",
+     "Moroni Yellow",
+     "MORONI YEL",
+     37,
+     "ffd200",
+     "ffffff",
+     7500,
+     "Moroni Ground"
+    ],
+    [
+     "MUT",
+     "Mutsamudu Red",
+     "MUTSAMU. RED",
+     37,
+     "e30613",
+     "ffffff",
+     6600,
+     "Mutsamudu Stadium"
+    ],
+    [
+     "MUW",
+     "Mutsamudu Yellow",
+     "MUTSAMU. YEL",
+     36,
+     "ffd200",
+     "ffffff",
+     4700,
+     "Mutsamudu Park"
+    ],
+    [
+     "FOM",
+     "Fomboni Yellow",
+     "FOMBONI YEL",
+     35,
+     "ffd200",
+     "ffffff",
+     6800,
+     "Fomboni Stadium"
+    ],
+    [
+     "FOE",
+     "Fomboni Blue",
+     "FOMBONI BLUE",
+     33,
+     "0055a4",
+     "111111",
+     6900,
+     "Fomboni Park"
+    ],
+    [
+     "MUN",
+     "Mutsamudu Green",
+     "MUTSAMU. GRE",
+     32,
+     "008c45",
+     "ffffff",
+     5100,
+     "Mutsamudu Ground"
+    ],
+    [
+     "DOM",
+     "Domoni Red",
+     "DOMONI RED",
+     32,
+     "e30613",
+     "0055a4",
+     4500,
+     "Domoni Stadium"
+    ],
+    [
+     "DON",
+     "Domoni Maroon",
+     "DOMONI MAR",
+     31,
+     "8b1a3c",
+     "ffd200",
+     5400,
+     "Domoni Park"
+    ]
+   ]
+  },
+  {
+   "id": "COM2",
+   "name": "COMOROS DIVISION 2",
+   "short": "DIVISION 2",
+   "tier": 2,
+   "rounds": 4,
+   "up": 2,
+   "fin": {
+    "ticket": 7,
+    "tv": 30865,
+    "tv_spread": 0.2,
+    "run": [
+     411,
+     0.4
+    ],
+    "prize": [
+     15432,
+     1234
+    ],
+    "wage": 0.3,
+    "value": 0.21,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "TSI",
+     "Tsimbeo",
+     "TSIMBEO",
+     28,
+     "f58220",
+     "0055a4",
+     4700,
+     "Tsimbeo Stadium"
+    ],
+    [
+     "MIT",
+     "Mitsamiouli",
+     "MITSAMIOULI",
+     25,
+     "008c45",
+     "ffffff",
+     2400,
+     "Mitsamiouli Stadium"
+    ],
+    [
+     "ICO",
+     "Iconi",
+     "ICONI",
+     24,
+     "008c45",
+     "ffd200",
+     3600,
+     "Iconi Stadium"
+    ],
+    [
+     "MBE",
+     "Mbeni",
+     "MBENI",
+     22,
+     "14215c",
+     "111111",
+     3100,
+     "Mbeni Stadium"
+    ],
+    [
+     "SIM",
+     "Sima",
+     "SIMA",
+     20,
+     "0055a4",
+     "ffd200",
+     1800,
+     "Sima Stadium"
+    ],
+    [
+     "OUA",
+     "Ouani",
+     "OUANI",
+     18,
+     "ffffff",
+     "ffd200",
+     1400,
+     "Ouani Stadium"
+    ],
+    [
+     "FOU",
+     "Foumbouni",
+     "FOUMBOUNI",
+     18,
+     "8b1a3c",
+     "0055a4",
+     1300,
+     "Foumbouni Stadium"
+    ],
+    [
+     "NIO",
+     "Nioumachoua",
+     "NIOUMACHOUA",
+     13,
+     "ffd200",
+     "0055a4",
+     800,
+     "Nioumachoua Stadium"
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,261 @@
+{
+ "code": "MNG",
+ "name": "MONGOLIA",
+ "rank": 231,
+ "coeff": 0.0,
+ "conf": "AFC",
+ "bg": true,
+ "flag": {
+  "t": "v",
+  "c": [
+   "e30613",
+   "0055a4",
+   "e30613"
+  ]
+ },
+ "cups": [
+  {
+   "id": "MNGC",
+   "name": "MONGOLIA CUP",
+   "short": "MONGOLIA CUP",
+   "venue": "Ulaanbaatar Stadium",
+   "cap": 2800
+  }
+ ],
+ "leagues": [
+  {
+   "id": "MNG1",
+   "name": "MONGOLIA DIVISION 1",
+   "short": "DIVISION 1",
+   "tier": 1,
+   "rounds": 3,
+   "down": 2,
+   "fin": {
+    "ticket": 4,
+    "tv": 23958,
+    "tv_spread": 0.2,
+    "run": [
+     500,
+     0.4
+    ],
+    "prize": [
+     11979,
+     2000
+    ],
+    "wage": 0.3,
+    "value": 0.18,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "ULA",
+     "Ulaanbaatar Maroon",
+     "ULAANBA. MAR",
+     22,
+     "8b1a3c",
+     "008c45",
+     2800,
+     "Ulaanbaatar Stadium"
+    ],
+    [
+     "ERD",
+     "Erdenet Orange",
+     "ERDENET ORA",
+     18,
+     "f58220",
+     "008c45",
+     1500,
+     "Erdenet Stadium"
+    ],
+    [
+     "ULE",
+     "Ulaanbaatar Blue",
+     "ULAANB. BLUE",
+     17,
+     "0055a4",
+     "e30613",
+     1800,
+     "Ulaanbaatar Park"
+    ],
+    [
+     "ULD",
+     "Ulaanbaatar Red",
+     "ULAANBA. RED",
+     17,
+     "e30613",
+     "111111",
+     1900,
+     "Ulaanbaatar Ground"
+    ],
+    [
+     "ERW",
+     "Erdenet Yellow",
+     "ERDENET YEL",
+     14,
+     "ffd200",
+     "0055a4",
+     1100,
+     "Erdenet Park"
+    ],
+    [
+     "ERE",
+     "Erdenet White",
+     "ERDENET WHI",
+     14,
+     "ffffff",
+     "ffd200",
+     900,
+     "Erdenet Ground"
+    ],
+    [
+     "CHE",
+     "Choibalsan White",
+     "CHOIBAL. WHI",
+     10,
+     "ffffff",
+     "008c45",
+     800,
+     "Choibalsan Park"
+    ],
+    [
+     "DAR",
+     "Darkhan Blue",
+     "DARKHAN BLUE",
+     9,
+     "0055a4",
+     "e30613",
+     800,
+     "Darkhan Stadium"
+    ],
+    [
+     "DAE",
+     "Darkhan White",
+     "DARKHAN WHI",
+     7,
+     "ffffff",
+     "0055a4",
+     800,
+     "Darkhan Park"
+    ],
+    [
+     "CHO",
+     "Choibalsan Green",
+     "CHOIBAL. GRE",
+     6,
+     "008c45",
+     "ffd200",
+     800,
+     "Choibalsan Stadium"
+    ]
+   ]
+  },
+  {
+   "id": "MNG2",
+   "name": "MONGOLIA DIVISION 2",
+   "short": "DIVISION 2",
+   "tier": 2,
+   "rounds": 4,
+   "up": 2,
+   "fin": {
+    "ticket": 4,
+    "tv": 5989,
+    "tv_spread": 0.2,
+    "run": [
+     300,
+     0.4
+    ],
+    "prize": [
+     2994,
+     1000
+    ],
+    "wage": 0.3,
+    "value": 0.18,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "MUR",
+     "Murun",
+     "MURUN",
+     4,
+     "6cb4e8",
+     "ffffff",
+     800,
+     "Murun Stadium"
+    ],
+    [
+     "KHO",
+     "Khovd",
+     "KHOVD",
+     3,
+     "008c45",
+     "e30613",
+     800,
+     "Khovd Stadium"
+    ],
+    [
+     "OLG",
+     "Olgii",
+     "OLGII",
+     3,
+     "008c45",
+     "ffffff",
+     800,
+     "Olgii Stadium"
+    ],
+    [
+     "BAY",
+     "Bayankhongor",
+     "BAYANKHONGOR",
+     3,
+     "ffd200",
+     "111111",
+     800,
+     "Bayankhongor Stadium"
+    ],
+    [
+     "ARV",
+     "Arvaikheer",
+     "ARVAIKHEER",
+     3,
+     "008c45",
+     "111111",
+     800,
+     "Arvaikheer Stadium"
+    ],
+    [
+     "SUK",
+     "Sukhbaatar",
+     "SUKHBAATAR",
+     3,
+     "8b1a3c",
+     "ffd200",
+     800,
+     "Sukhbaatar Stadium"
+    ],
+    [
+     "ZUU",
+     "Zuunmod",
+     "ZUUNMOD",
+     3,
+     "e30613",
+     "ffd200",
+     800,
+     "Zuunmod Stadium"
+    ],
+    [
+     "DAL",
+     "Dalanzadgad",
+     "DALANZADGAD",
+     3,
+     "008c45",
+     "ffd200",
+     800,
+     "Dalanzadgad Stadium"
+    ]
+   ]
+  }
+ ]
+}

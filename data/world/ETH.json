@@ -1,0 +1,362 @@
+{
+ "code": "ETH",
+ "name": "ETHIOPIA",
+ "rank": 197,
+ "coeff": 0.0,
+ "conf": "CAF",
+ "bg": true,
+ "flag": {
+  "t": "h",
+  "c": [
+   "008c45",
+   "ffd200",
+   "e30613"
+  ],
+  "dot": "0055a4"
+ },
+ "cups": [
+  {
+   "id": "ETHC",
+   "name": "ETHIOPIA CUP",
+   "short": "ETHIOPIA CUP",
+   "venue": "Addis Ababa Stadium",
+   "cap": 19400
+  }
+ ],
+ "leagues": [
+  {
+   "id": "ETH1",
+   "name": "ETHIOPIA DIVISION 1",
+   "short": "DIVISION 1",
+   "tier": 1,
+   "rounds": 2,
+   "down": 2,
+   "fin": {
+    "ticket": 7,
+    "tv": 104976,
+    "tv_spread": 0.2,
+    "run": [
+     1312,
+     0.4
+    ],
+    "prize": [
+     52488,
+     4199
+    ],
+    "wage": 0.3,
+    "value": 0.2,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "ADD",
+     "Addis Ababa Maroon",
+     "ADDIS A. MAR",
+     42,
+     "8b1a3c",
+     "0055a4",
+     19400,
+     "Addis Ababa Stadium"
+    ],
+    [
+     "ADW",
+     "Addis Ababa Yellow",
+     "ADDIS A. YEL",
+     40,
+     "ffd200",
+     "e30613",
+     11000,
+     "Addis Ababa Park"
+    ],
+    [
+     "ADY",
+     "Addis Ababa Sky",
+     "ADDIS A. SKY",
+     39,
+     "6cb4e8",
+     "111111",
+     10600,
+     "Addis Ababa Ground"
+    ],
+    [
+     "ADE",
+     "Addis Ababa Blue",
+     "ADDIS. BLUE",
+     36,
+     "0055a4",
+     "e30613",
+     12400,
+     "Addis Ababa Arena"
+    ],
+    [
+     "DIR",
+     "Dire Dawa Blue",
+     "DIRE D. BLUE",
+     33,
+     "0055a4",
+     "ffd200",
+     10900,
+     "Dire Dawa Stadium"
+    ],
+    [
+     "MEK",
+     "Mekelle Green",
+     "MEKELLE GRE",
+     33,
+     "008c45",
+     "0055a4",
+     8100,
+     "Mekelle Stadium"
+    ],
+    [
+     "MEY",
+     "Mekelle Navy",
+     "MEKELLE NAVY",
+     33,
+     "14215c",
+     "111111",
+     8800,
+     "Mekelle Park"
+    ],
+    [
+     "DIE",
+     "Dire Dawa Orange",
+     "DIRE DA. ORA",
+     32,
+     "f58220",
+     "008c45",
+     10900,
+     "Dire Dawa Park"
+    ],
+    [
+     "DIY",
+     "Dire Dawa Navy",
+     "DIRE D. NAVY",
+     32,
+     "14215c",
+     "ffd200",
+     7300,
+     "Dire Dawa Ground"
+    ],
+    [
+     "DIK",
+     "Dire Dawa Black",
+     "DIRE DA. BLA",
+     30,
+     "111111",
+     "ffd200",
+     6800,
+     "Dire Dawa Arena"
+    ],
+    [
+     "ADA",
+     "Adama Blue",
+     "ADAMA BLUE",
+     30,
+     "0055a4",
+     "111111",
+     6800,
+     "Adama Stadium"
+    ],
+    [
+     "MEE",
+     "Mekelle Orange",
+     "MEKELLE ORA",
+     29,
+     "f58220",
+     "0055a4",
+     9100,
+     "Mekelle Ground"
+    ],
+    [
+     "MKE",
+     "Mekelle Blue",
+     "MEKELLE BLUE",
+     27,
+     "0055a4",
+     "008c45",
+     7700,
+     "Mekelle Arena"
+    ],
+    [
+     "AAM",
+     "Adama White",
+     "ADAMA WHI",
+     27,
+     "ffffff",
+     "111111",
+     5200,
+     "Adama Park"
+    ]
+   ]
+  },
+  {
+   "id": "ETH2",
+   "name": "ETHIOPIA DIVISION 2",
+   "short": "DIVISION 2",
+   "tier": 2,
+   "rounds": 2,
+   "up": 2,
+   "fin": {
+    "ticket": 7,
+    "tv": 26244,
+    "tv_spread": 0.2,
+    "run": [
+     349,
+     0.4
+    ],
+    "prize": [
+     13122,
+     1049
+    ],
+    "wage": 0.3,
+    "value": 0.2,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "HAW",
+     "Hawassa",
+     "HAWASSA",
+     26,
+     "14215c",
+     "008c45",
+     5800,
+     "Hawassa Stadium"
+    ],
+    [
+     "ADN",
+     "Adama Green",
+     "ADAMA GRE",
+     24,
+     "008c45",
+     "0055a4",
+     4900,
+     "Adama Ground"
+    ],
+    [
+     "BAH",
+     "Bahir Dar",
+     "BAHIR DAR",
+     24,
+     "14215c",
+     "ffffff",
+     6300,
+     "Bahir Dar Stadium"
+    ],
+    [
+     "JIM",
+     "Jimma",
+     "JIMMA",
+     24,
+     "14215c",
+     "0055a4",
+     3700,
+     "Jimma Stadium"
+    ],
+    [
+     "A10",
+     "Adama Red",
+     "ADAMA RED",
+     23,
+     "e30613",
+     "ffd200",
+     5400,
+     "Adama Arena"
+    ],
+    [
+     "GON",
+     "Gondar",
+     "GONDAR",
+     23,
+     "8b1a3c",
+     "0055a4",
+     5500,
+     "Gondar Stadium"
+    ],
+    [
+     "DES",
+     "Dessie",
+     "DESSIE",
+     23,
+     "8b1a3c",
+     "008c45",
+     3600,
+     "Dessie Stadium"
+    ],
+    [
+     "HAR",
+     "Harar",
+     "HARAR",
+     19,
+     "008c45",
+     "111111",
+     4000,
+     "Harar Stadium"
+    ],
+    [
+     "SOD",
+     "Sodo",
+     "SODO",
+     18,
+     "ffffff",
+     "008c45",
+     2400,
+     "Sodo Stadium"
+    ],
+    [
+     "ARB",
+     "Arba Minch",
+     "ARBA MINCH",
+     17,
+     "ffffff",
+     "e30613",
+     3400,
+     "Arba Minch Stadium"
+    ],
+    [
+     "HOS",
+     "Hosaena",
+     "HOSAENA",
+     16,
+     "8b1a3c",
+     "ffffff",
+     2200,
+     "Hosaena Stadium"
+    ],
+    [
+     "SHA",
+     "Shashamane",
+     "SHASHAMANE",
+     14,
+     "f58220",
+     "0055a4",
+     1800,
+     "Shashamane Stadium"
+    ],
+    [
+     "DEB",
+     "Debre Markos",
+     "DEBRE MARKOS",
+     14,
+     "008c45",
+     "e30613",
+     1400,
+     "Debre Markos Stadium"
+    ],
+    [
+     "NEK",
+     "Nekemte",
+     "NEKEMTE",
+     14,
+     "008c45",
+     "ffffff",
+     1300,
+     "Nekemte Stadium"
+    ]
+   ]
+  }
+ ]
+}

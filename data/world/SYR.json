@@ -1,0 +1,362 @@
+{
+ "code": "SYR",
+ "name": "SYRIA",
+ "rank": 149,
+ "coeff": 0.0,
+ "conf": "AFC",
+ "bg": true,
+ "flag": {
+  "t": "h",
+  "c": [
+   "e30613",
+   "ffffff",
+   "111111"
+  ],
+  "dot": "008c45"
+ },
+ "cups": [
+  {
+   "id": "SYRC",
+   "name": "SYRIA CUP",
+   "short": "SYRIA CUP",
+   "venue": "Damascus Stadium",
+   "cap": 25700
+  }
+ ],
+ "leagues": [
+  {
+   "id": "SYR1",
+   "name": "SYRIA DIVISION 1",
+   "short": "DIVISION 1",
+   "tier": 1,
+   "rounds": 2,
+   "down": 2,
+   "fin": {
+    "ticket": 10,
+    "tv": 281250,
+    "tv_spread": 0.2,
+    "run": [
+     3515,
+     0.4
+    ],
+    "prize": [
+     140625,
+     11250
+    ],
+    "wage": 0.3,
+    "value": 0.22,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "DAM",
+     "Damascus Yellow",
+     "DAMASCUS YEL",
+     57,
+     "ffd200",
+     "ffffff",
+     25700,
+     "Damascus Stadium"
+    ],
+    [
+     "DAN",
+     "Damascus Maroon",
+     "DAMASCUS MAR",
+     55,
+     "8b1a3c",
+     "ffffff",
+     32400,
+     "Damascus Ground"
+    ],
+    [
+     "DAE",
+     "Damascus Blue",
+     "DAMASC. BLUE",
+     54,
+     "0055a4",
+     "ffffff",
+     24300,
+     "Damascus Park"
+    ],
+    [
+     "DMA",
+     "Damascus White",
+     "DAMASCUS WHI",
+     54,
+     "ffffff",
+     "0055a4",
+     30000,
+     "Damascus Arena"
+    ],
+    [
+     "DAY",
+     "Damascus Sky",
+     "DAMASCUS SKY",
+     54,
+     "6cb4e8",
+     "ffffff",
+     21800,
+     "Damascus Field"
+    ],
+    [
+     "ALN",
+     "Aleppo Maroon",
+     "ALEPPO MAR",
+     53,
+     "8b1a3c",
+     "ffd200",
+     30000,
+     "Aleppo Park"
+    ],
+    [
+     "ALE",
+     "Aleppo Black",
+     "ALEPPO BLA",
+     51,
+     "111111",
+     "e30613",
+     29900,
+     "Aleppo Stadium"
+    ],
+    [
+     "ALD",
+     "Aleppo Red",
+     "ALEPPO RED",
+     51,
+     "e30613",
+     "111111",
+     24200,
+     "Aleppo Ground"
+    ],
+    [
+     "ALY",
+     "Aleppo Navy",
+     "ALEPPO NAVY",
+     51,
+     "14215c",
+     "008c45",
+     19000,
+     "Aleppo Arena"
+    ],
+    [
+     "ALW",
+     "Aleppo Yellow",
+     "ALEPPO YEL",
+     51,
+     "ffd200",
+     "111111",
+     17800,
+     "Aleppo Field"
+    ],
+    [
+     "HOY",
+     "Homs Navy",
+     "HOMS NAVY",
+     49,
+     "14215c",
+     "008c45",
+     25500,
+     "Homs Park"
+    ],
+    [
+     "HOM",
+     "Homs Red",
+     "HOMS RED",
+     48,
+     "e30613",
+     "0055a4",
+     24600,
+     "Homs Stadium"
+    ],
+    [
+     "HOK",
+     "Homs Black",
+     "HOMS BLA",
+     48,
+     "111111",
+     "0055a4",
+     22000,
+     "Homs Ground"
+    ],
+    [
+     "HON",
+     "Homs Maroon",
+     "HOMS MAR",
+     48,
+     "8b1a3c",
+     "e30613",
+     20300,
+     "Homs Arena"
+    ]
+   ]
+  },
+  {
+   "id": "SYR2",
+   "name": "SYRIA DIVISION 2",
+   "short": "DIVISION 2",
+   "tier": 2,
+   "rounds": 2,
+   "up": 2,
+   "fin": {
+    "ticket": 10,
+    "tv": 70312,
+    "tv_spread": 0.2,
+    "run": [
+     937,
+     0.4
+    ],
+    "prize": [
+     35156,
+     2812
+    ],
+    "wage": 0.3,
+    "value": 0.22,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "LAT",
+     "Latakia Yellow",
+     "LATAKIA YEL",
+     44,
+     "ffd200",
+     "0055a4",
+     15400,
+     "Latakia Stadium"
+    ],
+    [
+     "LAE",
+     "Latakia Orange",
+     "LATAKIA ORA",
+     43,
+     "f58220",
+     "ffffff",
+     20600,
+     "Latakia Ground"
+    ],
+    [
+     "LAY",
+     "Latakia Sky",
+     "LATAKIA SKY",
+     42,
+     "6cb4e8",
+     "111111",
+     17600,
+     "Latakia Park"
+    ],
+    [
+     "HAM",
+     "Hama",
+     "HAMA",
+     41,
+     "ffffff",
+     "ffd200",
+     18500,
+     "Hama Stadium"
+    ],
+    [
+     "RAQ",
+     "Raqqa",
+     "RAQQA",
+     41,
+     "f58220",
+     "0055a4",
+     13300,
+     "Raqqa Stadium"
+    ],
+    [
+     "LAD",
+     "Latakia Red",
+     "LATAKIA RED",
+     39,
+     "e30613",
+     "ffd200",
+     11200,
+     "Latakia Arena"
+    ],
+    [
+     "TAR",
+     "Tartus",
+     "TARTUS",
+     39,
+     "0055a4",
+     "ffffff",
+     12400,
+     "Tartus Stadium"
+    ],
+    [
+     "IDL",
+     "Idlib",
+     "IDLIB",
+     39,
+     "f58220",
+     "ffd200",
+     17000,
+     "Idlib Stadium"
+    ],
+    [
+     "DAR",
+     "Daraa",
+     "DARAA",
+     38,
+     "ffffff",
+     "008c45",
+     12300,
+     "Daraa Stadium"
+    ],
+    [
+     "DEI",
+     "Deir ez-Zor",
+     "DEIR EZ-ZOR",
+     37,
+     "8b1a3c",
+     "ffffff",
+     10100,
+     "Deir ez-Zor Stadium"
+    ],
+    [
+     "QAM",
+     "Qamishli",
+     "QAMISHLI",
+     35,
+     "ffd200",
+     "ffffff",
+     10400,
+     "Qamishli Stadium"
+    ],
+    [
+     "JAB",
+     "Jableh",
+     "JABLEH",
+     34,
+     "e30613",
+     "ffffff",
+     11700,
+     "Jableh Stadium"
+    ],
+    [
+     "BAN",
+     "Baniyas",
+     "BANIYAS",
+     31,
+     "8b1a3c",
+     "008c45",
+     8600,
+     "Baniyas Stadium"
+    ],
+    [
+     "SUW",
+     "Suwayda",
+     "SUWAYDA",
+     30,
+     "008c45",
+     "0055a4",
+     9800,
+     "Suwayda Stadium"
+    ]
+   ]
+  }
+ ]
+}

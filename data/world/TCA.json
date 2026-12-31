@@ -1,0 +1,240 @@
+{
+ "code": "TCA",
+ "name": "TURKS AND CAICOS",
+ "rank": 253,
+ "coeff": 0.0,
+ "conf": "CONCACAF",
+ "bg": true,
+ "flag": {
+  "t": "h",
+  "c": [
+   "14215c"
+  ],
+  "dot": "ffd200"
+ },
+ "cups": [
+  {
+   "id": "TCAC",
+   "name": "TURKS AND CAICOS CUP",
+   "short": "TURKS AND CA",
+   "venue": "Providenciales Park",
+   "cap": 800
+  }
+ ],
+ "leagues": [
+  {
+   "id": "TCA1",
+   "name": "TURKS AND CAICOS DIVISION 1",
+   "short": "DIVISION 1",
+   "tier": 1,
+   "rounds": 4,
+   "down": 1,
+   "fin": {
+    "ticket": 2,
+    "tv": 3887,
+    "tv_spread": 0.2,
+    "run": [
+     500,
+     0.4
+    ],
+    "prize": [
+     1943,
+     2000
+    ],
+    "wage": 0.3,
+    "value": 0.17,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "PRY",
+     "Providenciales Sky",
+     "PROVIDE. SKY",
+     7,
+     "6cb4e8",
+     "111111",
+     800,
+     "Providenciales Park"
+    ],
+    [
+     "PRO",
+     "Providenciales White",
+     "PROVIDE. WHI",
+     5,
+     "ffffff",
+     "0055a4",
+     800,
+     "Providenciales Stadium"
+    ],
+    [
+     "PRW",
+     "Providenciales Yellow",
+     "PROVIDE. YEL",
+     4,
+     "ffd200",
+     "0055a4",
+     800,
+     "Providenciales Ground"
+    ],
+    [
+     "COC",
+     "Cockburn Town Red",
+     "COCKBUR. RED",
+     3,
+     "e30613",
+     "0055a4",
+     800,
+     "Cockburn Town Stadium"
+    ],
+    [
+     "CON",
+     "Cockburn Town Green",
+     "COCKBUR. GRE",
+     3,
+     "008c45",
+     "ffd200",
+     800,
+     "Cockburn Town Park"
+    ],
+    [
+     "COY",
+     "Cockburn Town Navy",
+     "COCKBU. NAVY",
+     3,
+     "14215c",
+     "0055a4",
+     800,
+     "Cockburn Town Ground"
+    ],
+    [
+     "CCK",
+     "Cockburn Harbour Green",
+     "COCKBUR. GRE",
+     3,
+     "008c45",
+     "e30613",
+     800,
+     "Cockburn Harbour Stadium"
+    ],
+    [
+     "C10",
+     "Cockburn Harbour Sky",
+     "COCKBUR. SKY",
+     3,
+     "6cb4e8",
+     "ffffff",
+     800,
+     "Cockburn Harbour Park"
+    ]
+   ]
+  },
+  {
+   "id": "TCA2",
+   "name": "TURKS AND CAICOS DIVISION 2",
+   "short": "DIVISION 2",
+   "tier": 2,
+   "rounds": 4,
+   "up": 1,
+   "fin": {
+    "ticket": 2,
+    "tv": 971,
+    "tv_spread": 0.2,
+    "run": [
+     300,
+     0.4
+    ],
+    "prize": [
+     485,
+     1000
+    ],
+    "wage": 0.3,
+    "value": 0.17,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "BOT",
+     "Bottle Creek Maroon",
+     "BOTTLE. MAR",
+     3,
+     "8b1a3c",
+     "0055a4",
+     800,
+     "Bottle Creek Stadium"
+    ],
+    [
+     "BOW",
+     "Bottle Creek Yellow",
+     "BOTTLE. YEL",
+     3,
+     "ffd200",
+     "111111",
+     800,
+     "Bottle Creek Park"
+    ],
+    [
+     "KEW",
+     "Kew",
+     "KEW",
+     3,
+     "f58220",
+     "0055a4",
+     800,
+     "Kew Stadium"
+    ],
+    [
+     "FIV",
+     "Five Cays",
+     "FIVE CAYS",
+     3,
+     "0055a4",
+     "e30613",
+     800,
+     "Five Cays Stadium"
+    ],
+    [
+     "BLU",
+     "Blue Hills",
+     "BLUE HILLS",
+     3,
+     "0055a4",
+     "ffffff",
+     800,
+     "Blue Hills Stadium"
+    ],
+    [
+     "THE",
+     "The Bight",
+     "THE BIGHT",
+     3,
+     "14215c",
+     "111111",
+     800,
+     "The Bight Stadium"
+    ],
+    [
+     "WHE",
+     "Wheeland",
+     "WHEELAND",
+     3,
+     "0055a4",
+     "ffd200",
+     800,
+     "Wheeland Stadium"
+    ],
+    [
+     "LEE",
+     "Leeward",
+     "LEEWARD",
+     3,
+     "e30613",
+     "0055a4",
+     800,
+     "Leeward Stadium"
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+  "code": "LTU", "name": "LITHUANIA", "rank": 46, "coeff": 9.5,
+  "flag": {"t": "h", "c": ["fdb913", "006a44", "c1272d"]},
+  "cups": [{"id": "LTUC", "name": "LITHUANIAN CUP", "short": "LTU CUP", "venue": "Vilnius Stadium", "cap": 5067}],
+  "leagues": [
+    {"id": "LTU1", "name": "LITHUANIAN DIVISION 1", "short": "DIVISION 1", "tier": 1, "rounds": 4,
+     "fin": {"ticket": 5, "tv": 100000, "run": [1000, 0.5], "prize": [80000, 5000], "wage": 0.15, "value": 0.2, "com": 0.25, "crowd": 0.25},
+     "clubs": [
+      ["ZAL", "Vilnius", "VILNIUS", 40, "008c45", "ffffff", 5067, "Vilnius Stadium"],
+      ["KZA", "Kaunas Green", "KAUNAS GREEN", 36, "008c45", "ffffff", 9000, "Darius and Girenas Stadium"],
+      ["HEG", "Kaunas Blue", "KAUNAS BLUE", 34, "0055a4", "ffffff", 2000, "Nfa Stadium"],
+      ["SUD", "Marijampole", "MARIJAMPOLE", 34, "e30613", "ffffff", 6250, "Marijampole Football Arena"],
+      ["BAN", "Gargzdai", "GARGZDAI", 31, "0055a4", "ffffff", 2323, "Gargzdai Stadium"],
+      ["PAN", "Panevezys", "PANEVEZYS", 33, "ffd200", "111111", 4000, "Aukstaitija Stadium"],
+      ["DAI", "Alytus", "ALYTUS", 30, "0055a4", "ffffff", 3748, "Alytus Stadium"],
+      ["SIA", "Siauliai", "SIAULIAI", 31, "e30613", "ffffff", 3500, "Savivaldybe Stadium"],
+      ["DZI", "Telsiai", "TELSIAI", 29, "0055a4", "ffffff", 3000, "Telsiai Stadium"],
+      ["RIT", "Vilnius Blue", "VILNIUS BLUE", 29, "0055a4", "ffffff", 3000, "Vilnius Stadium"]
+    ]}
+  ]
+}

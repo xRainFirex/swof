@@ -1,0 +1,300 @@
+{
+ "code": "HAI",
+ "name": "HAITI",
+ "rank": 156,
+ "coeff": 0.0,
+ "conf": "CONCACAF",
+ "bg": true,
+ "flag": {
+  "t": "h",
+  "c": [
+   "0055a4",
+   "e30613"
+  ]
+ },
+ "cups": [
+  {
+   "id": "HAIC",
+   "name": "HAITI CUP",
+   "short": "HAITI CUP",
+   "venue": "Port-au-Prince Stadium",
+   "cap": 16200
+  }
+ ],
+ "leagues": [
+  {
+   "id": "HAI1",
+   "name": "HAITI DIVISION 1",
+   "short": "DIVISION 1",
+   "tier": 1,
+   "rounds": 2,
+   "down": 2,
+   "fin": {
+    "ticket": 9,
+    "tv": 248831,
+    "tv_spread": 0.2,
+    "run": [
+     3110,
+     0.4
+    ],
+    "prize": [
+     124415,
+     9953
+    ],
+    "wage": 0.3,
+    "value": 0.22,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "POR",
+     "Port-au-Prince Navy",
+     "PORT-A. NAVY",
+     58,
+     "14215c",
+     "ffd200",
+     16200,
+     "Port-au-Prince Stadium"
+    ],
+    [
+     "POK",
+     "Port-au-Prince Black",
+     "PORT-AU. BLA",
+     54,
+     "111111",
+     "ffd200",
+     18400,
+     "Port-au-Prince Ground"
+    ],
+    [
+     "CAP",
+     "Cap-Haitien Black",
+     "CAP-HAI. BLA",
+     53,
+     "111111",
+     "0055a4",
+     15900,
+     "Cap-Haitien Stadium"
+    ],
+    [
+     "POD",
+     "Port-au-Prince Red",
+     "PORT-AU. RED",
+     52,
+     "e30613",
+     "ffd200",
+     12600,
+     "Port-au-Prince Park"
+    ],
+    [
+     "CAY",
+     "Cap-Haitien Sky",
+     "CAP-HAI. SKY",
+     52,
+     "6cb4e8",
+     "ffffff",
+     12600,
+     "Cap-Haitien Park"
+    ],
+    [
+     "CAN",
+     "Cap-Haitien Maroon",
+     "CAP-HAI. MAR",
+     52,
+     "8b1a3c",
+     "008c45",
+     16600,
+     "Cap-Haitien Ground"
+    ],
+    [
+     "GON",
+     "Gonaives White",
+     "GONAIVES WHI",
+     48,
+     "ffffff",
+     "ffd200",
+     14100,
+     "Gonaives Stadium"
+    ],
+    [
+     "GOK",
+     "Gonaives Black",
+     "GONAIVES BLA",
+     47,
+     "111111",
+     "0055a4",
+     8800,
+     "Gonaives Park"
+    ],
+    [
+     "GOY",
+     "Gonaives Sky",
+     "GONAIVES SKY",
+     45,
+     "6cb4e8",
+     "ffffff",
+     11500,
+     "Gonaives Ground"
+    ],
+    [
+     "LEY",
+     "Les Cayes Sky",
+     "LES CAY. SKY",
+     45,
+     "6cb4e8",
+     "e30613",
+     7800,
+     "Les Cayes Park"
+    ],
+    [
+     "LES",
+     "Les Cayes Blue",
+     "LES CA. BLUE",
+     44,
+     "0055a4",
+     "111111",
+     8300,
+     "Les Cayes Stadium"
+    ],
+    [
+     "LEE",
+     "Les Cayes White",
+     "LES CAY. WHI",
+     43,
+     "ffffff",
+     "e30613",
+     11600,
+     "Les Cayes Ground"
+    ]
+   ]
+  },
+  {
+   "id": "HAI2",
+   "name": "HAITI DIVISION 2",
+   "short": "DIVISION 2",
+   "tier": 2,
+   "rounds": 3,
+   "up": 2,
+   "fin": {
+    "ticket": 9,
+    "tv": 62207,
+    "tv_spread": 0.2,
+    "run": [
+     829,
+     0.4
+    ],
+    "prize": [
+     31103,
+     2488
+    ],
+    "wage": 0.3,
+    "value": 0.22,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "SAI",
+     "Saint-Marc",
+     "SAINT-MARC",
+     43,
+     "111111",
+     "008c45",
+     6600,
+     "Saint-Marc Stadium"
+    ],
+    [
+     "PET",
+     "Petion-Ville",
+     "PETION-VILLE",
+     42,
+     "ffd200",
+     "111111",
+     8200,
+     "Petion-Ville Stadium"
+    ],
+    [
+     "JAC",
+     "Jacmel",
+     "JACMEL",
+     39,
+     "f58220",
+     "ffffff",
+     5800,
+     "Jacmel Stadium"
+    ],
+    [
+     "JER",
+     "Jeremie",
+     "JEREMIE",
+     38,
+     "e30613",
+     "111111",
+     8300,
+     "Jeremie Stadium"
+    ],
+    [
+     "HIN",
+     "Hinche",
+     "HINCHE",
+     35,
+     "ffffff",
+     "e30613",
+     7800,
+     "Hinche Stadium"
+    ],
+    [
+     "POX",
+     "Port-de-Paix",
+     "PORT-DE-PAIX",
+     34,
+     "6cb4e8",
+     "008c45",
+     5800,
+     "Port-de-Paix Stadium"
+    ],
+    [
+     "LEO",
+     "Leogane",
+     "LEOGANE",
+     33,
+     "111111",
+     "0055a4",
+     5500,
+     "Leogane Stadium"
+    ],
+    [
+     "MIR",
+     "Mirebalais",
+     "MIREBALAIS",
+     31,
+     "111111",
+     "0055a4",
+     4400,
+     "Mirebalais Stadium"
+    ],
+    [
+     "FOR",
+     "Fort-Liberte",
+     "FORT-LIBERTE",
+     29,
+     "6cb4e8",
+     "ffd200",
+     3000,
+     "Fort-Liberte Stadium"
+    ],
+    [
+     "CRO",
+     "Croix-des-Bouquets",
+     "CROIX-DES-B.",
+     27,
+     "ffd200",
+     "0055a4",
+     3700,
+     "Croix-des-Bouquets Stadium"
+    ]
+   ]
+  }
+ ]
+}

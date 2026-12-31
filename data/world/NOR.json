@@ -1,0 +1,47 @@
+{
+  "code": "NOR", "name": "NORWAY", "rank": 12, "coeff": 39.5,
+  "flag": {"t": "nordic", "c": ["ba0c2f", "ffffff", "00205b"]},
+  "cups": [{"id": "NORC", "name": "NORWEGIAN CUP", "short": "NORWEGIAN CUP", "venue": "Ullevaal Stadion", "cap": 28000}],
+  "leagues": [
+    {"id": "NOR1", "name": "NORWEGIAN DIVISION 1", "short": "DIVISION 1", "tier": 1, "down": 2,
+     "fin": {"ticket": 25, "tv": 3000000, "run": [12000, 0.45], "prize": [2000000, 150000], "wage": 0.35, "value": 0.5, "com": 0.9, "crowd": 0.8},
+     "clubs": [
+      ["BOD", "Bodo", "BODO", 72, "ffd200", "111111", 8270, "Aspmyra Stadion"],
+      ["VIK", "Stavanger", "STAVANGER", 62, "0055a4", "ffffff", 15900, "Jaattavagen"],
+      ["BRA", "Bergen", "BERGEN", 64, "e30613", "ffffff", 16750, "Bergen Stadium"],
+      ["TRO", "Tromso", "TROMSO", 58, "e30613", "ffffff", 6859, "Romssa Arena"],
+      ["RBK", "Trondheim", "TRONDHEIM", 64, "ffffff", "111111", 21405, "Lerkendal Stadion"],
+      ["MOL", "Molde", "MOLDE", 66, "0055a4", "ffffff", 11249, "Molde Stadium"],
+      ["FRE", "Fredrikstad", "FREDRIKSTAD", 57, "e30613", "ffffff", 12565, "Nye Fredrikstad Stadion"],
+      ["SAR", "Sarpsborg", "SARPSBORG", 56, "0055a4", "ffffff", 8022, "Sarpsborg Stadion"],
+      ["SAN", "Sandefjord", "SANDEFJORD", 55, "0055a4", "ffffff", 6582, "Sandefjord Arena"],
+      ["KFU", "Ekeberg", "EKEBERG", 52, "111111", "ffd200", 3000, "Ekeberg Arena"],
+      ["VAL", "Oslo", "OSLO", 58, "0055a4", "e30613", 16555, "Valle Hovin"],
+      ["HAM", "Hamar", "HAMAR", 53, "008c45", "ffffff", 7800, "Briskeby"],
+      ["KRI", "Kristiansund", "KRISTIANSUND", 53, "0055a4", "ffffff", 4444, "Kristiansund Stadion"],
+      ["SGO", "Drammen", "DRAMMEN", 55, "0055a4", "ffffff", 8935, "Marienlyst Stadion"],
+      ["BRY", "Bryne", "BRYNE", 50, "e30613", "ffffff", 4000, "Bryne Stadion"],
+      ["HAU", "Haugesund", "HAUGESUND", 53, "111111", "ffffff", 8754, "Haugesund Stadium"]
+    ]},
+    {"id": "NOR2", "name": "NORWEGIAN DIVISION 2", "short": "DIVISION 2", "tier": 2, "up": 2,
+     "fin": {"ticket": 12, "tv": 400000, "run": [2500, 0.5], "prize": [80000, 10000], "wage": 0.2, "value": 0.25, "com": 0.35, "crowd": 0.5},
+     "clubs": [
+      ["LSK", "Lillestrom", "LILLESTROM", 56, "ffd200", "111111", 11500, "Arasen Stadion"],
+      ["AAL", "Alesund", "ALESUND", 52, "f37021", "0055a4", 10778, "Alesund Stadium"],
+      ["STA", "Kristiansand", "KRISTIANSAND", 49, "ffd200", "111111", 14300, "Kristiansand Stadium"],
+      ["KON", "Kongsvinger", "KONGSVINGER", 45, "e30613", "ffffff", 5824, "Gjemselund Stadion"],
+      ["EGE", "Egersund", "EGERSUND", 42, "0055a4", "ffffff", 2000, "Idrettsparken"],
+      ["RAU", "Raufoss", "RAUFOSS", 43, "0055a4", "ffd200", 2000, "Raufoss Stadium"],
+      ["RAN", "Ranheim", "RANHEIM", 44, "ffffff", "e30613", 3000, "Ranheim Arena"],
+      ["LYN", "Bislett", "BISLETT", 45, "e30613", "ffffff", 2000, "Bislett Stadion"],
+      ["MOS", "Moss", "MOSS", 43, "ffd200", "111111", 5000, "Melloshallen"],
+      ["STB", "Baerum", "BAERUM", 48, "0055a4", "ffffff", 7000, "Nadderud Stadion"],
+      ["ODD", "Skien", "SKIEN", 50, "111111", "ffffff", 12590, "Skien Stadium"],
+      ["SOG", "Sogndal", "SOGNDAL", 45, "ffffff", "111111", 5402, "Fosshaugane Campus"],
+      ["HOD", "Ulsteinvik", "ULSTEINVIK", 42, "0055a4", "ffffff", 3000, "Hodd Arena"],
+      ["ASA", "Asane", "ASANE", 42, "0055a4", "ffffff", 2000, "Myrdal"],
+      ["SKE", "Torshov", "TORSHOV", 41, "e30613", "0055a4", 2000, "Nordre Aasen"],
+      ["MJO", "Mjondalen", "MJONDALEN", 44, "e30613", "ffffff", 4200, "Mjondalen Stadium"]
+    ]}
+  ]
+}

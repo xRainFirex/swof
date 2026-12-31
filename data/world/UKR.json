@@ -1,0 +1,27 @@
+{
+  "code": "UKR", "name": "UKRAINE", "rank": 21, "coeff": 29.6,
+  "flag": {"t": "h", "c": ["0057b7", "ffd700"]},
+  "cups": [{"id": "UKRC", "name": "UKRAINIAN CUP", "short": "UKRAINIAN CUP", "venue": "Olimpiyskiy Stadium", "cap": 70050}],
+  "leagues": [
+    {"id": "UKR1", "name": "UKRAINIAN DIVISION 1", "short": "DIVISION 1", "tier": 1,
+     "fin": {"ticket": 5, "tv": 1500000, "tv_spread": 0.8, "run": [6000, 0.45], "prize": [800000, 60000], "wage": 0.35, "value": 0.5, "com": 0.6, "crowd": 0.35},
+     "clubs": [
+      ["SHA", "Donetsk", "DONETSK", 70, "f37021", "111111", 32000, "Arena Lviv"],
+      ["DYN", "Kyiv", "KYIV", 68, "ffffff", "0055a4", 16873, "Valeriy Lobanovskyi Stadium"],
+      ["POL", "Zhytomyr", "ZHYTOMYR", 58, "ffd200", "008c45", 5928, "Tsentralnyi Stadion"],
+      ["KRY", "Kryvyi Rih", "KRYVYI RIH", 55, "e30613", "ffffff", 29782, "Metalurh Stadium"],
+      ["OLE", "Oleksandriya", "OLEKSANDRIYA", 55, "ffd200", "111111", 7000, "Nika Stadium"],
+      ["KAR", "Lviv Green", "LVIV GREEN", 54, "008c45", "ffffff", 28051, "Ukraina Stadium"],
+      ["ZOR", "Luhansk", "LUHANSK", 54, "111111", "ffffff", 12000, "Slavutych-Arena"],
+      ["RUK", "Lviv Yellow", "LVIV YELLOW", 52, "ffd200", "111111", 3742, "Arena Lviv"],
+      ["KOL", "Kovalivka", "KOVALIVKA", 50, "ffd200", "008c45", 5050, "Kolos Stadium"],
+      ["OBO", "Obolon", "OBOLON", 48, "0055a4", "ffffff", 5100, "Obolon Arena"],
+      ["LNZ", "Cherkasy", "CHERKASY", 49, "e30613", "ffffff", 10321, "Cherkasy Arena"],
+      ["VER", "Rivne", "RIVNE", 48, "008c45", "111111", 4500, "Avanhard Stadium"],
+      ["MET", "Kharkiv", "KHARKIV", 50, "ffd200", "0055a4", 40003, "Metalist Stadium"],
+      ["EPI", "Kamianets", "KAMIANETS", 46, "e30613", "ffffff", 3000, "Tsentralnyi Stadion"],
+      ["KUD", "Kudrivka", "KUDRIVKA", 44, "0055a4", "ffd200", 2000, "Yunist Stadium"],
+      ["PLT", "Poltava", "POLTAVA", 44, "0055a4", "ffd200", 24795, "Vorskla Stadium"]
+    ]}
+  ]
+}

@@ -1,0 +1,302 @@
+{
+ "code": "SDN",
+ "name": "SUDAN",
+ "rank": 178,
+ "coeff": 0.0,
+ "conf": "CAF",
+ "bg": true,
+ "flag": {
+  "t": "h",
+  "c": [
+   "e30613",
+   "ffffff",
+   "111111"
+  ],
+  "dot": "008c45"
+ },
+ "cups": [
+  {
+   "id": "SDNC",
+   "name": "SUDAN CUP",
+   "short": "SUDAN CUP",
+   "venue": "Khartoum Stadium",
+   "cap": 12800
+  }
+ ],
+ "leagues": [
+  {
+   "id": "SDN1",
+   "name": "SUDAN DIVISION 1",
+   "short": "DIVISION 1",
+   "tier": 1,
+   "rounds": 2,
+   "down": 2,
+   "fin": {
+    "ticket": 8,
+    "tv": 166698,
+    "tv_spread": 0.2,
+    "run": [
+     2083,
+     0.4
+    ],
+    "prize": [
+     83349,
+     6667
+    ],
+    "wage": 0.3,
+    "value": 0.21,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "KHA",
+     "Khartoum Maroon",
+     "KHARTOUM MAR",
+     48,
+     "8b1a3c",
+     "008c45",
+     12800,
+     "Khartoum Stadium"
+    ],
+    [
+     "KHE",
+     "Khartoum Orange",
+     "KHARTOUM ORA",
+     47,
+     "f58220",
+     "ffffff",
+     8900,
+     "Khartoum Ground"
+    ],
+    [
+     "KHW",
+     "Khartoum Yellow",
+     "KHARTOUM YEL",
+     46,
+     "ffd200",
+     "0055a4",
+     11800,
+     "Khartoum Park"
+    ],
+    [
+     "OMD",
+     "Omdurman Black",
+     "OMDURMAN BLA",
+     46,
+     "111111",
+     "e30613",
+     10600,
+     "Omdurman Stadium"
+    ],
+    [
+     "OMN",
+     "Omdurman Green",
+     "OMDURMAN GRE",
+     41,
+     "008c45",
+     "0055a4",
+     7400,
+     "Omdurman Park"
+    ],
+    [
+     "PON",
+     "Port Sudan Green",
+     "PORT SU. GRE",
+     41,
+     "008c45",
+     "ffd200",
+     7100,
+     "Port Sudan Park"
+    ],
+    [
+     "ODU",
+     "Omdurman Red",
+     "OMDURMAN RED",
+     40,
+     "e30613",
+     "111111",
+     9900,
+     "Omdurman Ground"
+    ],
+    [
+     "POR",
+     "Port Sudan Red",
+     "PORT SU. RED",
+     40,
+     "e30613",
+     "0055a4",
+     8500,
+     "Port Sudan Stadium"
+    ],
+    [
+     "POE",
+     "Port Sudan Blue",
+     "PORT S. BLUE",
+     40,
+     "0055a4",
+     "111111",
+     6700,
+     "Port Sudan Ground"
+    ],
+    [
+     "KAS",
+     "Kassala Green",
+     "KASSALA GRE",
+     37,
+     "008c45",
+     "0055a4",
+     5000,
+     "Kassala Stadium"
+    ],
+    [
+     "ELO",
+     "El Obeid",
+     "EL OBEID",
+     34,
+     "111111",
+     "ffffff",
+     7500,
+     "El Obeid Stadium"
+    ],
+    [
+     "KAK",
+     "Kassala Black",
+     "KASSALA BLA",
+     33,
+     "111111",
+     "ffffff",
+     5500,
+     "Kassala Park"
+    ]
+   ]
+  },
+  {
+   "id": "SDN2",
+   "name": "SUDAN DIVISION 2",
+   "short": "DIVISION 2",
+   "tier": 2,
+   "rounds": 3,
+   "up": 2,
+   "fin": {
+    "ticket": 8,
+    "tv": 41674,
+    "tv_spread": 0.2,
+    "run": [
+     555,
+     0.4
+    ],
+    "prize": [
+     20837,
+     1666
+    ],
+    "wage": 0.3,
+    "value": 0.21,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "KAY",
+     "Kassala Sky",
+     "KASSALA SKY",
+     32,
+     "6cb4e8",
+     "111111",
+     4900,
+     "Kassala Ground"
+    ],
+    [
+     "KOS",
+     "Kosti",
+     "KOSTI",
+     32,
+     "111111",
+     "ffffff",
+     4400,
+     "Kosti Stadium"
+    ],
+    [
+     "WAD",
+     "Wad Madani",
+     "WAD MADANI",
+     30,
+     "ffffff",
+     "111111",
+     5600,
+     "Wad Madani Stadium"
+    ],
+    [
+     "ATB",
+     "Atbara",
+     "ATBARA",
+     30,
+     "0055a4",
+     "ffd200",
+     5500,
+     "Atbara Stadium"
+    ],
+    [
+     "GED",
+     "Gedaref",
+     "GEDAREF",
+     25,
+     "0055a4",
+     "ffd200",
+     2900,
+     "Gedaref Stadium"
+    ],
+    [
+     "NYA",
+     "Nyala",
+     "NYALA",
+     24,
+     "ffd200",
+     "111111",
+     3200,
+     "Nyala Stadium"
+    ],
+    [
+     "ELF",
+     "El Fasher",
+     "EL FASHER",
+     24,
+     "8b1a3c",
+     "008c45",
+     2200,
+     "El Fasher Stadium"
+    ],
+    [
+     "DON",
+     "Dongola",
+     "DONGOLA",
+     22,
+     "f58220",
+     "008c45",
+     2100,
+     "Dongola Stadium"
+    ],
+    [
+     "ALF",
+     "Al Fula",
+     "AL FULA",
+     22,
+     "ffd200",
+     "008c45",
+     2200,
+     "Al Fula Stadium"
+    ],
+    [
+     "SEN",
+     "Sennar",
+     "SENNAR",
+     20,
+     "ffffff",
+     "0055a4",
+     2200,
+     "Sennar Stadium"
+    ]
+   ]
+  }
+ ]
+}

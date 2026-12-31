@@ -1,0 +1,23 @@
+{
+  "code": "WAL", "name": "WALES", "rank": 50, "coeff": 7.0,
+  "flag": {"t": "h", "c": ["ffffff", "00ab39"], "dot": "d30731"},
+  "cups": [{"id": "WALC", "name": "WELSH CUP", "short": "WELSH CUP", "venue": "Rodney Parade", "cap": 7850}],
+  "leagues": [
+    {"id": "WAL1", "name": "WELSH DIVISION 1", "short": "DIVISION 1", "tier": 1, "split": {"groups": [[1, 6], [7, 12]], "rounds": [2, 2]},
+     "fin": {"ticket": 7, "tv": 80000, "tv_spread": 0.2, "run": [800, 0.5], "prize": [80000, 5000], "wage": 0.12, "value": 0.15, "com": 0.2, "crowd": 0.25},
+     "clubs": [
+      ["TNS", "Oswestry", "OSWESTRY", 36, "008c45", "ffffff", 2000, "Park Hall"],
+      ["CQN", "Connah's Quay", "CONNAH'S QY", 30, "e30613", "ffffff", 1500, "Deeside Stadium"],
+      ["PEN", "Bridgend", "BRIDGEND", 28, "e30613", "111111", 1500, "Bryntirion Park"],
+      ["CAE", "Caernarfon", "CAERNARFON", 28, "ffd200", "008c45", 3000, "The Oval"],
+      ["BAL", "Bala", "BALA", 27, "e30613", "ffffff", 3000, "Maes Tegid"],
+      ["CMU", "Cyncoed", "CYNCOED", 26, "0055a4", "ffffff", 1620, "Cyncoed Campus"],
+      ["HAV", "Haverfordwest", "HAVERFORDWST", 27, "0055a4", "ffffff", 2100, "Bridge Meadow"],
+      ["BAR", "Barry", "BARRY", 27, "e30613", "ffffff", 2000, "Jenner Park"],
+      ["COL", "Colwyn Bay", "COLWYN BAY", 26, "0055a4", "ffd200", 2500, "Llanelian Road"],
+      ["FLI", "Flint", "FLINT", 25, "111111", "ffffff", 3000, "Cae-y-Castell"],
+      ["BRI", "Briton Ferry", "BRITON FERRY", 23, "e30613", "ffffff", 1000, "Old Road"],
+      ["LLA", "Llanelli", "LLANELLI", 24, "e30613", "ffffff", 3700, "Stebonheath Park"]
+    ]}
+  ]
+}

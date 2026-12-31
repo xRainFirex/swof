@@ -1,0 +1,364 @@
+{
+ "code": "UGA",
+ "name": "UGANDA",
+ "rank": 168,
+ "coeff": 0.0,
+ "conf": "CAF",
+ "bg": true,
+ "flag": {
+  "t": "h",
+  "c": [
+   "111111",
+   "ffd200",
+   "e30613",
+   "111111",
+   "ffd200",
+   "e30613"
+  ]
+ },
+ "cups": [
+  {
+   "id": "UGAC",
+   "name": "UGANDA CUP",
+   "short": "UGANDA CUP",
+   "venue": "Kampala Stadium",
+   "cap": 23900
+  }
+ ],
+ "leagues": [
+  {
+   "id": "UGA1",
+   "name": "UGANDA DIVISION 1",
+   "short": "DIVISION 1",
+   "tier": 1,
+   "rounds": 2,
+   "down": 2,
+   "fin": {
+    "ticket": 9,
+    "tv": 219005,
+    "tv_spread": 0.2,
+    "run": [
+     2737,
+     0.4
+    ],
+    "prize": [
+     109502,
+     8760
+    ],
+    "wage": 0.3,
+    "value": 0.22,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "KAM",
+     "Kampala Orange",
+     "KAMPALA ORA",
+     53,
+     "f58220",
+     "0055a4",
+     23900,
+     "Kampala Stadium"
+    ],
+    [
+     "KMP",
+     "Kampala Blue",
+     "KAMPALA BLUE",
+     50,
+     "0055a4",
+     "008c45",
+     23800,
+     "Kampala Arena"
+    ],
+    [
+     "KAY",
+     "Kampala Navy",
+     "KAMPALA NAVY",
+     49,
+     "14215c",
+     "ffd200",
+     26200,
+     "Kampala Park"
+    ],
+    [
+     "KAE",
+     "Kampala White",
+     "KAMPALA WHI",
+     49,
+     "ffffff",
+     "ffd200",
+     19300,
+     "Kampala Ground"
+    ],
+    [
+     "ENN",
+     "Entebbe Maroon",
+     "ENTEBBE MAR",
+     48,
+     "8b1a3c",
+     "ffd200",
+     20100,
+     "Entebbe Park"
+    ],
+    [
+     "ENT",
+     "Entebbe Blue",
+     "ENTEBBE BLUE",
+     47,
+     "0055a4",
+     "ffffff",
+     19100,
+     "Entebbe Stadium"
+    ],
+    [
+     "ENY",
+     "Entebbe Sky",
+     "ENTEBBE SKY",
+     47,
+     "6cb4e8",
+     "008c45",
+     21900,
+     "Entebbe Ground"
+    ],
+    [
+     "ETE",
+     "Entebbe Navy",
+     "ENTEBBE NAVY",
+     47,
+     "14215c",
+     "ffffff",
+     21500,
+     "Entebbe Arena"
+    ],
+    [
+     "JIN",
+     "Jinja Navy",
+     "JINJA NAVY",
+     46,
+     "14215c",
+     "0055a4",
+     18500,
+     "Jinja Stadium"
+    ],
+    [
+     "JNJ",
+     "Jinja Maroon",
+     "JINJA MAR",
+     44,
+     "8b1a3c",
+     "ffd200",
+     20400,
+     "Jinja Park"
+    ],
+    [
+     "JIE",
+     "Jinja White",
+     "JINJA WHI",
+     43,
+     "ffffff",
+     "0055a4",
+     17000,
+     "Jinja Ground"
+    ],
+    [
+     "JID",
+     "Jinja Red",
+     "JINJA RED",
+     43,
+     "e30613",
+     "0055a4",
+     16700,
+     "Jinja Arena"
+    ],
+    [
+     "GUE",
+     "Gulu Orange",
+     "GULU ORA",
+     43,
+     "f58220",
+     "008c45",
+     17900,
+     "Gulu Park"
+    ],
+    [
+     "GUL",
+     "Gulu Sky",
+     "GULU SKY",
+     42,
+     "6cb4e8",
+     "008c45",
+     13600,
+     "Gulu Stadium"
+    ]
+   ]
+  },
+  {
+   "id": "UGA2",
+   "name": "UGANDA DIVISION 2",
+   "short": "DIVISION 2",
+   "tier": 2,
+   "rounds": 2,
+   "up": 2,
+   "fin": {
+    "ticket": 9,
+    "tv": 54751,
+    "tv_spread": 0.2,
+    "run": [
+     730,
+     0.4
+    ],
+    "prize": [
+     27375,
+     2190
+    ],
+    "wage": 0.3,
+    "value": 0.22,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "GLU",
+     "Gulu White",
+     "GULU WHI",
+     41,
+     "ffffff",
+     "111111",
+     11600,
+     "Gulu Ground"
+    ],
+    [
+     "GUK",
+     "Gulu Black",
+     "GULU BLA",
+     41,
+     "111111",
+     "0055a4",
+     13000,
+     "Gulu Arena"
+    ],
+    [
+     "MBA",
+     "Mbarara",
+     "MBARARA",
+     39,
+     "e30613",
+     "0055a4",
+     16800,
+     "Mbarara Stadium"
+    ],
+    [
+     "MBE",
+     "Mbale",
+     "MBALE",
+     37,
+     "ffffff",
+     "e30613",
+     15300,
+     "Mbale Stadium"
+    ],
+    [
+     "LIR",
+     "Lira",
+     "LIRA",
+     34,
+     "8b1a3c",
+     "111111",
+     12400,
+     "Lira Stadium"
+    ],
+    [
+     "MAS",
+     "Masaka",
+     "MASAKA",
+     34,
+     "6cb4e8",
+     "ffffff",
+     9200,
+     "Masaka Stadium"
+    ],
+    [
+     "HOI",
+     "Hoima",
+     "HOIMA",
+     34,
+     "e30613",
+     "008c45",
+     9400,
+     "Hoima Stadium"
+    ],
+    [
+     "ARU",
+     "Arua",
+     "ARUA",
+     32,
+     "8b1a3c",
+     "e30613",
+     10900,
+     "Arua Stadium"
+    ],
+    [
+     "KAS",
+     "Kasese",
+     "KASESE",
+     30,
+     "6cb4e8",
+     "0055a4",
+     9800,
+     "Kasese Stadium"
+    ],
+    [
+     "SOR",
+     "Soroti",
+     "SOROTI",
+     30,
+     "ffd200",
+     "008c45",
+     6900,
+     "Soroti Stadium"
+    ],
+    [
+     "FOR",
+     "Fort Portal",
+     "FORT PORTAL",
+     29,
+     "14215c",
+     "0055a4",
+     5800,
+     "Fort Portal Stadium"
+    ],
+    [
+     "TOR",
+     "Tororo",
+     "TORORO",
+     29,
+     "ffffff",
+     "e30613",
+     6800,
+     "Tororo Stadium"
+    ],
+    [
+     "WAK",
+     "Wakiso",
+     "WAKISO",
+     29,
+     "0055a4",
+     "e30613",
+     7200,
+     "Wakiso Stadium"
+    ],
+    [
+     "MUK",
+     "Mukono",
+     "MUKONO",
+     26,
+     "111111",
+     "0055a4",
+     5500,
+     "Mukono Stadium"
+    ]
+   ]
+  }
+ ]
+}

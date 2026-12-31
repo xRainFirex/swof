@@ -1,0 +1,304 @@
+{
+ "code": "CUB",
+ "name": "CUBA",
+ "rank": 183,
+ "coeff": 0.0,
+ "conf": "CONCACAF",
+ "bg": true,
+ "flag": {
+  "t": "h",
+  "c": [
+   "0055a4",
+   "ffffff",
+   "0055a4",
+   "ffffff",
+   "0055a4"
+  ],
+  "dot": "e30613"
+ },
+ "cups": [
+  {
+   "id": "CUBC",
+   "name": "CUBA CUP",
+   "short": "CUBA CUP",
+   "venue": "Havana Park",
+   "cap": 11000
+  }
+ ],
+ "leagues": [
+  {
+   "id": "CUB1",
+   "name": "CUBA DIVISION 1",
+   "short": "DIVISION 1",
+   "tier": 1,
+   "rounds": 2,
+   "down": 2,
+   "fin": {
+    "ticket": 8,
+    "tv": 144000,
+    "tv_spread": 0.2,
+    "run": [
+     1800,
+     0.4
+    ],
+    "prize": [
+     72000,
+     5760
+    ],
+    "wage": 0.3,
+    "value": 0.21,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "HAY",
+     "Havana Navy",
+     "HAVANA NAVY",
+     46,
+     "14215c",
+     "0055a4",
+     11000,
+     "Havana Park"
+    ],
+    [
+     "HAV",
+     "Havana Yellow",
+     "HAVANA YEL",
+     45,
+     "ffd200",
+     "0055a4",
+     12600,
+     "Havana Stadium"
+    ],
+    [
+     "SAN",
+     "Santiago de Cuba Black",
+     "SANTIAG. BLA",
+     42,
+     "111111",
+     "ffffff",
+     7400,
+     "Santiago de Cuba Stadium"
+    ],
+    [
+     "SAD",
+     "Santiago de Cuba Red",
+     "SANTIAG. RED",
+     42,
+     "e30613",
+     "111111",
+     8500,
+     "Santiago de Cuba Park"
+    ],
+    [
+     "SNT",
+     "Santiago de Cuba Maroon",
+     "SANTIAG. MAR",
+     41,
+     "8b1a3c",
+     "ffd200",
+     7100,
+     "Santiago de Cuba Ground"
+    ],
+    [
+     "HAE",
+     "Havana Blue",
+     "HAVANA BLUE",
+     40,
+     "0055a4",
+     "ffd200",
+     7000,
+     "Havana Ground"
+    ],
+    [
+     "CAM",
+     "Camaguey Orange",
+     "CAMAGUEY ORA",
+     39,
+     "f58220",
+     "008c45",
+     6800,
+     "Camaguey Stadium"
+    ],
+    [
+     "CAK",
+     "Camaguey Black",
+     "CAMAGUEY BLA",
+     39,
+     "111111",
+     "0055a4",
+     6200,
+     "Camaguey Park"
+    ],
+    [
+     "HOL",
+     "Holguin Green",
+     "HOLGUIN GRE",
+     37,
+     "008c45",
+     "ffd200",
+     7200,
+     "Holguin Stadium"
+    ],
+    [
+     "CAN",
+     "Camaguey Maroon",
+     "CAMAGUEY MAR",
+     36,
+     "8b1a3c",
+     "e30613",
+     6100,
+     "Camaguey Ground"
+    ],
+    [
+     "HOK",
+     "Holguin Black",
+     "HOLGUIN BLA",
+     35,
+     "111111",
+     "008c45",
+     6700,
+     "Holguin Park"
+    ],
+    [
+     "SAA",
+     "Santa Clara",
+     "SANTA CLARA",
+     32,
+     "6cb4e8",
+     "0055a4",
+     5800,
+     "Santa Clara Stadium"
+    ]
+   ]
+  },
+  {
+   "id": "CUB2",
+   "name": "CUBA DIVISION 2",
+   "short": "DIVISION 2",
+   "tier": 2,
+   "rounds": 3,
+   "up": 2,
+   "fin": {
+    "ticket": 8,
+    "tv": 36000,
+    "tv_spread": 0.2,
+    "run": [
+     480,
+     0.4
+    ],
+    "prize": [
+     18000,
+     1440
+    ],
+    "wage": 0.3,
+    "value": 0.21,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "HON",
+     "Holguin Maroon",
+     "HOLGUIN MAR",
+     29,
+     "8b1a3c",
+     "008c45",
+     3500,
+     "Holguin Ground"
+    ],
+    [
+     "GUA",
+     "Guantanamo",
+     "GUANTANAMO",
+     28,
+     "6cb4e8",
+     "ffffff",
+     4400,
+     "Guantanamo Stadium"
+    ],
+    [
+     "LAS",
+     "Las Tunas",
+     "LAS TUNAS",
+     28,
+     "8b1a3c",
+     "008c45",
+     3000,
+     "Las Tunas Stadium"
+    ],
+    [
+     "BAY",
+     "Bayamo",
+     "BAYAMO",
+     27,
+     "111111",
+     "0055a4",
+     4200,
+     "Bayamo Stadium"
+    ],
+    [
+     "CIE",
+     "Cienfuegos",
+     "CIENFUEGOS",
+     26,
+     "e30613",
+     "ffffff",
+     2900,
+     "Cienfuegos Stadium"
+    ],
+    [
+     "PIN",
+     "Pinar del Rio",
+     "PINAR DEL R.",
+     24,
+     "ffd200",
+     "ffffff",
+     3300,
+     "Pinar del Rio Stadium"
+    ],
+    [
+     "CIA",
+     "Ciego de Avila",
+     "CIEGO DE AV.",
+     21,
+     "6cb4e8",
+     "e30613",
+     2100,
+     "Ciego de Avila Stadium"
+    ],
+    [
+     "MAT",
+     "Matanzas",
+     "MATANZAS",
+     20,
+     "008c45",
+     "111111",
+     1500,
+     "Matanzas Stadium"
+    ],
+    [
+     "SAS",
+     "Sancti Spiritus",
+     "SANCTI SPIR.",
+     18,
+     "008c45",
+     "ffffff",
+     1800,
+     "Sancti Spiritus Stadium"
+    ],
+    [
+     "ART",
+     "Artemisa",
+     "ARTEMISA",
+     18,
+     "008c45",
+     "111111",
+     2000,
+     "Artemisa Stadium"
+    ]
+   ]
+  }
+ ]
+}

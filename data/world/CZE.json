@@ -1,0 +1,47 @@
+{
+  "code": "CZE", "name": "CZECHIA", "rank": 10, "coeff": 43.0,
+  "flag": {"t": "h", "c": ["ffffff", "d7141a"], "tri": "11457e"},
+  "cups": [{"id": "CZEC", "name": "CZECH CUP", "short": "CZECH CUP", "venue": "Letna", "cap": 18944}],
+  "leagues": [
+    {"id": "CZE1", "name": "CZECH DIVISION 1", "short": "DIVISION 1", "tier": 1, "split": {"groups": [[1, 6], [7, 10], [11, 16]], "rounds": [2, 2, 1]}, "down": 2,
+     "fin": {"ticket": 12, "tv": 2000000, "tv_spread": 0.4, "run": [10000, 0.45], "prize": [1500000, 100000], "wage": 0.4, "value": 0.55, "com": 0.8, "crowd": 0.7},
+     "clubs": [
+      ["SLA", "Prague Red", "PRAGUE RED", 74, "e20613", "ffffff", 19370, "Eden Arena"],
+      ["SPA", "Prague Claret", "PRAGUE CLARE", 73, "8b1a3c", "ffffff", 18944, "Letna"],
+      ["PLZ", "Plzen", "PLZEN", 70, "e20613", "0055a4", 11700, "Struncovy Sady"],
+      ["BAN", "Ostrava", "OSTRAVA", 63, "0055a4", "ffffff", 15123, "Mestsky stadion Ostrava"],
+      ["JAB", "Jablonec", "JABLONEC", 58, "008c45", "111111", 6280, "Strelnice"],
+      ["HRK", "Hradec Kralove", "HRADEC KRAL.", 57, "ffd200", "111111", 9300, "Malsovicka arena"],
+      ["SIG", "Olomouc", "OLOMOUC", 58, "0055a4", "ffffff", 12474, "Andruv stadion"],
+      ["LIB", "Liberec", "LIBEREC", 58, "0055a4", "ffffff", 9900, "Stadion u Nisy"],
+      ["MBL", "Mlada Boleslav", "MLADA BOLES.", 57, "0055a4", "ffffff", 5000, "Mlada Boleslav Stadium"],
+      ["TEP", "Teplice", "TEPLICE", 55, "ffd200", "0055a4", 18221, "Na Stinadlech"],
+      ["BOH", "Vrsovice", "VRSOVICE", 55, "008c45", "ffffff", 6300, "Dolicek"],
+      ["KAR", "Karvina", "KARVINA", 54, "008c45", "ffffff", 4833, "Mestsky stadion Karvina"],
+      ["PAR", "Pardubice", "PARDUBICE", 53, "e20613", "ffffff", 4600, "Pardubice Stadium"],
+      ["SLO", "Uherske Hradiste", "UH. HRADISTE", 55, "0055a4", "ffffff", 8121, "Mestsky fotbalovy stadion Miroslava Valenty"],
+      ["ZLN", "Zlin", "ZLIN", 53, "ffd200", "111111", 5898, "Letna Zlin"],
+      ["DUK", "Dejvice", "DEJVICE", 52, "ffd200", "8b1a3c", 8150, "Stadion Juliska"]
+    ]},
+    {"id": "CZE2", "name": "CZECH DIVISION 2", "short": "DIVISION 2", "tier": 2, "up": 2,
+     "fin": {"ticket": 6, "tv": 200000, "run": [2000, 0.5], "prize": [60000, 5000], "wage": 0.2, "value": 0.25, "com": 0.3, "crowd": 0.4},
+     "clubs": [
+      ["CBU", "Ceske Budejovice", "C.BUDEJOVICE", 48, "0055a4", "ffffff", 6681, "Stadion Strelecky ostrov"],
+      ["PRI", "Pribram", "PRIBRAM", 44, "0055a4", "ffffff", 9100, "Na Litavce"],
+      ["VYS", "Vyskov", "VYSKOV", 42, "ffffff", "0055a4", 3000, "Stadion Vyskov"],
+      ["TAB", "Tabor", "TABOR", 42, "0055a4", "ffffff", 3000, "Mestsky stadion Sezimovo Usti"],
+      ["JIH", "Jihlava", "JIHLAVA", 44, "ffd200", "0055a4", 4500, "Stadion v Jiraskove ulici"],
+      ["PRO", "Prostejov", "PROSTEJOV", 41, "0055a4", "ffffff", 3000, "Stadion Prostejov"],
+      ["CHR", "Chrudim", "CHRUDIM", 40, "0055a4", "ffffff", 2000, "Stadion U Stare plovarny"],
+      ["OPA", "Opava", "OPAVA", 45, "ffd200", "111111", 7758, "Mestsky stadion Opava"],
+      ["LIS", "Lisen", "LISEN", 40, "e20613", "ffffff", 2000, "Stadion Pod Horkou"],
+      ["ZBR", "Brno", "BRNO", 48, "e20613", "ffffff", 12550, "Mestsky fotbalovy stadion Srbska"],
+      ["SPB", "Prague Claret B", "PRAGUE CL. B", 42, "8b1a3c", "ffffff", 2000, "Stadion Strahov"],
+      ["SLB", "Prague Red B", "PRAGUE RED B", 42, "e20613", "ffffff", 2000, "Stadion Horni Pocernice"],
+      ["UST", "Usti nad Labem", "USTI N.LABEM", 42, "0055a4", "ffffff", 3000, "Mestsky stadion Usti nad Labem"],
+      ["KRO", "Kromeriz", "KROMERIZ", 38, "ffd200", "008c45", 2000, "Stadion Kromeriz"],
+      ["ART", "Brno Violet", "BRNO VIOLET", 40, "5c2d91", "ffffff", 2000, "Stadion Srbska"],
+      ["VLA", "Varnsdorf", "VARNSDORF", 39, "ffd200", "111111", 5000, "Mestsky stadion Kotlina"]
+    ]}
+  ]
+}

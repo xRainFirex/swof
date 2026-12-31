@@ -1,0 +1,362 @@
+{
+ "code": "SEN",
+ "name": "SENEGAL",
+ "rank": 130,
+ "coeff": 0.0,
+ "conf": "CAF",
+ "bg": true,
+ "flag": {
+  "t": "v",
+  "c": [
+   "008c45",
+   "ffd200",
+   "e30613"
+  ],
+  "dot": "008c45"
+ },
+ "cups": [
+  {
+   "id": "SENC",
+   "name": "SENEGAL CUP",
+   "short": "SENEGAL CUP",
+   "venue": "Dakar Park",
+   "cap": 34600
+  }
+ ],
+ "leagues": [
+  {
+   "id": "SEN1",
+   "name": "SENEGAL DIVISION 1",
+   "short": "DIVISION 1",
+   "tier": 1,
+   "rounds": 2,
+   "down": 2,
+   "fin": {
+    "ticket": 11,
+    "tv": 439002,
+    "tv_spread": 0.2,
+    "run": [
+     5487,
+     0.4
+    ],
+    "prize": [
+     219501,
+     17560
+    ],
+    "wage": 0.3,
+    "value": 0.24,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "DAY",
+     "Dakar Navy",
+     "DAKAR NAVY",
+     70,
+     "14215c",
+     "ffffff",
+     34600,
+     "Dakar Park"
+    ],
+    [
+     "DAK",
+     "Dakar Green",
+     "DAKAR GRE",
+     69,
+     "008c45",
+     "0055a4",
+     32400,
+     "Dakar Stadium"
+    ],
+    [
+     "THI",
+     "Thies Yellow",
+     "THIES YEL",
+     65,
+     "ffd200",
+     "008c45",
+     27700,
+     "Thies Stadium"
+    ],
+    [
+     "THY",
+     "Thies Sky",
+     "THIES SKY",
+     65,
+     "6cb4e8",
+     "0055a4",
+     44300,
+     "Thies Park"
+    ],
+    [
+     "DKA",
+     "Dakar Black",
+     "DAKAR BLA",
+     64,
+     "111111",
+     "0055a4",
+     39500,
+     "Dakar Ground"
+    ],
+    [
+     "DAW",
+     "Dakar Yellow",
+     "DAKAR YEL",
+     64,
+     "ffd200",
+     "008c45",
+     33800,
+     "Dakar Arena"
+    ],
+    [
+     "THN",
+     "Thies Green",
+     "THIES GRE",
+     63,
+     "008c45",
+     "111111",
+     26200,
+     "Thies Arena"
+    ],
+    [
+     "THD",
+     "Thies Red",
+     "THIES RED",
+     61,
+     "e30613",
+     "0055a4",
+     36800,
+     "Thies Ground"
+    ],
+    [
+     "SAK",
+     "Saint-Louis Black",
+     "SAINT-L. BLA",
+     60,
+     "111111",
+     "0055a4",
+     31600,
+     "Saint-Louis Ground"
+    ],
+    [
+     "KAO",
+     "Kaolack Green",
+     "KAOLACK GRE",
+     60,
+     "008c45",
+     "e30613",
+     31700,
+     "Kaolack Stadium"
+    ],
+    [
+     "SAI",
+     "Saint-Louis Navy",
+     "SAINT. NAVY",
+     59,
+     "14215c",
+     "ffffff",
+     24800,
+     "Saint-Louis Stadium"
+    ],
+    [
+     "SAN",
+     "Saint-Louis Maroon",
+     "SAINT-L. MAR",
+     59,
+     "8b1a3c",
+     "0055a4",
+     39700,
+     "Saint-Louis Arena"
+    ],
+    [
+     "SAD",
+     "Saint-Louis Red",
+     "SAINT-L. RED",
+     58,
+     "e30613",
+     "0055a4",
+     22500,
+     "Saint-Louis Park"
+    ],
+    [
+     "ZIG",
+     "Ziguinchor",
+     "ZIGUINCHOR",
+     56,
+     "6cb4e8",
+     "ffffff",
+     22400,
+     "Ziguinchor Stadium"
+    ]
+   ]
+  },
+  {
+   "id": "SEN2",
+   "name": "SENEGAL DIVISION 2",
+   "short": "DIVISION 2",
+   "tier": 2,
+   "rounds": 2,
+   "up": 2,
+   "fin": {
+    "ticket": 11,
+    "tv": 109750,
+    "tv_spread": 0.2,
+    "run": [
+     1463,
+     0.4
+    ],
+    "prize": [
+     54875,
+     4390
+    ],
+    "wage": 0.3,
+    "value": 0.24,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "KAD",
+     "Kaolack Red",
+     "KAOLACK RED",
+     55,
+     "e30613",
+     "0055a4",
+     27000,
+     "Kaolack Park"
+    ],
+    [
+     "KAY",
+     "Kaolack Navy",
+     "KAOLACK NAVY",
+     55,
+     "14215c",
+     "ffd200",
+     22200,
+     "Kaolack Arena"
+    ],
+    [
+     "KAW",
+     "Kaolack Yellow",
+     "KAOLACK YEL",
+     54,
+     "ffd200",
+     "ffffff",
+     29100,
+     "Kaolack Ground"
+    ],
+    [
+     "DIO",
+     "Diourbel",
+     "DIOURBEL",
+     52,
+     "6cb4e8",
+     "111111",
+     24200,
+     "Diourbel Stadium"
+    ],
+    [
+     "TOU",
+     "Touba",
+     "TOUBA",
+     51,
+     "ffd200",
+     "0055a4",
+     29600,
+     "Touba Stadium"
+    ],
+    [
+     "LOU",
+     "Louga",
+     "LOUGA",
+     50,
+     "111111",
+     "0055a4",
+     18600,
+     "Louga Stadium"
+    ],
+    [
+     "MBO",
+     "Mbour",
+     "MBOUR",
+     49,
+     "008c45",
+     "ffffff",
+     23000,
+     "Mbour Stadium"
+    ],
+    [
+     "RUF",
+     "Rufisque",
+     "RUFISQUE",
+     48,
+     "111111",
+     "ffd200",
+     19900,
+     "Rufisque Stadium"
+    ],
+    [
+     "KOL",
+     "Kolda",
+     "KOLDA",
+     47,
+     "0055a4",
+     "ffd200",
+     16000,
+     "Kolda Stadium"
+    ],
+    [
+     "TAM",
+     "Tambacounda",
+     "TAMBACOUNDA",
+     46,
+     "8b1a3c",
+     "111111",
+     15600,
+     "Tambacounda Stadium"
+    ],
+    [
+     "GUE",
+     "Guediawaye",
+     "GUEDIAWAYE",
+     46,
+     "e30613",
+     "ffd200",
+     24600,
+     "Guediawaye Stadium"
+    ],
+    [
+     "PIK",
+     "Pikine",
+     "PIKINE",
+     45,
+     "ffd200",
+     "008c45",
+     22400,
+     "Pikine Stadium"
+    ],
+    [
+     "MAT",
+     "Matam",
+     "MATAM",
+     45,
+     "008c45",
+     "ffffff",
+     14300,
+     "Matam Stadium"
+    ],
+    [
+     "KAF",
+     "Kaffrine",
+     "KAFFRINE",
+     42,
+     "6cb4e8",
+     "008c45",
+     12100,
+     "Kaffrine Stadium"
+    ]
+   ]
+  }
+ ]
+}

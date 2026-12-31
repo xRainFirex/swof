@@ -1,0 +1,301 @@
+{
+ "code": "PAN",
+ "name": "PANAMA",
+ "rank": 120,
+ "coeff": 0.0,
+ "conf": "CONCACAF",
+ "bg": true,
+ "flag": {
+  "t": "v",
+  "c": [
+   "ffffff",
+   "e30613"
+  ],
+  "dot": "0055a4"
+ },
+ "cups": [
+  {
+   "id": "PANC",
+   "name": "PANAMA CUP",
+   "short": "PANAMA CUP",
+   "venue": "Panama City Ground",
+   "cap": 29800
+  }
+ ],
+ "leagues": [
+  {
+   "id": "PAN1",
+   "name": "PANAMA DIVISION 1",
+   "short": "DIVISION 1",
+   "tier": 1,
+   "rounds": 2,
+   "down": 2,
+   "fin": {
+    "ticket": 12,
+    "tv": 486000,
+    "tv_spread": 0.2,
+    "run": [
+     6075,
+     0.4
+    ],
+    "prize": [
+     243000,
+     19440
+    ],
+    "wage": 0.3,
+    "value": 0.24,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "PNA",
+     "Panama City Orange",
+     "PANAMA. ORA",
+     71,
+     "f58220",
+     "111111",
+     29800,
+     "Panama City Ground"
+    ],
+    [
+     "PAN",
+     "Panama City Red",
+     "PANAMA. RED",
+     70,
+     "e30613",
+     "ffd200",
+     21200,
+     "Panama City Stadium"
+    ],
+    [
+     "PAE",
+     "Panama City White",
+     "PANAMA. WHI",
+     68,
+     "ffffff",
+     "008c45",
+     26200,
+     "Panama City Park"
+    ],
+    [
+     "COL",
+     "Colon Maroon",
+     "COLON MAR",
+     67,
+     "8b1a3c",
+     "0055a4",
+     23400,
+     "Colon Stadium"
+    ],
+    [
+     "COY",
+     "Colon Navy",
+     "COLON NAVY",
+     67,
+     "14215c",
+     "0055a4",
+     20800,
+     "Colon Park"
+    ],
+    [
+     "COW",
+     "Colon Yellow",
+     "COLON YEL",
+     66,
+     "ffd200",
+     "008c45",
+     15700,
+     "Colon Ground"
+    ],
+    [
+     "DAV",
+     "David White",
+     "DAVID WHI",
+     66,
+     "ffffff",
+     "e30613",
+     18300,
+     "David Stadium"
+    ],
+    [
+     "DAD",
+     "David Red",
+     "DAVID RED",
+     64,
+     "e30613",
+     "111111",
+     23600,
+     "David Ground"
+    ],
+    [
+     "DAY",
+     "David Sky",
+     "DAVID SKY",
+     63,
+     "6cb4e8",
+     "008c45",
+     16200,
+     "David Park"
+    ],
+    [
+     "LAD",
+     "La Chorrera Red",
+     "LA CHOR. RED",
+     61,
+     "e30613",
+     "008c45",
+     21700,
+     "La Chorrera Park"
+    ],
+    [
+     "LAC",
+     "La Chorrera Maroon",
+     "LA CHOR. MAR",
+     60,
+     "8b1a3c",
+     "ffffff",
+     18900,
+     "La Chorrera Stadium"
+    ],
+    [
+     "SAN",
+     "Santiago",
+     "SANTIAGO",
+     57,
+     "ffffff",
+     "111111",
+     13400,
+     "Santiago Stadium"
+    ]
+   ]
+  },
+  {
+   "id": "PAN2",
+   "name": "PANAMA DIVISION 2",
+   "short": "DIVISION 2",
+   "tier": 2,
+   "rounds": 3,
+   "up": 2,
+   "fin": {
+    "ticket": 12,
+    "tv": 121500,
+    "tv_spread": 0.2,
+    "run": [
+     1620,
+     0.4
+    ],
+    "prize": [
+     60750,
+     4860
+    ],
+    "wage": 0.3,
+    "value": 0.24,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "LAE",
+     "La Chorrera Orange",
+     "LA CHOR. ORA",
+     56,
+     "f58220",
+     "ffd200",
+     11700,
+     "La Chorrera Ground"
+    ],
+    [
+     "CHI",
+     "Chitre",
+     "CHITRE",
+     55,
+     "6cb4e8",
+     "111111",
+     17000,
+     "Chitre Stadium"
+    ],
+    [
+     "PEN",
+     "Penonome",
+     "PENONOME",
+     54,
+     "ffd200",
+     "0055a4",
+     15700,
+     "Penonome Stadium"
+    ],
+    [
+     "ARR",
+     "Arraijan",
+     "ARRAIJAN",
+     52,
+     "14215c",
+     "ffd200",
+     12200,
+     "Arraijan Stadium"
+    ],
+    [
+     "SAO",
+     "San Miguelito",
+     "SAN MIGUELI.",
+     52,
+     "ffd200",
+     "0055a4",
+     13900,
+     "San Miguelito Stadium"
+    ],
+    [
+     "AGU",
+     "Aguadulce",
+     "AGUADULCE",
+     50,
+     "0055a4",
+     "e30613",
+     14100,
+     "Aguadulce Stadium"
+    ],
+    [
+     "LAS",
+     "Las Tablas",
+     "LAS TABLAS",
+     48,
+     "ffffff",
+     "e30613",
+     11500,
+     "Las Tablas Stadium"
+    ],
+    [
+     "CHA",
+     "Changuinola",
+     "CHANGUINOLA",
+     48,
+     "14215c",
+     "ffffff",
+     8100,
+     "Changuinola Stadium"
+    ],
+    [
+     "BOQ",
+     "Boquete",
+     "BOQUETE",
+     47,
+     "6cb4e8",
+     "ffffff",
+     12800,
+     "Boquete Stadium"
+    ],
+    [
+     "BOC",
+     "Bocas del Toro",
+     "BOCAS DEL T.",
+     47,
+     "008c45",
+     "ffffff",
+     9200,
+     "Bocas del Toro Stadium"
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{
+  "code": "MLT", "name": "MALTA", "rank": 54, "coeff": 5.0,
+  "flag": {"t": "v", "c": ["ffffff", "cf142b"]},
+  "cups": [{"id": "MLTC", "name": "MALTESE CUP", "short": "MALTESE CUP", "venue": "National Stadium Ta' Qali", "cap": 16997}],
+  "leagues": [
+    {"id": "MLT1", "name": "MALTESE DIVISION 1", "short": "DIVISION 1", "tier": 1, "rounds": 3,
+     "fin": {"ticket": 6, "tv": 60000, "run": [600, 0.5], "prize": [40000, 3000], "wage": 0.12, "value": 0.14, "com": 0.2, "crowd": 0.12},
+     "clubs": [
+      ["HAM", "Hamrun", "HAMRUN", 32, "e30613", "111111", 16997, "National Stadium Ta' Qali"],
+      ["FLO", "Floriana", "FLORIANA", 30, "008c45", "ffffff", 16997, "National Stadium Ta' Qali"],
+      ["MXL", "Marsaxlokk", "MARSAXLOKK", 28, "0055a4", "ffffff", 2000, "Centenary Stadium"],
+      ["BIR", "Birkirkara", "BIRKIRKARA", 29, "e30613", "ffd200", 2000, "Centenary Stadium"],
+      ["SLI", "Sliema", "SLIEMA", 27, "8ac3ee", "111111", 2000, "Centenary Stadium"],
+      ["VAL", "Valletta", "VALLETTA", 27, "ffffff", "e30613", 16997, "National Stadium Ta' Qali"],
+      ["HIB", "Paola", "PAOLA", 27, "008c45", "ffffff", 2968, "Paola Stadium"],
+      ["GZI", "Gzira", "GZIRA", 26, "e30613", "ffffff", 2000, "Centenary Stadium"],
+      ["BLZ", "Balzan", "BALZAN", 26, "e30613", "0055a4", 2000, "Centenary Stadium"],
+      ["ZAB", "Zabbar", "ZABBAR", 23, "008c45", "ffffff", 2000, "Centenary Stadium"],
+      ["MOS", "Mosta", "MOSTA", 24, "0055a4", "ffffff", 2000, "Centenary Stadium"],
+      ["NAX", "Naxxar", "NAXXAR", 23, "e30613", "111111", 2000, "Centenary Stadium"]
+    ]}
+  ]
+}

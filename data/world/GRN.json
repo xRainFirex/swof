@@ -1,0 +1,262 @@
+{
+ "code": "GRN",
+ "name": "GRENADA",
+ "rank": 225,
+ "coeff": 0.0,
+ "conf": "CONCACAF",
+ "bg": true,
+ "flag": {
+  "t": "h",
+  "c": [
+   "e30613",
+   "008c45",
+   "e30613"
+  ],
+  "dot": "ffd200"
+ },
+ "cups": [
+  {
+   "id": "GRNC",
+   "name": "GRENADA CUP",
+   "short": "GRENADA CUP",
+   "venue": "St George's Stadium",
+   "cap": 2100
+  }
+ ],
+ "leagues": [
+  {
+   "id": "GRN1",
+   "name": "GRENADA DIVISION 1",
+   "short": "DIVISION 1",
+   "tier": 1,
+   "rounds": 3,
+   "down": 2,
+   "fin": {
+    "ticket": 4,
+    "tv": 31103,
+    "tv_spread": 0.2,
+    "run": [
+     500,
+     0.4
+    ],
+    "prize": [
+     15551,
+     2000
+    ],
+    "wage": 0.3,
+    "value": 0.19,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "STG",
+     "St George's Black",
+     "ST GEOR. BLA",
+     23,
+     "111111",
+     "0055a4",
+     2100,
+     "St George's Stadium"
+    ],
+    [
+     "STY",
+     "St George's Navy",
+     "ST GEO. NAVY",
+     23,
+     "14215c",
+     "e30613",
+     2300,
+     "St George's Park"
+    ],
+    [
+     "STW",
+     "St George's Yellow",
+     "ST GEOR. YEL",
+     20,
+     "ffd200",
+     "008c45",
+     1700,
+     "St George's Ground"
+    ],
+    [
+     "GOD",
+     "Gouyave Red",
+     "GOUYAVE RED",
+     20,
+     "e30613",
+     "111111",
+     1700,
+     "Gouyave Park"
+    ],
+    [
+     "GOU",
+     "Gouyave Orange",
+     "GOUYAVE ORA",
+     17,
+     "f58220",
+     "ffffff",
+     1500,
+     "Gouyave Stadium"
+    ],
+    [
+     "GOW",
+     "Gouyave Yellow",
+     "GOUYAVE YEL",
+     16,
+     "ffd200",
+     "0055a4",
+     1200,
+     "Gouyave Ground"
+    ],
+    [
+     "GRE",
+     "Grenville Navy",
+     "GRENVI. NAVY",
+     16,
+     "14215c",
+     "111111",
+     1200,
+     "Grenville Stadium"
+    ],
+    [
+     "GRY",
+     "Grenville Sky",
+     "GRENVIL. SKY",
+     13,
+     "6cb4e8",
+     "e30613",
+     1000,
+     "Grenville Park"
+    ],
+    [
+     "VIY",
+     "Victoria Sky",
+     "VICTORIA SKY",
+     11,
+     "6cb4e8",
+     "111111",
+     800,
+     "Victoria Park"
+    ],
+    [
+     "VIC",
+     "Victoria Red",
+     "VICTORIA RED",
+     9,
+     "e30613",
+     "ffd200",
+     800,
+     "Victoria Stadium"
+    ]
+   ]
+  },
+  {
+   "id": "GRN2",
+   "name": "GRENADA DIVISION 2",
+   "short": "DIVISION 2",
+   "tier": 2,
+   "rounds": 4,
+   "up": 2,
+   "fin": {
+    "ticket": 4,
+    "tv": 7775,
+    "tv_spread": 0.2,
+    "run": [
+     300,
+     0.4
+    ],
+    "prize": [
+     3887,
+     1000
+    ],
+    "wage": 0.3,
+    "value": 0.19,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "SAU",
+     "Sauteurs",
+     "SAUTEURS",
+     8,
+     "ffd200",
+     "0055a4",
+     800,
+     "Sauteurs Stadium"
+    ],
+    [
+     "HIL",
+     "Hillsborough",
+     "HILLSBOROUGH",
+     6,
+     "8b1a3c",
+     "0055a4",
+     800,
+     "Hillsborough Stadium"
+    ],
+    [
+     "STD",
+     "St David's",
+     "ST DAVID'S",
+     5,
+     "0055a4",
+     "008c45",
+     800,
+     "St David's Stadium"
+    ],
+    [
+     "GRA",
+     "Grand Anse",
+     "GRAND ANSE",
+     5,
+     "111111",
+     "008c45",
+     800,
+     "Grand Anse Stadium"
+    ],
+    [
+     "MOU",
+     "Mount Moritz",
+     "MOUNT MORITZ",
+     3,
+     "111111",
+     "ffffff",
+     800,
+     "Mount Moritz Stadium"
+    ],
+    [
+     "HAP",
+     "Happy Hill",
+     "HAPPY HILL",
+     3,
+     "e30613",
+     "ffd200",
+     800,
+     "Happy Hill Stadium"
+    ],
+    [
+     "PAR",
+     "Paradise",
+     "PARADISE",
+     3,
+     "8b1a3c",
+     "0055a4",
+     800,
+     "Paradise Stadium"
+    ],
+    [
+     "CAR",
+     "Carriacou",
+     "CARRIACOU",
+     3,
+     "f58220",
+     "0055a4",
+     800,
+     "Carriacou Stadium"
+    ]
+   ]
+  }
+ ]
+}

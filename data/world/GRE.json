@@ -1,0 +1,43 @@
+{
+  "code": "GRE", "name": "GREECE", "rank": 11, "coeff": 40.8,
+  "flag": {"t": "h", "c": ["0d5eaf", "ffffff", "0d5eaf", "ffffff", "0d5eaf"]},
+  "cups": [{"id": "GREC", "name": "GREEK CUP", "short": "GREEK CUP", "venue": "Olympic Stadium Athens", "cap": 69618}],
+  "leagues": [
+    {"id": "GRE1", "name": "GREEK DIVISION 1", "short": "DIVISION 1", "tier": 1, "split": {"groups": [[1, 4], [5, 8], [9, 14]], "rounds": [2, 2, 1]}, "down": 2,
+     "fin": {"ticket": 18, "tv": 4000000, "tv_spread": 0.6, "run": [15000, 0.45], "prize": [2000000, 150000], "wage": 0.5, "value": 0.55, "com": 0.9, "crowd": 0.6},
+     "clubs": [
+      ["OLY", "Piraeus", "PIRAEUS", 78, "e30613", "ffffff", 32115, "Piraeus Stadium"],
+      ["PAOK", "Thessaloniki", "THESSALONIKI", 76, "111111", "ffffff", 28703, "Toumba Stadium"],
+      ["AEK", "Athens Yellow", "ATHENS YEL", 75, "ffd200", "111111", 32500, "Nea Filadelfeia"],
+      ["PAO", "Athens Green", "ATHENS GREEN", 74, "008c45", "ffffff", 16003, "Leoforos"],
+      ["ARI", "Thessaloniki Yellow", "THESS. YEL", 64, "ffd200", "111111", 22800, "Kleanthis Vikelidis"],
+      ["AST", "Tripoli", "TRIPOLI", 57, "ffd200", "111111", 7616, "Theodoros Kolokotronis"],
+      ["OFI", "Heraklion", "HERAKLION", 57, "111111", "ffffff", 9088, "Theodoros Vardinogiannis"],
+      ["ATR", "Peristeri", "PERISTERI", 56, "0055a4", "ffffff", 9050, "Peristeri Stadium"],
+      ["PAN", "Agrinio", "AGRINIO", 54, "ffd200", "0055a4", 7321, "Panetolikos Stadium"],
+      ["VOL", "Volos", "VOLOS", 53, "0055a4", "e30613", 22700, "Panthessaliko Stadium"],
+      ["LEV", "Livadeia", "LIVADEIA", 53, "008c45", "ffffff", 5915, "Levadia Municipal Stadium"],
+      ["KIF", "Kifisia", "KIFISIA", 52, "0055a4", "ffffff", 3000, "Zirineio Stadium"],
+      ["LAR", "Larissa", "LARISSA", 54, "8b1a3c", "ffffff", 16118, "Larissa Arena"],
+      ["PNS", "Serres", "SERRES", 52, "e30613", "ffffff", 9500, "Serres Municipal Stadium"]
+    ]},
+    {"id": "GRE2", "name": "GREEK DIVISION 2", "short": "DIVISION 2", "tier": 2, "up": 2,
+     "fin": {"ticket": 6, "tv": 150000, "run": [1500, 0.5], "prize": [40000, 5000], "wage": 0.2, "value": 0.2, "com": 0.25, "crowd": 0.35},
+     "clubs": [
+      ["KAL", "Kallithea", "KALLITHEA", 44, "0055a4", "ffffff", 4250, "Grigoris Lambrakis"],
+      ["LAM", "Lamia", "LAMIA", 45, "0055a4", "ffd200", 5500, "Lamia Municipal Stadium"],
+      ["ION", "Nikaia", "NIKAIA", 42, "0055a4", "ffffff", 4999, "Neapoli Stadium"],
+      ["KLM", "Kalamata", "KALAMATA", 43, "111111", "ffffff", 5400, "Kalamata Metropolitan Stadium"],
+      ["CHA", "Chania", "CHANIA", 42, "e30613", "ffffff", 4500, "Perivolia Municipal Stadium"],
+      ["IRA", "Thessaloniki Blue", "THESS. BLUE", 44, "0055a4", "ffffff", 28000, "Kaftanzoglio Stadium"],
+      ["NIK", "Nea Ionia", "NEA IONIA", 41, "0055a4", "ffffff", 9000, "Pantelis Magoulas"],
+      ["PNC", "Patras", "PATRAS", 42, "111111", "e30613", 11321, "Kostas Davourlis"],
+      ["EGA", "Egaleo", "EGALEO", 40, "0055a4", "ffffff", 8217, "Stavros Mavrothalassitis"],
+      ["KAM", "Chalastra", "CHALASTRA", 38, "008c45", "ffffff", 2000, "Chalastra Municipal Stadium"],
+      ["MAK", "Evosmos", "EVOSMOS", 38, "008c45", "ffffff", 8100, "Makedonikos Stadium"],
+      ["MAR", "Markopoulo", "MARKOPOULO", 37, "0055a4", "ffffff", 2000, "Markopoulo Stadium"],
+      ["KAR", "Karditsa", "KARDITSA", 39, "111111", "ffffff", 3000, "Karditsa Municipal Stadium"],
+      ["PAN2", "Athens Green B", "ATHENS GRN B", 40, "008c45", "ffffff", 2000, "Koropi Training Centre"]
+    ]}
+  ]
+}

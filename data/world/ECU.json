@@ -1,0 +1,403 @@
+{
+ "code": "ECU",
+ "name": "ECUADOR",
+ "rank": 116,
+ "coeff": 0.0,
+ "conf": "CONMEBOL",
+ "bg": true,
+ "flag": {
+  "t": "h",
+  "c": [
+   "ffd200",
+   "ffd200",
+   "0055a4",
+   "e30613"
+  ],
+  "dot": "8b5a2b"
+ },
+ "cups": [
+  {
+   "id": "ECUC",
+   "name": "ECUADOR CUP",
+   "short": "ECUADOR CUP",
+   "venue": "Guayaquil Ground",
+   "cap": 49000
+  }
+ ],
+ "leagues": [
+  {
+   "id": "ECU1",
+   "name": "ECUADOR DIVISION 1",
+   "short": "DIVISION 1",
+   "tier": 1,
+   "rounds": 2,
+   "down": 2,
+   "fin": {
+    "ticket": 12,
+    "tv": 486000,
+    "tv_spread": 0.2,
+    "run": [
+     6075,
+     0.4
+    ],
+    "prize": [
+     243000,
+     19440
+    ],
+    "wage": 0.3,
+    "value": 0.24,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "GUN",
+     "Guayaquil Maroon",
+     "GUAYAQU. MAR",
+     73,
+     "8b1a3c",
+     "008c45",
+     49000,
+     "Guayaquil Ground"
+    ],
+    [
+     "GUA",
+     "Guayaquil Sky",
+     "GUAYAQU. SKY",
+     71,
+     "6cb4e8",
+     "ffffff",
+     51600,
+     "Guayaquil Stadium"
+    ],
+    [
+     "GAY",
+     "Guayaquil Green",
+     "GUAYAQU. GRE",
+     70,
+     "008c45",
+     "ffffff",
+     52900,
+     "Guayaquil Field"
+    ],
+    [
+     "GUK",
+     "Guayaquil Black",
+     "GUAYAQU. BLA",
+     69,
+     "111111",
+     "ffd200",
+     30800,
+     "Guayaquil Arena"
+    ],
+    [
+     "GUY",
+     "Guayaquil Navy",
+     "GUAYAQ. NAVY",
+     68,
+     "14215c",
+     "008c45",
+     39100,
+     "Guayaquil Park"
+    ],
+    [
+     "QUI",
+     "Quito Green",
+     "QUITO GRE",
+     67,
+     "008c45",
+     "ffffff",
+     51900,
+     "Quito Stadium"
+    ],
+    [
+     "QUE",
+     "Quito Orange",
+     "QUITO ORA",
+     66,
+     "f58220",
+     "111111",
+     35800,
+     "Quito Park"
+    ],
+    [
+     "QUY",
+     "Quito Sky",
+     "QUITO SKY",
+     66,
+     "6cb4e8",
+     "008c45",
+     50900,
+     "Quito Field"
+    ],
+    [
+     "QIT",
+     "Quito Blue",
+     "QUITO BLUE",
+     65,
+     "0055a4",
+     "e30613",
+     33300,
+     "Quito Ground"
+    ],
+    [
+     "CUE",
+     "Cuenca Sky",
+     "CUENCA SKY",
+     65,
+     "6cb4e8",
+     "111111",
+     37900,
+     "Cuenca Stadium"
+    ],
+    [
+     "CUN",
+     "Cuenca Maroon",
+     "CUENCA MAR",
+     65,
+     "8b1a3c",
+     "111111",
+     36300,
+     "Cuenca Park"
+    ],
+    [
+     "Q10",
+     "Quito White",
+     "QUITO WHI",
+     64,
+     "ffffff",
+     "ffd200",
+     27900,
+     "Quito Arena"
+    ],
+    [
+     "CEN",
+     "Cuenca White",
+     "CUENCA WHI",
+     63,
+     "ffffff",
+     "008c45",
+     45500,
+     "Cuenca Arena"
+    ],
+    [
+     "AMY",
+     "Ambato Sky",
+     "AMBATO SKY",
+     62,
+     "6cb4e8",
+     "008c45",
+     30000,
+     "Ambato Park"
+    ],
+    [
+     "CUW",
+     "Cuenca Yellow",
+     "CUENCA YEL",
+     60,
+     "ffd200",
+     "008c45",
+     29700,
+     "Cuenca Ground"
+    ],
+    [
+     "MAN",
+     "Manta",
+     "MANTA",
+     60,
+     "111111",
+     "e30613",
+     36000,
+     "Manta Stadium"
+    ]
+   ]
+  },
+  {
+   "id": "ECU2",
+   "name": "ECUADOR DIVISION 2",
+   "short": "DIVISION 2",
+   "tier": 2,
+   "rounds": 2,
+   "up": 2,
+   "fin": {
+    "ticket": 12,
+    "tv": 121500,
+    "tv_spread": 0.2,
+    "run": [
+     1620,
+     0.4
+    ],
+    "prize": [
+     60750,
+     4860
+    ],
+    "wage": 0.3,
+    "value": 0.24,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "AMB",
+     "Ambato Black",
+     "AMBATO BLA",
+     59,
+     "111111",
+     "e30613",
+     27900,
+     "Ambato Stadium"
+    ],
+    [
+     "AME",
+     "Ambato Blue",
+     "AMBATO BLUE",
+     57,
+     "0055a4",
+     "ffd200",
+     29700,
+     "Ambato Ground"
+    ],
+    [
+     "AMN",
+     "Ambato Green",
+     "AMBATO GRE",
+     57,
+     "008c45",
+     "ffd200",
+     36300,
+     "Ambato Arena"
+    ],
+    [
+     "LOJ",
+     "Loja",
+     "LOJA",
+     57,
+     "0055a4",
+     "e30613",
+     24400,
+     "Loja Stadium"
+    ],
+    [
+     "MAC",
+     "Machala",
+     "MACHALA",
+     56,
+     "0055a4",
+     "ffd200",
+     35200,
+     "Machala Stadium"
+    ],
+    [
+     "RIO",
+     "Riobamba",
+     "RIOBAMBA",
+     56,
+     "111111",
+     "ffd200",
+     21800,
+     "Riobamba Stadium"
+    ],
+    [
+     "POR",
+     "Portoviejo",
+     "PORTOVIEJO",
+     52,
+     "e30613",
+     "008c45",
+     26900,
+     "Portoviejo Stadium"
+    ],
+    [
+     "IBA",
+     "Ibarra",
+     "IBARRA",
+     51,
+     "f58220",
+     "0055a4",
+     28700,
+     "Ibarra Stadium"
+    ],
+    [
+     "LAT",
+     "Latacunga",
+     "LATACUNGA",
+     51,
+     "ffffff",
+     "e30613",
+     24500,
+     "Latacunga Stadium"
+    ],
+    [
+     "SAN",
+     "Santo Domingo",
+     "SANTO DOMIN.",
+     51,
+     "e30613",
+     "ffd200",
+     27600,
+     "Santo Domingo Stadium"
+    ],
+    [
+     "MIL",
+     "Milagro",
+     "MILAGRO",
+     51,
+     "ffffff",
+     "e30613",
+     29800,
+     "Milagro Stadium"
+    ],
+    [
+     "ESM",
+     "Esmeraldas",
+     "ESMERALDAS",
+     50,
+     "008c45",
+     "e30613",
+     21900,
+     "Esmeraldas Stadium"
+    ],
+    [
+     "TUL",
+     "Tulcan",
+     "TULCAN",
+     49,
+     "008c45",
+     "ffd200",
+     17800,
+     "Tulcan Stadium"
+    ],
+    [
+     "BAB",
+     "Babahoyo",
+     "BABAHOYO",
+     48,
+     "111111",
+     "008c45",
+     25300,
+     "Babahoyo Stadium"
+    ],
+    [
+     "QUO",
+     "Quevedo",
+     "QUEVEDO",
+     48,
+     "111111",
+     "008c45",
+     24400,
+     "Quevedo Stadium"
+    ],
+    [
+     "SAI",
+     "Sangolqui",
+     "SANGOLQUI",
+     48,
+     "0055a4",
+     "e30613",
+     18600,
+     "Sangolqui Stadium"
+    ]
+   ]
+  }
+ ]
+}

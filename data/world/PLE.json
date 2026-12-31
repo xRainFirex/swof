@@ -1,0 +1,302 @@
+{
+ "code": "PLE",
+ "name": "PALESTINE",
+ "rank": 157,
+ "coeff": 0.0,
+ "conf": "AFC",
+ "bg": true,
+ "flag": {
+  "t": "h",
+  "c": [
+   "111111",
+   "ffffff",
+   "008c45"
+  ],
+  "dot": "e30613"
+ },
+ "cups": [
+  {
+   "id": "PLEC",
+   "name": "PALESTINE CUP",
+   "short": "PALESTINE CU",
+   "venue": "Ramallah Stadium",
+   "cap": 18300
+  }
+ ],
+ "leagues": [
+  {
+   "id": "PLE1",
+   "name": "PALESTINE DIVISION 1",
+   "short": "DIVISION 1",
+   "tier": 1,
+   "rounds": 2,
+   "down": 2,
+   "fin": {
+    "ticket": 9,
+    "tv": 248831,
+    "tv_spread": 0.2,
+    "run": [
+     3110,
+     0.4
+    ],
+    "prize": [
+     124415,
+     9953
+    ],
+    "wage": 0.3,
+    "value": 0.22,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "RAM",
+     "Ramallah Navy",
+     "RAMALL. NAVY",
+     57,
+     "14215c",
+     "111111",
+     18300,
+     "Ramallah Stadium"
+    ],
+    [
+     "RAN",
+     "Ramallah Green",
+     "RAMALLAH GRE",
+     53,
+     "008c45",
+     "ffffff",
+     10600,
+     "Ramallah Ground"
+    ],
+    [
+     "RAK",
+     "Ramallah Black",
+     "RAMALLAH BLA",
+     52,
+     "111111",
+     "ffd200",
+     12600,
+     "Ramallah Park"
+    ],
+    [
+     "GAY",
+     "Gaza Navy",
+     "GAZA NAVY",
+     52,
+     "14215c",
+     "008c45",
+     15600,
+     "Gaza Park"
+    ],
+    [
+     "GAZ",
+     "Gaza Green",
+     "GAZA GRE",
+     49,
+     "008c45",
+     "111111",
+     9200,
+     "Gaza Stadium"
+    ],
+    [
+     "GAN",
+     "Gaza Maroon",
+     "GAZA MAR",
+     48,
+     "8b1a3c",
+     "008c45",
+     8900,
+     "Gaza Ground"
+    ],
+    [
+     "HEB",
+     "Hebron Maroon",
+     "HEBRON MAR",
+     48,
+     "8b1a3c",
+     "0055a4",
+     13400,
+     "Hebron Stadium"
+    ],
+    [
+     "NAB",
+     "Nablus Black",
+     "NABLUS BLA",
+     47,
+     "111111",
+     "e30613",
+     9800,
+     "Nablus Stadium"
+    ],
+    [
+     "HEK",
+     "Hebron Black",
+     "HEBRON BLA",
+     44,
+     "111111",
+     "008c45",
+     8600,
+     "Hebron Park"
+    ],
+    [
+     "HEE",
+     "Hebron Orange",
+     "HEBRON ORA",
+     43,
+     "f58220",
+     "ffffff",
+     11500,
+     "Hebron Ground"
+    ],
+    [
+     "NAE",
+     "Nablus White",
+     "NABLUS WHI",
+     43,
+     "ffffff",
+     "e30613",
+     8400,
+     "Nablus Ground"
+    ],
+    [
+     "NAY",
+     "Nablus Sky",
+     "NABLUS SKY",
+     41,
+     "6cb4e8",
+     "e30613",
+     8700,
+     "Nablus Park"
+    ]
+   ]
+  },
+  {
+   "id": "PLE2",
+   "name": "PALESTINE DIVISION 2",
+   "short": "DIVISION 2",
+   "tier": 2,
+   "rounds": 3,
+   "up": 2,
+   "fin": {
+    "ticket": 9,
+    "tv": 62207,
+    "tv_spread": 0.2,
+    "run": [
+     829,
+     0.4
+    ],
+    "prize": [
+     31103,
+     2488
+    ],
+    "wage": 0.3,
+    "value": 0.22,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "JEN",
+     "Jenin",
+     "JENIN",
+     40,
+     "ffffff",
+     "ffd200",
+     7000,
+     "Jenin Stadium"
+    ],
+    [
+     "JER",
+     "Jericho",
+     "JERICHO",
+     39,
+     "ffd200",
+     "ffffff",
+     5400,
+     "Jericho Stadium"
+    ],
+    [
+     "TUL",
+     "Tulkarm",
+     "TULKARM",
+     39,
+     "008c45",
+     "111111",
+     9000,
+     "Tulkarm Stadium"
+    ],
+    [
+     "BET",
+     "Bethlehem",
+     "BETHLEHEM",
+     38,
+     "ffffff",
+     "0055a4",
+     6900,
+     "Bethlehem Stadium"
+    ],
+    [
+     "KHA",
+     "Khan Yunis",
+     "KHAN YUNIS",
+     37,
+     "6cb4e8",
+     "ffd200",
+     7700,
+     "Khan Yunis Stadium"
+    ],
+    [
+     "QAL",
+     "Qalqilya",
+     "QALQILYA",
+     34,
+     "ffd200",
+     "ffffff",
+     6500,
+     "Qalqilya Stadium"
+    ],
+    [
+     "JAB",
+     "Jabalia",
+     "JABALIA",
+     34,
+     "14215c",
+     "0055a4",
+     7100,
+     "Jabalia Stadium"
+    ],
+    [
+     "ALB",
+     "Al-Bireh",
+     "AL-BIREH",
+     33,
+     "111111",
+     "e30613",
+     6100,
+     "Al-Bireh Stadium"
+    ],
+    [
+     "RAF",
+     "Rafah",
+     "RAFAH",
+     32,
+     "0055a4",
+     "008c45",
+     4700,
+     "Rafah Stadium"
+    ],
+    [
+     "BEI",
+     "Beit Sahour",
+     "BEIT SAHOUR",
+     30,
+     "8b1a3c",
+     "ffffff",
+     3700,
+     "Beit Sahour Stadium"
+    ]
+   ]
+  }
+ ]
+}

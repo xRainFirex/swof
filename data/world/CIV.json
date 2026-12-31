@@ -1,0 +1,361 @@
+{
+ "code": "CIV",
+ "name": "IVORY COAST",
+ "rank": 131,
+ "coeff": 0.0,
+ "conf": "CAF",
+ "bg": true,
+ "flag": {
+  "t": "v",
+  "c": [
+   "f58220",
+   "ffffff",
+   "008c45"
+  ]
+ },
+ "cups": [
+  {
+   "id": "CIVC",
+   "name": "IVORY COAST CUP",
+   "short": "IVORY COAST ",
+   "venue": "Abidjan Stadium",
+   "cap": 34300
+  }
+ ],
+ "leagues": [
+  {
+   "id": "CIV1",
+   "name": "IVORY COAST DIVISION 1",
+   "short": "DIVISION 1",
+   "tier": 1,
+   "rounds": 2,
+   "down": 2,
+   "fin": {
+    "ticket": 11,
+    "tv": 439002,
+    "tv_spread": 0.2,
+    "run": [
+     5487,
+     0.4
+    ],
+    "prize": [
+     219501,
+     17560
+    ],
+    "wage": 0.3,
+    "value": 0.24,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "ABI",
+     "Abidjan Sky",
+     "ABIDJAN SKY",
+     71,
+     "6cb4e8",
+     "0055a4",
+     34300,
+     "Abidjan Stadium"
+    ],
+    [
+     "ABE",
+     "Abidjan Orange",
+     "ABIDJAN ORA",
+     69,
+     "f58220",
+     "008c45",
+     43700,
+     "Abidjan Ground"
+    ],
+    [
+     "AID",
+     "Abidjan White",
+     "ABIDJAN WHI",
+     68,
+     "ffffff",
+     "111111",
+     47800,
+     "Abidjan Arena"
+    ],
+    [
+     "ABK",
+     "Abidjan Black",
+     "ABIDJAN BLA",
+     65,
+     "111111",
+     "e30613",
+     48700,
+     "Abidjan Park"
+    ],
+    [
+     "BOY",
+     "Bouake Navy",
+     "BOUAKE NAVY",
+     65,
+     "14215c",
+     "008c45",
+     46000,
+     "Bouake Park"
+    ],
+    [
+     "BOU",
+     "Bouake Yellow",
+     "BOUAKE YEL",
+     64,
+     "ffd200",
+     "0055a4",
+     31600,
+     "Bouake Stadium"
+    ],
+    [
+     "DAL",
+     "Daloa Orange",
+     "DALOA ORA",
+     64,
+     "f58220",
+     "ffffff",
+     46400,
+     "Daloa Stadium"
+    ],
+    [
+     "DAY",
+     "Daloa Sky",
+     "DALOA SKY",
+     62,
+     "6cb4e8",
+     "ffd200",
+     28500,
+     "Daloa Park"
+    ],
+    [
+     "BON",
+     "Bouake Green",
+     "BOUAKE GRE",
+     61,
+     "008c45",
+     "e30613",
+     32300,
+     "Bouake Ground"
+    ],
+    [
+     "BOK",
+     "Bouake Black",
+     "BOUAKE BLA",
+     61,
+     "111111",
+     "008c45",
+     32600,
+     "Bouake Arena"
+    ],
+    [
+     "DAE",
+     "Daloa White",
+     "DALOA WHI",
+     58,
+     "ffffff",
+     "111111",
+     31100,
+     "Daloa Ground"
+    ],
+    [
+     "DAD",
+     "Daloa Red",
+     "DALOA RED",
+     58,
+     "e30613",
+     "ffd200",
+     26100,
+     "Daloa Arena"
+    ],
+    [
+     "YAM",
+     "Yamoussoukro Black",
+     "YAMOUSS. BLA",
+     58,
+     "111111",
+     "e30613",
+     31400,
+     "Yamoussoukro Stadium"
+    ],
+    [
+     "YAN",
+     "Yamoussoukro Maroon",
+     "YAMOUSS. MAR",
+     58,
+     "8b1a3c",
+     "008c45",
+     25000,
+     "Yamoussoukro Park"
+    ]
+   ]
+  },
+  {
+   "id": "CIV2",
+   "name": "IVORY COAST DIVISION 2",
+   "short": "DIVISION 2",
+   "tier": 2,
+   "rounds": 2,
+   "up": 2,
+   "fin": {
+    "ticket": 11,
+    "tv": 109750,
+    "tv_spread": 0.2,
+    "run": [
+     1463,
+     0.4
+    ],
+    "prize": [
+     54875,
+     4390
+    ],
+    "wage": 0.3,
+    "value": 0.24,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "YAE",
+     "Yamoussoukro Blue",
+     "YAMOUS. BLUE",
+     53,
+     "0055a4",
+     "ffffff",
+     18200,
+     "Yamoussoukro Ground"
+    ],
+    [
+     "YMO",
+     "Yamoussoukro Orange",
+     "YAMOUSS. ORA",
+     52,
+     "f58220",
+     "008c45",
+     27800,
+     "Yamoussoukro Arena"
+    ],
+    [
+     "SAN",
+     "San-Pedro",
+     "SAN-PEDRO",
+     52,
+     "8b1a3c",
+     "0055a4",
+     30300,
+     "San-Pedro Stadium"
+    ],
+    [
+     "GAG",
+     "Gagnoa",
+     "GAGNOA",
+     52,
+     "0055a4",
+     "008c45",
+     26600,
+     "Gagnoa Stadium"
+    ],
+    [
+     "MAN",
+     "Man",
+     "MAN",
+     51,
+     "ffd200",
+     "111111",
+     28700,
+     "Man Stadium"
+    ],
+    [
+     "ANY",
+     "Anyama",
+     "ANYAMA",
+     51,
+     "e30613",
+     "0055a4",
+     25100,
+     "Anyama Stadium"
+    ],
+    [
+     "KOR",
+     "Korhogo",
+     "KORHOGO",
+     50,
+     "f58220",
+     "ffd200",
+     23300,
+     "Korhogo Stadium"
+    ],
+    [
+     "DIV",
+     "Divo",
+     "DIVO",
+     50,
+     "0055a4",
+     "111111",
+     27100,
+     "Divo Stadium"
+    ],
+    [
+     "SOU",
+     "Soubre",
+     "SOUBRE",
+     50,
+     "0055a4",
+     "e30613",
+     17300,
+     "Soubre Stadium"
+    ],
+    [
+     "AGB",
+     "Agboville",
+     "AGBOVILLE",
+     48,
+     "e30613",
+     "008c45",
+     21300,
+     "Agboville Stadium"
+    ],
+    [
+     "ABU",
+     "Abengourou",
+     "ABENGOUROU",
+     47,
+     "ffd200",
+     "e30613",
+     25000,
+     "Abengourou Stadium"
+    ],
+    [
+     "BND",
+     "Bondoukou",
+     "BONDOUKOU",
+     45,
+     "008c45",
+     "ffffff",
+     14100,
+     "Bondoukou Stadium"
+    ],
+    [
+     "GRA",
+     "Grand-Bassam",
+     "GRAND-BASSAM",
+     44,
+     "ffffff",
+     "111111",
+     13800,
+     "Grand-Bassam Stadium"
+    ],
+    [
+     "SAS",
+     "Sassandra",
+     "SASSANDRA",
+     43,
+     "f58220",
+     "008c45",
+     14900,
+     "Sassandra Stadium"
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+  "code": "CRO", "name": "CROATIA", "rank": 19, "coeff": 31.0,
+  "flag": {"t": "h", "c": ["ff0000", "ffffff", "171796"]},
+  "cups": [{"id": "CROC", "name": "CROATIAN CUP", "short": "CROATIAN CUP", "venue": "Stadion Maksimir", "cap": 24851}],
+  "leagues": [
+    {"id": "CRO1", "name": "CROATIAN DIVISION 1", "short": "DIVISION 1", "tier": 1, "rounds": 4,
+     "fin": {"ticket": 10, "tv": 1500000, "tv_spread": 0.5, "run": [6000, 0.45], "prize": [800000, 60000], "wage": 0.3, "value": 0.5, "com": 0.6, "crowd": 0.6},
+     "clubs": [
+      ["DIN", "Zagreb", "ZAGREB", 72, "0055a4", "ffffff", 24851, "Stadion Maksimir"],
+      ["HAJ", "Split", "SPLIT", 66, "ffffff", "0055a4", 34198, "Poljud"],
+      ["RIJ", "Rijeka", "RIJEKA", 62, "ffffff", "0055a4", 8279, "Stadion Rujevica"],
+      ["OSI", "Osijek", "OSIJEK", 58, "0055a4", "ffffff", 13005, "Osijek Arena"],
+      ["VAR", "Varazdin", "VARAZDIN", 52, "f37021", "111111", 8818, "Varazdin Stadium"],
+      ["LOK", "Kranjceviceva", "KRANJCEVIC.", 52, "0055a4", "ffffff", 5000, "Stadion Kranjceviceva"],
+      ["SLB", "Koprivnica", "KOPRIVNICA", 50, "e30613", "ffffff", 3205, "Gradski stadion Koprivnica"],
+      ["IST", "Pula", "PULA", 51, "ffd200", "008c45", 8923, "Stadion Aldo Drosina"],
+      ["GOR", "Velika Gorica", "VEL. GORICA", 50, "f37021", "0055a4", 5200, "Gradski stadion Velika Gorica"],
+      ["VUK", "Vukovar", "VUKOVAR", 46, "0055a4", "ffffff", 3000, "Gradski stadion Borovo"]
+    ]}
+  ]
+}

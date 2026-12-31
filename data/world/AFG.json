@@ -1,0 +1,301 @@
+{
+ "code": "AFG",
+ "name": "AFGHANISTAN",
+ "rank": 205,
+ "coeff": 0.0,
+ "conf": "AFC",
+ "bg": true,
+ "flag": {
+  "t": "v",
+  "c": [
+   "111111",
+   "e30613",
+   "008c45"
+  ]
+ },
+ "cups": [
+  {
+   "id": "AFGC",
+   "name": "AFGHANISTAN CUP",
+   "short": "AFGHANISTAN ",
+   "venue": "Kabul Stadium",
+   "cap": 5600
+  }
+ ],
+ "leagues": [
+  {
+   "id": "AFG1",
+   "name": "AFGHANISTAN DIVISION 1",
+   "short": "DIVISION 1",
+   "tier": 1,
+   "rounds": 2,
+   "down": 2,
+   "fin": {
+    "ticket": 6,
+    "tv": 73728,
+    "tv_spread": 0.2,
+    "run": [
+     921,
+     0.4
+    ],
+    "prize": [
+     36864,
+     2949
+    ],
+    "wage": 0.3,
+    "value": 0.2,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "KAB",
+     "Kabul Maroon",
+     "KABUL MAR",
+     36,
+     "8b1a3c",
+     "0055a4",
+     5600,
+     "Kabul Stadium"
+    ],
+    [
+     "KAY",
+     "Kabul Navy",
+     "KABUL NAVY",
+     34,
+     "14215c",
+     "e30613",
+     5300,
+     "Kabul Park"
+    ],
+    [
+     "KAN",
+     "Kabul Green",
+     "KABUL GRE",
+     34,
+     "008c45",
+     "0055a4",
+     7100,
+     "Kabul Ground"
+    ],
+    [
+     "KAW",
+     "Kandahar Yellow",
+     "KANDAHAR YEL",
+     32,
+     "ffd200",
+     "e30613",
+     6100,
+     "Kandahar Stadium"
+    ],
+    [
+     "KND",
+     "Kandahar Sky",
+     "KANDAHAR SKY",
+     29,
+     "6cb4e8",
+     "008c45",
+     4600,
+     "Kandahar Park"
+    ],
+    [
+     "K10",
+     "Kandahar Maroon",
+     "KANDAHAR MAR",
+     27,
+     "8b1a3c",
+     "ffd200",
+     3200,
+     "Kandahar Ground"
+    ],
+    [
+     "HEY",
+     "Herat Sky",
+     "HERAT SKY",
+     27,
+     "6cb4e8",
+     "0055a4",
+     4100,
+     "Herat Park"
+    ],
+    [
+     "HEE",
+     "Herat Orange",
+     "HERAT ORA",
+     26,
+     "f58220",
+     "ffd200",
+     4000,
+     "Herat Ground"
+    ],
+    [
+     "HER",
+     "Herat Red",
+     "HERAT RED",
+     25,
+     "e30613",
+     "ffffff",
+     2300,
+     "Herat Stadium"
+    ],
+    [
+     "MAZ",
+     "Mazar-i-Sharif Yellow",
+     "MAZAR-I. YEL",
+     24,
+     "ffd200",
+     "111111",
+     3100,
+     "Mazar-i-Sharif Stadium"
+    ],
+    [
+     "MAY",
+     "Mazar-i-Sharif Sky",
+     "MAZAR-I. SKY",
+     23,
+     "6cb4e8",
+     "ffffff",
+     1900,
+     "Mazar-i-Sharif Park"
+    ],
+    [
+     "MAN",
+     "Mazar-i-Sharif Green",
+     "MAZAR-I. GRE",
+     22,
+     "008c45",
+     "ffffff",
+     2200,
+     "Mazar-i-Sharif Ground"
+    ]
+   ]
+  },
+  {
+   "id": "AFG2",
+   "name": "AFGHANISTAN DIVISION 2",
+   "short": "DIVISION 2",
+   "tier": 2,
+   "rounds": 3,
+   "up": 2,
+   "fin": {
+    "ticket": 6,
+    "tv": 18432,
+    "tv_spread": 0.2,
+    "run": [
+     300,
+     0.4
+    ],
+    "prize": [
+     9216,
+     1000
+    ],
+    "wage": 0.3,
+    "value": 0.2,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "GHA",
+     "Ghazni",
+     "GHAZNI",
+     19,
+     "ffffff",
+     "ffd200",
+     2100,
+     "Ghazni Stadium"
+    ],
+    [
+     "JAL",
+     "Jalalabad",
+     "JALALABAD",
+     17,
+     "e30613",
+     "111111",
+     1500,
+     "Jalalabad Stadium"
+    ],
+    [
+     "KUN",
+     "Kunduz",
+     "KUNDUZ",
+     15,
+     "6cb4e8",
+     "008c45",
+     900,
+     "Kunduz Stadium"
+    ],
+    [
+     "BAM",
+     "Bamyan",
+     "BAMYAN",
+     14,
+     "008c45",
+     "e30613",
+     1200,
+     "Bamyan Stadium"
+    ],
+    [
+     "KHO",
+     "Khost",
+     "KHOST",
+     14,
+     "ffd200",
+     "ffffff",
+     800,
+     "Khost Stadium"
+    ],
+    [
+     "TAL",
+     "Taloqan",
+     "TALOQAN",
+     12,
+     "f58220",
+     "ffd200",
+     800,
+     "Taloqan Stadium"
+    ],
+    [
+     "LAS",
+     "Lashkar Gah",
+     "LASHKAR GAH",
+     11,
+     "008c45",
+     "111111",
+     800,
+     "Lashkar Gah Stadium"
+    ],
+    [
+     "PUL",
+     "Pul-e-Khumri",
+     "PUL-E-KHUMRI",
+     10,
+     "ffd200",
+     "008c45",
+     800,
+     "Pul-e-Khumri Stadium"
+    ],
+    [
+     "CHA",
+     "Charikar",
+     "CHARIKAR",
+     10,
+     "ffd200",
+     "e30613",
+     800,
+     "Charikar Stadium"
+    ],
+    [
+     "GAR",
+     "Gardez",
+     "GARDEZ",
+     9,
+     "ffd200",
+     "e30613",
+     800,
+     "Gardez Stadium"
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,303 @@
+{
+ "code": "PRK",
+ "name": "NORTH KOREA",
+ "rank": 170,
+ "coeff": 0.0,
+ "conf": "AFC",
+ "bg": true,
+ "flag": {
+  "t": "h",
+  "c": [
+   "0055a4",
+   "e30613",
+   "e30613",
+   "0055a4"
+  ],
+  "dot": "ffffff"
+ },
+ "cups": [
+  {
+   "id": "PRKC",
+   "name": "NORTH KOREA CUP",
+   "short": "NORTH KOREA ",
+   "venue": "Pyongyang Stadium",
+   "cap": 12000
+  }
+ ],
+ "leagues": [
+  {
+   "id": "PRK1",
+   "name": "NORTH KOREA DIVISION 1",
+   "short": "DIVISION 1",
+   "tier": 1,
+   "rounds": 2,
+   "down": 2,
+   "fin": {
+    "ticket": 8,
+    "tv": 191664,
+    "tv_spread": 0.2,
+    "run": [
+     2395,
+     0.4
+    ],
+    "prize": [
+     95832,
+     7666
+    ],
+    "wage": 0.3,
+    "value": 0.22,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "PYO",
+     "Pyongyang Green",
+     "PYONGYA. GRE",
+     52,
+     "008c45",
+     "e30613",
+     12000,
+     "Pyongyang Stadium"
+    ],
+    [
+     "PYN",
+     "Pyongyang Maroon",
+     "PYONGYA. MAR",
+     51,
+     "8b1a3c",
+     "111111",
+     13400,
+     "Pyongyang Park"
+    ],
+    [
+     "HAM",
+     "Hamhung Orange",
+     "HAMHUNG ORA",
+     48,
+     "f58220",
+     "ffffff",
+     10900,
+     "Hamhung Stadium"
+    ],
+    [
+     "HAN",
+     "Hamhung Green",
+     "HAMHUNG GRE",
+     47,
+     "008c45",
+     "ffd200",
+     12000,
+     "Hamhung Ground"
+    ],
+    [
+     "PYE",
+     "Pyongyang Blue",
+     "PYONGY. BLUE",
+     45,
+     "0055a4",
+     "ffd200",
+     12800,
+     "Pyongyang Ground"
+    ],
+    [
+     "HAE",
+     "Hamhung Blue",
+     "HAMHUNG BLUE",
+     45,
+     "0055a4",
+     "e30613",
+     10400,
+     "Hamhung Park"
+    ],
+    [
+     "CHO",
+     "Chongjin Green",
+     "CHONGJIN GRE",
+     42,
+     "008c45",
+     "111111",
+     9300,
+     "Chongjin Stadium"
+    ],
+    [
+     "CHY",
+     "Chongjin Sky",
+     "CHONGJIN SKY",
+     42,
+     "6cb4e8",
+     "e30613",
+     10700,
+     "Chongjin Park"
+    ],
+    [
+     "CHE",
+     "Chongjin Blue",
+     "CHONGJ. BLUE",
+     42,
+     "0055a4",
+     "e30613",
+     11400,
+     "Chongjin Ground"
+    ],
+    [
+     "NAM",
+     "Nampo Maroon",
+     "NAMPO MAR",
+     40,
+     "8b1a3c",
+     "e30613",
+     9800,
+     "Nampo Stadium"
+    ],
+    [
+     "NAN",
+     "Nampo Green",
+     "NAMPO GRE",
+     37,
+     "008c45",
+     "ffffff",
+     8700,
+     "Nampo Park"
+    ],
+    [
+     "WON",
+     "Wonsan",
+     "WONSAN",
+     37,
+     "14215c",
+     "ffffff",
+     7200,
+     "Wonsan Stadium"
+    ]
+   ]
+  },
+  {
+   "id": "PRK2",
+   "name": "NORTH KOREA DIVISION 2",
+   "short": "DIVISION 2",
+   "tier": 2,
+   "rounds": 3,
+   "up": 2,
+   "fin": {
+    "ticket": 8,
+    "tv": 47916,
+    "tv_spread": 0.2,
+    "run": [
+     638,
+     0.4
+    ],
+    "prize": [
+     23958,
+     1916
+    ],
+    "wage": 0.3,
+    "value": 0.22,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "NAW",
+     "Nampo Yellow",
+     "NAMPO YEL",
+     36,
+     "ffd200",
+     "e30613",
+     4800,
+     "Nampo Ground"
+    ],
+    [
+     "SIN",
+     "Sinuiju",
+     "SINUIJU",
+     35,
+     "f58220",
+     "ffd200",
+     6000,
+     "Sinuiju Stadium"
+    ],
+    [
+     "KAE",
+     "Kaesong",
+     "KAESONG",
+     31,
+     "14215c",
+     "008c45",
+     6200,
+     "Kaesong Stadium"
+    ],
+    [
+     "SAR",
+     "Sariwon",
+     "SARIWON",
+     31,
+     "ffd200",
+     "008c45",
+     4200,
+     "Sariwon Stadium"
+    ],
+    [
+     "HAU",
+     "Haeju",
+     "HAEJU",
+     31,
+     "008c45",
+     "ffffff",
+     3900,
+     "Haeju Stadium"
+    ],
+    [
+     "HYE",
+     "Hyesan",
+     "HYESAN",
+     30,
+     "ffffff",
+     "0055a4",
+     5200,
+     "Hyesan Stadium"
+    ],
+    [
+     "PYG",
+     "Pyongsong",
+     "PYONGSONG",
+     28,
+     "ffffff",
+     "008c45",
+     4900,
+     "Pyongsong Stadium"
+    ],
+    [
+     "ANJ",
+     "Anju",
+     "ANJU",
+     28,
+     "0055a4",
+     "ffffff",
+     3400,
+     "Anju Stadium"
+    ],
+    [
+     "KAN",
+     "Kanggye",
+     "KANGGYE",
+     27,
+     "111111",
+     "ffd200",
+     4600,
+     "Kanggye Stadium"
+    ],
+    [
+     "RAS",
+     "Rason",
+     "RASON",
+     23,
+     "008c45",
+     "e30613",
+     2900,
+     "Rason Stadium"
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,301 @@
+{
+ "code": "GUI",
+ "name": "GUINEA",
+ "rank": 150,
+ "coeff": 0.0,
+ "conf": "CAF",
+ "bg": true,
+ "flag": {
+  "t": "v",
+  "c": [
+   "e30613",
+   "ffd200",
+   "008c45"
+  ]
+ },
+ "cups": [
+  {
+   "id": "GUIC",
+   "name": "GUINEA CUP",
+   "short": "GUINEA CUP",
+   "venue": "Conakry Stadium",
+   "cap": 16800
+  }
+ ],
+ "leagues": [
+  {
+   "id": "GUI1",
+   "name": "GUINEA DIVISION 1",
+   "short": "DIVISION 1",
+   "tier": 1,
+   "rounds": 2,
+   "down": 2,
+   "fin": {
+    "ticket": 10,
+    "tv": 281250,
+    "tv_spread": 0.2,
+    "run": [
+     3515,
+     0.4
+    ],
+    "prize": [
+     140625,
+     11250
+    ],
+    "wage": 0.3,
+    "value": 0.22,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "CON",
+     "Conakry Green",
+     "CONAKRY GRE",
+     61,
+     "008c45",
+     "ffffff",
+     16800,
+     "Conakry Stadium"
+    ],
+    [
+     "COD",
+     "Conakry Red",
+     "CONAKRY RED",
+     59,
+     "e30613",
+     "ffffff",
+     12900,
+     "Conakry Park"
+    ],
+    [
+     "NZE",
+     "Nzerekore Yellow",
+     "NZEREKO. YEL",
+     57,
+     "ffd200",
+     "111111",
+     17200,
+     "Nzerekore Stadium"
+    ],
+    [
+     "NER",
+     "Nzerekore Navy",
+     "NZEREK. NAVY",
+     54,
+     "14215c",
+     "ffd200",
+     17700,
+     "Nzerekore Ground"
+    ],
+    [
+     "COK",
+     "Conakry Black",
+     "CONAKRY BLA",
+     53,
+     "111111",
+     "ffffff",
+     18100,
+     "Conakry Ground"
+    ],
+    [
+     "NZY",
+     "Nzerekore Sky",
+     "NZEREKO. SKY",
+     53,
+     "6cb4e8",
+     "ffffff",
+     18200,
+     "Nzerekore Park"
+    ],
+    [
+     "KAN",
+     "Kankan Navy",
+     "KANKAN NAVY",
+     53,
+     "14215c",
+     "e30613",
+     13900,
+     "Kankan Stadium"
+    ],
+    [
+     "KNK",
+     "Kankan Maroon",
+     "KANKAN MAR",
+     47,
+     "8b1a3c",
+     "ffd200",
+     10100,
+     "Kankan Park"
+    ],
+    [
+     "KAE",
+     "Kankan Blue",
+     "KANKAN BLUE",
+     47,
+     "0055a4",
+     "e30613",
+     8400,
+     "Kankan Ground"
+    ],
+    [
+     "KIY",
+     "Kindia Navy",
+     "KINDIA NAVY",
+     46,
+     "14215c",
+     "e30613",
+     9600,
+     "Kindia Park"
+    ],
+    [
+     "KND",
+     "Kindia Sky",
+     "KINDIA SKY",
+     46,
+     "6cb4e8",
+     "ffd200",
+     8000,
+     "Kindia Ground"
+    ],
+    [
+     "LAB",
+     "Labe",
+     "LABE",
+     45,
+     "ffffff",
+     "008c45",
+     9900,
+     "Labe Stadium"
+    ]
+   ]
+  },
+  {
+   "id": "GUI2",
+   "name": "GUINEA DIVISION 2",
+   "short": "DIVISION 2",
+   "tier": 2,
+   "rounds": 3,
+   "up": 2,
+   "fin": {
+    "ticket": 10,
+    "tv": 70312,
+    "tv_spread": 0.2,
+    "run": [
+     937,
+     0.4
+    ],
+    "prize": [
+     35156,
+     2812
+    ],
+    "wage": 0.3,
+    "value": 0.22,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "KIN",
+     "Kindia Orange",
+     "KINDIA ORA",
+     44,
+     "f58220",
+     "ffffff",
+     8500,
+     "Kindia Stadium"
+    ],
+    [
+     "BOK",
+     "Boke",
+     "BOKE",
+     44,
+     "ffffff",
+     "ffd200",
+     9600,
+     "Boke Stadium"
+    ],
+    [
+     "MAM",
+     "Mamou",
+     "MAMOU",
+     43,
+     "f58220",
+     "008c45",
+     6600,
+     "Mamou Stadium"
+    ],
+    [
+     "SIG",
+     "Siguiri",
+     "SIGUIRI",
+     40,
+     "e30613",
+     "ffffff",
+     6400,
+     "Siguiri Stadium"
+    ],
+    [
+     "KIS",
+     "Kissidougou",
+     "KISSIDOUGOU",
+     39,
+     "8b1a3c",
+     "e30613",
+     6000,
+     "Kissidougou Stadium"
+    ],
+    [
+     "FAR",
+     "Faranah",
+     "FARANAH",
+     36,
+     "6cb4e8",
+     "ffd200",
+     5300,
+     "Faranah Stadium"
+    ],
+    [
+     "COY",
+     "Coyah",
+     "COYAH",
+     34,
+     "f58220",
+     "008c45",
+     6900,
+     "Coyah Stadium"
+    ],
+    [
+     "GUE",
+     "Gueckedou",
+     "GUECKEDOU",
+     33,
+     "e30613",
+     "ffffff",
+     5800,
+     "Gueckedou Stadium"
+    ],
+    [
+     "FRI",
+     "Fria",
+     "FRIA",
+     33,
+     "14215c",
+     "008c45",
+     6600,
+     "Fria Stadium"
+    ],
+    [
+     "DUB",
+     "Dubreka",
+     "DUBREKA",
+     31,
+     "14215c",
+     "e30613",
+     6200,
+     "Dubreka Stadium"
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,240 @@
+{
+ "code": "MSR",
+ "name": "MONTSERRAT",
+ "rank": 254,
+ "coeff": 0.0,
+ "conf": "CONCACAF",
+ "bg": true,
+ "flag": {
+  "t": "h",
+  "c": [
+   "14215c"
+  ],
+  "dot": "6cb4e8"
+ },
+ "cups": [
+  {
+   "id": "MSRC",
+   "name": "MONTSERRAT CUP",
+   "short": "MONTSERRAT C",
+   "venue": "Brades Stadium",
+   "cap": 800
+  }
+ ],
+ "leagues": [
+  {
+   "id": "MSR1",
+   "name": "MONTSERRAT DIVISION 1",
+   "short": "DIVISION 1",
+   "tier": 1,
+   "rounds": 4,
+   "down": 1,
+   "fin": {
+    "ticket": 2,
+    "tv": 3887,
+    "tv_spread": 0.2,
+    "run": [
+     500,
+     0.4
+    ],
+    "prize": [
+     1943,
+     2000
+    ],
+    "wage": 0.3,
+    "value": 0.17,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "BRA",
+     "Brades Green",
+     "BRADES GRE",
+     9,
+     "008c45",
+     "0055a4",
+     800,
+     "Brades Stadium"
+    ],
+    [
+     "BRE",
+     "Brades Blue",
+     "BRADES BLUE",
+     6,
+     "0055a4",
+     "ffffff",
+     800,
+     "Brades Park"
+    ],
+    [
+     "SAL",
+     "Salem Navy",
+     "SALEM NAVY",
+     5,
+     "14215c",
+     "0055a4",
+     800,
+     "Salem Stadium"
+    ],
+    [
+     "BAD",
+     "Brades White",
+     "BRADES WHI",
+     3,
+     "ffffff",
+     "0055a4",
+     800,
+     "Brades Ground"
+    ],
+    [
+     "SAY",
+     "Salem Sky",
+     "SALEM SKY",
+     3,
+     "6cb4e8",
+     "e30613",
+     800,
+     "Salem Park"
+    ],
+    [
+     "SAD",
+     "Salem Red",
+     "SALEM RED",
+     3,
+     "e30613",
+     "ffd200",
+     800,
+     "Salem Ground"
+    ],
+    [
+     "LIT",
+     "Little Bay Orange",
+     "LITTLE. ORA",
+     3,
+     "f58220",
+     "0055a4",
+     800,
+     "Little Bay Stadium"
+    ],
+    [
+     "LIY",
+     "Little Bay Sky",
+     "LITTLE. SKY",
+     3,
+     "6cb4e8",
+     "008c45",
+     800,
+     "Little Bay Park"
+    ]
+   ]
+  },
+  {
+   "id": "MSR2",
+   "name": "MONTSERRAT DIVISION 2",
+   "short": "DIVISION 2",
+   "tier": 2,
+   "rounds": 4,
+   "up": 1,
+   "fin": {
+    "ticket": 2,
+    "tv": 971,
+    "tv_spread": 0.2,
+    "run": [
+     300,
+     0.4
+    ],
+    "prize": [
+     485,
+     1000
+    ],
+    "wage": 0.3,
+    "value": 0.17,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "STJ",
+     "St John's Green",
+     "ST JOHN. GRE",
+     3,
+     "008c45",
+     "0055a4",
+     800,
+     "St John's Stadium"
+    ],
+    [
+     "STY",
+     "St John's Navy",
+     "ST JOH. NAVY",
+     3,
+     "14215c",
+     "ffffff",
+     800,
+     "St John's Park"
+    ],
+    [
+     "COR",
+     "Cork Hill",
+     "CORK HILL",
+     3,
+     "8b1a3c",
+     "e30613",
+     800,
+     "Cork Hill Stadium"
+    ],
+    [
+     "DAV",
+     "Davy Hill",
+     "DAVY HILL",
+     3,
+     "111111",
+     "ffd200",
+     800,
+     "Davy Hill Stadium"
+    ],
+    [
+     "LOO",
+     "Lookout",
+     "LOOKOUT",
+     3,
+     "6cb4e8",
+     "ffffff",
+     800,
+     "Lookout Stadium"
+    ],
+    [
+     "OLD",
+     "Old Towne",
+     "OLD TOWNE",
+     3,
+     "0055a4",
+     "e30613",
+     800,
+     "Old Towne Stadium"
+    ],
+    [
+     "WOO",
+     "Woodlands",
+     "WOODLANDS",
+     3,
+     "6cb4e8",
+     "ffd200",
+     800,
+     "Woodlands Stadium"
+    ],
+    [
+     "FLE",
+     "Flemings",
+     "FLEMINGS",
+     3,
+     "ffd200",
+     "111111",
+     800,
+     "Flemings Stadium"
+    ]
+   ]
+  }
+ ]
+}

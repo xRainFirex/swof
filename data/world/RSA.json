@@ -1,0 +1,402 @@
+{
+ "code": "RSA",
+ "name": "SOUTH AFRICA",
+ "rank": 128,
+ "coeff": 0.0,
+ "conf": "CAF",
+ "bg": true,
+ "flag": {
+  "t": "h",
+  "c": [
+   "e30613",
+   "008c45",
+   "0055a4"
+  ],
+  "dot": "ffd200"
+ },
+ "cups": [
+  {
+   "id": "RSAC",
+   "name": "SOUTH AFRICA CUP",
+   "short": "SOUTH AFRICA",
+   "venue": "Johannesburg Park",
+   "cap": 35500
+  }
+ ],
+ "leagues": [
+  {
+   "id": "RSA1",
+   "name": "SOUTH AFRICA DIVISION 1",
+   "short": "DIVISION 1",
+   "tier": 1,
+   "rounds": 2,
+   "down": 2,
+   "fin": {
+    "ticket": 11,
+    "tv": 439002,
+    "tv_spread": 0.2,
+    "run": [
+     5487,
+     0.4
+    ],
+    "prize": [
+     219501,
+     17560
+    ],
+    "wage": 0.3,
+    "value": 0.24,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "JOY",
+     "Johannesburg Navy",
+     "JOHANN. NAVY",
+     70,
+     "14215c",
+     "0055a4",
+     35500,
+     "Johannesburg Park"
+    ],
+    [
+     "JOH",
+     "Johannesburg Maroon",
+     "JOHANNE. MAR",
+     69,
+     "8b1a3c",
+     "008c45",
+     37800,
+     "Johannesburg Stadium"
+    ],
+    [
+     "JOE",
+     "Johannesburg Orange",
+     "JOHANNE. ORA",
+     69,
+     "f58220",
+     "e30613",
+     52600,
+     "Johannesburg Arena"
+    ],
+    [
+     "JON",
+     "Johannesburg Green",
+     "JOHANNE. GRE",
+     67,
+     "008c45",
+     "ffffff",
+     35800,
+     "Johannesburg Ground"
+    ],
+    [
+     "PRE",
+     "Pretoria Navy",
+     "PRETOR. NAVY",
+     66,
+     "14215c",
+     "0055a4",
+     33700,
+     "Pretoria Stadium"
+    ],
+    [
+     "PRD",
+     "Pretoria Red",
+     "PRETORIA RED",
+     65,
+     "e30613",
+     "008c45",
+     49300,
+     "Pretoria Ground"
+    ],
+    [
+     "CAY",
+     "Cape Town Sky",
+     "CAPE TO. SKY",
+     64,
+     "6cb4e8",
+     "0055a4",
+     29600,
+     "Cape Town Ground"
+    ],
+    [
+     "PET",
+     "Pretoria Orange",
+     "PRETORIA ORA",
+     63,
+     "f58220",
+     "e30613",
+     28300,
+     "Pretoria Park"
+    ],
+    [
+     "CAP",
+     "Cape Town Red",
+     "CAPE TO. RED",
+     63,
+     "e30613",
+     "ffd200",
+     34000,
+     "Cape Town Stadium"
+    ],
+    [
+     "DUR",
+     "Durban Yellow",
+     "DURBAN YEL",
+     61,
+     "ffd200",
+     "e30613",
+     34200,
+     "Durban Stadium"
+    ],
+    [
+     "PRY",
+     "Pretoria Sky",
+     "PRETORIA SKY",
+     60,
+     "6cb4e8",
+     "111111",
+     32200,
+     "Pretoria Arena"
+    ],
+    [
+     "CAE",
+     "Cape Town Orange",
+     "CAPE TO. ORA",
+     60,
+     "f58220",
+     "111111",
+     28900,
+     "Cape Town Park"
+    ],
+    [
+     "DUY",
+     "Durban Navy",
+     "DURBAN NAVY",
+     59,
+     "14215c",
+     "ffffff",
+     36600,
+     "Durban Park"
+    ],
+    [
+     "DUE",
+     "Durban White",
+     "DURBAN WHI",
+     59,
+     "ffffff",
+     "008c45",
+     38700,
+     "Durban Ground"
+    ],
+    [
+     "CAN",
+     "Cape Town Maroon",
+     "CAPE TO. MAR",
+     57,
+     "8b1a3c",
+     "008c45",
+     35600,
+     "Cape Town Arena"
+    ],
+    [
+     "DUN",
+     "Durban Green",
+     "DURBAN GRE",
+     57,
+     "008c45",
+     "ffd200",
+     33100,
+     "Durban Arena"
+    ]
+   ]
+  },
+  {
+   "id": "RSA2",
+   "name": "SOUTH AFRICA DIVISION 2",
+   "short": "DIVISION 2",
+   "tier": 2,
+   "rounds": 2,
+   "up": 2,
+   "fin": {
+    "ticket": 11,
+    "tv": 109750,
+    "tv_spread": 0.2,
+    "run": [
+     1463,
+     0.4
+    ],
+    "prize": [
+     54875,
+     4390
+    ],
+    "wage": 0.3,
+    "value": 0.24,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "SOW",
+     "Soweto",
+     "SOWETO",
+     56,
+     "8b1a3c",
+     "ffffff",
+     28400,
+     "Soweto Stadium"
+    ],
+    [
+     "POL",
+     "Polokwane",
+     "POLOKWANE",
+     56,
+     "ffffff",
+     "111111",
+     32200,
+     "Polokwane Stadium"
+    ],
+    [
+     "GQE",
+     "Gqeberha",
+     "GQEBERHA",
+     54,
+     "ffd200",
+     "ffffff",
+     31200,
+     "Gqeberha Stadium"
+    ],
+    [
+     "EAS",
+     "East London",
+     "EAST LONDON",
+     53,
+     "ffffff",
+     "ffd200",
+     21800,
+     "East London Stadium"
+    ],
+    [
+     "BLO",
+     "Bloemfontein",
+     "BLOEMFONTEIN",
+     52,
+     "ffffff",
+     "008c45",
+     26700,
+     "Bloemfontein Stadium"
+    ],
+    [
+     "MBO",
+     "Mbombela",
+     "MBOMBELA",
+     52,
+     "0055a4",
+     "111111",
+     30200,
+     "Mbombela Stadium"
+    ],
+    [
+     "PIE",
+     "Pietermaritzburg",
+     "PIETERMARIT.",
+     52,
+     "008c45",
+     "0055a4",
+     26400,
+     "Pietermaritzburg Stadium"
+    ],
+    [
+     "KIM",
+     "Kimberley",
+     "KIMBERLEY",
+     50,
+     "6cb4e8",
+     "008c45",
+     24800,
+     "Kimberley Stadium"
+    ],
+    [
+     "RIC",
+     "Richards Bay",
+     "RICHARDS BAY",
+     50,
+     "8b1a3c",
+     "ffffff",
+     15900,
+     "Richards Bay Stadium"
+    ],
+    [
+     "STE",
+     "Stellenbosch",
+     "STELLENBOSCH",
+     50,
+     "ffd200",
+     "0055a4",
+     25800,
+     "Stellenbosch Stadium"
+    ],
+    [
+     "RUS",
+     "Rustenburg",
+     "RUSTENBURG",
+     49,
+     "14215c",
+     "111111",
+     27900,
+     "Rustenburg Stadium"
+    ],
+    [
+     "MTH",
+     "Mthatha",
+     "MTHATHA",
+     46,
+     "8b1a3c",
+     "008c45",
+     16900,
+     "Mthatha Stadium"
+    ],
+    [
+     "SEK",
+     "Sekhukhune",
+     "SEKHUKHUNE",
+     43,
+     "e30613",
+     "ffffff",
+     20200,
+     "Sekhukhune Stadium"
+    ],
+    [
+     "TEM",
+     "Tembisa",
+     "TEMBISA",
+     43,
+     "e30613",
+     "008c45",
+     17200,
+     "Tembisa Stadium"
+    ],
+    [
+     "THO",
+     "Thohoyandou",
+     "THOHOYANDOU",
+     43,
+     "ffffff",
+     "0055a4",
+     12200,
+     "Thohoyandou Stadium"
+    ],
+    [
+     "EMA",
+     "eMalahleni",
+     "EMALAHLENI",
+     42,
+     "ffffff",
+     "e30613",
+     18500,
+     "eMalahleni Stadium"
+    ]
+   ]
+  }
+ ]
+}

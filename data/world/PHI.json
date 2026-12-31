@@ -1,0 +1,301 @@
+{
+ "code": "PHI",
+ "name": "PHILIPPINES",
+ "rank": 190,
+ "coeff": 0.0,
+ "conf": "AFC",
+ "bg": true,
+ "flag": {
+  "t": "h",
+  "c": [
+   "0055a4",
+   "e30613"
+  ],
+  "dot": "ffd200"
+ },
+ "cups": [
+  {
+   "id": "PHIC",
+   "name": "PHILIPPINES CUP",
+   "short": "PHILIPPINES ",
+   "venue": "Manila Park",
+   "cap": 8300
+  }
+ ],
+ "leagues": [
+  {
+   "id": "PHI1",
+   "name": "PHILIPPINES DIVISION 1",
+   "short": "DIVISION 1",
+   "tier": 1,
+   "rounds": 2,
+   "down": 2,
+   "fin": {
+    "ticket": 7,
+    "tv": 123461,
+    "tv_spread": 0.2,
+    "run": [
+     1543,
+     0.4
+    ],
+    "prize": [
+     61730,
+     4938
+    ],
+    "wage": 0.3,
+    "value": 0.21,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "MAE",
+     "Manila Blue",
+     "MANILA BLUE",
+     44,
+     "0055a4",
+     "111111",
+     8300,
+     "Manila Park"
+    ],
+    [
+     "MAN",
+     "Manila Black",
+     "MANILA BLA",
+     41,
+     "111111",
+     "e30613",
+     6500,
+     "Manila Stadium"
+    ],
+    [
+     "MNI",
+     "Manila Green",
+     "MANILA GRE",
+     38,
+     "008c45",
+     "0055a4",
+     8200,
+     "Manila Ground"
+    ],
+    [
+     "QEZ",
+     "Quezon City Blue",
+     "QUEZON. BLUE",
+     36,
+     "0055a4",
+     "ffd200",
+     5500,
+     "Quezon City Park"
+    ],
+    [
+     "QUE",
+     "Quezon City Green",
+     "QUEZON. GRE",
+     35,
+     "008c45",
+     "0055a4",
+     7900,
+     "Quezon City Stadium"
+    ],
+    [
+     "QUY",
+     "Quezon City Sky",
+     "QUEZON. SKY",
+     35,
+     "6cb4e8",
+     "111111",
+     7700,
+     "Quezon City Ground"
+    ],
+    [
+     "CED",
+     "Cebu Red",
+     "CEBU RED",
+     34,
+     "e30613",
+     "ffd200",
+     6800,
+     "Cebu Park"
+    ],
+    [
+     "CEN",
+     "Cebu Green",
+     "CEBU GRE",
+     34,
+     "008c45",
+     "ffd200",
+     5700,
+     "Cebu Ground"
+    ],
+    [
+     "CEB",
+     "Cebu Blue",
+     "CEBU BLUE",
+     33,
+     "0055a4",
+     "ffffff",
+     4100,
+     "Cebu Stadium"
+    ],
+    [
+     "DAV",
+     "Davao Sky",
+     "DAVAO SKY",
+     32,
+     "6cb4e8",
+     "008c45",
+     5200,
+     "Davao Stadium"
+    ],
+    [
+     "ILO",
+     "Iloilo",
+     "ILOILO",
+     29,
+     "0055a4",
+     "ffffff",
+     4800,
+     "Iloilo Stadium"
+    ],
+    [
+     "DAW",
+     "Davao Yellow",
+     "DAVAO YEL",
+     28,
+     "ffd200",
+     "0055a4",
+     5100,
+     "Davao Park"
+    ]
+   ]
+  },
+  {
+   "id": "PHI2",
+   "name": "PHILIPPINES DIVISION 2",
+   "short": "DIVISION 2",
+   "tier": 2,
+   "rounds": 3,
+   "up": 2,
+   "fin": {
+    "ticket": 7,
+    "tv": 30865,
+    "tv_spread": 0.2,
+    "run": [
+     411,
+     0.4
+    ],
+    "prize": [
+     15432,
+     1234
+    ],
+    "wage": 0.3,
+    "value": 0.21,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "CAG",
+     "Cagayan de Oro",
+     "CAGAYAN DE.",
+     27,
+     "6cb4e8",
+     "ffffff",
+     3800,
+     "Cagayan de Oro Stadium"
+    ],
+    [
+     "DAY",
+     "Davao Navy",
+     "DAVAO NAVY",
+     26,
+     "14215c",
+     "ffffff",
+     4300,
+     "Davao Ground"
+    ],
+    [
+     "MAK",
+     "Makati",
+     "MAKATI",
+     26,
+     "14215c",
+     "008c45",
+     2500,
+     "Makati Stadium"
+    ],
+    [
+     "ZAM",
+     "Zamboanga",
+     "ZAMBOANGA",
+     24,
+     "6cb4e8",
+     "ffffff",
+     3200,
+     "Zamboanga Stadium"
+    ],
+    [
+     "BAC",
+     "Bacolod",
+     "BACOLOD",
+     23,
+     "0055a4",
+     "008c45",
+     2200,
+     "Bacolod Stadium"
+    ],
+    [
+     "BAG",
+     "Baguio",
+     "BAGUIO",
+     22,
+     "ffffff",
+     "008c45",
+     2200,
+     "Baguio Stadium"
+    ],
+    [
+     "GEN",
+     "General Santos",
+     "GENERAL SAN.",
+     19,
+     "8b1a3c",
+     "0055a4",
+     1500,
+     "General Santos Stadium"
+    ],
+    [
+     "DUM",
+     "Dumaguete",
+     "DUMAGUETE",
+     19,
+     "0055a4",
+     "008c45",
+     1600,
+     "Dumaguete Stadium"
+    ],
+    [
+     "TAG",
+     "Taguig",
+     "TAGUIG",
+     17,
+     "6cb4e8",
+     "e30613",
+     1300,
+     "Taguig Stadium"
+    ],
+    [
+     "PAS",
+     "Pasig",
+     "PASIG",
+     16,
+     "008c45",
+     "ffffff",
+     1000,
+     "Pasig Stadium"
+    ]
+   ]
+  }
+ ]
+}

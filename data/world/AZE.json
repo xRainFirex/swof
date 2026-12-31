@@ -1,0 +1,23 @@
+{
+  "code": "AZE", "name": "AZERBAIJAN", "rank": 30, "coeff": 22.0,
+  "flag": {"t": "h", "c": ["0092bc", "e4002b", "00af66"]},
+  "cups": [{"id": "AZEC", "name": "AZERBAIJANI CUP", "short": "AZE CUP", "venue": "Baku Olympic Stadium", "cap": 68700}],
+  "leagues": [
+    {"id": "AZE1", "name": "AZERBAIJANI DIVISION 1", "short": "DIVISION 1", "tier": 1, "rounds": 3,
+     "fin": {"ticket": 4, "tv": 800000, "tv_spread": 0.6, "run": [4000, 0.45], "prize": [400000, 30000], "wage": 0.3, "value": 0.3, "com": 0.5, "crowd": 0.35},
+     "clubs": [
+      ["QAR", "Agdam", "AGDAM", 64, "111111", "ffffff", 31200, "Tofiq Bahramov Stadium"],
+      ["SAB", "Baku Orange", "BAKU ORANGE", 52, "f37021", "111111", 13000, "Masazir Arena"],
+      ["NEF", "Baku White", "BAKU WHITE", 52, "ffffff", "111111", 11000, "Baku Arena"],
+      ["ZIR", "Zira", "ZIRA", 50, "ffd200", "111111", 1300, "Zira Olympic Sport Complex"],
+      ["SUM", "Sumgayit", "SUMGAYIT", 46, "0055a4", "e30613", 15000, "Sumgayit Stadium"],
+      ["TTO", "Tovuz", "TOVUZ", 46, "e30613", "ffffff", 6800, "Tovuz City Stadium"],
+      ["KAP", "Ganja", "GANJA", 44, "0055a4", "ffffff", 26120, "Ganja City Stadium"],
+      ["ARZ", "Nakhchivan", "NAKHCHIVAN", 46, "e30613", "ffffff", 12800, "Nakhchivan City Stadium"],
+      ["SHA", "Shamakhi", "SHAMAKHI", 42, "008c45", "ffffff", 2200, "Shamakhi City Stadium"],
+      ["GAB", "Gabala", "GABALA", 46, "e30613", "111111", 4500, "Gabala City Stadium"],
+      ["KAR", "Yevlakh", "YEVLAKH", 40, "e30613", "ffffff", 3000, "Yevlakh City Stadium"],
+      ["IMI", "Imishli", "IMISHLI", 40, "0055a4", "ffffff", 3000, "Imishli City Stadium"]
+    ]}
+  ]
+}

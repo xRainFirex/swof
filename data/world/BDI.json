@@ -1,0 +1,301 @@
+{
+ "code": "BDI",
+ "name": "BURUNDI",
+ "rank": 199,
+ "coeff": 0.0,
+ "conf": "CAF",
+ "bg": true,
+ "flag": {
+  "t": "h",
+  "c": [
+   "e30613",
+   "008c45"
+  ],
+  "dot": "ffffff"
+ },
+ "cups": [
+  {
+   "id": "BDIC",
+   "name": "BURUNDI CUP",
+   "short": "BURUNDI CUP",
+   "venue": "Bujumbura Ground",
+   "cap": 7800
+  }
+ ],
+ "leagues": [
+  {
+   "id": "BDI1",
+   "name": "BURUNDI DIVISION 1",
+   "short": "DIVISION 1",
+   "tier": 1,
+   "rounds": 2,
+   "down": 2,
+   "fin": {
+    "ticket": 6,
+    "tv": 88433,
+    "tv_spread": 0.2,
+    "run": [
+     1105,
+     0.4
+    ],
+    "prize": [
+     44216,
+     3537
+    ],
+    "wage": 0.3,
+    "value": 0.2,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "BUY",
+     "Bujumbura Sky",
+     "BUJUMBU. SKY",
+     36,
+     "6cb4e8",
+     "111111",
+     7800,
+     "Bujumbura Ground"
+    ],
+    [
+     "BUK",
+     "Bujumbura Black",
+     "BUJUMBU. BLA",
+     35,
+     "111111",
+     "ffffff",
+     7500,
+     "Bujumbura Park"
+    ],
+    [
+     "BUJ",
+     "Bujumbura Red",
+     "BUJUMBU. RED",
+     34,
+     "e30613",
+     "ffffff",
+     7300,
+     "Bujumbura Stadium"
+    ],
+    [
+     "BUW",
+     "Bujumbura Yellow",
+     "BUJUMBU. YEL",
+     31,
+     "ffd200",
+     "008c45",
+     5700,
+     "Bujumbura Arena"
+    ],
+    [
+     "GIT",
+     "Gitega Orange",
+     "GITEGA ORA",
+     31,
+     "f58220",
+     "0055a4",
+     5100,
+     "Gitega Stadium"
+    ],
+    [
+     "GID",
+     "Gitega Red",
+     "GITEGA RED",
+     29,
+     "e30613",
+     "0055a4",
+     4000,
+     "Gitega Ground"
+    ],
+    [
+     "GIY",
+     "Gitega Sky",
+     "GITEGA SKY",
+     29,
+     "6cb4e8",
+     "ffffff",
+     5000,
+     "Gitega Arena"
+    ],
+    [
+     "GIW",
+     "Gitega Yellow",
+     "GITEGA YEL",
+     28,
+     "ffd200",
+     "008c45",
+     3200,
+     "Gitega Park"
+    ],
+    [
+     "NGO",
+     "Ngozi Sky",
+     "NGOZI SKY",
+     27,
+     "6cb4e8",
+     "e30613",
+     3600,
+     "Ngozi Stadium"
+    ],
+    [
+     "NGK",
+     "Ngozi Black",
+     "NGOZI BLA",
+     26,
+     "111111",
+     "ffffff",
+     3200,
+     "Ngozi Ground"
+    ],
+    [
+     "MUY",
+     "Muyinga Yellow",
+     "MUYINGA YEL",
+     24,
+     "ffd200",
+     "e30613",
+     3500,
+     "Muyinga Stadium"
+    ],
+    [
+     "NGN",
+     "Ngozi Green",
+     "NGOZI GRE",
+     23,
+     "008c45",
+     "ffd200",
+     3200,
+     "Ngozi Park"
+    ]
+   ]
+  },
+  {
+   "id": "BDI2",
+   "name": "BURUNDI DIVISION 2",
+   "short": "DIVISION 2",
+   "tier": 2,
+   "rounds": 3,
+   "up": 2,
+   "fin": {
+    "ticket": 6,
+    "tv": 22108,
+    "tv_spread": 0.2,
+    "run": [
+     300,
+     0.4
+    ],
+    "prize": [
+     11054,
+     1000
+    ],
+    "wage": 0.3,
+    "value": 0.2,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "MUE",
+     "Muyinga White",
+     "MUYINGA WHI",
+     22,
+     "ffffff",
+     "ffd200",
+     3000,
+     "Muyinga Park"
+    ],
+    [
+     "RUY",
+     "Ruyigi",
+     "RUYIGI",
+     19,
+     "111111",
+     "0055a4",
+     1800,
+     "Ruyigi Stadium"
+    ],
+    [
+     "MYI",
+     "Muyinga Orange",
+     "MUYINGA ORA",
+     18,
+     "f58220",
+     "e30613",
+     1900,
+     "Muyinga Ground"
+    ],
+    [
+     "MAK",
+     "Makamba",
+     "MAKAMBA",
+     16,
+     "0055a4",
+     "e30613",
+     1200,
+     "Makamba Stadium"
+    ],
+    [
+     "RUM",
+     "Rumonge",
+     "RUMONGE",
+     15,
+     "008c45",
+     "ffd200",
+     1000,
+     "Rumonge Stadium"
+    ],
+    [
+     "KAY",
+     "Kayanza",
+     "KAYANZA",
+     15,
+     "e30613",
+     "008c45",
+     1100,
+     "Kayanza Stadium"
+    ],
+    [
+     "CIB",
+     "Cibitoke",
+     "CIBITOKE",
+     14,
+     "e30613",
+     "0055a4",
+     1100,
+     "Cibitoke Stadium"
+    ],
+    [
+     "BUR",
+     "Bururi",
+     "BURURI",
+     12,
+     "f58220",
+     "0055a4",
+     900,
+     "Bururi Stadium"
+    ],
+    [
+     "KIR",
+     "Kirundo",
+     "KIRUNDO",
+     9,
+     "008c45",
+     "ffd200",
+     800,
+     "Kirundo Stadium"
+    ],
+    [
+     "MUR",
+     "Muramvya",
+     "MURAMVYA",
+     8,
+     "e30613",
+     "ffd200",
+     800,
+     "Muramvya Stadium"
+    ]
+   ]
+  }
+ ]
+}

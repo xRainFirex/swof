@@ -1,0 +1,261 @@
+{
+ "code": "DJI",
+ "name": "DJIBOUTI",
+ "rank": 248,
+ "coeff": 0.0,
+ "conf": "CAF",
+ "bg": true,
+ "flag": {
+  "t": "h",
+  "c": [
+   "6cb4e8",
+   "008c45"
+  ],
+  "dot": "ffffff"
+ },
+ "cups": [
+  {
+   "id": "DJIC",
+   "name": "DJIBOUTI CUP",
+   "short": "DJIBOUTI CUP",
+   "venue": "Djibouti Park",
+   "cap": 900
+  }
+ ],
+ "leagues": [
+  {
+   "id": "DJI1",
+   "name": "DJIBOUTI DIVISION 1",
+   "short": "DIVISION 1",
+   "tier": 1,
+   "rounds": 3,
+   "down": 2,
+   "fin": {
+    "ticket": 3,
+    "tv": 9216,
+    "tv_spread": 0.2,
+    "run": [
+     500,
+     0.4
+    ],
+    "prize": [
+     4608,
+     2000
+    ],
+    "wage": 0.3,
+    "value": 0.17,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "DJN",
+     "Djibouti Green",
+     "DJIBOUTI GRE",
+     13,
+     "008c45",
+     "0055a4",
+     900,
+     "Djibouti Park"
+    ],
+    [
+     "DJI",
+     "Djibouti Sky",
+     "DJIBOUTI SKY",
+     10,
+     "6cb4e8",
+     "ffffff",
+     800,
+     "Djibouti Stadium"
+    ],
+    [
+     "ALI",
+     "Ali Sabieh Red",
+     "ALI SAB. RED",
+     10,
+     "e30613",
+     "008c45",
+     800,
+     "Ali Sabieh Stadium"
+    ],
+    [
+     "DIB",
+     "Djibouti Maroon",
+     "DJIBOUTI MAR",
+     7,
+     "8b1a3c",
+     "111111",
+     800,
+     "Djibouti Ground"
+    ],
+    [
+     "ALY",
+     "Ali Sabieh Navy",
+     "ALI SA. NAVY",
+     7,
+     "14215c",
+     "ffd200",
+     800,
+     "Ali Sabieh Park"
+    ],
+    [
+     "ALE",
+     "Ali Sabieh Orange",
+     "ALI SAB. ORA",
+     3,
+     "f58220",
+     "0055a4",
+     800,
+     "Ali Sabieh Ground"
+    ],
+    [
+     "TAD",
+     "Tadjourah Yellow",
+     "TADJOUR. YEL",
+     3,
+     "ffd200",
+     "ffffff",
+     800,
+     "Tadjourah Stadium"
+    ],
+    [
+     "TAE",
+     "Tadjourah White",
+     "TADJOUR. WHI",
+     3,
+     "ffffff",
+     "111111",
+     800,
+     "Tadjourah Park"
+    ],
+    [
+     "TAN",
+     "Tadjourah Green",
+     "TADJOUR. GRE",
+     3,
+     "008c45",
+     "0055a4",
+     800,
+     "Tadjourah Ground"
+    ],
+    [
+     "OBO",
+     "Obock Navy",
+     "OBOCK NAVY",
+     3,
+     "14215c",
+     "ffd200",
+     800,
+     "Obock Stadium"
+    ]
+   ]
+  },
+  {
+   "id": "DJI2",
+   "name": "DJIBOUTI DIVISION 2",
+   "short": "DIVISION 2",
+   "tier": 2,
+   "rounds": 4,
+   "up": 2,
+   "fin": {
+    "ticket": 3,
+    "tv": 2304,
+    "tv_spread": 0.2,
+    "run": [
+     300,
+     0.4
+    ],
+    "prize": [
+     1152,
+     1000
+    ],
+    "wage": 0.3,
+    "value": 0.17,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "OBW",
+     "Obock Yellow",
+     "OBOCK YEL",
+     3,
+     "ffd200",
+     "008c45",
+     800,
+     "Obock Park"
+    ],
+    [
+     "OBN",
+     "Obock Maroon",
+     "OBOCK MAR",
+     3,
+     "8b1a3c",
+     "ffffff",
+     800,
+     "Obock Ground"
+    ],
+    [
+     "DIK",
+     "Dikhil",
+     "DIKHIL",
+     3,
+     "8b1a3c",
+     "ffd200",
+     800,
+     "Dikhil Stadium"
+    ],
+    [
+     "ART",
+     "Arta",
+     "ARTA",
+     3,
+     "14215c",
+     "0055a4",
+     800,
+     "Arta Stadium"
+    ],
+    [
+     "BAL",
+     "Balbala",
+     "BALBALA",
+     3,
+     "6cb4e8",
+     "111111",
+     800,
+     "Balbala Stadium"
+    ],
+    [
+     "HOL",
+     "Holhol",
+     "HOLHOL",
+     3,
+     "111111",
+     "ffffff",
+     800,
+     "Holhol Stadium"
+    ],
+    [
+     "DOR",
+     "Dorra",
+     "DORRA",
+     3,
+     "111111",
+     "008c45",
+     800,
+     "Dorra Stadium"
+    ],
+    [
+     "LOY",
+     "Loyada",
+     "LOYADA",
+     3,
+     "111111",
+     "ffd200",
+     800,
+     "Loyada Stadium"
+    ]
+   ]
+  }
+ ]
+}

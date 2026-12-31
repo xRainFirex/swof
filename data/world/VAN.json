@@ -1,0 +1,261 @@
+{
+ "code": "VAN",
+ "name": "VANUATU",
+ "rank": 229,
+ "coeff": 0.0,
+ "conf": "OFC",
+ "bg": true,
+ "flag": {
+  "t": "h",
+  "c": [
+   "e30613",
+   "008c45"
+  ],
+  "dot": "ffd200"
+ },
+ "cups": [
+  {
+   "id": "VANC",
+   "name": "VANUATU CUP",
+   "short": "VANUATU CUP",
+   "venue": "Port Vila Stadium",
+   "cap": 2100
+  }
+ ],
+ "leagues": [
+  {
+   "id": "VAN1",
+   "name": "VANUATU DIVISION 1",
+   "short": "DIVISION 1",
+   "tier": 1,
+   "rounds": 3,
+   "down": 2,
+   "fin": {
+    "ticket": 4,
+    "tv": 31103,
+    "tv_spread": 0.2,
+    "run": [
+     500,
+     0.4
+    ],
+    "prize": [
+     15551,
+     2000
+    ],
+    "wage": 0.3,
+    "value": 0.19,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "POR",
+     "Port Vila Sky",
+     "PORT VI. SKY",
+     22,
+     "6cb4e8",
+     "008c45",
+     2100,
+     "Port Vila Stadium"
+    ],
+    [
+     "POD",
+     "Port Vila Red",
+     "PORT VI. RED",
+     21,
+     "e30613",
+     "111111",
+     2700,
+     "Port Vila Park"
+    ],
+    [
+     "LUG",
+     "Luganville Red",
+     "LUGANVI. RED",
+     21,
+     "e30613",
+     "ffffff",
+     2700,
+     "Luganville Stadium"
+    ],
+    [
+     "POK",
+     "Port Vila Black",
+     "PORT VI. BLA",
+     20,
+     "111111",
+     "ffd200",
+     1800,
+     "Port Vila Ground"
+    ],
+    [
+     "LUE",
+     "Luganville Orange",
+     "LUGANVI. ORA",
+     16,
+     "f58220",
+     "ffd200",
+     1600,
+     "Luganville Park"
+    ],
+    [
+     "LUN",
+     "Luganville Green",
+     "LUGANVI. GRE",
+     16,
+     "008c45",
+     "0055a4",
+     1600,
+     "Luganville Ground"
+    ],
+    [
+     "NOR",
+     "Norsup Red",
+     "NORSUP RED",
+     16,
+     "e30613",
+     "0055a4",
+     1000,
+     "Norsup Stadium"
+    ],
+    [
+     "NOE",
+     "Norsup Blue",
+     "NORSUP BLUE",
+     14,
+     "0055a4",
+     "111111",
+     800,
+     "Norsup Park"
+    ],
+    [
+     "NOK",
+     "Norsup Black",
+     "NORSUP BLA",
+     9,
+     "111111",
+     "e30613",
+     800,
+     "Norsup Ground"
+    ],
+    [
+     "ISA",
+     "Isangel White",
+     "ISANGEL WHI",
+     9,
+     "ffffff",
+     "ffd200",
+     800,
+     "Isangel Stadium"
+    ]
+   ]
+  },
+  {
+   "id": "VAN2",
+   "name": "VANUATU DIVISION 2",
+   "short": "DIVISION 2",
+   "tier": 2,
+   "rounds": 4,
+   "up": 2,
+   "fin": {
+    "ticket": 4,
+    "tv": 7775,
+    "tv_spread": 0.2,
+    "run": [
+     300,
+     0.4
+    ],
+    "prize": [
+     3887,
+     1000
+    ],
+    "wage": 0.3,
+    "value": 0.19,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "ISN",
+     "Isangel Maroon",
+     "ISANGEL MAR",
+     9,
+     "8b1a3c",
+     "111111",
+     800,
+     "Isangel Ground"
+    ],
+    [
+     "ISW",
+     "Isangel Yellow",
+     "ISANGEL YEL",
+     7,
+     "ffd200",
+     "e30613",
+     800,
+     "Isangel Park"
+    ],
+    [
+     "LAK",
+     "Lakatoro",
+     "LAKATORO",
+     6,
+     "f58220",
+     "0055a4",
+     800,
+     "Lakatoro Stadium"
+    ],
+    [
+     "SOL",
+     "Sola",
+     "SOLA",
+     5,
+     "6cb4e8",
+     "111111",
+     800,
+     "Sola Stadium"
+    ],
+    [
+     "LEN",
+     "Lenakel",
+     "LENAKEL",
+     3,
+     "f58220",
+     "e30613",
+     800,
+     "Lenakel Stadium"
+    ],
+    [
+     "LON",
+     "Longana",
+     "LONGANA",
+     3,
+     "6cb4e8",
+     "e30613",
+     800,
+     "Longana Stadium"
+    ],
+    [
+     "ERA",
+     "Erakor",
+     "ERAKOR",
+     3,
+     "14215c",
+     "e30613",
+     800,
+     "Erakor Stadium"
+    ],
+    [
+     "MEL",
+     "Mele",
+     "MELE",
+     3,
+     "ffd200",
+     "008c45",
+     800,
+     "Mele Stadium"
+    ]
+   ]
+  }
+ ]
+}

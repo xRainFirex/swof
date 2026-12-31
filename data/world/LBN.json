@@ -1,0 +1,302 @@
+{
+ "code": "LBN",
+ "name": "LEBANON",
+ "rank": 169,
+ "coeff": 0.0,
+ "conf": "AFC",
+ "bg": true,
+ "flag": {
+  "t": "h",
+  "c": [
+   "e30613",
+   "ffffff",
+   "e30613"
+  ],
+  "dot": "008c45"
+ },
+ "cups": [
+  {
+   "id": "LBNC",
+   "name": "LEBANON CUP",
+   "short": "LEBANON CUP",
+   "venue": "Beirut Stadium",
+   "cap": 10100
+  }
+ ],
+ "leagues": [
+  {
+   "id": "LBN1",
+   "name": "LEBANON DIVISION 1",
+   "short": "DIVISION 1",
+   "tier": 1,
+   "rounds": 2,
+   "down": 2,
+   "fin": {
+    "ticket": 8,
+    "tv": 191664,
+    "tv_spread": 0.2,
+    "run": [
+     2395,
+     0.4
+    ],
+    "prize": [
+     95832,
+     7666
+    ],
+    "wage": 0.3,
+    "value": 0.22,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "BEI",
+     "Beirut Orange",
+     "BEIRUT ORA",
+     52,
+     "f58220",
+     "e30613",
+     10100,
+     "Beirut Stadium"
+    ],
+    [
+     "BEN",
+     "Beirut Green",
+     "BEIRUT GRE",
+     49,
+     "008c45",
+     "111111",
+     10700,
+     "Beirut Park"
+    ],
+    [
+     "TRI",
+     "Tripoli Green",
+     "TRIPOLI GRE",
+     49,
+     "008c45",
+     "111111",
+     12700,
+     "Tripoli Stadium"
+    ],
+    [
+     "TRY",
+     "Tripoli Sky",
+     "TRIPOLI SKY",
+     46,
+     "6cb4e8",
+     "0055a4",
+     9400,
+     "Tripoli Park"
+    ],
+    [
+     "TRD",
+     "Tripoli Red",
+     "TRIPOLI RED",
+     46,
+     "e30613",
+     "ffffff",
+     12300,
+     "Tripoli Ground"
+    ],
+    [
+     "SID",
+     "Sidon Maroon",
+     "SIDON MAR",
+     46,
+     "8b1a3c",
+     "008c45",
+     11400,
+     "Sidon Stadium"
+    ],
+    [
+     "BEE",
+     "Beirut Blue",
+     "BEIRUT BLUE",
+     45,
+     "0055a4",
+     "ffd200",
+     7300,
+     "Beirut Ground"
+    ],
+    [
+     "SIE",
+     "Sidon White",
+     "SIDON WHI",
+     43,
+     "ffffff",
+     "ffd200",
+     8500,
+     "Sidon Park"
+    ],
+    [
+     "SIK",
+     "Sidon Black",
+     "SIDON BLA",
+     43,
+     "111111",
+     "ffffff",
+     9100,
+     "Sidon Ground"
+    ],
+    [
+     "TYR",
+     "Tyre Navy",
+     "TYRE NAVY",
+     41,
+     "14215c",
+     "e30613",
+     7400,
+     "Tyre Stadium"
+    ],
+    [
+     "TYW",
+     "Tyre Yellow",
+     "TYRE YEL",
+     39,
+     "ffd200",
+     "008c45",
+     6000,
+     "Tyre Park"
+    ],
+    [
+     "ZAH",
+     "Zahle",
+     "ZAHLE",
+     36,
+     "8b1a3c",
+     "111111",
+     7600,
+     "Zahle Stadium"
+    ]
+   ]
+  },
+  {
+   "id": "LBN2",
+   "name": "LEBANON DIVISION 2",
+   "short": "DIVISION 2",
+   "tier": 2,
+   "rounds": 3,
+   "up": 2,
+   "fin": {
+    "ticket": 8,
+    "tv": 47916,
+    "tv_spread": 0.2,
+    "run": [
+     638,
+     0.4
+    ],
+    "prize": [
+     23958,
+     1916
+    ],
+    "wage": 0.3,
+    "value": 0.22,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "TYN",
+     "Tyre Maroon",
+     "TYRE MAR",
+     35,
+     "8b1a3c",
+     "ffd200",
+     5400,
+     "Tyre Ground"
+    ],
+    [
+     "JOU",
+     "Jounieh",
+     "JOUNIEH",
+     35,
+     "008c45",
+     "111111",
+     4500,
+     "Jounieh Stadium"
+    ],
+    [
+     "BAA",
+     "Baalbek",
+     "BAALBEK",
+     33,
+     "111111",
+     "ffd200",
+     4000,
+     "Baalbek Stadium"
+    ],
+    [
+     "NAB",
+     "Nabatieh",
+     "NABATIEH",
+     32,
+     "e30613",
+     "ffffff",
+     6200,
+     "Nabatieh Stadium"
+    ],
+    [
+     "BYB",
+     "Byblos",
+     "BYBLOS",
+     32,
+     "ffffff",
+     "e30613",
+     4500,
+     "Byblos Stadium"
+    ],
+    [
+     "ALE",
+     "Aley",
+     "ALEY",
+     32,
+     "111111",
+     "ffffff",
+     5900,
+     "Aley Stadium"
+    ],
+    [
+     "BAT",
+     "Batroun",
+     "BATROUN",
+     29,
+     "8b1a3c",
+     "0055a4",
+     5000,
+     "Batroun Stadium"
+    ],
+    [
+     "CHT",
+     "Chtaura",
+     "CHTAURA",
+     28,
+     "0055a4",
+     "ffffff",
+     4800,
+     "Chtaura Stadium"
+    ],
+    [
+     "BIN",
+     "Bint Jbeil",
+     "BINT JBEIL",
+     26,
+     "ffffff",
+     "ffd200",
+     2600,
+     "Bint Jbeil Stadium"
+    ],
+    [
+     "HAL",
+     "Halba",
+     "HALBA",
+     23,
+     "6cb4e8",
+     "0055a4",
+     3400,
+     "Halba Stadium"
+    ]
+   ]
+  }
+ ]
+}

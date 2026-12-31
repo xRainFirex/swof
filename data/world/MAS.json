@@ -1,0 +1,363 @@
+{
+ "code": "MAS",
+ "name": "MALAYSIA",
+ "rank": 175,
+ "coeff": 0.0,
+ "conf": "AFC",
+ "bg": true,
+ "flag": {
+  "t": "h",
+  "c": [
+   "e30613",
+   "ffffff",
+   "e30613",
+   "ffffff"
+  ],
+  "dot": "ffd200"
+ },
+ "cups": [
+  {
+   "id": "MASC",
+   "name": "MALAYSIA CUP",
+   "short": "MALAYSIA CUP",
+   "venue": "Kuala Lumpur Ground",
+   "cap": 23400
+  }
+ ],
+ "leagues": [
+  {
+   "id": "MAS1",
+   "name": "MALAYSIA DIVISION 1",
+   "short": "DIVISION 1",
+   "tier": 1,
+   "rounds": 2,
+   "down": 2,
+   "fin": {
+    "ticket": 8,
+    "tv": 166698,
+    "tv_spread": 0.2,
+    "run": [
+     2083,
+     0.4
+    ],
+    "prize": [
+     83349,
+     6667
+    ],
+    "wage": 0.3,
+    "value": 0.21,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "KUN",
+     "Kuala Lumpur Green",
+     "KUALA L. GRE",
+     46,
+     "008c45",
+     "111111",
+     23400,
+     "Kuala Lumpur Ground"
+    ],
+    [
+     "KUA",
+     "Kuala Lumpur Navy",
+     "KUALA. NAVY",
+     45,
+     "14215c",
+     "e30613",
+     14400,
+     "Kuala Lumpur Stadium"
+    ],
+    [
+     "JOY",
+     "Johor Bahru Navy",
+     "JOHOR. NAVY",
+     45,
+     "14215c",
+     "008c45",
+     16900,
+     "Johor Bahru Park"
+    ],
+    [
+     "KUY",
+     "Kuala Lumpur Sky",
+     "KUALA L. SKY",
+     44,
+     "6cb4e8",
+     "ffffff",
+     19100,
+     "Kuala Lumpur Park"
+    ],
+    [
+     "KUE",
+     "Kuala Lumpur Blue",
+     "KUALA. BLUE",
+     44,
+     "0055a4",
+     "ffd200",
+     22000,
+     "Kuala Lumpur Arena"
+    ],
+    [
+     "JOH",
+     "Johor Bahru Maroon",
+     "JOHOR B. MAR",
+     43,
+     "8b1a3c",
+     "ffd200",
+     15000,
+     "Johor Bahru Stadium"
+    ],
+    [
+     "JOE",
+     "Johor Bahru Orange",
+     "JOHOR B. ORA",
+     42,
+     "f58220",
+     "ffffff",
+     15500,
+     "Johor Bahru Ground"
+    ],
+    [
+     "JHO",
+     "Johor Bahru Blue",
+     "JOHOR. BLUE",
+     40,
+     "0055a4",
+     "ffffff",
+     16400,
+     "Johor Bahru Arena"
+    ],
+    [
+     "PEN",
+     "Penang Orange",
+     "PENANG ORA",
+     40,
+     "f58220",
+     "0055a4",
+     11000,
+     "Penang Stadium"
+    ],
+    [
+     "PEY",
+     "Penang Navy",
+     "PENANG NAVY",
+     40,
+     "14215c",
+     "ffd200",
+     16600,
+     "Penang Park"
+    ],
+    [
+     "PNA",
+     "Penang Maroon",
+     "PENANG MAR",
+     39,
+     "8b1a3c",
+     "008c45",
+     15300,
+     "Penang Ground"
+    ],
+    [
+     "IPO",
+     "Ipoh Orange",
+     "IPOH ORA",
+     38,
+     "f58220",
+     "e30613",
+     9300,
+     "Ipoh Stadium"
+    ],
+    [
+     "IPN",
+     "Ipoh Maroon",
+     "IPOH MAR",
+     37,
+     "8b1a3c",
+     "008c45",
+     11200,
+     "Ipoh Ground"
+    ],
+    [
+     "PEE",
+     "Penang Blue",
+     "PENANG BLUE",
+     36,
+     "0055a4",
+     "e30613",
+     10800,
+     "Penang Arena"
+    ]
+   ]
+  },
+  {
+   "id": "MAS2",
+   "name": "MALAYSIA DIVISION 2",
+   "short": "DIVISION 2",
+   "tier": 2,
+   "rounds": 2,
+   "up": 2,
+   "fin": {
+    "ticket": 8,
+    "tv": 41674,
+    "tv_spread": 0.2,
+    "run": [
+     555,
+     0.4
+    ],
+    "prize": [
+     20837,
+     1666
+    ],
+    "wage": 0.3,
+    "value": 0.21,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "IOH",
+     "Ipoh Green",
+     "IPOH GRE",
+     35,
+     "008c45",
+     "e30613",
+     11800,
+     "Ipoh Arena"
+    ],
+    [
+     "KUC",
+     "Kuching",
+     "KUCHING",
+     33,
+     "0055a4",
+     "ffd200",
+     8000,
+     "Kuching Stadium"
+    ],
+    [
+     "IPY",
+     "Ipoh Sky",
+     "IPOH SKY",
+     32,
+     "6cb4e8",
+     "0055a4",
+     6900,
+     "Ipoh Park"
+    ],
+    [
+     "KOT",
+     "Kota Kinabalu",
+     "KOTA KINABA.",
+     30,
+     "6cb4e8",
+     "0055a4",
+     6700,
+     "Kota Kinabalu Stadium"
+    ],
+    [
+     "PET",
+     "Petaling Jaya",
+     "PETALING JA.",
+     30,
+     "f58220",
+     "ffffff",
+     7500,
+     "Petaling Jaya Stadium"
+    ],
+    [
+     "KAN",
+     "Kuantan",
+     "KUANTAN",
+     30,
+     "ffd200",
+     "0055a4",
+     6400,
+     "Kuantan Stadium"
+    ],
+    [
+     "SHA",
+     "Shah Alam",
+     "SHAH ALAM",
+     27,
+     "ffffff",
+     "0055a4",
+     6100,
+     "Shah Alam Stadium"
+    ],
+    [
+     "KUU",
+     "Kuala Terengganu",
+     "KUALA TEREN.",
+     27,
+     "f58220",
+     "ffd200",
+     6500,
+     "Kuala Terengganu Stadium"
+    ],
+    [
+     "MEL",
+     "Melaka",
+     "MELAKA",
+     26,
+     "6cb4e8",
+     "0055a4",
+     7500,
+     "Melaka Stadium"
+    ],
+    [
+     "KOU",
+     "Kota Bharu",
+     "KOTA BHARU",
+     25,
+     "ffffff",
+     "111111",
+     6500,
+     "Kota Bharu Stadium"
+    ],
+    [
+     "SER",
+     "Seremban",
+     "SEREMBAN",
+     24,
+     "ffffff",
+     "0055a4",
+     6600,
+     "Seremban Stadium"
+    ],
+    [
+     "ALO",
+     "Alor Setar",
+     "ALOR SETAR",
+     22,
+     "ffffff",
+     "e30613",
+     5500,
+     "Alor Setar Stadium"
+    ],
+    [
+     "SAN",
+     "Sandakan",
+     "SANDAKAN",
+     22,
+     "ffffff",
+     "008c45",
+     4300,
+     "Sandakan Stadium"
+    ],
+    [
+     "KAR",
+     "Kangar",
+     "KANGAR",
+     20,
+     "e30613",
+     "ffffff",
+     4200,
+     "Kangar Stadium"
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,262 @@
+{
+ "code": "ARU",
+ "name": "ARUBA",
+ "rank": 224,
+ "coeff": 0.0,
+ "conf": "CONCACAF",
+ "bg": true,
+ "flag": {
+  "t": "h",
+  "c": [
+   "6cb4e8",
+   "6cb4e8",
+   "ffd200",
+   "6cb4e8"
+  ]
+ },
+ "cups": [
+  {
+   "id": "ARUC",
+   "name": "ARUBA CUP",
+   "short": "ARUBA CUP",
+   "venue": "Oranjestad Ground",
+   "cap": 1700
+  }
+ ],
+ "leagues": [
+  {
+   "id": "ARU1",
+   "name": "ARUBA DIVISION 1",
+   "short": "DIVISION 1",
+   "tier": 1,
+   "rounds": 3,
+   "down": 2,
+   "fin": {
+    "ticket": 4,
+    "tv": 31103,
+    "tv_spread": 0.2,
+    "run": [
+     500,
+     0.4
+    ],
+    "prize": [
+     15551,
+     2000
+    ],
+    "wage": 0.3,
+    "value": 0.19,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "ORN",
+     "Oranjestad Green",
+     "ORANJES. GRE",
+     22,
+     "008c45",
+     "111111",
+     1700,
+     "Oranjestad Ground"
+    ],
+    [
+     "ORA",
+     "Oranjestad Red",
+     "ORANJES. RED",
+     21,
+     "e30613",
+     "111111",
+     1600,
+     "Oranjestad Stadium"
+    ],
+    [
+     "NOO",
+     "Noord Maroon",
+     "NOORD MAR",
+     21,
+     "8b1a3c",
+     "111111",
+     2800,
+     "Noord Stadium"
+    ],
+    [
+     "ORW",
+     "Oranjestad Yellow",
+     "ORANJES. YEL",
+     20,
+     "ffd200",
+     "0055a4",
+     1500,
+     "Oranjestad Park"
+    ],
+    [
+     "NOK",
+     "Noord Black",
+     "NOORD BLA",
+     17,
+     "111111",
+     "ffffff",
+     1700,
+     "Noord Park"
+    ],
+    [
+     "NOE",
+     "Noord Blue",
+     "NOORD BLUE",
+     14,
+     "0055a4",
+     "111111",
+     1200,
+     "Noord Ground"
+    ],
+    [
+     "SAN",
+     "San Nicolaas Yellow",
+     "SAN NIC. YEL",
+     12,
+     "ffd200",
+     "ffffff",
+     900,
+     "San Nicolaas Stadium"
+    ],
+    [
+     "SNN",
+     "San Nicolaas Blue",
+     "SAN NI. BLUE",
+     11,
+     "0055a4",
+     "e30613",
+     800,
+     "San Nicolaas Ground"
+    ],
+    [
+     "SAW",
+     "Santa Cruz Yellow",
+     "SANTA C. YEL",
+     11,
+     "ffd200",
+     "ffffff",
+     800,
+     "Santa Cruz Stadium"
+    ],
+    [
+     "SAE",
+     "San Nicolaas Orange",
+     "SAN NIC. ORA",
+     10,
+     "f58220",
+     "0055a4",
+     800,
+     "San Nicolaas Park"
+    ]
+   ]
+  },
+  {
+   "id": "ARU2",
+   "name": "ARUBA DIVISION 2",
+   "short": "DIVISION 2",
+   "tier": 2,
+   "rounds": 4,
+   "up": 2,
+   "fin": {
+    "ticket": 4,
+    "tv": 7775,
+    "tv_spread": 0.2,
+    "run": [
+     300,
+     0.4
+    ],
+    "prize": [
+     3887,
+     1000
+    ],
+    "wage": 0.3,
+    "value": 0.19,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "SNT",
+     "Santa Cruz Blue",
+     "SANTA. BLUE",
+     10,
+     "0055a4",
+     "ffd200",
+     800,
+     "Santa Cruz Park"
+    ],
+    [
+     "PAR",
+     "Paradera",
+     "PARADERA",
+     6,
+     "14215c",
+     "008c45",
+     800,
+     "Paradera Stadium"
+    ],
+    [
+     "SAY",
+     "Santa Cruz Navy",
+     "SANTA. NAVY",
+     5,
+     "14215c",
+     "008c45",
+     800,
+     "Santa Cruz Ground"
+    ],
+    [
+     "POS",
+     "Pos Chikito",
+     "POS CHIKITO",
+     5,
+     "ffd200",
+     "111111",
+     800,
+     "Pos Chikito Stadium"
+    ],
+    [
+     "SAV",
+     "Savaneta",
+     "SAVANETA",
+     3,
+     "0055a4",
+     "ffd200",
+     800,
+     "Savaneta Stadium"
+    ],
+    [
+     "SAB",
+     "Sabaneta",
+     "SABANETA",
+     3,
+     "ffd200",
+     "0055a4",
+     800,
+     "Sabaneta Stadium"
+    ],
+    [
+     "TAN",
+     "Tanki Leendert",
+     "TANKI LEEND.",
+     3,
+     "e30613",
+     "ffffff",
+     800,
+     "Tanki Leendert Stadium"
+    ],
+    [
+     "SER",
+     "Sero Blanco",
+     "SERO BLANCO",
+     3,
+     "111111",
+     "0055a4",
+     800,
+     "Sero Blanco Stadium"
+    ]
+   ]
+  }
+ ]
+}

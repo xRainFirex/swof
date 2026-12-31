@@ -1,0 +1,360 @@
+{
+ "code": "COD",
+ "name": "DR CONGO",
+ "rank": 145,
+ "coeff": 0.0,
+ "conf": "CAF",
+ "bg": true,
+ "flag": {
+  "t": "h",
+  "c": [
+   "0055a4"
+  ],
+  "dot": "ffd200"
+ },
+ "cups": [
+  {
+   "id": "CODC",
+   "name": "DR CONGO CUP",
+   "short": "DR CONGO CUP",
+   "venue": "Kinshasa Stadium",
+   "cap": 32500
+  }
+ ],
+ "leagues": [
+  {
+   "id": "COD1",
+   "name": "DR CONGO DIVISION 1",
+   "short": "DIVISION 1",
+   "tier": 1,
+   "rounds": 2,
+   "down": 2,
+   "fin": {
+    "ticket": 10,
+    "tv": 316368,
+    "tv_spread": 0.2,
+    "run": [
+     3954,
+     0.4
+    ],
+    "prize": [
+     158184,
+     12654
+    ],
+    "wage": 0.3,
+    "value": 0.23,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "KIN",
+     "Kinshasa Orange",
+     "KINSHASA ORA",
+     61,
+     "f58220",
+     "ffd200",
+     32500,
+     "Kinshasa Stadium"
+    ],
+    [
+     "KIE",
+     "Kinshasa White",
+     "KINSHASA WHI",
+     59,
+     "ffffff",
+     "111111",
+     30600,
+     "Kinshasa Arena"
+    ],
+    [
+     "LUE",
+     "Lubumbashi Blue",
+     "LUBUMB. BLUE",
+     59,
+     "0055a4",
+     "111111",
+     22000,
+     "Lubumbashi Park"
+    ],
+    [
+     "KNS",
+     "Kinshasa Green",
+     "KINSHASA GRE",
+     58,
+     "008c45",
+     "0055a4",
+     22300,
+     "Kinshasa Park"
+    ],
+    [
+     "KIY",
+     "Kinshasa Sky",
+     "KINSHASA SKY",
+     58,
+     "6cb4e8",
+     "ffd200",
+     36900,
+     "Kinshasa Ground"
+    ],
+    [
+     "LUK",
+     "Lubumbashi Black",
+     "LUBUMBA. BLA",
+     57,
+     "111111",
+     "0055a4",
+     29300,
+     "Lubumbashi Ground"
+    ],
+    [
+     "LUB",
+     "Lubumbashi Orange",
+     "LUBUMBA. ORA",
+     56,
+     "f58220",
+     "ffffff",
+     28800,
+     "Lubumbashi Stadium"
+    ],
+    [
+     "LUD",
+     "Lubumbashi Red",
+     "LUBUMBA. RED",
+     54,
+     "e30613",
+     "0055a4",
+     28100,
+     "Lubumbashi Arena"
+    ],
+    [
+     "MBY",
+     "Mbuji-Mayi Sky",
+     "MBUJI-M. SKY",
+     53,
+     "6cb4e8",
+     "ffffff",
+     22600,
+     "Mbuji-Mayi Arena"
+    ],
+    [
+     "MBU",
+     "Mbuji-Mayi Orange",
+     "MBUJI-M. ORA",
+     52,
+     "f58220",
+     "111111",
+     20800,
+     "Mbuji-Mayi Stadium"
+    ],
+    [
+     "MBW",
+     "Mbuji-Mayi Yellow",
+     "MBUJI-M. YEL",
+     52,
+     "ffd200",
+     "111111",
+     26700,
+     "Mbuji-Mayi Ground"
+    ],
+    [
+     "MBE",
+     "Mbuji-Mayi White",
+     "MBUJI-M. WHI",
+     51,
+     "ffffff",
+     "0055a4",
+     16700,
+     "Mbuji-Mayi Park"
+    ],
+    [
+     "KAN",
+     "Kananga Green",
+     "KANANGA GRE",
+     50,
+     "008c45",
+     "ffffff",
+     22700,
+     "Kananga Stadium"
+    ],
+    [
+     "KNA",
+     "Kananga Maroon",
+     "KANANGA MAR",
+     49,
+     "8b1a3c",
+     "111111",
+     22400,
+     "Kananga Park"
+    ]
+   ]
+  },
+  {
+   "id": "COD2",
+   "name": "DR CONGO DIVISION 2",
+   "short": "DIVISION 2",
+   "tier": 2,
+   "rounds": 2,
+   "up": 2,
+   "fin": {
+    "ticket": 10,
+    "tv": 79092,
+    "tv_spread": 0.2,
+    "run": [
+     1054,
+     0.4
+    ],
+    "prize": [
+     39546,
+     3163
+    ],
+    "wage": 0.3,
+    "value": 0.23,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "KAD",
+     "Kananga Red",
+     "KANANGA RED",
+     49,
+     "e30613",
+     "111111",
+     20800,
+     "Kananga Arena"
+    ],
+    [
+     "KAE",
+     "Kananga White",
+     "KANANGA WHI",
+     48,
+     "ffffff",
+     "0055a4",
+     26200,
+     "Kananga Ground"
+    ],
+    [
+     "GOM",
+     "Goma",
+     "GOMA",
+     47,
+     "e30613",
+     "008c45",
+     19400,
+     "Goma Stadium"
+    ],
+    [
+     "KIS",
+     "Kisangani",
+     "KISANGANI",
+     45,
+     "8b1a3c",
+     "008c45",
+     16000,
+     "Kisangani Stadium"
+    ],
+    [
+     "LIK",
+     "Likasi",
+     "LIKASI",
+     44,
+     "008c45",
+     "0055a4",
+     17800,
+     "Likasi Stadium"
+    ],
+    [
+     "KOL",
+     "Kolwezi",
+     "KOLWEZI",
+     44,
+     "ffffff",
+     "0055a4",
+     20300,
+     "Kolwezi Stadium"
+    ],
+    [
+     "BUK",
+     "Bukavu",
+     "BUKAVU",
+     43,
+     "8b1a3c",
+     "111111",
+     12700,
+     "Bukavu Stadium"
+    ],
+    [
+     "MBA",
+     "Mbandaka",
+     "MBANDAKA",
+     40,
+     "ffd200",
+     "0055a4",
+     17000,
+     "Mbandaka Stadium"
+    ],
+    [
+     "MAT",
+     "Matadi",
+     "MATADI",
+     38,
+     "f58220",
+     "008c45",
+     14800,
+     "Matadi Stadium"
+    ],
+    [
+     "UVI",
+     "Uvira",
+     "UVIRA",
+     38,
+     "ffffff",
+     "111111",
+     16000,
+     "Uvira Stadium"
+    ],
+    [
+     "TSH",
+     "Tshikapa",
+     "TSHIKAPA",
+     37,
+     "ffd200",
+     "0055a4",
+     9400,
+     "Tshikapa Stadium"
+    ],
+    [
+     "KIK",
+     "Kikwit",
+     "KIKWIT",
+     37,
+     "f58220",
+     "0055a4",
+     12100,
+     "Kikwit Stadium"
+    ],
+    [
+     "KAL",
+     "Kalemie",
+     "KALEMIE",
+     37,
+     "8b1a3c",
+     "ffd200",
+     12900,
+     "Kalemie Stadium"
+    ],
+    [
+     "BUN",
+     "Bunia",
+     "BUNIA",
+     34,
+     "008c45",
+     "ffffff",
+     7700,
+     "Bunia Stadium"
+    ]
+   ]
+  }
+ ]
+}

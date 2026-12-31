@@ -1,0 +1,261 @@
+{
+ "code": "SKN",
+ "name": "ST KITTS AND NEVIS",
+ "rank": 213,
+ "coeff": 0.0,
+ "conf": "CONCACAF",
+ "bg": true,
+ "flag": {
+  "t": "v",
+  "c": [
+   "008c45",
+   "111111",
+   "e30613"
+  ]
+ },
+ "cups": [
+  {
+   "id": "SKNC",
+   "name": "ST KITTS AND NEVIS CUP",
+   "short": "SKN CUP",
+   "venue": "Basseterre Park",
+   "cap": 4700
+  }
+ ],
+ "leagues": [
+  {
+   "id": "SKN1",
+   "name": "ST KITTS AND NEVIS DIVISION 1",
+   "short": "DIVISION 1",
+   "tier": 1,
+   "rounds": 3,
+   "down": 2,
+   "fin": {
+    "ticket": 5,
+    "tv": 49391,
+    "tv_spread": 0.2,
+    "run": [
+     617,
+     0.4
+    ],
+    "prize": [
+     24695,
+     2000
+    ],
+    "wage": 0.3,
+    "value": 0.19,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "BAE",
+     "Basseterre Orange",
+     "BASSETE. ORA",
+     29,
+     "f58220",
+     "ffd200",
+     4700,
+     "Basseterre Park"
+    ],
+    [
+     "BAS",
+     "Basseterre Sky",
+     "BASSETE. SKY",
+     28,
+     "6cb4e8",
+     "008c45",
+     5000,
+     "Basseterre Stadium"
+    ],
+    [
+     "BAD",
+     "Basseterre Red",
+     "BASSETE. RED",
+     26,
+     "e30613",
+     "0055a4",
+     4200,
+     "Basseterre Ground"
+    ],
+    [
+     "CHA",
+     "Charlestown Navy",
+     "CHARLE. NAVY",
+     23,
+     "14215c",
+     "ffffff",
+     3100,
+     "Charlestown Stadium"
+    ],
+    [
+     "CHK",
+     "Charlestown Black",
+     "CHARLES. BLA",
+     22,
+     "111111",
+     "008c45",
+     2600,
+     "Charlestown Park"
+    ],
+    [
+     "CHW",
+     "Charlestown Yellow",
+     "CHARLES. YEL",
+     20,
+     "ffd200",
+     "e30613",
+     2100,
+     "Charlestown Ground"
+    ],
+    [
+     "SAN",
+     "Sandy Point Maroon",
+     "SANDY P. MAR",
+     17,
+     "8b1a3c",
+     "111111",
+     1300,
+     "Sandy Point Stadium"
+    ],
+    [
+     "CAW",
+     "Cayon Yellow",
+     "CAYON YEL",
+     17,
+     "ffd200",
+     "008c45",
+     1800,
+     "Cayon Park"
+    ],
+    [
+     "CAY",
+     "Cayon Black",
+     "CAYON BLA",
+     16,
+     "111111",
+     "0055a4",
+     1600,
+     "Cayon Stadium"
+    ],
+    [
+     "GIN",
+     "Gingerland",
+     "GINGERLAND",
+     16,
+     "008c45",
+     "111111",
+     1000,
+     "Gingerland Stadium"
+    ]
+   ]
+  },
+  {
+   "id": "SKN2",
+   "name": "ST KITTS AND NEVIS DIVISION 2",
+   "short": "DIVISION 2",
+   "tier": 2,
+   "rounds": 4,
+   "up": 2,
+   "fin": {
+    "ticket": 5,
+    "tv": 12347,
+    "tv_spread": 0.2,
+    "run": [
+     300,
+     0.4
+    ],
+    "prize": [
+     6173,
+     1000
+    ],
+    "wage": 0.3,
+    "value": 0.19,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "SAK",
+     "Sandy Point Black",
+     "SANDY P. BLA",
+     15,
+     "111111",
+     "008c45",
+     800,
+     "Sandy Point Park"
+    ],
+    [
+     "OLD",
+     "Old Road",
+     "OLD ROAD",
+     13,
+     "ffd200",
+     "111111",
+     800,
+     "Old Road Stadium"
+    ],
+    [
+     "DIE",
+     "Dieppe Bay",
+     "DIEPPE BAY",
+     8,
+     "0055a4",
+     "008c45",
+     800,
+     "Dieppe Bay Stadium"
+    ],
+    [
+     "NEW",
+     "Newcastle",
+     "NEWCASTLE",
+     8,
+     "111111",
+     "ffd200",
+     800,
+     "Newcastle Stadium"
+    ],
+    [
+     "TAB",
+     "Tabernacle",
+     "TABERNACLE",
+     7,
+     "8b1a3c",
+     "e30613",
+     800,
+     "Tabernacle Stadium"
+    ],
+    [
+     "MOL",
+     "Molineux",
+     "MOLINEUX",
+     4,
+     "6cb4e8",
+     "111111",
+     800,
+     "Molineux Stadium"
+    ],
+    [
+     "SAD",
+     "Saddlers",
+     "SADDLERS",
+     3,
+     "008c45",
+     "ffffff",
+     800,
+     "Saddlers Stadium"
+    ],
+    [
+     "CON",
+     "Conaree",
+     "CONAREE",
+     3,
+     "6cb4e8",
+     "ffd200",
+     800,
+     "Conaree Stadium"
+    ]
+   ]
+  }
+ ]
+}

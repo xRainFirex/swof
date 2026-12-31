@@ -1,0 +1,27 @@
+{
+  "code": "SWE", "name": "SWEDEN", "rank": 22, "coeff": 29.0,
+  "flag": {"t": "nordic", "c": ["006aa7", "fecc00"]},
+  "cups": [{"id": "SWEC", "name": "SWEDISH CUP", "short": "SWEDISH CUP", "venue": "Solna Arena", "cap": 50000}],
+  "leagues": [
+    {"id": "SWE1", "name": "SWEDISH DIVISION 1", "short": "DIVISION 1", "tier": 1,
+     "fin": {"ticket": 18, "tv": 2000000, "run": [8000, 0.45], "prize": [1000000, 80000], "wage": 0.35, "value": 0.45, "com": 0.7, "crowd": 0.7},
+     "clubs": [
+      ["MFF", "Malmo", "MALMO", 66, "8ac3ee", "ffffff", 22500, "Malmo Stadium"],
+      ["MJA", "Mjallby", "MJALLBY", 55, "ffd200", "111111", 7000, "Strandvallen"],
+      ["HAM", "Hammarby", "HAMMARBY", 60, "008c45", "ffffff", 30000, "Johanneshov Arena"],
+      ["AIK", "Solna", "SOLNA", 60, "111111", "ffd200", 50000, "Solna Arena"],
+      ["DIF", "Djurgarden", "DJURGARDEN", 60, "0055a4", "e30613", 30000, "Johanneshov Arena"],
+      ["HAC", "Hisingen", "HISINGEN", 58, "ffd200", "111111", 6000, "Hisingen Arena"],
+      ["IFK", "Gothenburg Blue", "GOTHENBRG BL", 57, "0055a4", "ffffff", 18416, "Gamla Ullevi"],
+      ["ELF", "Boras", "BORAS", 58, "ffd200", "111111", 16200, "Boras Arena"],
+      ["GAI", "Gothenburg Green", "GOTHENBRG GR", 52, "008c45", "111111", 18416, "Gamla Ullevi"],
+      ["SIR", "Uppsala", "UPPSALA", 50, "0055a4", "111111", 10522, "Studenternas IP"],
+      ["BP", "Bromma", "BROMMA", 50, "e30613", "111111", 5000, "Grimsta IP"],
+      ["HBK", "Halmstad", "HALMSTAD", 50, "0055a4", "ffffff", 10873, "Orjans Vall"],
+      ["DEG", "Degerfors", "DEGERFORS", 49, "e30613", "ffffff", 12500, "Stora Valla"],
+      ["VAR", "Varnamo", "VARNAMO", 48, "0055a4", "ffffff", 5000, "Finnvedsvallen"],
+      ["OST", "Vaxjo", "VAXJO", 48, "e30613", "ffffff", 12000, "Vaxjo Arena"],
+      ["NOR", "Norrkoping", "NORRKOPING", 54, "ffffff", "0055a4", 17234, "Norrkoping Stadium"]
+    ]}
+  ]
+}

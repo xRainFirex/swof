@@ -1,0 +1,260 @@
+{
+ "code": "SOM",
+ "name": "SOMALIA",
+ "rank": 251,
+ "coeff": 0.0,
+ "conf": "CAF",
+ "bg": true,
+ "flag": {
+  "t": "h",
+  "c": [
+   "6cb4e8"
+  ],
+  "dot": "ffffff"
+ },
+ "cups": [
+  {
+   "id": "SOMC",
+   "name": "SOMALIA CUP",
+   "short": "SOMALIA CUP",
+   "venue": "Mogadishu Stadium",
+   "cap": 800
+  }
+ ],
+ "leagues": [
+  {
+   "id": "SOM1",
+   "name": "SOMALIA DIVISION 1",
+   "short": "DIVISION 1",
+   "tier": 1,
+   "rounds": 3,
+   "down": 2,
+   "fin": {
+    "ticket": 2,
+    "tv": 6173,
+    "tv_spread": 0.2,
+    "run": [
+     500,
+     0.4
+    ],
+    "prize": [
+     3086,
+     2000
+    ],
+    "wage": 0.3,
+    "value": 0.17,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "MOG",
+     "Mogadishu Black",
+     "MOGADIS. BLA",
+     9,
+     "111111",
+     "ffd200",
+     800,
+     "Mogadishu Stadium"
+    ],
+    [
+     "MOY",
+     "Mogadishu Sky",
+     "MOGADIS. SKY",
+     9,
+     "6cb4e8",
+     "e30613",
+     800,
+     "Mogadishu Ground"
+    ],
+    [
+     "MOE",
+     "Mogadishu Orange",
+     "MOGADIS. ORA",
+     7,
+     "f58220",
+     "ffd200",
+     800,
+     "Mogadishu Park"
+    ],
+    [
+     "HAR",
+     "Hargeisa Navy",
+     "HARGEI. NAVY",
+     7,
+     "14215c",
+     "ffffff",
+     800,
+     "Hargeisa Stadium"
+    ],
+    [
+     "HAE",
+     "Hargeisa White",
+     "HARGEISA WHI",
+     6,
+     "ffffff",
+     "ffd200",
+     800,
+     "Hargeisa Park"
+    ],
+    [
+     "HAW",
+     "Hargeisa Yellow",
+     "HARGEISA YEL",
+     3,
+     "ffd200",
+     "ffffff",
+     800,
+     "Hargeisa Ground"
+    ],
+    [
+     "BOS",
+     "Bosaso Navy",
+     "BOSASO NAVY",
+     3,
+     "14215c",
+     "e30613",
+     800,
+     "Bosaso Stadium"
+    ],
+    [
+     "BOK",
+     "Bosaso Black",
+     "BOSASO BLA",
+     3,
+     "111111",
+     "0055a4",
+     800,
+     "Bosaso Park"
+    ],
+    [
+     "KIS",
+     "Kismayo Blue",
+     "KISMAYO BLUE",
+     3,
+     "0055a4",
+     "ffd200",
+     800,
+     "Kismayo Stadium"
+    ],
+    [
+     "KIE",
+     "Kismayo White",
+     "KISMAYO WHI",
+     3,
+     "ffffff",
+     "111111",
+     800,
+     "Kismayo Park"
+    ]
+   ]
+  },
+  {
+   "id": "SOM2",
+   "name": "SOMALIA DIVISION 2",
+   "short": "DIVISION 2",
+   "tier": 2,
+   "rounds": 4,
+   "up": 2,
+   "fin": {
+    "ticket": 2,
+    "tv": 1543,
+    "tv_spread": 0.2,
+    "run": [
+     300,
+     0.4
+    ],
+    "prize": [
+     771,
+     1000
+    ],
+    "wage": 0.3,
+    "value": 0.17,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "BAI",
+     "Baidoa",
+     "BAIDOA",
+     3,
+     "0055a4",
+     "111111",
+     800,
+     "Baidoa Stadium"
+    ],
+    [
+     "GAL",
+     "Galkayo",
+     "GALKAYO",
+     3,
+     "111111",
+     "0055a4",
+     800,
+     "Galkayo Stadium"
+    ],
+    [
+     "BEL",
+     "Beledweyne",
+     "BELEDWEYNE",
+     3,
+     "008c45",
+     "0055a4",
+     800,
+     "Beledweyne Stadium"
+    ],
+    [
+     "BER",
+     "Berbera",
+     "BERBERA",
+     3,
+     "e30613",
+     "ffffff",
+     800,
+     "Berbera Stadium"
+    ],
+    [
+     "GAR",
+     "Garowe",
+     "GAROWE",
+     3,
+     "ffffff",
+     "111111",
+     800,
+     "Garowe Stadium"
+    ],
+    [
+     "BUR",
+     "Burao",
+     "BURAO",
+     3,
+     "f58220",
+     "0055a4",
+     800,
+     "Burao Stadium"
+    ],
+    [
+     "JOW",
+     "Jowhar",
+     "JOWHAR",
+     3,
+     "ffd200",
+     "111111",
+     800,
+     "Jowhar Stadium"
+    ],
+    [
+     "MER",
+     "Merca",
+     "MERCA",
+     3,
+     "14215c",
+     "ffd200",
+     800,
+     "Merca Stadium"
+    ]
+   ]
+  }
+ ]
+}

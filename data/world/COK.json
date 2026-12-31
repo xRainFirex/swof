@@ -1,0 +1,240 @@
+{
+ "code": "COK",
+ "name": "COOK ISLANDS",
+ "rank": 255,
+ "coeff": 0.0,
+ "conf": "OFC",
+ "bg": true,
+ "flag": {
+  "t": "h",
+  "c": [
+   "14215c"
+  ],
+  "dot": "ffffff"
+ },
+ "cups": [
+  {
+   "id": "COKC",
+   "name": "COOK ISLANDS CUP",
+   "short": "COOK ISLANDS",
+   "venue": "Avarua Park",
+   "cap": 800
+  }
+ ],
+ "leagues": [
+  {
+   "id": "COK1",
+   "name": "COOK ISLANDS DIVISION 1",
+   "short": "DIVISION 1",
+   "tier": 1,
+   "rounds": 4,
+   "down": 1,
+   "fin": {
+    "ticket": 2,
+    "tv": 3887,
+    "tv_spread": 0.2,
+    "run": [
+     500,
+     0.4
+    ],
+    "prize": [
+     1943,
+     2000
+    ],
+    "wage": 0.3,
+    "value": 0.17,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "AVN",
+     "Avarua Green",
+     "AVARUA GRE",
+     8,
+     "008c45",
+     "ffffff",
+     800,
+     "Avarua Park"
+    ],
+    [
+     "ARO",
+     "Arorangi White",
+     "ARORANGI WHI",
+     5,
+     "ffffff",
+     "ffd200",
+     800,
+     "Arorangi Stadium"
+    ],
+    [
+     "AVA",
+     "Avarua White",
+     "AVARUA WHI",
+     4,
+     "ffffff",
+     "008c45",
+     800,
+     "Avarua Stadium"
+    ],
+    [
+     "AVD",
+     "Avarua Red",
+     "AVARUA RED",
+     3,
+     "e30613",
+     "ffd200",
+     800,
+     "Avarua Ground"
+    ],
+    [
+     "ARK",
+     "Arorangi Black",
+     "ARORANGI BLA",
+     3,
+     "111111",
+     "ffffff",
+     800,
+     "Arorangi Park"
+    ],
+    [
+     "ARY",
+     "Arorangi Navy",
+     "ARORAN. NAVY",
+     3,
+     "14215c",
+     "e30613",
+     800,
+     "Arorangi Ground"
+    ],
+    [
+     "TIT",
+     "Titikaveka Navy",
+     "TITIKA. NAVY",
+     3,
+     "14215c",
+     "0055a4",
+     800,
+     "Titikaveka Stadium"
+    ],
+    [
+     "TIY",
+     "Titikaveka Sky",
+     "TITIKAV. SKY",
+     3,
+     "6cb4e8",
+     "e30613",
+     800,
+     "Titikaveka Park"
+    ]
+   ]
+  },
+  {
+   "id": "COK2",
+   "name": "COOK ISLANDS DIVISION 2",
+   "short": "DIVISION 2",
+   "tier": 2,
+   "rounds": 4,
+   "up": 1,
+   "fin": {
+    "ticket": 2,
+    "tv": 971,
+    "tv_spread": 0.2,
+    "run": [
+     300,
+     0.4
+    ],
+    "prize": [
+     485,
+     1000
+    ],
+    "wage": 0.3,
+    "value": 0.17,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "NGA",
+     "Ngatangiia White",
+     "NGATANG. WHI",
+     3,
+     "ffffff",
+     "0055a4",
+     800,
+     "Ngatangiia Stadium"
+    ],
+    [
+     "NGK",
+     "Ngatangiia Black",
+     "NGATANG. BLA",
+     3,
+     "111111",
+     "ffffff",
+     800,
+     "Ngatangiia Park"
+    ],
+    [
+     "MAT",
+     "Matavera",
+     "MATAVERA",
+     3,
+     "008c45",
+     "0055a4",
+     800,
+     "Matavera Stadium"
+    ],
+    [
+     "NIK",
+     "Nikao",
+     "NIKAO",
+     3,
+     "008c45",
+     "111111",
+     800,
+     "Nikao Stadium"
+    ],
+    [
+     "AIT",
+     "Aitutaki",
+     "AITUTAKI",
+     3,
+     "111111",
+     "ffd200",
+     800,
+     "Aitutaki Stadium"
+    ],
+    [
+     "ATI",
+     "Atiu",
+     "ATIU",
+     3,
+     "f58220",
+     "111111",
+     800,
+     "Atiu Stadium"
+    ],
+    [
+     "MAN",
+     "Mangaia",
+     "MANGAIA",
+     3,
+     "008c45",
+     "ffd200",
+     800,
+     "Mangaia Stadium"
+    ],
+    [
+     "TAK",
+     "Takuvaine",
+     "TAKUVAINE",
+     3,
+     "ffffff",
+     "e30613",
+     800,
+     "Takuvaine Stadium"
+    ]
+   ]
+  }
+ ]
+}

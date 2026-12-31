@@ -1,0 +1,23 @@
+{
+  "code": "HUN", "name": "HUNGARY", "rank": 23, "coeff": 28.5,
+  "flag": {"t": "h", "c": ["ce2939", "ffffff", "477050"]},
+  "cups": [{"id": "HUNC", "name": "HUNGARIAN CUP", "short": "HUNGARIAN CUP", "venue": "Budapest Arena", "cap": 67215}],
+  "leagues": [
+    {"id": "HUN1", "name": "HUNGARIAN DIVISION 1", "short": "DIVISION 1", "tier": 1, "rounds": 3,
+     "fin": {"ticket": 8, "tv": 1500000, "tv_spread": 0.5, "run": [6000, 0.45], "prize": [800000, 60000], "wage": 0.3, "value": 0.4, "com": 0.6, "crowd": 0.45},
+     "clubs": [
+      ["FTC", "Budapest Green", "BUDAPEST GRN", 68, "008c45", "ffffff", 22000, "Ulloi Road"],
+      ["PUS", "Felcsut", "FELCSUT", 56, "ffd200", "0055a4", 3816, "Felcsut Arena"],
+      ["PAK", "Paks", "PAKS", 53, "008c45", "ffffff", 6150, "Fehervari uti Stadion"],
+      ["GYO", "Gyor", "GYOR", 53, "008c45", "ffffff", 15600, "Gyor Park"],
+      ["DEB", "Debrecen", "DEBRECEN", 54, "e30613", "ffffff", 20340, "Nagyerdei Stadion"],
+      ["MTK", "Budapest Blue", "BUDAPEST BLU", 52, "0055a4", "ffffff", 5322, "Hidegkuti Nandor Stadion"],
+      ["UJP", "Ujpest", "UJPEST", 53, "5c2d91", "ffffff", 12670, "Szusza Ferenc Stadion"],
+      ["DVT", "Miskolc", "MISKOLC", 50, "e30613", "ffffff", 15325, "Miskolc Stadium"],
+      ["ZTE", "Zalaegerszeg", "ZALAEGERSZEG", 50, "0055a4", "ffffff", 11200, "Zalaegerszeg Arena"],
+      ["NYI", "Nyiregyhaza", "NYIREGYHAZA", 49, "0055a4", "ffffff", 8150, "Varosi Stadion"],
+      ["KIS", "Kisvarda", "KISVARDA", 49, "e30613", "ffffff", 2850, "Varkerti Stadion"],
+      ["KAZ", "Kazincbarcika", "KAZINCBARC.", 45, "0055a4", "ffd200", 3000, "Kazincbarcika Varosi Stadion"]
+    ]}
+  ]
+}

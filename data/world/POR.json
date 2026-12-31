@@ -1,0 +1,51 @@
+{
+  "code": "POR", "name": "PORTUGAL", "rank": 7, "coeff": 60.3,
+  "flag": {"t": "v", "c": ["006600", "ff0000"], "dot": "ffcc00"},
+  "cups": [{"id": "PORC", "name": "PORTUGUESE CUP", "short": "POR CUP", "venue": "Estadio Nacional", "cap": 37593}],
+  "leagues": [
+    {"id": "POR1", "name": "PORTUGUESE DIVISION 1", "short": "DIVISION 1", "tier": 1, "down": 2,
+     "fin": {"ticket": 20, "tv": 8000000, "tv_spread": 0.8, "run": [25000, 0.4], "prize": [4000000, 300000], "wage": 0.55, "value": 0.85, "com": 1.2, "crowd": 0.6},
+     "clubs": [
+      ["SCP", "Lisbon Green", "LISBON GREEN", 86, "008057", "ffffff", 50095, "Alvalade"],
+      ["SLB", "Lisbon Red", "LISBON RED", 87, "e20613", "ffffff", 64642, "Carnide Stadium"],
+      ["FCP", "Porto", "PORTO", 86, "003893", "ffffff", 50033, "Antas Stadium"],
+      ["SCB", "Braga", "BRAGA", 77, "e20613", "ffffff", 30286, "Estadio Municipal de Braga"],
+      ["STC", "Ponta Delgada", "PONTA DELGAD", 64, "e20613", "ffffff", 12500, "Estadio de Sao Miguel"],
+      ["VSC", "Guimaraes", "GUIMARAES", 70, "ffffff", "111111", 30000, "Estadio D. Afonso Henriques"],
+      ["FAM", "Famalicao", "FAMALICAO", 64, "003893", "ffffff", 5307, "Estadio Municipal 22 de Junho"],
+      ["EST", "Estoril", "ESTORIL", 63, "ffd200", "003893", 8015, "Estadio Antonio Coimbra da Mota"],
+      ["CPI", "Belem", "BELEM", 60, "111111", "ffffff", 6000, "Estadio Pina Manique"],
+      ["MOR", "Moreira", "MOREIRA", 60, "008057", "ffffff", 6153, "Parque de Jogos Comendador Joaquim de Almeida Freitas"],
+      ["RAV", "Vila do Conde", "VILA D.CONDE", 61, "008057", "ffffff", 9065, "Estadio dos Arcos"],
+      ["ARO", "Arouca", "AROUCA", 61, "ffd200", "003893", 5600, "Estadio Municipal de Arouca"],
+      ["GIL", "Barcelos", "BARCELOS", 61, "e20613", "ffffff", 12046, "Estadio Cidade de Barcelos"],
+      ["NAC", "Funchal Black", "FUNCHAL BLK", 58, "111111", "ffffff", 5132, "Estadio da Madeira"],
+      ["AVS", "Aves", "AVES", 57, "e20613", "ffd200", 5000, "Aves Stadium"],
+      ["EAM", "Amadora", "AMADORA", 58, "e20613", "008057", 9288, "Estadio Jose Gomes"],
+      ["ALV", "Alverca", "ALVERCA", 57, "e20613", "003893", 7705, "Alverca Complex"],
+      ["TON", "Tondela", "TONDELA", 57, "ffd200", "008057", 5000, "Estadio Joao Cardoso"]
+    ]},
+    {"id": "POR2", "name": "PORTUGUESE DIVISION 2", "short": "DIVISION 2", "tier": 2, "up": 2,
+     "fin": {"ticket": 8, "tv": 800000, "run": [3000, 0.5], "prize": [150000, 20000], "wage": 0.25, "value": 0.35, "com": 0.4, "crowd": 0.4},
+     "clubs": [
+      ["FAR", "Faro", "FARO", 54, "111111", "ffffff", 7000, "Estadio de Sao Luis"],
+      ["VIZ", "Vizela", "VIZELA", 52, "003893", "ffffff", 6000, "Vizela Stadium"],
+      ["CHA", "Chaves", "CHAVES", 52, "e20613", "003893", 8400, "Estadio Municipal Eng. Manuel Branco Teixeira"],
+      ["LEI", "Matosinhos", "MATOSINHOS", 48, "e20613", "ffffff", 9730, "Estadio do Mar"],
+      ["FEI", "Feira", "FEIRA", 48, "003893", "ffffff", 5401, "Estadio Marcolino de Castro"],
+      ["OLI", "Oliveira", "OLIVEIRA", 45, "e20613", "ffffff", 4000, "Estadio Carlos Osorio"],
+      ["ACV", "Viseu", "VISEU", 48, "111111", "ffffff", 9000, "Estadio do Fontelo"],
+      ["PEN", "Penafiel", "PENAFIEL", 46, "e20613", "111111", 5230, "Estadio Municipal 25 de Abril"],
+      ["TOR", "Torres Vedras", "TORRES VEDR.", 48, "003893", "e20613", 3000, "Estadio Manuel Marques"],
+      ["POR", "Portimao", "PORTIMAO", 52, "111111", "ffffff", 9544, "Estadio Municipal de Portimao"],
+      ["MAR", "Funchal Red", "FUNCHAL RED", 54, "e20613", "008057", 10600, "Barreiros"],
+      ["SLB2", "Lisbon Red B", "LISBON RED B", 48, "e20613", "ffffff", 2640, "Seixal Campus"],
+      ["FCP2", "Porto B", "PORTO B", 48, "003893", "ffffff", 8000, "Estadio Luis Filipe Menezes"],
+      ["PAC", "Pacos de Ferreira", "PACOS", 52, "ffd200", "008057", 9077, "Estadio Capital do Movel"],
+      ["LUS", "Lourosa", "LOUROSA", 44, "e20613", "ffffff", 3000, "Estadio do Lusitania"],
+      ["FEL", "Felgueiras", "FELGUEIRAS", 45, "e20613", "003893", 4000, "Estadio Dr. Machado de Matos"],
+      ["SCP2", "Lisbon Green B", "LISBON GRN B", 47, "008057", "ffffff", 1180, "Estadio Aurelio Pereira"],
+      ["UDL", "Leiria", "LEIRIA", 50, "111111", "ffffff", 23888, "Estadio Dr. Magalhaes Pessoa"]
+    ]}
+  ]
+}

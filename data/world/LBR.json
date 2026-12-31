@@ -1,0 +1,304 @@
+{
+ "code": "LBR",
+ "name": "LIBERIA",
+ "rank": 200,
+ "coeff": 0.0,
+ "conf": "CAF",
+ "bg": true,
+ "flag": {
+  "t": "h",
+  "c": [
+   "e30613",
+   "ffffff",
+   "e30613",
+   "ffffff",
+   "e30613"
+  ],
+  "dot": "14215c"
+ },
+ "cups": [
+  {
+   "id": "LBRC",
+   "name": "LIBERIA CUP",
+   "short": "LIBERIA CUP",
+   "venue": "Monrovia Park",
+   "cap": 8200
+  }
+ ],
+ "leagues": [
+  {
+   "id": "LBR1",
+   "name": "LIBERIA DIVISION 1",
+   "short": "DIVISION 1",
+   "tier": 1,
+   "rounds": 2,
+   "down": 2,
+   "fin": {
+    "ticket": 6,
+    "tv": 88433,
+    "tv_spread": 0.2,
+    "run": [
+     1105,
+     0.4
+    ],
+    "prize": [
+     44216,
+     3537
+    ],
+    "wage": 0.3,
+    "value": 0.2,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "MOE",
+     "Monrovia Orange",
+     "MONROVIA ORA",
+     37,
+     "f58220",
+     "0055a4",
+     8200,
+     "Monrovia Park"
+    ],
+    [
+     "MON",
+     "Monrovia Green",
+     "MONROVIA GRE",
+     36,
+     "008c45",
+     "0055a4",
+     4600,
+     "Monrovia Stadium"
+    ],
+    [
+     "GBE",
+     "Gbarnga White",
+     "GBARNGA WHI",
+     33,
+     "ffffff",
+     "ffd200",
+     4300,
+     "Gbarnga Park"
+    ],
+    [
+     "MOD",
+     "Monrovia Red",
+     "MONROVIA RED",
+     32,
+     "e30613",
+     "ffd200",
+     6400,
+     "Monrovia Ground"
+    ],
+    [
+     "MOW",
+     "Monrovia Yellow",
+     "MONROVIA YEL",
+     32,
+     "ffd200",
+     "e30613",
+     6200,
+     "Monrovia Arena"
+    ],
+    [
+     "GBA",
+     "Gbarnga Blue",
+     "GBARNGA BLUE",
+     31,
+     "0055a4",
+     "008c45",
+     4600,
+     "Gbarnga Stadium"
+    ],
+    [
+     "GBN",
+     "Gbarnga Green",
+     "GBARNGA GRE",
+     29,
+     "008c45",
+     "ffffff",
+     4100,
+     "Gbarnga Arena"
+    ],
+    [
+     "BUN",
+     "Buchanan Maroon",
+     "BUCHANAN MAR",
+     28,
+     "8b1a3c",
+     "e30613",
+     3700,
+     "Buchanan Park"
+    ],
+    [
+     "GBK",
+     "Gbarnga Black",
+     "GBARNGA BLA",
+     27,
+     "111111",
+     "008c45",
+     3800,
+     "Gbarnga Ground"
+    ],
+    [
+     "BUY",
+     "Buchanan Navy",
+     "BUCHAN. NAVY",
+     25,
+     "14215c",
+     "008c45",
+     3600,
+     "Buchanan Ground"
+    ],
+    [
+     "BUC",
+     "Buchanan Orange",
+     "BUCHANAN ORA",
+     24,
+     "f58220",
+     "111111",
+     3500,
+     "Buchanan Stadium"
+    ],
+    [
+     "GAN",
+     "Ganta Green",
+     "GANTA GRE",
+     21,
+     "008c45",
+     "ffffff",
+     1700,
+     "Ganta Stadium"
+    ]
+   ]
+  },
+  {
+   "id": "LBR2",
+   "name": "LIBERIA DIVISION 2",
+   "short": "DIVISION 2",
+   "tier": 2,
+   "rounds": 3,
+   "up": 2,
+   "fin": {
+    "ticket": 6,
+    "tv": 22108,
+    "tv_spread": 0.2,
+    "run": [
+     300,
+     0.4
+    ],
+    "prize": [
+     11054,
+     1000
+    ],
+    "wage": 0.3,
+    "value": 0.2,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "GAK",
+     "Ganta Black",
+     "GANTA BLA",
+     21,
+     "111111",
+     "ffd200",
+     1800,
+     "Ganta Park"
+    ],
+    [
+     "GAE",
+     "Ganta White",
+     "GANTA WHI",
+     20,
+     "ffffff",
+     "008c45",
+     1400,
+     "Ganta Ground"
+    ],
+    [
+     "KAK",
+     "Kakata",
+     "KAKATA",
+     20,
+     "e30613",
+     "008c45",
+     1800,
+     "Kakata Stadium"
+    ],
+    [
+     "HAR",
+     "Harper",
+     "HARPER",
+     20,
+     "0055a4",
+     "ffffff",
+     1900,
+     "Harper Stadium"
+    ],
+    [
+     "ZWE",
+     "Zwedru",
+     "ZWEDRU",
+     18,
+     "6cb4e8",
+     "ffd200",
+     2000,
+     "Zwedru Stadium"
+    ],
+    [
+     "VOI",
+     "Voinjama",
+     "VOINJAMA",
+     13,
+     "ffffff",
+     "ffd200",
+     1000,
+     "Voinjama Stadium"
+    ],
+    [
+     "PAY",
+     "Paynesville",
+     "PAYNESVILLE",
+     13,
+     "f58220",
+     "ffd200",
+     800,
+     "Paynesville Stadium"
+    ],
+    [
+     "TUB",
+     "Tubmanburg",
+     "TUBMANBURG",
+     13,
+     "008c45",
+     "0055a4",
+     1000,
+     "Tubmanburg Stadium"
+    ],
+    [
+     "ROB",
+     "Robertsport",
+     "ROBERTSPORT",
+     12,
+     "e30613",
+     "008c45",
+     900,
+     "Robertsport Stadium"
+    ],
+    [
+     "GRE",
+     "Greenville",
+     "GREENVILLE",
+     10,
+     "ffd200",
+     "ffffff",
+     800,
+     "Greenville Stadium"
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,361 @@
+{
+ "code": "UZB",
+ "name": "UZBEKISTAN",
+ "rank": 115,
+ "coeff": 0.0,
+ "conf": "AFC",
+ "bg": true,
+ "flag": {
+  "t": "h",
+  "c": [
+   "6cb4e8",
+   "ffffff",
+   "008c45"
+  ]
+ },
+ "cups": [
+  {
+   "id": "UZBC",
+   "name": "UZBEKISTAN CUP",
+   "short": "UZBEKISTAN C",
+   "venue": "Tashkent Stadium",
+   "cap": 48100
+  }
+ ],
+ "leagues": [
+  {
+   "id": "UZB1",
+   "name": "UZBEKISTAN DIVISION 1",
+   "short": "DIVISION 1",
+   "tier": 1,
+   "rounds": 2,
+   "down": 2,
+   "fin": {
+    "ticket": 12,
+    "tv": 536238,
+    "tv_spread": 0.2,
+    "run": [
+     6702,
+     0.4
+    ],
+    "prize": [
+     268119,
+     21449
+    ],
+    "wage": 0.3,
+    "value": 0.24,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "TAS",
+     "Tashkent Maroon",
+     "TASHKENT MAR",
+     75,
+     "8b1a3c",
+     "e30613",
+     48100,
+     "Tashkent Stadium"
+    ],
+    [
+     "TAE",
+     "Tashkent Blue",
+     "TASHKE. BLUE",
+     74,
+     "0055a4",
+     "ffffff",
+     50100,
+     "Tashkent Park"
+    ],
+    [
+     "TAY",
+     "Tashkent Navy",
+     "TASHKE. NAVY",
+     71,
+     "14215c",
+     "111111",
+     46800,
+     "Tashkent Ground"
+    ],
+    [
+     "SAE",
+     "Samarkand Blue",
+     "SAMARK. BLUE",
+     71,
+     "0055a4",
+     "111111",
+     37500,
+     "Samarkand Park"
+    ],
+    [
+     "SAM",
+     "Samarkand Orange",
+     "SAMARKA. ORA",
+     70,
+     "f58220",
+     "ffffff",
+     34400,
+     "Samarkand Stadium"
+    ],
+    [
+     "TAN",
+     "Tashkent Green",
+     "TASHKENT GRE",
+     69,
+     "008c45",
+     "ffd200",
+     46600,
+     "Tashkent Arena"
+    ],
+    [
+     "SAW",
+     "Samarkand Yellow",
+     "SAMARKA. YEL",
+     69,
+     "ffd200",
+     "ffffff",
+     51200,
+     "Samarkand Ground"
+    ],
+    [
+     "SAY",
+     "Samarkand Navy",
+     "SAMARK. NAVY",
+     69,
+     "14215c",
+     "0055a4",
+     41200,
+     "Samarkand Arena"
+    ],
+    [
+     "NAM",
+     "Namangan Blue",
+     "NAMANG. BLUE",
+     68,
+     "0055a4",
+     "008c45",
+     43600,
+     "Namangan Stadium"
+    ],
+    [
+     "NAD",
+     "Namangan Red",
+     "NAMANGAN RED",
+     68,
+     "e30613",
+     "0055a4",
+     40400,
+     "Namangan Park"
+    ],
+    [
+     "NAN",
+     "Namangan Green",
+     "NAMANGAN GRE",
+     67,
+     "008c45",
+     "111111",
+     50700,
+     "Namangan Ground"
+    ],
+    [
+     "ANE",
+     "Andijan White",
+     "ANDIJAN WHI",
+     63,
+     "ffffff",
+     "ffd200",
+     38600,
+     "Andijan Park"
+    ],
+    [
+     "BUK",
+     "Bukhara",
+     "BUKHARA",
+     63,
+     "111111",
+     "008c45",
+     27900,
+     "Bukhara Stadium"
+    ],
+    [
+     "ANW",
+     "Andijan Yellow",
+     "ANDIJAN YEL",
+     62,
+     "ffd200",
+     "ffffff",
+     26800,
+     "Andijan Ground"
+    ]
+   ]
+  },
+  {
+   "id": "UZB2",
+   "name": "UZBEKISTAN DIVISION 2",
+   "short": "DIVISION 2",
+   "tier": 2,
+   "rounds": 2,
+   "up": 2,
+   "fin": {
+    "ticket": 12,
+    "tv": 134059,
+    "tv_spread": 0.2,
+    "run": [
+     1787,
+     0.4
+    ],
+    "prize": [
+     67029,
+     5362
+    ],
+    "wage": 0.3,
+    "value": 0.24,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "AND",
+     "Andijan Blue",
+     "ANDIJAN BLUE",
+     61,
+     "0055a4",
+     "ffd200",
+     34300,
+     "Andijan Stadium"
+    ],
+    [
+     "NUK",
+     "Nukus",
+     "NUKUS",
+     58,
+     "0055a4",
+     "ffd200",
+     22300,
+     "Nukus Stadium"
+    ],
+    [
+     "KOK",
+     "Kokand",
+     "KOKAND",
+     58,
+     "8b1a3c",
+     "111111",
+     37000,
+     "Kokand Stadium"
+    ],
+    [
+     "MAR",
+     "Margilan",
+     "MARGILAN",
+     58,
+     "8b1a3c",
+     "0055a4",
+     28200,
+     "Margilan Stadium"
+    ],
+    [
+     "FER",
+     "Fergana",
+     "FERGANA",
+     57,
+     "0055a4",
+     "e30613",
+     27400,
+     "Fergana Stadium"
+    ],
+    [
+     "QAR",
+     "Qarshi",
+     "QARSHI",
+     57,
+     "ffd200",
+     "111111",
+     30300,
+     "Qarshi Stadium"
+    ],
+    [
+     "TER",
+     "Termez",
+     "TERMEZ",
+     55,
+     "8b1a3c",
+     "111111",
+     21200,
+     "Termez Stadium"
+    ],
+    [
+     "JIZ",
+     "Jizzakh",
+     "JIZZAKH",
+     52,
+     "6cb4e8",
+     "ffd200",
+     27200,
+     "Jizzakh Stadium"
+    ],
+    [
+     "NAV",
+     "Navoiy",
+     "NAVOIY",
+     52,
+     "14215c",
+     "111111",
+     28700,
+     "Navoiy Stadium"
+    ],
+    [
+     "URG",
+     "Urgench",
+     "URGENCH",
+     51,
+     "f58220",
+     "0055a4",
+     17900,
+     "Urgench Stadium"
+    ],
+    [
+     "GUL",
+     "Guliston",
+     "GULISTON",
+     50,
+     "8b1a3c",
+     "e30613",
+     17600,
+     "Guliston Stadium"
+    ],
+    [
+     "ANG",
+     "Angren",
+     "ANGREN",
+     50,
+     "8b1a3c",
+     "008c45",
+     19500,
+     "Angren Stadium"
+    ],
+    [
+     "ALM",
+     "Almalyk",
+     "ALMALYK",
+     49,
+     "ffffff",
+     "e30613",
+     22100,
+     "Almalyk Stadium"
+    ],
+    [
+     "CHI",
+     "Chirchiq",
+     "CHIRCHIQ",
+     48,
+     "008c45",
+     "e30613",
+     18800,
+     "Chirchiq Stadium"
+    ]
+   ]
+  }
+ ]
+}

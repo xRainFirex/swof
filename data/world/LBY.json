@@ -1,0 +1,301 @@
+{
+ "code": "LBY",
+ "name": "LIBYA",
+ "rank": 174,
+ "coeff": 0.0,
+ "conf": "CAF",
+ "bg": true,
+ "flag": {
+  "t": "h",
+  "c": [
+   "e30613",
+   "111111",
+   "008c45"
+  ]
+ },
+ "cups": [
+  {
+   "id": "LBYC",
+   "name": "LIBYA CUP",
+   "short": "LIBYA CUP",
+   "venue": "Tripoli Stadium",
+   "cap": 17400
+  }
+ ],
+ "leagues": [
+  {
+   "id": "LBY1",
+   "name": "LIBYA DIVISION 1",
+   "short": "DIVISION 1",
+   "tier": 1,
+   "rounds": 2,
+   "down": 2,
+   "fin": {
+    "ticket": 8,
+    "tv": 191664,
+    "tv_spread": 0.2,
+    "run": [
+     2395,
+     0.4
+    ],
+    "prize": [
+     95832,
+     7666
+    ],
+    "wage": 0.3,
+    "value": 0.22,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "TRI",
+     "Tripoli Navy",
+     "TRIPOLI NAVY",
+     52,
+     "14215c",
+     "ffffff",
+     17400,
+     "Tripoli Stadium"
+    ],
+    [
+     "TRE",
+     "Tripoli White",
+     "TRIPOLI WHI",
+     50,
+     "ffffff",
+     "0055a4",
+     13600,
+     "Tripoli Ground"
+    ],
+    [
+     "BEN",
+     "Benghazi Black",
+     "BENGHAZI BLA",
+     48,
+     "111111",
+     "ffd200",
+     11500,
+     "Benghazi Stadium"
+    ],
+    [
+     "TRK",
+     "Tripoli Black",
+     "TRIPOLI BLA",
+     47,
+     "111111",
+     "ffd200",
+     14300,
+     "Tripoli Park"
+    ],
+    [
+     "BNG",
+     "Benghazi Maroon",
+     "BENGHAZI MAR",
+     47,
+     "8b1a3c",
+     "ffffff",
+     11400,
+     "Benghazi Park"
+    ],
+    [
+     "BEE",
+     "Benghazi Blue",
+     "BENGHA. BLUE",
+     42,
+     "0055a4",
+     "e30613",
+     6700,
+     "Benghazi Ground"
+    ],
+    [
+     "MIS",
+     "Misrata White",
+     "MISRATA WHI",
+     41,
+     "ffffff",
+     "008c45",
+     6400,
+     "Misrata Stadium"
+    ],
+    [
+     "MIY",
+     "Misrata Sky",
+     "MISRATA SKY",
+     41,
+     "6cb4e8",
+     "ffd200",
+     10300,
+     "Misrata Park"
+    ],
+    [
+     "MIN",
+     "Misrata Green",
+     "MISRATA GRE",
+     41,
+     "008c45",
+     "e30613",
+     7700,
+     "Misrata Ground"
+    ],
+    [
+     "ZAW",
+     "Zawiya Sky",
+     "ZAWIYA SKY",
+     41,
+     "6cb4e8",
+     "111111",
+     6700,
+     "Zawiya Stadium"
+    ],
+    [
+     "ZAN",
+     "Zawiya Green",
+     "ZAWIYA GRE",
+     39,
+     "008c45",
+     "111111",
+     6100,
+     "Zawiya Park"
+    ],
+    [
+     "ZAE",
+     "Zawiya Orange",
+     "ZAWIYA ORA",
+     37,
+     "f58220",
+     "ffffff",
+     6600,
+     "Zawiya Ground"
+    ]
+   ]
+  },
+  {
+   "id": "LBY2",
+   "name": "LIBYA DIVISION 2",
+   "short": "DIVISION 2",
+   "tier": 2,
+   "rounds": 3,
+   "up": 2,
+   "fin": {
+    "ticket": 8,
+    "tv": 47916,
+    "tv_spread": 0.2,
+    "run": [
+     638,
+     0.4
+    ],
+    "prize": [
+     23958,
+     1916
+    ],
+    "wage": 0.3,
+    "value": 0.22,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "BAY",
+     "Bayda",
+     "BAYDA",
+     37,
+     "f58220",
+     "ffd200",
+     5100,
+     "Bayda Stadium"
+    ],
+    [
+     "TOB",
+     "Tobruk",
+     "TOBRUK",
+     33,
+     "8b1a3c",
+     "ffffff",
+     5100,
+     "Tobruk Stadium"
+    ],
+    [
+     "SAB",
+     "Sabha",
+     "SABHA",
+     33,
+     "0055a4",
+     "ffd200",
+     5500,
+     "Sabha Stadium"
+    ],
+    [
+     "AJD",
+     "Ajdabiya",
+     "AJDABIYA",
+     32,
+     "8b1a3c",
+     "ffd200",
+     3900,
+     "Ajdabiya Stadium"
+    ],
+    [
+     "ZLI",
+     "Zliten",
+     "ZLITEN",
+     31,
+     "8b1a3c",
+     "ffffff",
+     4900,
+     "Zliten Stadium"
+    ],
+    [
+     "KHO",
+     "Khoms",
+     "KHOMS",
+     31,
+     "0055a4",
+     "ffffff",
+     5500,
+     "Khoms Stadium"
+    ],
+    [
+     "DER",
+     "Derna",
+     "DERNA",
+     31,
+     "ffd200",
+     "ffffff",
+     5000,
+     "Derna Stadium"
+    ],
+    [
+     "SIR",
+     "Sirte",
+     "SIRTE",
+     27,
+     "14215c",
+     "e30613",
+     3300,
+     "Sirte Stadium"
+    ],
+    [
+     "GHA",
+     "Gharyan",
+     "GHARYAN",
+     26,
+     "6cb4e8",
+     "008c45",
+     2800,
+     "Gharyan Stadium"
+    ],
+    [
+     "ZUW",
+     "Zuwara",
+     "ZUWARA",
+     22,
+     "0055a4",
+     "ffd200",
+     2100,
+     "Zuwara Stadium"
+    ]
+   ]
+  }
+ ]
+}

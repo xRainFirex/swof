@@ -1,0 +1,11 @@
+name = "swof-feedback"
+main = "src/index.js"
+compatibility_date = "2026-09-01"
+
+[vars]
+# Sent by the game in the X-SWOF-Key header (Feedback.APP_KEY in
+# core/feedback.gd). Not a real secret (it's inside the app), it just stops
+# random traffic. The Discord webhooks are real secrets: set them with
+#   npx wrangler secret put BUGS_WEBHOOK
+#   npx wrangler secret put MESSAGES_WEBHOOK
+APP_KEY = "swof-7f3c9a21"

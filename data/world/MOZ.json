@@ -1,0 +1,302 @@
+{
+ "code": "MOZ",
+ "name": "MOZAMBIQUE",
+ "rank": 177,
+ "coeff": 0.0,
+ "conf": "CAF",
+ "bg": true,
+ "flag": {
+  "t": "h",
+  "c": [
+   "008c45",
+   "111111",
+   "ffd200"
+  ],
+  "dot": "e30613"
+ },
+ "cups": [
+  {
+   "id": "MOZC",
+   "name": "MOZAMBIQUE CUP",
+   "short": "MOZAMBIQUE C",
+   "venue": "Maputo Stadium",
+   "cap": 10700
+  }
+ ],
+ "leagues": [
+  {
+   "id": "MOZ1",
+   "name": "MOZAMBIQUE DIVISION 1",
+   "short": "DIVISION 1",
+   "tier": 1,
+   "rounds": 2,
+   "down": 2,
+   "fin": {
+    "ticket": 8,
+    "tv": 166698,
+    "tv_spread": 0.2,
+    "run": [
+     2083,
+     0.4
+    ],
+    "prize": [
+     83349,
+     6667
+    ],
+    "wage": 0.3,
+    "value": 0.21,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "MAP",
+     "Maputo White",
+     "MAPUTO WHI",
+     50,
+     "ffffff",
+     "008c45",
+     10700,
+     "Maputo Stadium"
+    ],
+    [
+     "MAD",
+     "Maputo Red",
+     "MAPUTO RED",
+     46,
+     "e30613",
+     "111111",
+     10700,
+     "Maputo Park"
+    ],
+    [
+     "MAK",
+     "Maputo Black",
+     "MAPUTO BLA",
+     45,
+     "111111",
+     "e30613",
+     11200,
+     "Maputo Ground"
+    ],
+    [
+     "MAE",
+     "Matola White",
+     "MATOLA WHI",
+     43,
+     "ffffff",
+     "0055a4",
+     10200,
+     "Matola Park"
+    ],
+    [
+     "MAT",
+     "Matola Green",
+     "MATOLA GRE",
+     42,
+     "008c45",
+     "111111",
+     11300,
+     "Matola Stadium"
+    ],
+    [
+     "MAY",
+     "Matola Sky",
+     "MATOLA SKY",
+     42,
+     "6cb4e8",
+     "111111",
+     11100,
+     "Matola Ground"
+    ],
+    [
+     "BED",
+     "Beira Red",
+     "BEIRA RED",
+     41,
+     "e30613",
+     "0055a4",
+     10100,
+     "Beira Park"
+    ],
+    [
+     "NAM",
+     "Nampula Red",
+     "NAMPULA RED",
+     40,
+     "e30613",
+     "111111",
+     7500,
+     "Nampula Stadium"
+    ],
+    [
+     "BEI",
+     "Beira Maroon",
+     "BEIRA MAR",
+     39,
+     "8b1a3c",
+     "ffd200",
+     7700,
+     "Beira Stadium"
+    ],
+    [
+     "NAY",
+     "Nampula Sky",
+     "NAMPULA SKY",
+     37,
+     "6cb4e8",
+     "111111",
+     8700,
+     "Nampula Park"
+    ],
+    [
+     "QUE",
+     "Quelimane",
+     "QUELIMANE",
+     36,
+     "0055a4",
+     "ffd200",
+     7900,
+     "Quelimane Stadium"
+    ],
+    [
+     "CHI",
+     "Chimoio",
+     "CHIMOIO",
+     35,
+     "0055a4",
+     "e30613",
+     6600,
+     "Chimoio Stadium"
+    ]
+   ]
+  },
+  {
+   "id": "MOZ2",
+   "name": "MOZAMBIQUE DIVISION 2",
+   "short": "DIVISION 2",
+   "tier": 2,
+   "rounds": 3,
+   "up": 2,
+   "fin": {
+    "ticket": 8,
+    "tv": 41674,
+    "tv_spread": 0.2,
+    "run": [
+     555,
+     0.4
+    ],
+    "prize": [
+     20837,
+     1666
+    ],
+    "wage": 0.3,
+    "value": 0.21,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "TET",
+     "Tete",
+     "TETE",
+     32,
+     "8b1a3c",
+     "ffd200",
+     4200,
+     "Tete Stadium"
+    ],
+    [
+     "NAC",
+     "Nacala",
+     "NACALA",
+     31,
+     "008c45",
+     "0055a4",
+     4500,
+     "Nacala Stadium"
+    ],
+    [
+     "LIC",
+     "Lichinga",
+     "LICHINGA",
+     30,
+     "ffffff",
+     "111111",
+     3300,
+     "Lichinga Stadium"
+    ],
+    [
+     "XAI",
+     "Xai-Xai",
+     "XAI-XAI",
+     29,
+     "111111",
+     "ffffff",
+     3500,
+     "Xai-Xai Stadium"
+    ],
+    [
+     "PEM",
+     "Pemba",
+     "PEMBA",
+     27,
+     "111111",
+     "ffd200",
+     3200,
+     "Pemba Stadium"
+    ],
+    [
+     "MAX",
+     "Maxixe",
+     "MAXIXE",
+     27,
+     "0055a4",
+     "e30613",
+     2800,
+     "Maxixe Stadium"
+    ],
+    [
+     "GUR",
+     "Gurue",
+     "GURUE",
+     26,
+     "14215c",
+     "008c45",
+     3300,
+     "Gurue Stadium"
+    ],
+    [
+     "CUA",
+     "Cuamba",
+     "CUAMBA",
+     25,
+     "8b1a3c",
+     "ffffff",
+     2500,
+     "Cuamba Stadium"
+    ],
+    [
+     "INH",
+     "Inhambane",
+     "INHAMBANE",
+     24,
+     "0055a4",
+     "e30613",
+     3000,
+     "Inhambane Stadium"
+    ],
+    [
+     "MON",
+     "Montepuez",
+     "MONTEPUEZ",
+     24,
+     "f58220",
+     "008c45",
+     3700,
+     "Montepuez Stadium"
+    ]
+   ]
+  }
+ ]
+}

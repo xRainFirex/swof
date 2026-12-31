@@ -1,0 +1,25 @@
+{
+  "code": "ISR", "name": "ISRAEL", "rank": 25, "coeff": 27.4,
+  "flag": {"t": "h", "c": ["ffffff", "0038b8", "ffffff", "0038b8", "ffffff"]},
+  "cups": [{"id": "ISRC", "name": "ISRAELI CUP", "short": "ISRAELI CUP", "venue": "Jaffa Stadium", "cap": 29400}],
+  "leagues": [
+    {"id": "ISR1", "name": "ISRAELI DIVISION 1", "short": "DIVISION 1", "tier": 1, "split": {"groups": [[1, 6], [7, 14]], "rounds": [2, 1]},
+     "fin": {"ticket": 12, "tv": 1500000, "tv_spread": 0.5, "run": [6000, 0.45], "prize": [800000, 60000], "wage": 0.35, "value": 0.4, "com": 0.6, "crowd": 0.5},
+     "clubs": [
+      ["MTA", "Tel Aviv Yellow", "TEL AVIV YEL", 64, "ffd200", "0055a4", 29400, "Jaffa Stadium"],
+      ["HBS", "Beersheba", "BEERSHEBA", 60, "e30613", "ffffff", 16126, "Beersheba Stadium"],
+      ["BEI", "Jerusalem Yellow", "JERUSALEM YL", 58, "ffd200", "111111", 31733, "Malha Stadium"],
+      ["MHA", "Haifa Green", "HAIFA GREEN", 62, "008c45", "ffffff", 30780, "Haifa Stadium"],
+      ["HTA", "Tel Aviv Red", "TEL AVIV RED", 54, "e30613", "ffffff", 29400, "Jaffa Stadium"],
+      ["HHA", "Haifa Red", "HAIFA RED", 52, "e30613", "ffffff", 30780, "Haifa Stadium"],
+      ["SAK", "Sakhnin", "SAKHNIN", 48, "e30613", "ffffff", 8500, "Doha Stadium"],
+      ["NET", "Netanya", "NETANYA", 50, "ffd200", "111111", 13610, "Netanya Stadium"],
+      ["HJE", "Jerusalem Red", "JERUSALEM RD", 50, "e30613", "111111", 31733, "Malha Stadium"],
+      ["KSH", "Kiryat Shmona", "KIRYAT SHMON", 47, "0055a4", "ffffff", 5300, "Municipal Stadium"],
+      ["BRE", "Reineh", "REINEH", 46, "008c45", "ffffff", 5000, "Green Stadium"],
+      ["ASH", "Ashdod", "ASHDOD", 47, "e30613", "ffd200", 8200, "Yud-Alef Stadium"],
+      ["HPT", "Petah Tikva", "PETAH TIKVA", 47, "0055a4", "ffffff", 11500, "HaMoshava Stadium"],
+      ["TIB", "Tiberias", "TIBERIAS", 45, "0055a4", "ffffff", 5000, "Green Stadium"]
+    ]}
+  ]
+}

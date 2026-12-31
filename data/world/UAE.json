@@ -1,0 +1,361 @@
+{
+ "code": "UAE",
+ "name": "UNITED ARAB EMIRATES",
+ "rank": 125,
+ "coeff": 0.0,
+ "conf": "AFC",
+ "bg": true,
+ "flag": {
+  "t": "h",
+  "c": [
+   "008c45",
+   "ffffff",
+   "111111"
+  ]
+ },
+ "cups": [
+  {
+   "id": "UAEC",
+   "name": "UNITED ARAB EMIRATES CUP",
+   "short": "UAE CUP",
+   "venue": "Dubai Stadium",
+   "cap": 46700
+  }
+ ],
+ "leagues": [
+  {
+   "id": "UAE1",
+   "name": "UNITED ARAB EMIRATES DIVISION 1",
+   "short": "DIVISION 1",
+   "tier": 1,
+   "rounds": 2,
+   "down": 2,
+   "fin": {
+    "ticket": 11,
+    "tv": 439002,
+    "tv_spread": 0.2,
+    "run": [
+     5487,
+     0.4
+    ],
+    "prize": [
+     219501,
+     17560
+    ],
+    "wage": 0.3,
+    "value": 0.24,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "DUB",
+     "Dubai Green",
+     "DUBAI GRE",
+     70,
+     "008c45",
+     "ffd200",
+     46700,
+     "Dubai Stadium"
+    ],
+    [
+     "DUE",
+     "Dubai White",
+     "DUBAI WHI",
+     69,
+     "ffffff",
+     "111111",
+     32600,
+     "Dubai Park"
+    ],
+    [
+     "DBA",
+     "Dubai Blue",
+     "DUBAI BLUE",
+     68,
+     "0055a4",
+     "008c45",
+     49700,
+     "Dubai Ground"
+    ],
+    [
+     "DUY",
+     "Dubai Sky",
+     "DUBAI SKY",
+     68,
+     "6cb4e8",
+     "e30613",
+     47200,
+     "Dubai Arena"
+    ],
+    [
+     "ABU",
+     "Abu Dhabi Yellow",
+     "ABU DHA. YEL",
+     66,
+     "ffd200",
+     "008c45",
+     48700,
+     "Abu Dhabi Stadium"
+    ],
+    [
+     "D10",
+     "Dubai Orange",
+     "DUBAI ORA",
+     64,
+     "f58220",
+     "0055a4",
+     28100,
+     "Dubai Field"
+    ],
+    [
+     "ABE",
+     "Abu Dhabi White",
+     "ABU DHA. WHI",
+     64,
+     "ffffff",
+     "0055a4",
+     41200,
+     "Abu Dhabi Park"
+    ],
+    [
+     "ABY",
+     "Abu Dhabi Navy",
+     "ABU DH. NAVY",
+     64,
+     "14215c",
+     "008c45",
+     32700,
+     "Abu Dhabi Arena"
+    ],
+    [
+     "SHA",
+     "Sharjah Yellow",
+     "SHARJAH YEL",
+     63,
+     "ffd200",
+     "0055a4",
+     34300,
+     "Sharjah Stadium"
+    ],
+    [
+     "ABK",
+     "Abu Dhabi Black",
+     "ABU DHA. BLA",
+     60,
+     "111111",
+     "ffffff",
+     33400,
+     "Abu Dhabi Ground"
+    ],
+    [
+     "SHK",
+     "Sharjah Black",
+     "SHARJAH BLA",
+     60,
+     "111111",
+     "e30613",
+     24400,
+     "Sharjah Park"
+    ],
+    [
+     "SHE",
+     "Sharjah White",
+     "SHARJAH WHI",
+     60,
+     "ffffff",
+     "111111",
+     35500,
+     "Sharjah Ground"
+    ],
+    [
+     "ALE",
+     "Al Ain White",
+     "AL AIN WHI",
+     57,
+     "ffffff",
+     "008c45",
+     21800,
+     "Al Ain Park"
+    ],
+    [
+     "ALA",
+     "Al Ain Yellow",
+     "AL AIN YEL",
+     56,
+     "ffd200",
+     "111111",
+     35600,
+     "Al Ain Stadium"
+    ]
+   ]
+  },
+  {
+   "id": "UAE2",
+   "name": "UNITED ARAB EMIRATES DIVISION 2",
+   "short": "DIVISION 2",
+   "tier": 2,
+   "rounds": 2,
+   "up": 2,
+   "fin": {
+    "ticket": 11,
+    "tv": 109750,
+    "tv_spread": 0.2,
+    "run": [
+     1463,
+     0.4
+    ],
+    "prize": [
+     54875,
+     4390
+    ],
+    "wage": 0.3,
+    "value": 0.24,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "SAR",
+     "Sharjah Blue",
+     "SHARJAH BLUE",
+     55,
+     "0055a4",
+     "008c45",
+     33800,
+     "Sharjah Arena"
+    ],
+    [
+     "ALK",
+     "Al Ain Black",
+     "AL AIN BLA",
+     55,
+     "111111",
+     "e30613",
+     30200,
+     "Al Ain Ground"
+    ],
+    [
+     "ALY",
+     "Al Ain Navy",
+     "AL AIN NAVY",
+     54,
+     "14215c",
+     "ffffff",
+     27200,
+     "Al Ain Arena"
+    ],
+    [
+     "RAS",
+     "Ras Al Khaimah",
+     "RAS AL KHAI.",
+     53,
+     "ffd200",
+     "008c45",
+     23200,
+     "Ras Al Khaimah Stadium"
+    ],
+    [
+     "AJM",
+     "Ajman",
+     "AJMAN",
+     51,
+     "111111",
+     "0055a4",
+     29200,
+     "Ajman Stadium"
+    ],
+    [
+     "FUJ",
+     "Fujairah",
+     "FUJAIRAH",
+     50,
+     "8b1a3c",
+     "008c45",
+     19200,
+     "Fujairah Stadium"
+    ],
+    [
+     "KHO",
+     "Khor Fakkan",
+     "KHOR FAKKAN",
+     50,
+     "111111",
+     "0055a4",
+     17600,
+     "Khor Fakkan Stadium"
+    ],
+    [
+     "UMM",
+     "Umm Al Quwain",
+     "UMM AL QUWA.",
+     49,
+     "ffd200",
+     "0055a4",
+     21700,
+     "Umm Al Quwain Stadium"
+    ],
+    [
+     "DIB",
+     "Dibba",
+     "DIBBA",
+     48,
+     "6cb4e8",
+     "ffffff",
+     19800,
+     "Dibba Stadium"
+    ],
+    [
+     "MAD",
+     "Madinat Zayed",
+     "MADINAT ZAY.",
+     47,
+     "008c45",
+     "ffffff",
+     18800,
+     "Madinat Zayed Stadium"
+    ],
+    [
+     "KAL",
+     "Kalba",
+     "KALBA",
+     46,
+     "ffffff",
+     "111111",
+     20000,
+     "Kalba Stadium"
+    ],
+    [
+     "HAT",
+     "Hatta",
+     "HATTA",
+     45,
+     "0055a4",
+     "ffd200",
+     13000,
+     "Hatta Stadium"
+    ],
+    [
+     "ALD",
+     "Al Dhaid",
+     "AL DHAID",
+     44,
+     "14215c",
+     "111111",
+     18300,
+     "Al Dhaid Stadium"
+    ],
+    [
+     "RUW",
+     "Ruwais",
+     "RUWAIS",
+     42,
+     "ffd200",
+     "0055a4",
+     18800,
+     "Ruwais Stadium"
+    ]
+   ]
+  }
+ ]
+}

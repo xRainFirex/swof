@@ -1,0 +1,301 @@
+{
+ "code": "NAM",
+ "name": "NAMIBIA",
+ "rank": 176,
+ "coeff": 0.0,
+ "conf": "CAF",
+ "bg": true,
+ "flag": {
+  "t": "h",
+  "c": [
+   "0055a4",
+   "e30613",
+   "008c45"
+  ]
+ },
+ "cups": [
+  {
+   "id": "NAMC",
+   "name": "NAMIBIA CUP",
+   "short": "NAMIBIA CUP",
+   "venue": "Windhoek Stadium",
+   "cap": 9600
+  }
+ ],
+ "leagues": [
+  {
+   "id": "NAM1",
+   "name": "NAMIBIA DIVISION 1",
+   "short": "DIVISION 1",
+   "tier": 1,
+   "rounds": 2,
+   "down": 2,
+   "fin": {
+    "ticket": 8,
+    "tv": 166698,
+    "tv_spread": 0.2,
+    "run": [
+     2083,
+     0.4
+    ],
+    "prize": [
+     83349,
+     6667
+    ],
+    "wage": 0.3,
+    "value": 0.21,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "WIN",
+     "Windhoek White",
+     "WINDHOEK WHI",
+     50,
+     "ffffff",
+     "e30613",
+     9600,
+     "Windhoek Stadium"
+    ],
+    [
+     "WND",
+     "Windhoek Maroon",
+     "WINDHOEK MAR",
+     46,
+     "8b1a3c",
+     "111111",
+     12800,
+     "Windhoek Ground"
+    ],
+    [
+     "WIE",
+     "Windhoek Blue",
+     "WINDHO. BLUE",
+     45,
+     "0055a4",
+     "008c45",
+     10000,
+     "Windhoek Park"
+    ],
+    [
+     "WAL",
+     "Walvis Bay Blue",
+     "WALVIS. BLUE",
+     44,
+     "0055a4",
+     "ffd200",
+     7400,
+     "Walvis Bay Stadium"
+    ],
+    [
+     "WAY",
+     "Walvis Bay Sky",
+     "WALVIS. SKY",
+     43,
+     "6cb4e8",
+     "ffd200",
+     7800,
+     "Walvis Bay Park"
+    ],
+    [
+     "WAW",
+     "Walvis Bay Yellow",
+     "WALVIS. YEL",
+     42,
+     "ffd200",
+     "e30613",
+     10600,
+     "Walvis Bay Ground"
+    ],
+    [
+     "SWN",
+     "Swakopmund Maroon",
+     "SWAKOPM. MAR",
+     40,
+     "8b1a3c",
+     "111111",
+     6800,
+     "Swakopmund Park"
+    ],
+    [
+     "SWA",
+     "Swakopmund Green",
+     "SWAKOPM. GRE",
+     38,
+     "008c45",
+     "ffd200",
+     9200,
+     "Swakopmund Stadium"
+    ],
+    [
+     "RUN",
+     "Rundu Green",
+     "RUNDU GRE",
+     38,
+     "008c45",
+     "111111",
+     5400,
+     "Rundu Stadium"
+    ],
+    [
+     "SWW",
+     "Swakopmund Yellow",
+     "SWAKOPM. YEL",
+     37,
+     "ffd200",
+     "0055a4",
+     8600,
+     "Swakopmund Ground"
+    ],
+    [
+     "RUK",
+     "Rundu Black",
+     "RUNDU BLA",
+     37,
+     "111111",
+     "ffffff",
+     8000,
+     "Rundu Park"
+    ],
+    [
+     "RUE",
+     "Rundu Blue",
+     "RUNDU BLUE",
+     34,
+     "0055a4",
+     "ffffff",
+     5000,
+     "Rundu Ground"
+    ]
+   ]
+  },
+  {
+   "id": "NAM2",
+   "name": "NAMIBIA DIVISION 2",
+   "short": "DIVISION 2",
+   "tier": 2,
+   "rounds": 3,
+   "up": 2,
+   "fin": {
+    "ticket": 8,
+    "tv": 41674,
+    "tv_spread": 0.2,
+    "run": [
+     555,
+     0.4
+    ],
+    "prize": [
+     20837,
+     1666
+    ],
+    "wage": 0.3,
+    "value": 0.21,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "OSH",
+     "Oshakati",
+     "OSHAKATI",
+     30,
+     "14215c",
+     "008c45",
+     3500,
+     "Oshakati Stadium"
+    ],
+    [
+     "OTJ",
+     "Otjiwarongo",
+     "OTJIWARONGO",
+     30,
+     "6cb4e8",
+     "ffd200",
+     5000,
+     "Otjiwarongo Stadium"
+    ],
+    [
+     "KAT",
+     "Katima Mulilo",
+     "KATIMA MULI.",
+     29,
+     "ffd200",
+     "e30613",
+     4300,
+     "Katima Mulilo Stadium"
+    ],
+    [
+     "REH",
+     "Rehoboth",
+     "REHOBOTH",
+     29,
+     "111111",
+     "008c45",
+     3600,
+     "Rehoboth Stadium"
+    ],
+    [
+     "OND",
+     "Ondangwa",
+     "ONDANGWA",
+     28,
+     "f58220",
+     "0055a4",
+     3900,
+     "Ondangwa Stadium"
+    ],
+    [
+     "KEE",
+     "Keetmanshoop",
+     "KEETMANSHOOP",
+     26,
+     "ffd200",
+     "008c45",
+     2700,
+     "Keetmanshoop Stadium"
+    ],
+    [
+     "GOB",
+     "Gobabis",
+     "GOBABIS",
+     24,
+     "ffffff",
+     "008c45",
+     2300,
+     "Gobabis Stadium"
+    ],
+    [
+     "TSU",
+     "Tsumeb",
+     "TSUMEB",
+     22,
+     "0055a4",
+     "ffffff",
+     2100,
+     "Tsumeb Stadium"
+    ],
+    [
+     "GRO",
+     "Grootfontein",
+     "GROOTFONTEIN",
+     22,
+     "f58220",
+     "ffffff",
+     3100,
+     "Grootfontein Stadium"
+    ],
+    [
+     "MAR",
+     "Mariental",
+     "MARIENTAL",
+     19,
+     "e30613",
+     "0055a4",
+     1500,
+     "Mariental Stadium"
+    ]
+   ]
+  }
+ ]
+}

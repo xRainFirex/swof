@@ -1,0 +1,41 @@
+{
+  "code": "USA", "name": "UNITED STATES", "rank": 103, "coeff": 0.0, "conf": "CONCACAF",
+  "flag": {"t": "h", "c": ["b22234", "ffffff", "b22234", "ffffff", "b22234"], "tri": "3c3b6e"},
+  "cups": [{"id": "USAC", "name": "AMERICAN CUP", "short": "AMERICAN CUP", "venue": "Fort Lauderdale Park", "cap": 21550}],
+  "leagues": [
+    {"id": "USA1", "name": "AMERICAN DIVISION 1", "short": "DIVISION 1", "tier": 1, "rounds": 1,
+     "fin": {"ticket": 35, "tv": 6000000, "run": [40000, 0.4], "prize": [2000000, 200000], "wage": 0.6, "value": 0.45, "com": 1.2, "crowd": 0.55},
+     "clubs": [
+      ["MIA", "Miami", "MIAMI", 68, "f7b5cd", "111111", 21550, "Fort Lauderdale Park"],
+      ["LAF", "Los Angeles Black", "LA BLACK", 67, "111111", "c39e6d", 22000, "Exposition Park"],
+      ["LAG", "Los Angeles White", "LA WHITE", 65, "ffffff", "00245d", 27000, "Carson Park"],
+      ["SEA", "Seattle", "SEATTLE", 64, "5d9741", "236192", 37722, "Seattle Waterfront"],
+      ["CLB", "Columbus", "COLUMBUS", 64, "ffd200", "111111", 20371, "Columbus Arena"],
+      ["CIN", "Cincinnati", "CINCINNATI", 64, "f05323", "263b80", 26000, "West End Stadium"],
+      ["ATL", "Atlanta", "ATLANTA", 63, "80000a", "111111", 42500, "Atlanta Dome"],
+      ["PHI", "Philadelphia", "PHILADELPHIA", 63, "071b2c", "b19b69", 18500, "Chester Park"],
+      ["NYC", "New York Sky", "NEW YORK SKY", 63, "6cace4", "041e42", 28000, "Bronx Ground"],
+      ["NJR", "New Jersey", "NEW JERSEY", 62, "ffffff", "ed1e36", 25000, "Harrison Arena"],
+      ["TOR", "Toronto", "TORONTO", 62, "b81137", "455560", 30000, "Exhibition Place"],
+      ["ORL", "Orlando", "ORLANDO", 62, "633492", "ffffff", 25500, "Orlando Park"],
+      ["NSH", "Nashville", "NASHVILLE", 62, "ece83a", "1f1646", 30000, "Nashville Fairgrounds"],
+      ["VAN", "Vancouver", "VANCOUVER", 62, "ffffff", "00245e", 22120, "Vancouver Place"],
+      ["AUS", "Austin", "AUSTIN", 61, "00b140", "111111", 20738, "Austin Park"],
+      ["MIN", "Minnesota", "MINNESOTA", 61, "231f20", "8cd2f4", 19400, "Midway Stadium"],
+      ["POR", "Portland", "PORTLAND", 61, "00482b", "d69a00", 25218, "Providence Park"],
+      ["CLT", "Charlotte", "CHARLOTTE", 61, "1a85c8", "111111", 38000, "Uptown Stadium"],
+      ["SDG", "San Diego", "SAN DIEGO", 61, "111111", "f2a900", 35000, "Mission Valley"],
+      ["STL", "St. Louis", "ST. LOUIS", 60, "ec1458", "001544", 22500, "Downtown West Park"],
+      ["RSL", "Salt Lake", "SALT LAKE", 60, "b30838", "013a81", 20213, "Sandy Stadium"],
+      ["HOU", "Houston", "HOUSTON", 60, "ff6b00", "101820", 22039, "East Downtown Stadium"],
+      ["DAL", "Dallas", "DALLAS", 60, "e81f3e", "2a4076", 20500, "Frisco Park"],
+      ["SKC", "Kansas City", "KANSAS CITY", 60, "a7c6ed", "0a2240", 18467, "Kansas City Park"],
+      ["CHI", "Chicago", "CHICAGO", 60, "e31b23", "102141", 61500, "Lakefront Stadium"],
+      ["NER", "New England", "NEW ENGLAND", 60, "0a2240", "ce0e2d", 65878, "Foxborough"],
+      ["COL", "Denver", "DENVER", 59, "862633", "8bb8e8", 18061, "Commerce City Park"],
+      ["SJE", "San Jose", "SAN JOSE", 59, "0067b1", "111111", 18000, "San Jose Ground"],
+      ["DCU", "Washington", "WASHINGTON", 58, "111111", "ef3e42", 20000, "Buzzard Point"],
+      ["MTL", "Montreal", "MONTREAL", 58, "0033a1", "111111", 19619, "Olympic Park"]
+    ]}
+  ]
+}

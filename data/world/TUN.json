@@ -1,0 +1,360 @@
+{
+ "code": "TUN",
+ "name": "TUNISIA",
+ "rank": 133,
+ "coeff": 0.0,
+ "conf": "CAF",
+ "bg": true,
+ "flag": {
+  "t": "h",
+  "c": [
+   "e30613"
+  ],
+  "dot": "ffffff"
+ },
+ "cups": [
+  {
+   "id": "TUNC",
+   "name": "TUNISIA CUP",
+   "short": "TUNISIA CUP",
+   "venue": "Tunis Ground",
+   "cap": 40500
+  }
+ ],
+ "leagues": [
+  {
+   "id": "TUN1",
+   "name": "TUNISIA DIVISION 1",
+   "short": "DIVISION 1",
+   "tier": 1,
+   "rounds": 2,
+   "down": 2,
+   "fin": {
+    "ticket": 11,
+    "tv": 395135,
+    "tv_spread": 0.2,
+    "run": [
+     4939,
+     0.4
+    ],
+    "prize": [
+     197567,
+     15805
+    ],
+    "wage": 0.3,
+    "value": 0.23,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "TUK",
+     "Tunis Black",
+     "TUNIS BLA",
+     67,
+     "111111",
+     "ffd200",
+     40500,
+     "Tunis Ground"
+    ],
+    [
+     "SFA",
+     "Sfax Yellow",
+     "SFAX YEL",
+     65,
+     "ffd200",
+     "e30613",
+     44800,
+     "Sfax Stadium"
+    ],
+    [
+     "TUN",
+     "Tunis Yellow",
+     "TUNIS YEL",
+     64,
+     "ffd200",
+     "111111",
+     42300,
+     "Tunis Stadium"
+    ],
+    [
+     "TNI",
+     "Tunis Maroon",
+     "TUNIS MAR",
+     64,
+     "8b1a3c",
+     "111111",
+     29100,
+     "Tunis Park"
+    ],
+    [
+     "TUE",
+     "Tunis Blue",
+     "TUNIS BLUE",
+     63,
+     "0055a4",
+     "ffd200",
+     35100,
+     "Tunis Arena"
+    ],
+    [
+     "SFE",
+     "Sfax White",
+     "SFAX WHI",
+     61,
+     "ffffff",
+     "008c45",
+     27500,
+     "Sfax Park"
+    ],
+    [
+     "SOU",
+     "Sousse Black",
+     "SOUSSE BLA",
+     61,
+     "111111",
+     "e30613",
+     25900,
+     "Sousse Stadium"
+    ],
+    [
+     "SOY",
+     "Sousse Sky",
+     "SOUSSE SKY",
+     61,
+     "6cb4e8",
+     "0055a4",
+     34500,
+     "Sousse Park"
+    ],
+    [
+     "SOD",
+     "Sousse Red",
+     "SOUSSE RED",
+     60,
+     "e30613",
+     "ffffff",
+     24400,
+     "Sousse Ground"
+    ],
+    [
+     "SAX",
+     "Sfax Blue",
+     "SFAX BLUE",
+     58,
+     "0055a4",
+     "ffffff",
+     35200,
+     "Sfax Ground"
+    ],
+    [
+     "SFN",
+     "Sfax Green",
+     "SFAX GRE",
+     57,
+     "008c45",
+     "ffd200",
+     22800,
+     "Sfax Arena"
+    ],
+    [
+     "BIZ",
+     "Bizerte Orange",
+     "BIZERTE ORA",
+     55,
+     "f58220",
+     "008c45",
+     33100,
+     "Bizerte Stadium"
+    ],
+    [
+     "MON",
+     "Monastir",
+     "MONASTIR",
+     55,
+     "0055a4",
+     "e30613",
+     28800,
+     "Monastir Stadium"
+    ],
+    [
+     "BIK",
+     "Bizerte Black",
+     "BIZERTE BLA",
+     53,
+     "111111",
+     "ffd200",
+     18800,
+     "Bizerte Park"
+    ]
+   ]
+  },
+  {
+   "id": "TUN2",
+   "name": "TUNISIA DIVISION 2",
+   "short": "DIVISION 2",
+   "tier": 2,
+   "rounds": 2,
+   "up": 2,
+   "fin": {
+    "ticket": 11,
+    "tv": 98783,
+    "tv_spread": 0.2,
+    "run": [
+     1317,
+     0.4
+    ],
+    "prize": [
+     49391,
+     3951
+    ],
+    "wage": 0.3,
+    "value": 0.23,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "GAB",
+     "Gabes",
+     "GABES",
+     52,
+     "111111",
+     "ffd200",
+     28200,
+     "Gabes Stadium"
+    ],
+    [
+     "BIW",
+     "Bizerte Yellow",
+     "BIZERTE YEL",
+     51,
+     "ffd200",
+     "111111",
+     16700,
+     "Bizerte Ground"
+    ],
+    [
+     "KAI",
+     "Kairouan",
+     "KAIROUAN",
+     50,
+     "ffffff",
+     "0055a4",
+     25900,
+     "Kairouan Stadium"
+    ],
+    [
+     "GAF",
+     "Gafsa",
+     "GAFSA",
+     48,
+     "8b1a3c",
+     "0055a4",
+     20200,
+     "Gafsa Stadium"
+    ],
+    [
+     "NAB",
+     "Nabeul",
+     "NABEUL",
+     48,
+     "6cb4e8",
+     "008c45",
+     24200,
+     "Nabeul Stadium"
+    ],
+    [
+     "BEN",
+     "Ben Arous",
+     "BEN AROUS",
+     47,
+     "ffd200",
+     "e30613",
+     18400,
+     "Ben Arous Stadium"
+    ],
+    [
+     "BEJ",
+     "Beja",
+     "BEJA",
+     47,
+     "8b1a3c",
+     "ffd200",
+     21500,
+     "Beja Stadium"
+    ],
+    [
+     "MAH",
+     "Mahdia",
+     "MAHDIA",
+     45,
+     "ffd200",
+     "008c45",
+     17800,
+     "Mahdia Stadium"
+    ],
+    [
+     "MED",
+     "Medenine",
+     "MEDENINE",
+     44,
+     "ffd200",
+     "e30613",
+     13600,
+     "Medenine Stadium"
+    ],
+    [
+     "JEN",
+     "Jendouba",
+     "JENDOUBA",
+     44,
+     "6cb4e8",
+     "008c45",
+     21300,
+     "Jendouba Stadium"
+    ],
+    [
+     "KAS",
+     "Kasserine",
+     "KASSERINE",
+     42,
+     "8b1a3c",
+     "0055a4",
+     20100,
+     "Kasserine Stadium"
+    ],
+    [
+     "TOZ",
+     "Tozeur",
+     "TOZEUR",
+     42,
+     "f58220",
+     "ffd200",
+     18500,
+     "Tozeur Stadium"
+    ],
+    [
+     "HAM",
+     "Hammam-Lif",
+     "HAMMAM-LIF",
+     42,
+     "14215c",
+     "111111",
+     18600,
+     "Hammam-Lif Stadium"
+    ],
+    [
+     "ZAR",
+     "Zarzis",
+     "ZARZIS",
+     39,
+     "ffd200",
+     "008c45",
+     12900,
+     "Zarzis Stadium"
+    ]
+   ]
+  }
+ ]
+}

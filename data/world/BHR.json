@@ -1,0 +1,301 @@
+{
+ "code": "BHR",
+ "name": "BAHRAIN",
+ "rank": 144,
+ "coeff": 0.0,
+ "conf": "AFC",
+ "bg": true,
+ "flag": {
+  "t": "v",
+  "c": [
+   "ffffff",
+   "e30613",
+   "e30613"
+  ]
+ },
+ "cups": [
+  {
+   "id": "BHRC",
+   "name": "BAHRAIN CUP",
+   "short": "BAHRAIN CUP",
+   "venue": "Manama Stadium",
+   "cap": 20900
+  }
+ ],
+ "leagues": [
+  {
+   "id": "BHR1",
+   "name": "BAHRAIN DIVISION 1",
+   "short": "DIVISION 1",
+   "tier": 1,
+   "rounds": 2,
+   "down": 2,
+   "fin": {
+    "ticket": 10,
+    "tv": 316368,
+    "tv_spread": 0.2,
+    "run": [
+     3954,
+     0.4
+    ],
+    "prize": [
+     158184,
+     12654
+    ],
+    "wage": 0.3,
+    "value": 0.23,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "MAN",
+     "Manama Red",
+     "MANAMA RED",
+     62,
+     "e30613",
+     "ffd200",
+     20900,
+     "Manama Stadium"
+    ],
+    [
+     "MAW",
+     "Manama Yellow",
+     "MANAMA YEL",
+     60,
+     "ffd200",
+     "ffffff",
+     16000,
+     "Manama Park"
+    ],
+    [
+     "MAY",
+     "Manama Sky",
+     "MANAMA SKY",
+     58,
+     "6cb4e8",
+     "ffffff",
+     19700,
+     "Manama Ground"
+    ],
+    [
+     "MUW",
+     "Muharraq Yellow",
+     "MUHARRAQ YEL",
+     58,
+     "ffd200",
+     "e30613",
+     18200,
+     "Muharraq Park"
+    ],
+    [
+     "MAE",
+     "Manama Blue",
+     "MANAMA BLUE",
+     57,
+     "0055a4",
+     "111111",
+     18200,
+     "Manama Arena"
+    ],
+    [
+     "MUH",
+     "Muharraq Blue",
+     "MUHARR. BLUE",
+     56,
+     "0055a4",
+     "ffffff",
+     13900,
+     "Muharraq Stadium"
+    ],
+    [
+     "MUK",
+     "Muharraq Black",
+     "MUHARRAQ BLA",
+     56,
+     "111111",
+     "ffd200",
+     20200,
+     "Muharraq Ground"
+    ],
+    [
+     "RIF",
+     "Riffa Yellow",
+     "RIFFA YEL",
+     53,
+     "ffd200",
+     "111111",
+     10600,
+     "Riffa Stadium"
+    ],
+    [
+     "RIE",
+     "Riffa Blue",
+     "RIFFA BLUE",
+     52,
+     "0055a4",
+     "008c45",
+     10600,
+     "Riffa Park"
+    ],
+    [
+     "MUY",
+     "Muharraq Sky",
+     "MUHARRAQ SKY",
+     50,
+     "6cb4e8",
+     "e30613",
+     14500,
+     "Muharraq Arena"
+    ],
+    [
+     "HAM",
+     "Hamad Town Sky",
+     "HAMAD T. SKY",
+     50,
+     "6cb4e8",
+     "0055a4",
+     16000,
+     "Hamad Town Stadium"
+    ],
+    [
+     "HAD",
+     "Hamad Town Red",
+     "HAMAD T. RED",
+     49,
+     "e30613",
+     "ffd200",
+     9600,
+     "Hamad Town Park"
+    ]
+   ]
+  },
+  {
+   "id": "BHR2",
+   "name": "BAHRAIN DIVISION 2",
+   "short": "DIVISION 2",
+   "tier": 2,
+   "rounds": 3,
+   "up": 2,
+   "fin": {
+    "ticket": 10,
+    "tv": 79092,
+    "tv_spread": 0.2,
+    "run": [
+     1054,
+     0.4
+    ],
+    "prize": [
+     39546,
+     3163
+    ],
+    "wage": 0.3,
+    "value": 0.23,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "RIY",
+     "Riffa Navy",
+     "RIFFA NAVY",
+     47,
+     "14215c",
+     "ffd200",
+     12600,
+     "Riffa Ground"
+    ],
+    [
+     "HAN",
+     "Hamad Town Green",
+     "HAMAD T. GRE",
+     47,
+     "008c45",
+     "ffd200",
+     11200,
+     "Hamad Town Ground"
+    ],
+    [
+     "ISA",
+     "Isa Town",
+     "ISA TOWN",
+     42,
+     "8b1a3c",
+     "ffd200",
+     9900,
+     "Isa Town Stadium"
+    ],
+    [
+     "SIT",
+     "Sitra",
+     "SITRA",
+     41,
+     "8b1a3c",
+     "ffd200",
+     8400,
+     "Sitra Stadium"
+    ],
+    [
+     "JID",
+     "Jidhafs",
+     "JIDHAFS",
+     41,
+     "ffd200",
+     "0055a4",
+     10600,
+     "Jidhafs Stadium"
+    ],
+    [
+     "BUD",
+     "Budaiya",
+     "BUDAIYA",
+     40,
+     "14215c",
+     "008c45",
+     7900,
+     "Budaiya Stadium"
+    ],
+    [
+     "ZAL",
+     "Zallaq",
+     "ZALLAQ",
+     40,
+     "111111",
+     "ffd200",
+     9100,
+     "Zallaq Stadium"
+    ],
+    [
+     "HID",
+     "Hidd",
+     "HIDD",
+     39,
+     "ffffff",
+     "111111",
+     5700,
+     "Hidd Stadium"
+    ],
+    [
+     "ASK",
+     "Askar",
+     "ASKAR",
+     39,
+     "ffd200",
+     "111111",
+     6900,
+     "Askar Stadium"
+    ],
+    [
+     "GAL",
+     "Galali",
+     "GALALI",
+     37,
+     "ffd200",
+     "111111",
+     8700,
+     "Galali Stadium"
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+{
+  "code": "AUT", "name": "AUSTRIA", "rank": 15, "coeff": 34.9,
+  "flag": {"t": "h", "c": ["ed2939", "ffffff", "ed2939"]},
+  "cups": [{"id": "AUTC", "name": "AUSTRIAN CUP", "short": "AUSTRIAN CUP", "venue": "Worthersee Stadion", "cap": 29863}],
+  "leagues": [
+    {"id": "AUT1", "name": "AUSTRIAN DIVISION 1", "short": "DIVISION 1", "tier": 1, "split": {"groups": [[1, 6], [7, 12]], "rounds": [2, 2], "halve": true}, "down": 1,
+     "fin": {"ticket": 20, "tv": 3000000, "run": [12000, 0.45], "prize": [2000000, 150000], "wage": 0.45, "value": 0.6, "com": 0.9, "crowd": 0.7},
+     "clubs": [
+      ["STU", "Graz Black", "GRAZ BLACK", 68, "111111", "ffffff", 16364, "Liebenau Stadium"],
+      ["RBS", "Salzburg", "SALZBURG", 74, "ffffff", "e30613", 17218, "Wals-Siezenheim Stadium"],
+      ["AWI", "Vienna Violet", "VIENNA VIOLT", 62, "5c2d91", "ffffff", 17656, "Favoriten Arena"],
+      ["RAP", "Vienna Green", "VIENNA GREEN", 64, "008c45", "ffffff", 28345, "Hutteldorf Stadium"],
+      ["WAC", "Wolfsberg", "WOLFSBERG", 57, "111111", "f37021", 7300, "Lavanttal-Arena"],
+      ["LASK", "Linz Black", "LINZ BLACK", 62, "111111", "ffffff", 19080, "Linz Stadium"],
+      ["BWL", "Linz Blue", "LINZ BLUE", 54, "0055a4", "ffffff", 5595, "Donaupark"],
+      ["TSV", "Hartberg", "HARTBERG", 53, "0055a4", "ffffff", 5024, "Hartberg Stadium"],
+      ["SCR", "Altach", "ALTACH", 53, "111111", "ffffff", 8500, "Schnabelholz"],
+      ["WSG", "Wattens", "WATTENS", 53, "008c45", "ffffff", 16008, "Tivoli Stadion Tirol"],
+      ["GAK", "Graz Red", "GRAZ RED", 52, "e30613", "ffffff", 16364, "Liebenau Stadium"],
+      ["RIE", "Ried", "RIED", 52, "111111", "008c45", 7680, "Ried Stadium"]
+    ]},
+    {"id": "AUT2", "name": "AUSTRIAN DIVISION 2", "short": "DIVISION 2", "tier": 2, "up": 1,
+     "fin": {"ticket": 8, "tv": 300000, "run": [2000, 0.5], "prize": [60000, 5000], "wage": 0.2, "value": 0.25, "com": 0.3, "crowd": 0.35},
+     "clubs": [
+      ["ADM", "Modling", "MODLING", 46, "e30613", "111111", 10600, "Modling Stadium"],
+      ["LUS", "Lustenau", "LUSTENAU", 46, "008c45", "ffffff", 8800, "Reichshof Stadium"],
+      ["SKN", "St. Polten", "ST. POLTEN", 45, "0055a4", "ffffff", 8000, "St. Polten Arena"],
+      ["KSV", "Kapfenberg", "KAPFENBERG", 40, "e30613", "ffffff", 12000, "Franz-Fekete-Stadion"],
+      ["LIE", "Liefering", "LIEFERING", 44, "ffffff", "e30613", 1500, "Untersberg-Arena"],
+      ["AMS", "Amstetten", "AMSTETTEN", 40, "111111", "ffffff", 3000, "Amstetten Stadium"],
+      ["FAC", "Floridsdorf", "FLORIDSDORF", 40, "0055a4", "ffffff", 3000, "FAC-Platz"],
+      ["VIE", "Dobling", "DOBLING", 42, "ffd200", "0055a4", 3000, "Hohe Warte"],
+      ["ST2", "Graz Black II", "GRAZ BLK II", 40, "111111", "ffffff", 2000, "Trainingszentrum Messendorf"],
+      ["RA2", "Vienna Green II", "VIENNA GR II", 40, "008c45", "ffffff", 2000, "Hutteldorf Stadium"],
+      ["AW2", "Vienna Violet II", "VIENNA VI II", 38, "5c2d91", "ffffff", 2000, "Favoriten Arena"],
+      ["BRE", "Bregenz", "BREGENZ", 40, "111111", "ffffff", 5000, "Bregenz Stadium"],
+      ["HOR", "Horn", "HORN", 38, "0055a4", "ffffff", 3000, "Horn Stadium"],
+      ["STR", "Stripfing", "STRIPFING", 36, "e30613", "ffffff", 1500, "Sportplatz Stripfing"],
+      ["KLA", "Klagenfurt", "KLAGENFURT", 45, "5c2d91", "ffffff", 29863, "Worthersee Stadion"],
+      ["LEO", "Leoben", "LEOBEN", 38, "0055a4", "ffffff", 3000, "Monte Schlacko Stadion"]
+    ]}
+  ]
+}

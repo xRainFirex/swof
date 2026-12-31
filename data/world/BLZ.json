@@ -1,0 +1,263 @@
+{
+ "code": "BLZ",
+ "name": "BELIZE",
+ "rank": 217,
+ "coeff": 0.0,
+ "conf": "CONCACAF",
+ "bg": true,
+ "flag": {
+  "t": "h",
+  "c": [
+   "e30613",
+   "0055a4",
+   "0055a4",
+   "e30613"
+  ],
+  "dot": "ffffff"
+ },
+ "cups": [
+  {
+   "id": "BLZC",
+   "name": "BELIZE CUP",
+   "short": "BELIZE CUP",
+   "venue": "Belize City Park",
+   "cap": 2900
+  }
+ ],
+ "leagues": [
+  {
+   "id": "BLZ1",
+   "name": "BELIZE DIVISION 1",
+   "short": "DIVISION 1",
+   "tier": 1,
+   "rounds": 3,
+   "down": 2,
+   "fin": {
+    "ticket": 5,
+    "tv": 39546,
+    "tv_spread": 0.2,
+    "run": [
+     500,
+     0.4
+    ],
+    "prize": [
+     19773,
+     2000
+    ],
+    "wage": 0.3,
+    "value": 0.19,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "BEW",
+     "Belize City Yellow",
+     "BELIZE. YEL",
+     26,
+     "ffd200",
+     "e30613",
+     2900,
+     "Belize City Park"
+    ],
+    [
+     "BEE",
+     "Belize City Blue",
+     "BELIZE. BLUE",
+     25,
+     "0055a4",
+     "ffffff",
+     2300,
+     "Belize City Ground"
+    ],
+    [
+     "BEL",
+     "Belize City Orange",
+     "BELIZE. ORA",
+     23,
+     "f58220",
+     "ffffff",
+     2300,
+     "Belize City Stadium"
+    ],
+    [
+     "BLM",
+     "Belmopan White",
+     "BELMOPAN WHI",
+     22,
+     "ffffff",
+     "111111",
+     2000,
+     "Belmopan Stadium"
+    ],
+    [
+     "BEN",
+     "Belmopan Maroon",
+     "BELMOPAN MAR",
+     20,
+     "8b1a3c",
+     "111111",
+     2100,
+     "Belmopan Park"
+    ],
+    [
+     "BEK",
+     "Belmopan Black",
+     "BELMOPAN BLA",
+     16,
+     "111111",
+     "e30613",
+     1300,
+     "Belmopan Ground"
+    ],
+    [
+     "SAN",
+     "San Ignacio Black",
+     "SAN IGN. BLA",
+     16,
+     "111111",
+     "ffd200",
+     1200,
+     "San Ignacio Stadium"
+    ],
+    [
+     "SAY",
+     "San Ignacio Navy",
+     "SAN IG. NAVY",
+     16,
+     "14215c",
+     "0055a4",
+     1000,
+     "San Ignacio Park"
+    ],
+    [
+     "ORD",
+     "Orange Walk Red",
+     "ORANGE. RED",
+     12,
+     "e30613",
+     "ffffff",
+     800,
+     "Orange Walk Park"
+    ],
+    [
+     "DAN",
+     "Dangriga",
+     "DANGRIGA",
+     12,
+     "0055a4",
+     "008c45",
+     800,
+     "Dangriga Stadium"
+    ]
+   ]
+  },
+  {
+   "id": "BLZ2",
+   "name": "BELIZE DIVISION 2",
+   "short": "DIVISION 2",
+   "tier": 2,
+   "rounds": 4,
+   "up": 2,
+   "fin": {
+    "ticket": 5,
+    "tv": 9886,
+    "tv_spread": 0.2,
+    "run": [
+     300,
+     0.4
+    ],
+    "prize": [
+     4943,
+     1000
+    ],
+    "wage": 0.3,
+    "value": 0.19,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "ORA",
+     "Orange Walk Orange",
+     "ORANGE. ORA",
+     11,
+     "f58220",
+     "008c45",
+     800,
+     "Orange Walk Stadium"
+    ],
+    [
+     "COR",
+     "Corozal",
+     "COROZAL",
+     9,
+     "111111",
+     "008c45",
+     800,
+     "Corozal Stadium"
+    ],
+    [
+     "PUN",
+     "Punta Gorda",
+     "PUNTA GORDA",
+     7,
+     "ffffff",
+     "008c45",
+     800,
+     "Punta Gorda Stadium"
+    ],
+    [
+     "SAO",
+     "San Pedro",
+     "SAN PEDRO",
+     7,
+     "6cb4e8",
+     "e30613",
+     800,
+     "San Pedro Stadium"
+    ],
+    [
+     "BEO",
+     "Benque Viejo",
+     "BENQUE VIEJO",
+     7,
+     "ffd200",
+     "008c45",
+     800,
+     "Benque Viejo Stadium"
+    ],
+    [
+     "IND",
+     "Independence",
+     "INDEPENDENCE",
+     5,
+     "ffffff",
+     "008c45",
+     800,
+     "Independence Stadium"
+    ],
+    [
+     "LAD",
+     "Ladyville",
+     "LADYVILLE",
+     3,
+     "14215c",
+     "e30613",
+     800,
+     "Ladyville Stadium"
+    ],
+    [
+     "HOP",
+     "Hopkins",
+     "HOPKINS",
+     3,
+     "ffd200",
+     "008c45",
+     800,
+     "Hopkins Stadium"
+    ]
+   ]
+  }
+ ]
+}

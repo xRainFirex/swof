@@ -1,0 +1,300 @@
+{
+ "code": "TKM",
+ "name": "TURKMENISTAN",
+ "rank": 189,
+ "coeff": 0.0,
+ "conf": "AFC",
+ "bg": true,
+ "flag": {
+  "t": "h",
+  "c": [
+   "008c45"
+  ],
+  "dot": "ffffff"
+ },
+ "cups": [
+  {
+   "id": "TKMC",
+   "name": "TURKMENISTAN CUP",
+   "short": "TURKMENISTAN",
+   "venue": "Ashgabat Stadium",
+   "cap": 6400
+  }
+ ],
+ "leagues": [
+  {
+   "id": "TKM1",
+   "name": "TURKMENISTAN DIVISION 1",
+   "short": "DIVISION 1",
+   "tier": 1,
+   "rounds": 2,
+   "down": 2,
+   "fin": {
+    "ticket": 7,
+    "tv": 123461,
+    "tv_spread": 0.2,
+    "run": [
+     1543,
+     0.4
+    ],
+    "prize": [
+     61730,
+     4938
+    ],
+    "wage": 0.3,
+    "value": 0.21,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "ASH",
+     "Ashgabat Blue",
+     "ASHGAB. BLUE",
+     42,
+     "0055a4",
+     "ffd200",
+     6400,
+     "Ashgabat Stadium"
+    ],
+    [
+     "ASN",
+     "Ashgabat Maroon",
+     "ASHGABAT MAR",
+     41,
+     "8b1a3c",
+     "ffffff",
+     9000,
+     "Ashgabat Ground"
+    ],
+    [
+     "ASE",
+     "Ashgabat Orange",
+     "ASHGABAT ORA",
+     40,
+     "f58220",
+     "ffd200",
+     5700,
+     "Ashgabat Park"
+    ],
+    [
+     "ASD",
+     "Ashgabat Red",
+     "ASHGABAT RED",
+     40,
+     "e30613",
+     "0055a4",
+     8200,
+     "Ashgabat Arena"
+    ],
+    [
+     "TUR",
+     "Turkmenabat Navy",
+     "TURKME. NAVY",
+     38,
+     "14215c",
+     "0055a4",
+     6400,
+     "Turkmenabat Stadium"
+    ],
+    [
+     "TUN",
+     "Turkmenabat Green",
+     "TURKMEN. GRE",
+     35,
+     "008c45",
+     "0055a4",
+     7900,
+     "Turkmenabat Ground"
+    ],
+    [
+     "TUE",
+     "Turkmenabat White",
+     "TURKMEN. WHI",
+     33,
+     "ffffff",
+     "e30613",
+     5600,
+     "Turkmenabat Park"
+    ],
+    [
+     "TUW",
+     "Turkmenabat Yellow",
+     "TURKMEN. YEL",
+     33,
+     "ffd200",
+     "008c45",
+     5500,
+     "Turkmenabat Arena"
+    ],
+    [
+     "DAS",
+     "Dashoguz Orange",
+     "DASHOGUZ ORA",
+     33,
+     "f58220",
+     "ffffff",
+     5400,
+     "Dashoguz Stadium"
+    ],
+    [
+     "DAE",
+     "Dashoguz Blue",
+     "DASHOG. BLUE",
+     33,
+     "0055a4",
+     "008c45",
+     4700,
+     "Dashoguz Ground"
+    ],
+    [
+     "MAR",
+     "Mary Orange",
+     "MARY ORA",
+     30,
+     "f58220",
+     "ffd200",
+     3500,
+     "Mary Stadium"
+    ],
+    [
+     "MAY",
+     "Mary Navy",
+     "MARY NAVY",
+     30,
+     "14215c",
+     "0055a4",
+     4000,
+     "Mary Park"
+    ]
+   ]
+  },
+  {
+   "id": "TKM2",
+   "name": "TURKMENISTAN DIVISION 2",
+   "short": "DIVISION 2",
+   "tier": 2,
+   "rounds": 3,
+   "up": 2,
+   "fin": {
+    "ticket": 7,
+    "tv": 30865,
+    "tv_spread": 0.2,
+    "run": [
+     411,
+     0.4
+    ],
+    "prize": [
+     15432,
+     1234
+    ],
+    "wage": 0.3,
+    "value": 0.21,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "DAY",
+     "Dashoguz Navy",
+     "DASHOG. NAVY",
+     29,
+     "14215c",
+     "ffffff",
+     3300,
+     "Dashoguz Park"
+    ],
+    [
+     "TUI",
+     "Turkmenbashi",
+     "TURKMENBASHI",
+     26,
+     "ffffff",
+     "ffd200",
+     2400,
+     "Turkmenbashi Stadium"
+    ],
+    [
+     "MAN",
+     "Mary Maroon",
+     "MARY MAR",
+     23,
+     "8b1a3c",
+     "ffd200",
+     2000,
+     "Mary Ground"
+    ],
+    [
+     "BAL",
+     "Balkanabat",
+     "BALKANABAT",
+     22,
+     "ffd200",
+     "e30613",
+     2900,
+     "Balkanabat Stadium"
+    ],
+    [
+     "TEJ",
+     "Tejen",
+     "TEJEN",
+     20,
+     "f58220",
+     "ffffff",
+     1800,
+     "Tejen Stadium"
+    ],
+    [
+     "ABA",
+     "Abadan",
+     "ABADAN",
+     20,
+     "e30613",
+     "ffd200",
+     2100,
+     "Abadan Stadium"
+    ],
+    [
+     "BAY",
+     "Bayramaly",
+     "BAYRAMALY",
+     19,
+     "14215c",
+     "ffd200",
+     1900,
+     "Bayramaly Stadium"
+    ],
+    [
+     "ATA",
+     "Atamurat",
+     "ATAMURAT",
+     18,
+     "6cb4e8",
+     "111111",
+     1600,
+     "Atamurat Stadium"
+    ],
+    [
+     "SER",
+     "Serdar",
+     "SERDAR",
+     17,
+     "e30613",
+     "111111",
+     1700,
+     "Serdar Stadium"
+    ],
+    [
+     "GAZ",
+     "Gazojak",
+     "GAZOJAK",
+     17,
+     "6cb4e8",
+     "e30613",
+     1800,
+     "Gazojak Stadium"
+    ]
+   ]
+  }
+ ]
+}

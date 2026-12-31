@@ -1,0 +1,301 @@
+{
+ "code": "OMA",
+ "name": "OMAN",
+ "rank": 143,
+ "coeff": 0.0,
+ "conf": "AFC",
+ "bg": true,
+ "flag": {
+  "t": "h",
+  "c": [
+   "ffffff",
+   "e30613",
+   "008c45"
+  ]
+ },
+ "cups": [
+  {
+   "id": "OMAC",
+   "name": "OMAN CUP",
+   "short": "OMAN CUP",
+   "venue": "Muscat Stadium",
+   "cap": 25600
+  }
+ ],
+ "leagues": [
+  {
+   "id": "OMA1",
+   "name": "OMAN DIVISION 1",
+   "short": "DIVISION 1",
+   "tier": 1,
+   "rounds": 2,
+   "down": 2,
+   "fin": {
+    "ticket": 10,
+    "tv": 316368,
+    "tv_spread": 0.2,
+    "run": [
+     3954,
+     0.4
+    ],
+    "prize": [
+     158184,
+     12654
+    ],
+    "wage": 0.3,
+    "value": 0.23,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "MUS",
+     "Muscat Red",
+     "MUSCAT RED",
+     64,
+     "e30613",
+     "ffffff",
+     25600,
+     "Muscat Stadium"
+    ],
+    [
+     "SAL",
+     "Salalah Black",
+     "SALALAH BLA",
+     60,
+     "111111",
+     "008c45",
+     16200,
+     "Salalah Stadium"
+    ],
+    [
+     "SAN",
+     "Salalah Green",
+     "SALALAH GRE",
+     58,
+     "008c45",
+     "111111",
+     15400,
+     "Salalah Park"
+    ],
+    [
+     "MUE",
+     "Muscat Blue",
+     "MUSCAT BLUE",
+     57,
+     "0055a4",
+     "e30613",
+     20700,
+     "Muscat Park"
+    ],
+    [
+     "MSC",
+     "Muscat Orange",
+     "MUSCAT ORA",
+     57,
+     "f58220",
+     "e30613",
+     20000,
+     "Muscat Ground"
+    ],
+    [
+     "SOH",
+     "Sohar Black",
+     "SOHAR BLA",
+     56,
+     "111111",
+     "008c45",
+     15000,
+     "Sohar Stadium"
+    ],
+    [
+     "SAE",
+     "Salalah White",
+     "SALALAH WHI",
+     55,
+     "ffffff",
+     "111111",
+     12300,
+     "Salalah Ground"
+    ],
+    [
+     "SOY",
+     "Sohar Navy",
+     "SOHAR NAVY",
+     53,
+     "14215c",
+     "ffffff",
+     14900,
+     "Sohar Park"
+    ],
+    [
+     "NIZ",
+     "Nizwa Sky",
+     "NIZWA SKY",
+     52,
+     "6cb4e8",
+     "ffffff",
+     16800,
+     "Nizwa Stadium"
+    ],
+    [
+     "NIW",
+     "Nizwa Yellow",
+     "NIZWA YEL",
+     49,
+     "ffd200",
+     "111111",
+     13800,
+     "Nizwa Park"
+    ],
+    [
+     "NID",
+     "Nizwa Red",
+     "NIZWA RED",
+     49,
+     "e30613",
+     "0055a4",
+     12800,
+     "Nizwa Ground"
+    ],
+    [
+     "SOE",
+     "Sohar White",
+     "SOHAR WHI",
+     48,
+     "ffffff",
+     "111111",
+     11000,
+     "Sohar Ground"
+    ]
+   ]
+  },
+  {
+   "id": "OMA2",
+   "name": "OMAN DIVISION 2",
+   "short": "DIVISION 2",
+   "tier": 2,
+   "rounds": 3,
+   "up": 2,
+   "fin": {
+    "ticket": 10,
+    "tv": 79092,
+    "tv_spread": 0.2,
+    "run": [
+     1054,
+     0.4
+    ],
+    "prize": [
+     39546,
+     3163
+    ],
+    "wage": 0.3,
+    "value": 0.23,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "SUR",
+     "Sur",
+     "SUR",
+     45,
+     "111111",
+     "0055a4",
+     8300,
+     "Sur Stadium"
+    ],
+    [
+     "IBR",
+     "Ibri",
+     "IBRI",
+     45,
+     "ffffff",
+     "ffd200",
+     11800,
+     "Ibri Stadium"
+    ],
+    [
+     "SEE",
+     "Seeb",
+     "SEEB",
+     44,
+     "8b1a3c",
+     "0055a4",
+     7100,
+     "Seeb Stadium"
+    ],
+    [
+     "BAR",
+     "Barka",
+     "BARKA",
+     41,
+     "ffffff",
+     "e30613",
+     9300,
+     "Barka Stadium"
+    ],
+    [
+     "RUS",
+     "Rustaq",
+     "RUSTAQ",
+     41,
+     "f58220",
+     "0055a4",
+     9100,
+     "Rustaq Stadium"
+    ],
+    [
+     "BAH",
+     "Bahla",
+     "BAHLA",
+     38,
+     "e30613",
+     "ffffff",
+     8100,
+     "Bahla Stadium"
+    ],
+    [
+     "SAH",
+     "Saham",
+     "SAHAM",
+     37,
+     "ffd200",
+     "ffffff",
+     5900,
+     "Saham Stadium"
+    ],
+    [
+     "KHA",
+     "Khasab",
+     "KHASAB",
+     36,
+     "008c45",
+     "ffd200",
+     6700,
+     "Khasab Stadium"
+    ],
+    [
+     "IBA",
+     "Ibra",
+     "IBRA",
+     35,
+     "6cb4e8",
+     "ffffff",
+     7000,
+     "Ibra Stadium"
+    ],
+    [
+     "SHI",
+     "Shinas",
+     "SHINAS",
+     33,
+     "008c45",
+     "0055a4",
+     5900,
+     "Shinas Stadium"
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,261 @@
+{
+ "code": "LES",
+ "name": "LESOTHO",
+ "rank": 208,
+ "coeff": 0.0,
+ "conf": "CAF",
+ "bg": true,
+ "flag": {
+  "t": "h",
+  "c": [
+   "0055a4",
+   "ffffff",
+   "008c45"
+  ]
+ },
+ "cups": [
+  {
+   "id": "LESC",
+   "name": "LESOTHO CUP",
+   "short": "LESOTHO CUP",
+   "venue": "Maseru Ground",
+   "cap": 4300
+  }
+ ],
+ "leagues": [
+  {
+   "id": "LES1",
+   "name": "LESOTHO DIVISION 1",
+   "short": "DIVISION 1",
+   "tier": 1,
+   "rounds": 3,
+   "down": 2,
+   "fin": {
+    "ticket": 6,
+    "tv": 60750,
+    "tv_spread": 0.2,
+    "run": [
+     759,
+     0.4
+    ],
+    "prize": [
+     30375,
+     2430
+    ],
+    "wage": 0.3,
+    "value": 0.2,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "MAY",
+     "Maseru Sky",
+     "MASERU SKY",
+     29,
+     "6cb4e8",
+     "0055a4",
+     4300,
+     "Maseru Ground"
+    ],
+    [
+     "MAS",
+     "Maseru Orange",
+     "MASERU ORA",
+     28,
+     "f58220",
+     "ffffff",
+     3600,
+     "Maseru Stadium"
+    ],
+    [
+     "MAE",
+     "Maseru White",
+     "MASERU WHI",
+     27,
+     "ffffff",
+     "111111",
+     4200,
+     "Maseru Park"
+    ],
+    [
+     "TEN",
+     "Teyateyaneng Maroon",
+     "TEYATEY. MAR",
+     25,
+     "8b1a3c",
+     "0055a4",
+     3400,
+     "Teyateyaneng Park"
+    ],
+    [
+     "TEY",
+     "Teyateyaneng Sky",
+     "TEYATEY. SKY",
+     24,
+     "6cb4e8",
+     "ffffff",
+     3100,
+     "Teyateyaneng Stadium"
+    ],
+    [
+     "TEW",
+     "Teyateyaneng Yellow",
+     "TEYATEY. YEL",
+     22,
+     "ffd200",
+     "008c45",
+     2400,
+     "Teyateyaneng Ground"
+    ],
+    [
+     "MFE",
+     "Mafeteng White",
+     "MAFETENG WHI",
+     22,
+     "ffffff",
+     "e30613",
+     2000,
+     "Mafeteng Park"
+    ],
+    [
+     "MAF",
+     "Mafeteng Orange",
+     "MAFETENG ORA",
+     20,
+     "f58220",
+     "0055a4",
+     2600,
+     "Mafeteng Stadium"
+    ],
+    [
+     "HLO",
+     "Hlotse White",
+     "HLOTSE WHI",
+     19,
+     "ffffff",
+     "0055a4",
+     2200,
+     "Hlotse Stadium"
+    ],
+    [
+     "HLY",
+     "Hlotse Navy",
+     "HLOTSE NAVY",
+     15,
+     "14215c",
+     "008c45",
+     1000,
+     "Hlotse Park"
+    ]
+   ]
+  },
+  {
+   "id": "LES2",
+   "name": "LESOTHO DIVISION 2",
+   "short": "DIVISION 2",
+   "tier": 2,
+   "rounds": 4,
+   "up": 2,
+   "fin": {
+    "ticket": 6,
+    "tv": 15187,
+    "tv_spread": 0.2,
+    "run": [
+     300,
+     0.4
+    ],
+    "prize": [
+     7593,
+     1000
+    ],
+    "wage": 0.3,
+    "value": 0.2,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "MOH",
+     "Mohale's Hoek",
+     "MOHALE'S HO.",
+     15,
+     "e30613",
+     "ffffff",
+     1000,
+     "Mohale's Hoek Stadium"
+    ],
+    [
+     "QAC",
+     "Qacha's Nek",
+     "QACHA'S NEK",
+     13,
+     "111111",
+     "ffffff",
+     800,
+     "Qacha's Nek Stadium"
+    ],
+    [
+     "MAP",
+     "Maputsoe",
+     "MAPUTSOE",
+     12,
+     "ffd200",
+     "ffffff",
+     800,
+     "Maputsoe Stadium"
+    ],
+    [
+     "MOK",
+     "Mokhotlong",
+     "MOKHOTLONG",
+     11,
+     "14215c",
+     "e30613",
+     800,
+     "Mokhotlong Stadium"
+    ],
+    [
+     "QUT",
+     "Quthing",
+     "QUTHING",
+     10,
+     "8b1a3c",
+     "008c45",
+     800,
+     "Quthing Stadium"
+    ],
+    [
+     "BUT",
+     "Butha-Buthe",
+     "BUTHA-BUTHE",
+     8,
+     "6cb4e8",
+     "e30613",
+     800,
+     "Butha-Buthe Stadium"
+    ],
+    [
+     "ROM",
+     "Roma",
+     "ROMA",
+     7,
+     "8b1a3c",
+     "e30613",
+     800,
+     "Roma Stadium"
+    ],
+    [
+     "MOR",
+     "Morija",
+     "MORIJA",
+     6,
+     "0055a4",
+     "ffffff",
+     800,
+     "Morija Stadium"
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,301 @@
+{
+ "code": "PAK",
+ "name": "PAKISTAN",
+ "rank": 232,
+ "coeff": 0.0,
+ "conf": "AFC",
+ "bg": true,
+ "flag": {
+  "t": "v",
+  "c": [
+   "ffffff",
+   "008c45",
+   "008c45"
+  ]
+ },
+ "cups": [
+  {
+   "id": "PAKC",
+   "name": "PAKISTAN CUP",
+   "short": "PAKISTAN CUP",
+   "venue": "Karachi Stadium",
+   "cap": 1800
+  }
+ ],
+ "leagues": [
+  {
+   "id": "PAK1",
+   "name": "PAKISTAN DIVISION 1",
+   "short": "DIVISION 1",
+   "tier": 1,
+   "rounds": 2,
+   "down": 2,
+   "fin": {
+    "ticket": 4,
+    "tv": 23958,
+    "tv_spread": 0.2,
+    "run": [
+     500,
+     0.4
+    ],
+    "prize": [
+     11979,
+     2000
+    ],
+    "wage": 0.3,
+    "value": 0.18,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "KAR",
+     "Karachi Black",
+     "KARACHI BLA",
+     21,
+     "111111",
+     "e30613",
+     1800,
+     "Karachi Stadium"
+    ],
+    [
+     "KAN",
+     "Karachi Green",
+     "KARACHI GRE",
+     19,
+     "008c45",
+     "ffffff",
+     1600,
+     "Karachi Ground"
+    ],
+    [
+     "LAH",
+     "Lahore White",
+     "LAHORE WHI",
+     19,
+     "ffffff",
+     "008c45",
+     1500,
+     "Lahore Stadium"
+    ],
+    [
+     "KAE",
+     "Karachi White",
+     "KARACHI WHI",
+     18,
+     "ffffff",
+     "e30613",
+     1700,
+     "Karachi Park"
+    ],
+    [
+     "LAW",
+     "Lahore Yellow",
+     "LAHORE YEL",
+     15,
+     "ffd200",
+     "008c45",
+     1000,
+     "Lahore Park"
+    ],
+    [
+     "LAY",
+     "Lahore Sky",
+     "LAHORE SKY",
+     15,
+     "6cb4e8",
+     "008c45",
+     1000,
+     "Lahore Ground"
+    ],
+    [
+     "ISL",
+     "Islamabad Green",
+     "ISLAMAB. GRE",
+     11,
+     "008c45",
+     "0055a4",
+     800,
+     "Islamabad Stadium"
+    ],
+    [
+     "ILA",
+     "Islamabad White",
+     "ISLAMAB. WHI",
+     11,
+     "ffffff",
+     "ffd200",
+     800,
+     "Islamabad Ground"
+    ],
+    [
+     "ISE",
+     "Islamabad Blue",
+     "ISLAMA. BLUE",
+     10,
+     "0055a4",
+     "e30613",
+     800,
+     "Islamabad Park"
+    ],
+    [
+     "FAI",
+     "Faisalabad Black",
+     "FAISALA. BLA",
+     9,
+     "111111",
+     "ffffff",
+     800,
+     "Faisalabad Stadium"
+    ],
+    [
+     "FAW",
+     "Faisalabad Yellow",
+     "FAISALA. YEL",
+     9,
+     "ffd200",
+     "111111",
+     800,
+     "Faisalabad Park"
+    ],
+    [
+     "FAD",
+     "Faisalabad Red",
+     "FAISALA. RED",
+     5,
+     "e30613",
+     "0055a4",
+     800,
+     "Faisalabad Ground"
+    ]
+   ]
+  },
+  {
+   "id": "PAK2",
+   "name": "PAKISTAN DIVISION 2",
+   "short": "DIVISION 2",
+   "tier": 2,
+   "rounds": 3,
+   "up": 2,
+   "fin": {
+    "ticket": 4,
+    "tv": 5989,
+    "tv_spread": 0.2,
+    "run": [
+     300,
+     0.4
+    ],
+    "prize": [
+     2994,
+     1000
+    ],
+    "wage": 0.3,
+    "value": 0.18,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "MUL",
+     "Multan",
+     "MULTAN",
+     5,
+     "6cb4e8",
+     "ffffff",
+     800,
+     "Multan Stadium"
+    ],
+    [
+     "RAW",
+     "Rawalpindi",
+     "RAWALPINDI",
+     4,
+     "f58220",
+     "008c45",
+     800,
+     "Rawalpindi Stadium"
+    ],
+    [
+     "PES",
+     "Peshawar",
+     "PESHAWAR",
+     3,
+     "6cb4e8",
+     "111111",
+     800,
+     "Peshawar Stadium"
+    ],
+    [
+     "QUE",
+     "Quetta",
+     "QUETTA",
+     3,
+     "ffd200",
+     "e30613",
+     800,
+     "Quetta Stadium"
+    ],
+    [
+     "HYD",
+     "Hyderabad",
+     "HYDERABAD",
+     3,
+     "e30613",
+     "111111",
+     800,
+     "Hyderabad Stadium"
+    ],
+    [
+     "SIA",
+     "Sialkot",
+     "SIALKOT",
+     3,
+     "111111",
+     "ffd200",
+     800,
+     "Sialkot Stadium"
+    ],
+    [
+     "GUJ",
+     "Gujranwala",
+     "GUJRANWALA",
+     3,
+     "008c45",
+     "ffd200",
+     800,
+     "Gujranwala Stadium"
+    ],
+    [
+     "ABB",
+     "Abbottabad",
+     "ABBOTTABAD",
+     3,
+     "ffffff",
+     "e30613",
+     800,
+     "Abbottabad Stadium"
+    ],
+    [
+     "BAH",
+     "Bahawalpur",
+     "BAHAWALPUR",
+     3,
+     "6cb4e8",
+     "ffffff",
+     800,
+     "Bahawalpur Stadium"
+    ],
+    [
+     "SUK",
+     "Sukkur",
+     "SUKKUR",
+     3,
+     "f58220",
+     "111111",
+     800,
+     "Sukkur Stadium"
+    ]
+   ]
+  }
+ ]
+}

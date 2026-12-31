@@ -1,0 +1,301 @@
+{
+ "code": "DOM",
+ "name": "DOMINICAN REPUBLIC",
+ "rank": 188,
+ "coeff": 0.0,
+ "conf": "CONCACAF",
+ "bg": true,
+ "flag": {
+  "t": "h",
+  "c": [
+   "0055a4",
+   "e30613"
+  ],
+  "dot": "ffffff"
+ },
+ "cups": [
+  {
+   "id": "DOMC",
+   "name": "DOMINICAN REPUBLIC CUP",
+   "short": "DOM CUP",
+   "venue": "Santo Domingo Stadium",
+   "cap": 9000
+  }
+ ],
+ "leagues": [
+  {
+   "id": "DOM1",
+   "name": "DOMINICAN REPUBLIC DIVISION 1",
+   "short": "DIVISION 1",
+   "tier": 1,
+   "rounds": 2,
+   "down": 2,
+   "fin": {
+    "ticket": 7,
+    "tv": 123461,
+    "tv_spread": 0.2,
+    "run": [
+     1543,
+     0.4
+    ],
+    "prize": [
+     61730,
+     4938
+    ],
+    "wage": 0.3,
+    "value": 0.21,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "SAN",
+     "Santo Domingo Sky",
+     "SANTO D. SKY",
+     41,
+     "6cb4e8",
+     "ffd200",
+     9000,
+     "Santo Domingo Stadium"
+    ],
+    [
+     "SNT",
+     "Santo Domingo Orange",
+     "SANTO D. ORA",
+     40,
+     "f58220",
+     "008c45",
+     9500,
+     "Santo Domingo Ground"
+    ],
+    [
+     "S10",
+     "Santiago Green",
+     "SANTIAGO GRE",
+     39,
+     "008c45",
+     "111111",
+     9000,
+     "Santiago Park"
+    ],
+    [
+     "SAE",
+     "Santo Domingo Blue",
+     "SANTO. BLUE",
+     38,
+     "0055a4",
+     "008c45",
+     5100,
+     "Santo Domingo Park"
+    ],
+    [
+     "SAK",
+     "Santiago Black",
+     "SANTIAGO BLA",
+     37,
+     "111111",
+     "008c45",
+     4900,
+     "Santiago Stadium"
+    ],
+    [
+     "SAY",
+     "Santiago Navy",
+     "SANTIA. NAVY",
+     37,
+     "14215c",
+     "e30613",
+     5900,
+     "Santiago Ground"
+    ],
+    [
+     "LAE",
+     "La Romana Blue",
+     "LA ROM. BLUE",
+     36,
+     "0055a4",
+     "111111",
+     7200,
+     "La Romana Park"
+    ],
+    [
+     "LAR",
+     "La Romana White",
+     "LA ROMA. WHI",
+     34,
+     "ffffff",
+     "ffd200",
+     6200,
+     "La Romana Stadium"
+    ],
+    [
+     "SNP",
+     "San Pedro de Macoris Black",
+     "SAN PED. BLA",
+     34,
+     "111111",
+     "008c45",
+     5400,
+     "San Pedro de Macoris Stadium"
+    ],
+    [
+     "S11",
+     "San Pedro de Macoris Navy",
+     "SAN PE. NAVY",
+     32,
+     "14215c",
+     "111111",
+     5200,
+     "San Pedro de Macoris Park"
+    ],
+    [
+     "LAW",
+     "La Romana Yellow",
+     "LA ROMA. YEL",
+     30,
+     "ffd200",
+     "0055a4",
+     3500,
+     "La Romana Ground"
+    ],
+    [
+     "PUE",
+     "Puerto Plata",
+     "PUERTO PLATA",
+     29,
+     "6cb4e8",
+     "e30613",
+     4500,
+     "Puerto Plata Stadium"
+    ]
+   ]
+  },
+  {
+   "id": "DOM2",
+   "name": "DOMINICAN REPUBLIC DIVISION 2",
+   "short": "DIVISION 2",
+   "tier": 2,
+   "rounds": 3,
+   "up": 2,
+   "fin": {
+    "ticket": 7,
+    "tv": 30865,
+    "tv_spread": 0.2,
+    "run": [
+     411,
+     0.4
+    ],
+    "prize": [
+     15432,
+     1234
+    ],
+    "wage": 0.3,
+    "value": 0.21,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "S12",
+     "San Pedro de Macoris White",
+     "SAN PED. WHI",
+     28,
+     "ffffff",
+     "0055a4",
+     3200,
+     "San Pedro de Macoris Ground"
+    ],
+    [
+     "SAL",
+     "San Cristobal",
+     "SAN CRISTOB.",
+     28,
+     "f58220",
+     "e30613",
+     4200,
+     "San Cristobal Stadium"
+    ],
+    [
+     "LAV",
+     "La Vega",
+     "LA VEGA",
+     26,
+     "14215c",
+     "ffffff",
+     4100,
+     "La Vega Stadium"
+    ],
+    [
+     "MOC",
+     "Moca",
+     "MOCA",
+     25,
+     "e30613",
+     "008c45",
+     3800,
+     "Moca Stadium"
+    ],
+    [
+     "BON",
+     "Bonao",
+     "BONAO",
+     24,
+     "ffd200",
+     "0055a4",
+     3500,
+     "Bonao Stadium"
+    ],
+    [
+     "HIG",
+     "Higuey",
+     "HIGUEY",
+     22,
+     "ffd200",
+     "111111",
+     2400,
+     "Higuey Stadium"
+    ],
+    [
+     "BAR",
+     "Barahona",
+     "BARAHONA",
+     19,
+     "111111",
+     "e30613",
+     1700,
+     "Barahona Stadium"
+    ],
+    [
+     "SAO",
+     "San Francisco",
+     "SAN FRANCIS.",
+     18,
+     "f58220",
+     "ffffff",
+     1500,
+     "San Francisco Stadium"
+    ],
+    [
+     "BAN",
+     "Bani",
+     "BANI",
+     16,
+     "008c45",
+     "0055a4",
+     1400,
+     "Bani Stadium"
+    ],
+    [
+     "AZU",
+     "Azua",
+     "AZUA",
+     15,
+     "0055a4",
+     "008c45",
+     1000,
+     "Azua Stadium"
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,363 @@
+{
+ "code": "CRC",
+ "name": "COSTA RICA",
+ "rank": 119,
+ "coeff": 0.0,
+ "conf": "CONCACAF",
+ "bg": true,
+ "flag": {
+  "t": "h",
+  "c": [
+   "0055a4",
+   "ffffff",
+   "e30613",
+   "ffffff",
+   "0055a4"
+  ]
+ },
+ "cups": [
+  {
+   "id": "CRCC",
+   "name": "COSTA RICA CUP",
+   "short": "COSTA RICA C",
+   "venue": "Alajuela Stadium",
+   "cap": 49900
+  }
+ ],
+ "leagues": [
+  {
+   "id": "CRC1",
+   "name": "COSTA RICA DIVISION 1",
+   "short": "DIVISION 1",
+   "tier": 1,
+   "rounds": 2,
+   "down": 2,
+   "fin": {
+    "ticket": 12,
+    "tv": 486000,
+    "tv_spread": 0.2,
+    "run": [
+     6075,
+     0.4
+    ],
+    "prize": [
+     243000,
+     19440
+    ],
+    "wage": 0.3,
+    "value": 0.24,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "ALA",
+     "Alajuela Red",
+     "ALAJUELA RED",
+     71,
+     "e30613",
+     "ffd200",
+     49900,
+     "Alajuela Stadium"
+    ],
+    [
+     "SAN",
+     "San Jose Green",
+     "SAN JOSE GRE",
+     70,
+     "008c45",
+     "e30613",
+     41200,
+     "San Jose Stadium"
+    ],
+    [
+     "SAE",
+     "San Jose Blue",
+     "SAN JO. BLUE",
+     69,
+     "0055a4",
+     "ffffff",
+     41100,
+     "San Jose Park"
+    ],
+    [
+     "SNJ",
+     "San Jose Maroon",
+     "SAN JOSE MAR",
+     69,
+     "8b1a3c",
+     "ffd200",
+     49100,
+     "San Jose Ground"
+    ],
+    [
+     "SAY",
+     "San Jose Sky",
+     "SAN JOSE SKY",
+     68,
+     "6cb4e8",
+     "111111",
+     51400,
+     "San Jose Arena"
+    ],
+    [
+     "ALN",
+     "Alajuela Maroon",
+     "ALAJUELA MAR",
+     65,
+     "8b1a3c",
+     "111111",
+     44000,
+     "Alajuela Park"
+    ],
+    [
+     "ALW",
+     "Alajuela Yellow",
+     "ALAJUELA YEL",
+     65,
+     "ffd200",
+     "0055a4",
+     44100,
+     "Alajuela Ground"
+    ],
+    [
+     "HEN",
+     "Heredia Maroon",
+     "HEREDIA MAR",
+     65,
+     "8b1a3c",
+     "ffd200",
+     35700,
+     "Heredia Park"
+    ],
+    [
+     "ALK",
+     "Alajuela Black",
+     "ALAJUELA BLA",
+     64,
+     "111111",
+     "008c45",
+     47300,
+     "Alajuela Arena"
+    ],
+    [
+     "HER",
+     "Heredia Green",
+     "HEREDIA GRE",
+     64,
+     "008c45",
+     "ffd200",
+     34200,
+     "Heredia Stadium"
+    ],
+    [
+     "HEK",
+     "Heredia Black",
+     "HEREDIA BLA",
+     63,
+     "111111",
+     "008c45",
+     27000,
+     "Heredia Arena"
+    ],
+    [
+     "HEE",
+     "Heredia White",
+     "HEREDIA WHI",
+     61,
+     "ffffff",
+     "ffd200",
+     41800,
+     "Heredia Ground"
+    ],
+    [
+     "CAR",
+     "Cartago Navy",
+     "CARTAGO NAVY",
+     61,
+     "14215c",
+     "ffd200",
+     32800,
+     "Cartago Stadium"
+    ],
+    [
+     "CAE",
+     "Cartago Orange",
+     "CARTAGO ORA",
+     61,
+     "f58220",
+     "008c45",
+     31100,
+     "Cartago Park"
+    ]
+   ]
+  },
+  {
+   "id": "CRC2",
+   "name": "COSTA RICA DIVISION 2",
+   "short": "DIVISION 2",
+   "tier": 2,
+   "rounds": 2,
+   "up": 2,
+   "fin": {
+    "ticket": 12,
+    "tv": 121500,
+    "tv_spread": 0.2,
+    "run": [
+     1620,
+     0.4
+    ],
+    "prize": [
+     60750,
+     4860
+    ],
+    "wage": 0.3,
+    "value": 0.24,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "CAY",
+     "Cartago Sky",
+     "CARTAGO SKY",
+     59,
+     "6cb4e8",
+     "e30613",
+     40400,
+     "Cartago Ground"
+    ],
+    [
+     "CAK",
+     "Cartago Black",
+     "CARTAGO BLA",
+     59,
+     "111111",
+     "0055a4",
+     23300,
+     "Cartago Arena"
+    ],
+    [
+     "LIB",
+     "Liberia",
+     "LIBERIA",
+     58,
+     "111111",
+     "e30613",
+     31500,
+     "Liberia Stadium"
+    ],
+    [
+     "LIM",
+     "Limon",
+     "LIMON",
+     57,
+     "6cb4e8",
+     "ffd200",
+     37400,
+     "Limon Stadium"
+    ],
+    [
+     "PUN",
+     "Puntarenas",
+     "PUNTARENAS",
+     55,
+     "14215c",
+     "e30613",
+     25500,
+     "Puntarenas Stadium"
+    ],
+    [
+     "SAS",
+     "San Carlos",
+     "SAN CARLOS",
+     55,
+     "ffd200",
+     "008c45",
+     27900,
+     "San Carlos Stadium"
+    ],
+    [
+     "PER",
+     "Perez Zeledon",
+     "PEREZ ZELED.",
+     51,
+     "0055a4",
+     "008c45",
+     19900,
+     "Perez Zeledon Stadium"
+    ],
+    [
+     "GUA",
+     "Guadalupe",
+     "GUADALUPE",
+     50,
+     "111111",
+     "008c45",
+     16400,
+     "Guadalupe Stadium"
+    ],
+    [
+     "DES",
+     "Desamparados",
+     "DESAMPARADOS",
+     50,
+     "14215c",
+     "ffffff",
+     27300,
+     "Desamparados Stadium"
+    ],
+    [
+     "GUS",
+     "Guapiles",
+     "GUAPILES",
+     49,
+     "e30613",
+     "ffffff",
+     25300,
+     "Guapiles Stadium"
+    ],
+    [
+     "GRE",
+     "Grecia",
+     "GRECIA",
+     48,
+     "e30613",
+     "008c45",
+     21500,
+     "Grecia Stadium"
+    ],
+    [
+     "NIC",
+     "Nicoya",
+     "NICOYA",
+     48,
+     "111111",
+     "ffffff",
+     22600,
+     "Nicoya Stadium"
+    ],
+    [
+     "SAA",
+     "Santa Ana",
+     "SANTA ANA",
+     47,
+     "ffffff",
+     "111111",
+     19200,
+     "Santa Ana Stadium"
+    ],
+    [
+     "TUR",
+     "Turrialba",
+     "TURRIALBA",
+     46,
+     "008c45",
+     "0055a4",
+     15000,
+     "Turrialba Stadium"
+    ]
+   ]
+  }
+ ]
+}

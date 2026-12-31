@@ -1,0 +1,361 @@
+{
+ "code": "VEN",
+ "name": "VENEZUELA",
+ "rank": 118,
+ "coeff": 0.0,
+ "conf": "CONMEBOL",
+ "bg": true,
+ "flag": {
+  "t": "h",
+  "c": [
+   "ffd200",
+   "0055a4",
+   "e30613"
+  ]
+ },
+ "cups": [
+  {
+   "id": "VENC",
+   "name": "VENEZUELA CUP",
+   "short": "VENEZUELA CU",
+   "venue": "Caracas Park",
+   "cap": 37700
+  }
+ ],
+ "leagues": [
+  {
+   "id": "VEN1",
+   "name": "VENEZUELA DIVISION 1",
+   "short": "DIVISION 1",
+   "tier": 1,
+   "rounds": 2,
+   "down": 2,
+   "fin": {
+    "ticket": 12,
+    "tv": 486000,
+    "tv_spread": 0.2,
+    "run": [
+     6075,
+     0.4
+    ],
+    "prize": [
+     243000,
+     19440
+    ],
+    "wage": 0.3,
+    "value": 0.24,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "CAD",
+     "Caracas Red",
+     "CARACAS RED",
+     73,
+     "e30613",
+     "ffffff",
+     37700,
+     "Caracas Park"
+    ],
+    [
+     "CAE",
+     "Caracas Orange",
+     "CARACAS ORA",
+     72,
+     "f58220",
+     "ffffff",
+     32800,
+     "Caracas Ground"
+    ],
+    [
+     "CAY",
+     "Caracas Navy",
+     "CARACAS NAVY",
+     71,
+     "14215c",
+     "008c45",
+     31900,
+     "Caracas Arena"
+    ],
+    [
+     "CAR",
+     "Caracas Green",
+     "CARACAS GRE",
+     70,
+     "008c45",
+     "0055a4",
+     49600,
+     "Caracas Stadium"
+    ],
+    [
+     "MAR",
+     "Maracaibo Yellow",
+     "MARACAI. YEL",
+     68,
+     "ffd200",
+     "e30613",
+     36400,
+     "Maracaibo Stadium"
+    ],
+    [
+     "MAY",
+     "Maracaibo Navy",
+     "MARACA. NAVY",
+     68,
+     "14215c",
+     "111111",
+     31100,
+     "Maracaibo Park"
+    ],
+    [
+     "MAD",
+     "Maracaibo Red",
+     "MARACAI. RED",
+     67,
+     "e30613",
+     "008c45",
+     33000,
+     "Maracaibo Ground"
+    ],
+    [
+     "VAL",
+     "Valencia Red",
+     "VALENCIA RED",
+     66,
+     "e30613",
+     "008c45",
+     50200,
+     "Valencia Stadium"
+    ],
+    [
+     "VAE",
+     "Valencia Blue",
+     "VALENC. BLUE",
+     63,
+     "0055a4",
+     "e30613",
+     39200,
+     "Valencia Ground"
+    ],
+    [
+     "VAW",
+     "Valencia Yellow",
+     "VALENCIA YEL",
+     62,
+     "ffd200",
+     "ffffff",
+     27600,
+     "Valencia Park"
+    ],
+    [
+     "BAN",
+     "Barquisimeto Maroon",
+     "BARQUIS. MAR",
+     62,
+     "8b1a3c",
+     "ffd200",
+     41200,
+     "Barquisimeto Park"
+    ],
+    [
+     "BRQ",
+     "Barquisimeto Green",
+     "BARQUIS. GRE",
+     61,
+     "008c45",
+     "111111",
+     26500,
+     "Barquisimeto Ground"
+    ],
+    [
+     "BAR",
+     "Barquisimeto Yellow",
+     "BARQUIS. YEL",
+     60,
+     "ffd200",
+     "0055a4",
+     24600,
+     "Barquisimeto Stadium"
+    ],
+    [
+     "MRA",
+     "Maracay",
+     "MARACAY",
+     59,
+     "ffd200",
+     "e30613",
+     28900,
+     "Maracay Stadium"
+    ]
+   ]
+  },
+  {
+   "id": "VEN2",
+   "name": "VENEZUELA DIVISION 2",
+   "short": "DIVISION 2",
+   "tier": 2,
+   "rounds": 2,
+   "up": 2,
+   "fin": {
+    "ticket": 12,
+    "tv": 121500,
+    "tv_spread": 0.2,
+    "run": [
+     1620,
+     0.4
+    ],
+    "prize": [
+     60750,
+     4860
+    ],
+    "wage": 0.3,
+    "value": 0.24,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "MER",
+     "Merida",
+     "MERIDA",
+     59,
+     "e30613",
+     "111111",
+     31700,
+     "Merida Stadium"
+    ],
+    [
+     "CIU",
+     "Ciudad Guayana",
+     "CIUDAD GUAY.",
+     58,
+     "0055a4",
+     "e30613",
+     38700,
+     "Ciudad Guayana Stadium"
+    ],
+    [
+     "PUE",
+     "Puerto La Cruz",
+     "PUERTO LA C.",
+     57,
+     "111111",
+     "ffd200",
+     21400,
+     "Puerto La Cruz Stadium"
+    ],
+    [
+     "SAN",
+     "San Cristobal",
+     "SAN CRISTOB.",
+     56,
+     "f58220",
+     "e30613",
+     26800,
+     "San Cristobal Stadium"
+    ],
+    [
+     "MAT",
+     "Maturin",
+     "MATURIN",
+     56,
+     "008c45",
+     "e30613",
+     36500,
+     "Maturin Stadium"
+    ],
+    [
+     "CUM",
+     "Cumana",
+     "CUMANA",
+     52,
+     "e30613",
+     "111111",
+     28900,
+     "Cumana Stadium"
+    ],
+    [
+     "GUA",
+     "Guanare",
+     "GUANARE",
+     52,
+     "111111",
+     "008c45",
+     26100,
+     "Guanare Stadium"
+    ],
+    [
+     "ACA",
+     "Acarigua",
+     "ACARIGUA",
+     51,
+     "14215c",
+     "ffffff",
+     18800,
+     "Acarigua Stadium"
+    ],
+    [
+     "PUO",
+     "Puerto Cabello",
+     "PUERTO CABE.",
+     51,
+     "008c45",
+     "e30613",
+     30400,
+     "Puerto Cabello Stadium"
+    ],
+    [
+     "VAA",
+     "Valera",
+     "VALERA",
+     51,
+     "f58220",
+     "ffd200",
+     29500,
+     "Valera Stadium"
+    ],
+    [
+     "LOS",
+     "Los Teques",
+     "LOS TEQUES",
+     51,
+     "0055a4",
+     "008c45",
+     23800,
+     "Los Teques Stadium"
+    ],
+    [
+     "BAS",
+     "Barinas",
+     "BARINAS",
+     50,
+     "0055a4",
+     "111111",
+     26000,
+     "Barinas Stadium"
+    ],
+    [
+     "COR",
+     "Coro",
+     "CORO",
+     47,
+     "008c45",
+     "ffffff",
+     17600,
+     "Coro Stadium"
+    ],
+    [
+     "CIR",
+     "Ciudad Bolivar",
+     "CIUDAD BOLI.",
+     46,
+     "14215c",
+     "0055a4",
+     20900,
+     "Ciudad Bolivar Stadium"
+    ]
+   ]
+  }
+ ]
+}

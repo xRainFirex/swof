@@ -1,0 +1,7 @@
+{
+  "_about": "Real players written into a club's squad when a career starts, replacing the weakest generated player in the same position. Key: club id. rating is the star rating (0.5-5.0); nat a nation code from names.json.",
+  "SMR_DOM": [
+    {"first": "Chad", "last": "Gillespie", "pos": "LB", "rating": 1.5, "age": 18, "nat": "SCO"},
+    {"first": "Matthew", "last": "Galbraith", "pos": "ST", "rating": 1.5, "age": 18, "nat": "SCO"}
+  ]
+}

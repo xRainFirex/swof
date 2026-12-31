@@ -1,0 +1,300 @@
+{
+ "code": "BAN",
+ "name": "BANGLADESH",
+ "rank": 221,
+ "coeff": 0.0,
+ "conf": "AFC",
+ "bg": true,
+ "flag": {
+  "t": "h",
+  "c": [
+   "008c45"
+  ],
+  "dot": "e30613"
+ },
+ "cups": [
+  {
+   "id": "BANC",
+   "name": "BANGLADESH CUP",
+   "short": "BANGLADESH C",
+   "venue": "Dhaka Stadium",
+   "cap": 3300
+  }
+ ],
+ "leagues": [
+  {
+   "id": "BAN1",
+   "name": "BANGLADESH DIVISION 1",
+   "short": "DIVISION 1",
+   "tier": 1,
+   "rounds": 2,
+   "down": 2,
+   "fin": {
+    "ticket": 5,
+    "tv": 39546,
+    "tv_spread": 0.2,
+    "run": [
+     500,
+     0.4
+    ],
+    "prize": [
+     19773,
+     2000
+    ],
+    "wage": 0.3,
+    "value": 0.19,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "DHA",
+     "Dhaka Maroon",
+     "DHAKA MAR",
+     28,
+     "8b1a3c",
+     "0055a4",
+     3300,
+     "Dhaka Stadium"
+    ],
+    [
+     "DHN",
+     "Dhaka Green",
+     "DHAKA GRE",
+     27,
+     "008c45",
+     "ffd200",
+     2600,
+     "Dhaka Park"
+    ],
+    [
+     "CHI",
+     "Chittagong Navy",
+     "CHITTA. NAVY",
+     25,
+     "14215c",
+     "008c45",
+     2800,
+     "Chittagong Stadium"
+    ],
+    [
+     "DHD",
+     "Dhaka Red",
+     "DHAKA RED",
+     24,
+     "e30613",
+     "ffffff",
+     3700,
+     "Dhaka Ground"
+    ],
+    [
+     "CHN",
+     "Chittagong Maroon",
+     "CHITTAG. MAR",
+     24,
+     "8b1a3c",
+     "111111",
+     3000,
+     "Chittagong Park"
+    ],
+    [
+     "CHW",
+     "Chittagong Yellow",
+     "CHITTAG. YEL",
+     22,
+     "ffd200",
+     "111111",
+     2700,
+     "Chittagong Ground"
+    ],
+    [
+     "KHU",
+     "Khulna Blue",
+     "KHULNA BLUE",
+     18,
+     "0055a4",
+     "ffffff",
+     1500,
+     "Khulna Stadium"
+    ],
+    [
+     "KHE",
+     "Khulna Orange",
+     "KHULNA ORA",
+     18,
+     "f58220",
+     "ffffff",
+     1200,
+     "Khulna Park"
+    ],
+    [
+     "KHW",
+     "Khulna Yellow",
+     "KHULNA YEL",
+     17,
+     "ffd200",
+     "ffffff",
+     1600,
+     "Khulna Ground"
+    ],
+    [
+     "RAJ",
+     "Rajshahi Black",
+     "RAJSHAHI BLA",
+     14,
+     "111111",
+     "ffd200",
+     800,
+     "Rajshahi Stadium"
+    ],
+    [
+     "RAW",
+     "Rajshahi Yellow",
+     "RAJSHAHI YEL",
+     13,
+     "ffd200",
+     "008c45",
+     800,
+     "Rajshahi Park"
+    ],
+    [
+     "RAE",
+     "Rajshahi White",
+     "RAJSHAHI WHI",
+     10,
+     "ffffff",
+     "ffd200",
+     800,
+     "Rajshahi Ground"
+    ]
+   ]
+  },
+  {
+   "id": "BAN2",
+   "name": "BANGLADESH DIVISION 2",
+   "short": "DIVISION 2",
+   "tier": 2,
+   "rounds": 3,
+   "up": 2,
+   "fin": {
+    "ticket": 5,
+    "tv": 9886,
+    "tv_spread": 0.2,
+    "run": [
+     300,
+     0.4
+    ],
+    "prize": [
+     4943,
+     1000
+    ],
+    "wage": 0.3,
+    "value": 0.19,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "MYM",
+     "Mymensingh",
+     "MYMENSINGH",
+     10,
+     "111111",
+     "ffd200",
+     800,
+     "Mymensingh Stadium"
+    ],
+    [
+     "SYL",
+     "Sylhet",
+     "SYLHET",
+     9,
+     "111111",
+     "ffd200",
+     800,
+     "Sylhet Stadium"
+    ],
+    [
+     "BAR",
+     "Barisal",
+     "BARISAL",
+     7,
+     "8b1a3c",
+     "008c45",
+     800,
+     "Barisal Stadium"
+    ],
+    [
+     "RAN",
+     "Rangpur",
+     "RANGPUR",
+     6,
+     "8b1a3c",
+     "008c45",
+     800,
+     "Rangpur Stadium"
+    ],
+    [
+     "COM",
+     "Comilla",
+     "COMILLA",
+     5,
+     "008c45",
+     "ffffff",
+     800,
+     "Comilla Stadium"
+    ],
+    [
+     "NAR",
+     "Narayanganj",
+     "NARAYANGANJ",
+     5,
+     "14215c",
+     "111111",
+     800,
+     "Narayanganj Stadium"
+    ],
+    [
+     "BOG",
+     "Bogra",
+     "BOGRA",
+     5,
+     "ffd200",
+     "0055a4",
+     800,
+     "Bogra Stadium"
+    ],
+    [
+     "GAZ",
+     "Gazipur",
+     "GAZIPUR",
+     3,
+     "8b1a3c",
+     "008c45",
+     800,
+     "Gazipur Stadium"
+    ],
+    [
+     "JES",
+     "Jessore",
+     "JESSORE",
+     3,
+     "ffffff",
+     "0055a4",
+     800,
+     "Jessore Stadium"
+    ],
+    [
+     "DIN",
+     "Dinajpur",
+     "DINAJPUR",
+     3,
+     "008c45",
+     "ffffff",
+     800,
+     "Dinajpur Stadium"
+    ]
+   ]
+  }
+ ]
+}

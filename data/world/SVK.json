@@ -1,0 +1,23 @@
+{
+  "code": "SVK", "name": "SLOVAKIA", "rank": 27, "coeff": 25.5,
+  "flag": {"t": "h", "c": ["ffffff", "0b4ea2", "ee1c25"]},
+  "cups": [{"id": "SVKC", "name": "SLOVAK CUP", "short": "SLOVAK CUP", "venue": "Tehelne pole", "cap": 22500}],
+  "leagues": [
+    {"id": "SVK1", "name": "SLOVAK DIVISION 1", "short": "DIVISION 1", "tier": 1, "split": {"groups": [[1, 6], [7, 12]], "rounds": [2, 2]},
+     "fin": {"ticket": 6, "tv": 700000, "tv_spread": 0.4, "run": [4000, 0.45], "prize": [400000, 30000], "wage": 0.25, "value": 0.35, "com": 0.5, "crowd": 0.4},
+     "clubs": [
+      ["SLO", "Bratislava", "BRATISLAVA", 62, "7ab2dd", "ffffff", 22500, "Tehelne pole"],
+      ["ZIL", "Zilina", "ZILINA", 52, "ffd200", "008c45", 10831, "Stadion pod Dubnom"],
+      ["DAC", "Dunajska Streda", "DUNAJSKA ST.", 54, "ffd200", "0055a4", 12700, "Dunajska Arena"],
+      ["SPT", "Trnava", "TRNAVA", 52, "e30613", "111111", 19200, "Anton Malatinsky Stadium"],
+      ["POD", "Podbrezova", "PODBREZOVA", 48, "0055a4", "ffffff", 4061, "Podbrezova Arena"],
+      ["MIC", "Michalovce", "MICHALOVCE", 45, "008c45", "ffffff", 4440, "Mestsky stadion"],
+      ["RUZ", "Ruzomberok", "RUZOMBEROK", 47, "e30613", "ffffff", 4876, "Stadion pod Cebratom"],
+      ["TRE", "Trencin", "TRENCIN", 46, "ffffff", "e30613", 6366, "Stadion na Sihoti"],
+      ["KOS", "Kosice", "KOSICE", 47, "0055a4", "ffffff", 12555, "Kosicka futbalova arena"],
+      ["KOM", "Komarno", "KOMARNO", 43, "0055a4", "ffffff", 3000, "Mestsky stadion Komarno"],
+      ["SKA", "Skalica", "SKALICA", 42, "e30613", "ffffff", 3000, "Mestsky stadion Skalica"],
+      ["PRE", "Presov", "PRESOV", 43, "e30613", "ffffff", 6200, "Tatran Arena"]
+    ]}
+  ]
+}

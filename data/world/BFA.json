@@ -1,0 +1,301 @@
+{
+ "code": "BFA",
+ "name": "BURKINA FASO",
+ "rank": 139,
+ "coeff": 0.0,
+ "conf": "CAF",
+ "bg": true,
+ "flag": {
+  "t": "h",
+  "c": [
+   "e30613",
+   "008c45"
+  ],
+  "dot": "ffd200"
+ },
+ "cups": [
+  {
+   "id": "BFAC",
+   "name": "BURKINA FASO CUP",
+   "short": "BURKINA FASO",
+   "venue": "Ouagadougou Park",
+   "cap": 25300
+  }
+ ],
+ "leagues": [
+  {
+   "id": "BFA1",
+   "name": "BURKINA FASO DIVISION 1",
+   "short": "DIVISION 1",
+   "tier": 1,
+   "rounds": 2,
+   "down": 2,
+   "fin": {
+    "ticket": 10,
+    "tv": 354294,
+    "tv_spread": 0.2,
+    "run": [
+     4428,
+     0.4
+    ],
+    "prize": [
+     177147,
+     14171
+    ],
+    "wage": 0.3,
+    "value": 0.23,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "OUN",
+     "Ouagadougou Green",
+     "OUAGADO. GRE",
+     65,
+     "008c45",
+     "e30613",
+     25300,
+     "Ouagadougou Park"
+    ],
+    [
+     "OUA",
+     "Ouagadougou Black",
+     "OUAGADO. BLA",
+     63,
+     "111111",
+     "008c45",
+     22000,
+     "Ouagadougou Stadium"
+    ],
+    [
+     "OAG",
+     "Ouagadougou Maroon",
+     "OUAGADO. MAR",
+     63,
+     "8b1a3c",
+     "111111",
+     22400,
+     "Ouagadougou Ground"
+    ],
+    [
+     "BOE",
+     "Bobo-Dioulasso Orange",
+     "BOBO-DI. ORA",
+     61,
+     "f58220",
+     "e30613",
+     14100,
+     "Bobo-Dioulasso Park"
+    ],
+    [
+     "BOB",
+     "Bobo-Dioulasso Green",
+     "BOBO-DI. GRE",
+     59,
+     "008c45",
+     "ffd200",
+     15500,
+     "Bobo-Dioulasso Stadium"
+    ],
+    [
+     "KOU",
+     "Koudougou Red",
+     "KOUDOUG. RED",
+     59,
+     "e30613",
+     "008c45",
+     21400,
+     "Koudougou Stadium"
+    ],
+    [
+     "BBO",
+     "Bobo-Dioulasso White",
+     "BOBO-DI. WHI",
+     58,
+     "ffffff",
+     "0055a4",
+     12000,
+     "Bobo-Dioulasso Ground"
+    ],
+    [
+     "KUD",
+     "Koudougou Blue",
+     "KOUDOU. BLUE",
+     56,
+     "0055a4",
+     "ffffff",
+     19800,
+     "Koudougou Ground"
+    ],
+    [
+     "KOE",
+     "Koudougou Orange",
+     "KOUDOUG. ORA",
+     54,
+     "f58220",
+     "111111",
+     14400,
+     "Koudougou Park"
+    ],
+    [
+     "OUY",
+     "Ouahigouya Navy",
+     "OUAHIG. NAVY",
+     53,
+     "14215c",
+     "0055a4",
+     16700,
+     "Ouahigouya Stadium"
+    ],
+    [
+     "OAH",
+     "Ouahigouya Green",
+     "OUAHIGO. GRE",
+     53,
+     "008c45",
+     "e30613",
+     14600,
+     "Ouahigouya Park"
+    ],
+    [
+     "O10",
+     "Ouahigouya Sky",
+     "OUAHIGO. SKY",
+     50,
+     "6cb4e8",
+     "e30613",
+     11600,
+     "Ouahigouya Ground"
+    ]
+   ]
+  },
+  {
+   "id": "BFA2",
+   "name": "BURKINA FASO DIVISION 2",
+   "short": "DIVISION 2",
+   "tier": 2,
+   "rounds": 3,
+   "up": 2,
+   "fin": {
+    "ticket": 10,
+    "tv": 88573,
+    "tv_spread": 0.2,
+    "run": [
+     1180,
+     0.4
+    ],
+    "prize": [
+     44286,
+     3542
+    ],
+    "wage": 0.3,
+    "value": 0.23,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "BAN",
+     "Banfora",
+     "BANFORA",
+     50,
+     "ffd200",
+     "e30613",
+     10700,
+     "Banfora Stadium"
+    ],
+    [
+     "KAY",
+     "Kaya",
+     "KAYA",
+     47,
+     "ffd200",
+     "111111",
+     9400,
+     "Kaya Stadium"
+    ],
+    [
+     "TEN",
+     "Tenkodogo",
+     "TENKODOGO",
+     46,
+     "0055a4",
+     "ffffff",
+     9800,
+     "Tenkodogo Stadium"
+    ],
+    [
+     "FAD",
+     "Fada N'Gourma",
+     "FADA N'GOUR.",
+     46,
+     "6cb4e8",
+     "ffffff",
+     13600,
+     "Fada N'Gourma Stadium"
+    ],
+    [
+     "DED",
+     "Dedougou",
+     "DEDOUGOU",
+     43,
+     "0055a4",
+     "008c45",
+     7000,
+     "Dedougou Stadium"
+    ],
+    [
+     "MAN",
+     "Manga",
+     "MANGA",
+     41,
+     "008c45",
+     "ffffff",
+     9000,
+     "Manga Stadium"
+    ],
+    [
+     "DOR",
+     "Dori",
+     "DORI",
+     40,
+     "ffffff",
+     "0055a4",
+     5700,
+     "Dori Stadium"
+    ],
+    [
+     "GAO",
+     "Gaoua",
+     "GAOUA",
+     40,
+     "008c45",
+     "0055a4",
+     8500,
+     "Gaoua Stadium"
+    ],
+    [
+     "ZIN",
+     "Ziniare",
+     "ZINIARE",
+     37,
+     "e30613",
+     "111111",
+     8500,
+     "Ziniare Stadium"
+    ],
+    [
+     "POU",
+     "Pouytenga",
+     "POUYTENGA",
+     37,
+     "6cb4e8",
+     "0055a4",
+     5000,
+     "Pouytenga Stadium"
+    ]
+   ]
+  }
+ ]
+}

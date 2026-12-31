@@ -1,0 +1,21 @@
+{
+  "code": "EST", "name": "ESTONIA", "rank": 49, "coeff": 7.5,
+  "flag": {"t": "h", "c": ["0072ce", "111111", "ffffff"]},
+  "cups": [{"id": "ESTC", "name": "ESTONIAN CUP", "short": "ESTONIAN CUP", "venue": "Lillekula Stadium", "cap": 14405}],
+  "leagues": [
+    {"id": "EST1", "name": "ESTONIAN DIVISION 1", "short": "DIVISION 1", "tier": 1, "rounds": 4,
+     "fin": {"ticket": 5, "tv": 80000, "run": [800, 0.5], "prize": [60000, 5000], "wage": 0.14, "value": 0.18, "com": 0.22, "crowd": 0.2},
+     "clubs": [
+      ["FLO", "Tallinn Green", "TALLINN GRN", 38, "008c45", "ffffff", 14405, "Lillekula Stadium"],
+      ["LEV", "Kadriorg", "KADRIORG", 38, "008c45", "ffffff", 5000, "Kadrioru Stadium"],
+      ["PAI", "Paide", "PAIDE", 33, "e30613", "ffffff", 2000, "Paide linnastaadion"],
+      ["KAL", "Nomme Red", "NOMME RED", 33, "e30613", "111111", 650, "Hiiu Stadium"],
+      ["KUR", "Kuressaare", "KURESSAARE", 29, "e30613", "ffffff", 2000, "Kuressaare linnastaadion"],
+      ["TRA", "Narva", "NARVA", 30, "0055a4", "ffffff", 3000, "Narva Kreenholm"],
+      ["TAM", "Tartu", "TARTU", 28, "0055a4", "ffffff", 1600, "Tamme Stadium"],
+      ["HAR", "Laagri", "LAAGRI", 28, "0055a4", "ffffff", 1000, "Laagri Stadium"],
+      ["NOU", "Nomme Blue", "NOMME BLUE", 28, "0055a4", "ffffff", 1000, "Hiiu Stadium"],
+      ["VAP", "Parnu", "PARNU", 27, "0055a4", "ffffff", 1000, "Parnu Raba Stadium"]
+    ]}
+  ]
+}

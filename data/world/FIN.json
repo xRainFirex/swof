@@ -1,0 +1,23 @@
+{
+  "code": "FIN", "name": "FINLAND", "rank": 44, "coeff": 11.0,
+  "flag": {"t": "nordic", "c": ["ffffff", "002f6c"]},
+  "cups": [{"id": "FINC", "name": "FINNISH CUP", "short": "FINNISH CUP", "venue": "Toolo Stadium", "cap": 10770}],
+  "leagues": [
+    {"id": "FIN1", "name": "FINNISH DIVISION 1", "short": "DIVISION 1", "tier": 1, "split": {"groups": [[1, 6], [7, 12]], "rounds": [1, 1]},
+     "fin": {"ticket": 12, "tv": 150000, "tv_spread": 0.2, "run": [1500, 0.5], "prize": [100000, 10000], "wage": 0.16, "value": 0.22, "com": 0.3, "crowd": 0.3},
+     "clubs": [
+      ["KUP", "Kuopio", "KUOPIO", 40, "ffd200", "111111", 5000, "Kuopio Arena"],
+      ["HJK", "Helsinki", "HELSINKI", 44, "0055a4", "ffffff", 10770, "Toolo Stadium"],
+      ["SJK", "Seinajoki", "SEINAJOKI", 40, "111111", "0055a4", 6000, "Seinajoki Stadium"],
+      ["ILV", "Tampere", "TAMPERE", 39, "ffd200", "008c45", 8000, "Tammelan Stadion"],
+      ["INT", "Turku", "TURKU", 38, "111111", "0055a4", 9372, "Kupittaa Stadium"],
+      ["VPS", "Vaasa", "VAASA", 36, "111111", "e30613", 6000, "Hietalahti"],
+      ["GNI", "Kapyla", "KAPYLA", 33, "ffd200", "111111", 2000, "Kapyla"],
+      ["HAK", "Valkeakoski", "VALKEAKOSKI", 35, "ffffff", "111111", 3516, "Tehtaan kentta"],
+      ["JAR", "Jakobstad", "JAKOBSTAD", 34, "0055a4", "111111", 5000, "Jakobstads Centralplan"],
+      ["OUL", "Oulu", "OULU", 35, "e30613", "0055a4", 4300, "Raatti Stadion"],
+      ["MAR", "Mariehamn", "MARIEHAMN", 34, "008c45", "ffffff", 1650, "Mariehamn Stadium"],
+      ["KTP", "Kotka", "KOTKA", 33, "008c45", "ffffff", 4780, "Arto Tolsa Areena"]
+    ]}
+  ]
+}

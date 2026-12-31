@@ -1,0 +1,47 @@
+{
+  "code": "BEL", "name": "BELGIUM", "rank": 8, "coeff": 56.9,
+  "flag": {"t": "v", "c": ["111111", "fdda24", "ef3340"]},
+  "cups": [{"id": "BELC", "name": "BELGIAN CUP", "short": "BELGIAN CUP", "venue": "Heysel Stadium", "cap": 50093}],
+  "leagues": [
+    {"id": "BEL1", "name": "BELGIAN DIVISION 1", "short": "DIVISION 1", "tier": 1, "split": {"groups": [[1, 6], [7, 12], [13, 16]], "rounds": [2, 2, 2], "halve": true}, "down": 2,
+     "fin": {"ticket": 25, "tv": 5000000, "tv_spread": 0.4, "run": [25000, 0.4], "prize": [3000000, 300000], "wage": 0.55, "value": 0.75, "com": 1.2, "crowd": 0.8},
+     "clubs": [
+      ["CLU", "Bruges Blue", "BRUGES BLUE", 82, "0063b1", "111111", 29062, "Olympia Park"],
+      ["USG", "Saint-Gilles", "ST-GILLES", 76, "ffd200", "0033a0", 9400, "Duden Park"],
+      ["AND", "Anderlecht", "ANDERLECHT", 76, "5c2d91", "ffffff", 22500, "Astrid Park"],
+      ["GNK", "Genk", "GENK", 73, "0033a0", "ffffff", 23718, "Genk Arena"],
+      ["GNT", "Ghent", "GHENT", 72, "0033a0", "ffffff", 20000, "Ottergem Arena"],
+      ["ANT", "Antwerp", "ANTWERP", 72, "e20613", "ffffff", 16144, "Bosuil Park"],
+      ["STA", "Liege", "LIEGE", 70, "e20613", "ffffff", 30023, "Sclessin"],
+      ["MEC", "Mechelen", "MECHELEN", 66, "ffd200", "e20613", 16672, "Achter de Kazerne"],
+      ["WES", "Westerlo", "WESTERLO", 63, "ffd200", "0033a0", 8035, "Het Kuipje"],
+      ["CHA", "Charleroi", "CHARLEROI", 65, "111111", "ffffff", 15000, "Stade du Pays de Charleroi"],
+      ["OHL", "Leuven", "LEUVEN", 63, "ffffff", "e20613", 10000, "Den Dreef"],
+      ["CER", "Bruges Green", "BRUGES GREEN", 64, "008c45", "111111", 29062, "Olympia Park"],
+      ["STV", "Sint-Truiden", "SINT-TRUIDEN", 62, "ffd200", "0033a0", 14600, "Stayen"],
+      ["DEN", "Denderleeuw", "DENDERLEEUW", 58, "0033a0", "ffffff", 6429, "Denderleeuw Stadium"],
+      ["ZWA", "Waregem", "WAREGEM", 60, "e20613", "008c45", 12500, "Waregem Arena"],
+      ["LAL", "La Louviere", "LA LOUVIERE", 57, "008c45", "ffffff", 8000, "Stade du Tivoli"]
+    ]},
+    {"id": "BEL2", "name": "BELGIAN DIVISION 2", "short": "DIVISION 2", "tier": 2, "up": 1, "po": 2,
+     "fin": {"ticket": 10, "tv": 500000, "run": [3000, 0.5], "prize": [100000, 10000], "wage": 0.3, "value": 0.3, "com": 0.4, "crowd": 0.5},
+     "clubs": [
+      ["BEE", "Beerschot", "BEERSCHOT", 55, "5c2d91", "ffffff", 12771, "Olympisch Stadion"],
+      ["KOR", "Kortrijk", "KORTRIJK", 55, "e20613", "ffffff", 9399, "Guldensporenstadion"],
+      ["LOM", "Lommel", "LOMMEL", 50, "008c45", "ffffff", 8000, "Soevereinstadion"],
+      ["BEV", "Beveren", "BEVEREN", 50, "ffd200", "0033a0", 8190, "Freethiel Stadion"],
+      ["LIE", "Lier", "LIER", 50, "ffd200", "111111", 14538, "Herman Vanderpoortenstadion"],
+      ["PAT", "Eisden", "EISDEN", 47, "ffffff", "0033a0", 3000, "Stadion Patro Eisden"],
+      ["RWD", "Molenbeek", "MOLENBEEK", 50, "e20613", "ffffff", 9000, "Stade Edmond Machtens"],
+      ["FBO", "Boussu", "BOUSSU", 46, "ffffff", "e20613", 5000, "Stade Robert Urbain"],
+      ["NXT", "Bruges Blue B", "BRUGES BLU B", 46, "0063b1", "111111", 2000, "Westkapelle"],
+      ["JGE", "Genk B", "GENK B", 45, "0033a0", "ffffff", 2000, "Genk Arena"],
+      ["RSF", "Anderlecht B", "ANDERLECHT B", 46, "5c2d91", "ffffff", 2000, "Astrid Park"],
+      ["EUP", "Eupen", "EUPEN", 52, "ffffff", "0033a0", 8363, "Kehrweg Stadion"],
+      ["SER", "Seraing", "SERAING", 47, "e20613", "111111", 8200, "Stade du Pairay"],
+      ["OLC", "Marchienne", "MARCHIENNE", 44, "111111", "ffffff", 5000, "Stade de la Neuville"],
+      ["LOK", "Lokeren", "LOKEREN", 47, "ffffff", "111111", 12136, "Daknamstadion"],
+      ["JGN", "Ghent B", "GHENT B", 44, "0033a0", "ffffff", 2000, "Ottergem Arena"]
+    ]}
+  ]
+}

@@ -1,0 +1,305 @@
+{
+ "code": "ZIM",
+ "name": "ZIMBABWE",
+ "rank": 173,
+ "coeff": 0.0,
+ "conf": "CAF",
+ "bg": true,
+ "flag": {
+  "t": "h",
+  "c": [
+   "008c45",
+   "ffd200",
+   "e30613",
+   "111111",
+   "e30613",
+   "ffd200",
+   "008c45"
+  ]
+ },
+ "cups": [
+  {
+   "id": "ZIMC",
+   "name": "ZIMBABWE CUP",
+   "short": "ZIMBABWE CUP",
+   "venue": "Harare Stadium",
+   "cap": 10900
+  }
+ ],
+ "leagues": [
+  {
+   "id": "ZIM1",
+   "name": "ZIMBABWE DIVISION 1",
+   "short": "DIVISION 1",
+   "tier": 1,
+   "rounds": 2,
+   "down": 2,
+   "fin": {
+    "ticket": 8,
+    "tv": 191664,
+    "tv_spread": 0.2,
+    "run": [
+     2395,
+     0.4
+    ],
+    "prize": [
+     95832,
+     7666
+    ],
+    "wage": 0.3,
+    "value": 0.22,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "HAR",
+     "Harare White",
+     "HARARE WHI",
+     51,
+     "ffffff",
+     "111111",
+     10900,
+     "Harare Stadium"
+    ],
+    [
+     "HAN",
+     "Harare Green",
+     "HARARE GRE",
+     49,
+     "008c45",
+     "0055a4",
+     14600,
+     "Harare Ground"
+    ],
+    [
+     "BUL",
+     "Bulawayo Navy",
+     "BULAWA. NAVY",
+     48,
+     "14215c",
+     "0055a4",
+     11100,
+     "Bulawayo Stadium"
+    ],
+    [
+     "HAW",
+     "Harare Yellow",
+     "HARARE YEL",
+     47,
+     "ffd200",
+     "e30613",
+     9100,
+     "Harare Park"
+    ],
+    [
+     "BUW",
+     "Bulawayo Yellow",
+     "BULAWAYO YEL",
+     46,
+     "ffd200",
+     "008c45",
+     10300,
+     "Bulawayo Park"
+    ],
+    [
+     "CHI",
+     "Chitungwiza Blue",
+     "CHITUN. BLUE",
+     44,
+     "0055a4",
+     "111111",
+     8400,
+     "Chitungwiza Stadium"
+    ],
+    [
+     "CHW",
+     "Chitungwiza Yellow",
+     "CHITUNG. YEL",
+     44,
+     "ffd200",
+     "e30613",
+     9300,
+     "Chitungwiza Park"
+    ],
+    [
+     "BUD",
+     "Bulawayo Red",
+     "BULAWAYO RED",
+     43,
+     "e30613",
+     "0055a4",
+     7500,
+     "Bulawayo Ground"
+    ],
+    [
+     "MUT",
+     "Mutare Black",
+     "MUTARE BLA",
+     43,
+     "111111",
+     "0055a4",
+     7000,
+     "Mutare Stadium"
+    ],
+    [
+     "KWE",
+     "Kwekwe",
+     "KWEKWE",
+     38,
+     "f58220",
+     "ffffff",
+     9100,
+     "Kwekwe Stadium"
+    ],
+    [
+     "MUY",
+     "Mutare Navy",
+     "MUTARE NAVY",
+     36,
+     "14215c",
+     "0055a4",
+     5200,
+     "Mutare Park"
+    ],
+    [
+     "GWE",
+     "Gweru",
+     "GWERU",
+     36,
+     "111111",
+     "ffffff",
+     5900,
+     "Gweru Stadium"
+    ]
+   ]
+  },
+  {
+   "id": "ZIM2",
+   "name": "ZIMBABWE DIVISION 2",
+   "short": "DIVISION 2",
+   "tier": 2,
+   "rounds": 3,
+   "up": 2,
+   "fin": {
+    "ticket": 8,
+    "tv": 47916,
+    "tv_spread": 0.2,
+    "run": [
+     638,
+     0.4
+    ],
+    "prize": [
+     23958,
+     1916
+    ],
+    "wage": 0.3,
+    "value": 0.22,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "MAS",
+     "Masvingo",
+     "MASVINGO",
+     35,
+     "14215c",
+     "008c45",
+     7900,
+     "Masvingo Stadium"
+    ],
+    [
+     "KAD",
+     "Kadoma",
+     "KADOMA",
+     34,
+     "ffd200",
+     "111111",
+     5700,
+     "Kadoma Stadium"
+    ],
+    [
+     "MAR",
+     "Marondera",
+     "MARONDERA",
+     32,
+     "e30613",
+     "008c45",
+     5800,
+     "Marondera Stadium"
+    ],
+    [
+     "BIN",
+     "Bindura",
+     "BINDURA",
+     32,
+     "0055a4",
+     "111111",
+     4800,
+     "Bindura Stadium"
+    ],
+    [
+     "CIN",
+     "Chinhoyi",
+     "CHINHOYI",
+     30,
+     "6cb4e8",
+     "008c45",
+     5200,
+     "Chinhoyi Stadium"
+    ],
+    [
+     "HWA",
+     "Hwange",
+     "HWANGE",
+     30,
+     "8b1a3c",
+     "ffffff",
+     5100,
+     "Hwange Stadium"
+    ],
+    [
+     "KAR",
+     "Kariba",
+     "KARIBA",
+     27,
+     "f58220",
+     "ffd200",
+     4200,
+     "Kariba Stadium"
+    ],
+    [
+     "ZVI",
+     "Zvishavane",
+     "ZVISHAVANE",
+     25,
+     "ffd200",
+     "008c45",
+     2600,
+     "Zvishavane Stadium"
+    ],
+    [
+     "VIC",
+     "Victoria Falls",
+     "VICTORIA FA.",
+     25,
+     "e30613",
+     "0055a4",
+     3700,
+     "Victoria Falls Stadium"
+    ],
+    [
+     "BEI",
+     "Beitbridge",
+     "BEITBRIDGE",
+     23,
+     "e30613",
+     "111111",
+     2100,
+     "Beitbridge Stadium"
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,260 @@
+{
+ "code": "BHU",
+ "name": "BHUTAN",
+ "rank": 246,
+ "coeff": 0.0,
+ "conf": "AFC",
+ "bg": true,
+ "flag": {
+  "t": "h",
+  "c": [
+   "ffd200",
+   "f58220"
+  ]
+ },
+ "cups": [
+  {
+   "id": "BHUC",
+   "name": "BHUTAN CUP",
+   "short": "BHUTAN CUP",
+   "venue": "Thimphu Stadium",
+   "cap": 900
+  }
+ ],
+ "leagues": [
+  {
+   "id": "BHU1",
+   "name": "BHUTAN DIVISION 1",
+   "short": "DIVISION 1",
+   "tier": 1,
+   "rounds": 3,
+   "down": 2,
+   "fin": {
+    "ticket": 3,
+    "tv": 9216,
+    "tv_spread": 0.2,
+    "run": [
+     500,
+     0.4
+    ],
+    "prize": [
+     4608,
+     2000
+    ],
+    "wage": 0.3,
+    "value": 0.17,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "THI",
+     "Thimphu Maroon",
+     "THIMPHU MAR",
+     12,
+     "8b1a3c",
+     "ffffff",
+     900,
+     "Thimphu Stadium"
+    ],
+    [
+     "THW",
+     "Thimphu Yellow",
+     "THIMPHU YEL",
+     9,
+     "ffd200",
+     "e30613",
+     800,
+     "Thimphu Park"
+    ],
+    [
+     "THE",
+     "Thimphu White",
+     "THIMPHU WHI",
+     9,
+     "ffffff",
+     "0055a4",
+     800,
+     "Thimphu Ground"
+    ],
+    [
+     "PHU",
+     "Phuntsholing Yellow",
+     "PHUNTSH. YEL",
+     6,
+     "ffd200",
+     "008c45",
+     800,
+     "Phuntsholing Stadium"
+    ],
+    [
+     "PHN",
+     "Phuntsholing Maroon",
+     "PHUNTSH. MAR",
+     5,
+     "8b1a3c",
+     "ffd200",
+     800,
+     "Phuntsholing Park"
+    ],
+    [
+     "PHE",
+     "Phuntsholing Blue",
+     "PHUNTS. BLUE",
+     4,
+     "0055a4",
+     "ffd200",
+     800,
+     "Phuntsholing Ground"
+    ],
+    [
+     "PAR",
+     "Paro Green",
+     "PARO GRE",
+     3,
+     "008c45",
+     "111111",
+     800,
+     "Paro Stadium"
+    ],
+    [
+     "PAD",
+     "Paro Red",
+     "PARO RED",
+     3,
+     "e30613",
+     "ffd200",
+     800,
+     "Paro Park"
+    ],
+    [
+     "PAK",
+     "Paro Black",
+     "PARO BLA",
+     3,
+     "111111",
+     "ffffff",
+     800,
+     "Paro Ground"
+    ],
+    [
+     "GEL",
+     "Gelephu Blue",
+     "GELEPHU BLUE",
+     3,
+     "0055a4",
+     "ffffff",
+     800,
+     "Gelephu Stadium"
+    ]
+   ]
+  },
+  {
+   "id": "BHU2",
+   "name": "BHUTAN DIVISION 2",
+   "short": "DIVISION 2",
+   "tier": 2,
+   "rounds": 4,
+   "up": 2,
+   "fin": {
+    "ticket": 3,
+    "tv": 2304,
+    "tv_spread": 0.2,
+    "run": [
+     300,
+     0.4
+    ],
+    "prize": [
+     1152,
+     1000
+    ],
+    "wage": 0.3,
+    "value": 0.17,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "GEK",
+     "Gelephu Black",
+     "GELEPHU BLA",
+     3,
+     "111111",
+     "ffd200",
+     800,
+     "Gelephu Park"
+    ],
+    [
+     "GEY",
+     "Gelephu Navy",
+     "GELEPHU NAVY",
+     3,
+     "14215c",
+     "ffffff",
+     800,
+     "Gelephu Ground"
+    ],
+    [
+     "PUN",
+     "Punakha",
+     "PUNAKHA",
+     3,
+     "0055a4",
+     "e30613",
+     800,
+     "Punakha Stadium"
+    ],
+    [
+     "WAN",
+     "Wangdue",
+     "WANGDUE",
+     3,
+     "e30613",
+     "111111",
+     800,
+     "Wangdue Stadium"
+    ],
+    [
+     "SAM",
+     "Samdrup Jongkhar",
+     "SAMDRUP JON.",
+     3,
+     "111111",
+     "ffd200",
+     800,
+     "Samdrup Jongkhar Stadium"
+    ],
+    [
+     "TRA",
+     "Trashigang",
+     "TRASHIGANG",
+     3,
+     "111111",
+     "ffd200",
+     800,
+     "Trashigang Stadium"
+    ],
+    [
+     "MON",
+     "Mongar",
+     "MONGAR",
+     3,
+     "e30613",
+     "111111",
+     800,
+     "Mongar Stadium"
+    ],
+    [
+     "BUM",
+     "Bumthang",
+     "BUMTHANG",
+     3,
+     "0055a4",
+     "ffffff",
+     800,
+     "Bumthang Stadium"
+    ]
+   ]
+  }
+ ]
+}

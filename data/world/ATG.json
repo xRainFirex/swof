@@ -1,0 +1,262 @@
+{
+ "code": "ATG",
+ "name": "ANTIGUA AND BARBUDA",
+ "rank": 219,
+ "coeff": 0.0,
+ "conf": "CONCACAF",
+ "bg": true,
+ "flag": {
+  "t": "v",
+  "c": [
+   "e30613",
+   "111111",
+   "e30613"
+  ],
+  "dot": "ffd200"
+ },
+ "cups": [
+  {
+   "id": "ATGC",
+   "name": "ANTIGUA AND BARBUDA CUP",
+   "short": "ATG CUP",
+   "venue": "St John's Stadium",
+   "cap": 3000
+  }
+ ],
+ "leagues": [
+  {
+   "id": "ATG1",
+   "name": "ANTIGUA AND BARBUDA DIVISION 1",
+   "short": "DIVISION 1",
+   "tier": 1,
+   "rounds": 3,
+   "down": 2,
+   "fin": {
+    "ticket": 5,
+    "tv": 39546,
+    "tv_spread": 0.2,
+    "run": [
+     500,
+     0.4
+    ],
+    "prize": [
+     19773,
+     2000
+    ],
+    "wage": 0.3,
+    "value": 0.19,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "STJ",
+     "St John's Maroon",
+     "ST JOHN. MAR",
+     29,
+     "8b1a3c",
+     "ffffff",
+     3000,
+     "St John's Stadium"
+    ],
+    [
+     "STY",
+     "St John's Sky",
+     "ST JOHN. SKY",
+     26,
+     "6cb4e8",
+     "111111",
+     2800,
+     "St John's Park"
+    ],
+    [
+     "ALL",
+     "All Saints Orange",
+     "ALL SAI. ORA",
+     24,
+     "f58220",
+     "ffd200",
+     3100,
+     "All Saints Stadium"
+    ],
+    [
+     "SJO",
+     "St John's Navy",
+     "ST JOH. NAVY",
+     22,
+     "14215c",
+     "ffd200",
+     1800,
+     "St John's Ground"
+    ],
+    [
+     "ALW",
+     "All Saints Yellow",
+     "ALL SAI. YEL",
+     22,
+     "ffd200",
+     "008c45",
+     2300,
+     "All Saints Park"
+    ],
+    [
+     "ALY",
+     "All Saints Navy",
+     "ALL SA. NAVY",
+     20,
+     "14215c",
+     "e30613",
+     1700,
+     "All Saints Ground"
+    ],
+    [
+     "LIB",
+     "Liberta White",
+     "LIBERTA WHI",
+     17,
+     "ffffff",
+     "111111",
+     1700,
+     "Liberta Stadium"
+    ],
+    [
+     "LIY",
+     "Liberta Sky",
+     "LIBERTA SKY",
+     16,
+     "6cb4e8",
+     "ffd200",
+     1100,
+     "Liberta Park"
+    ],
+    [
+     "BOL",
+     "Bolans Navy",
+     "BOLANS NAVY",
+     14,
+     "14215c",
+     "ffffff",
+     1100,
+     "Bolans Stadium"
+    ],
+    [
+     "BOK",
+     "Bolans Black",
+     "BOLANS BLA",
+     13,
+     "111111",
+     "ffd200",
+     800,
+     "Bolans Park"
+    ]
+   ]
+  },
+  {
+   "id": "ATG2",
+   "name": "ANTIGUA AND BARBUDA DIVISION 2",
+   "short": "DIVISION 2",
+   "tier": 2,
+   "rounds": 4,
+   "up": 2,
+   "fin": {
+    "ticket": 5,
+    "tv": 9886,
+    "tv_spread": 0.2,
+    "run": [
+     300,
+     0.4
+    ],
+    "prize": [
+     4943,
+     1000
+    ],
+    "wage": 0.3,
+    "value": 0.19,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "PAR",
+     "Parham",
+     "PARHAM",
+     13,
+     "008c45",
+     "e30613",
+     800,
+     "Parham Stadium"
+    ],
+    [
+     "ENG",
+     "English Harbour",
+     "ENGLISH HAR.",
+     9,
+     "0055a4",
+     "e30613",
+     800,
+     "English Harbour Stadium"
+    ],
+    [
+     "COD",
+     "Codrington",
+     "CODRINGTON",
+     8,
+     "f58220",
+     "0055a4",
+     800,
+     "Codrington Stadium"
+    ],
+    [
+     "POT",
+     "Potters",
+     "POTTERS",
+     7,
+     "0055a4",
+     "e30613",
+     800,
+     "Potters Stadium"
+    ],
+    [
+     "SWE",
+     "Swetes",
+     "SWETES",
+     4,
+     "ffffff",
+     "008c45",
+     800,
+     "Swetes Stadium"
+    ],
+    [
+     "PIG",
+     "Piggotts",
+     "PIGGOTTS",
+     3,
+     "008c45",
+     "ffd200",
+     800,
+     "Piggotts Stadium"
+    ],
+    [
+     "FRE",
+     "Freetown",
+     "FREETOWN",
+     3,
+     "8b1a3c",
+     "ffd200",
+     800,
+     "Freetown Stadium"
+    ],
+    [
+     "WIL",
+     "Willikies",
+     "WILLIKIES",
+     3,
+     "008c45",
+     "111111",
+     800,
+     "Willikies Stadium"
+    ]
+   ]
+  }
+ ]
+}

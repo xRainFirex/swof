@@ -1,0 +1,263 @@
+{
+ "code": "LAO",
+ "name": "LAOS",
+ "rank": 226,
+ "coeff": 0.0,
+ "conf": "AFC",
+ "bg": true,
+ "flag": {
+  "t": "h",
+  "c": [
+   "e30613",
+   "0055a4",
+   "0055a4",
+   "e30613"
+  ],
+  "dot": "ffffff"
+ },
+ "cups": [
+  {
+   "id": "LAOC",
+   "name": "LAOS CUP",
+   "short": "LAOS CUP",
+   "venue": "Vientiane Stadium",
+   "cap": 2700
+  }
+ ],
+ "leagues": [
+  {
+   "id": "LAO1",
+   "name": "LAOS DIVISION 1",
+   "short": "DIVISION 1",
+   "tier": 1,
+   "rounds": 3,
+   "down": 2,
+   "fin": {
+    "ticket": 4,
+    "tv": 31103,
+    "tv_spread": 0.2,
+    "run": [
+     500,
+     0.4
+    ],
+    "prize": [
+     15551,
+     2000
+    ],
+    "wage": 0.3,
+    "value": 0.19,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "VIE",
+     "Vientiane Blue",
+     "VIENTI. BLUE",
+     25,
+     "0055a4",
+     "111111",
+     2700,
+     "Vientiane Stadium"
+    ],
+    [
+     "VEN",
+     "Vientiane Orange",
+     "VIENTIA. ORA",
+     23,
+     "f58220",
+     "ffffff",
+     3200,
+     "Vientiane Park"
+    ],
+    [
+     "VIY",
+     "Vientiane Sky",
+     "VIENTIA. SKY",
+     22,
+     "6cb4e8",
+     "111111",
+     1900,
+     "Vientiane Ground"
+    ],
+    [
+     "LUA",
+     "Luang Prabang White",
+     "LUANG P. WHI",
+     17,
+     "ffffff",
+     "008c45",
+     1600,
+     "Luang Prabang Stadium"
+    ],
+    [
+     "SAV",
+     "Savannakhet Black",
+     "SAVANNA. BLA",
+     16,
+     "111111",
+     "ffd200",
+     1100,
+     "Savannakhet Stadium"
+    ],
+    [
+     "LUN",
+     "Luang Prabang Maroon",
+     "LUANG P. MAR",
+     14,
+     "8b1a3c",
+     "008c45",
+     1200,
+     "Luang Prabang Park"
+    ],
+    [
+     "LUY",
+     "Luang Prabang Sky",
+     "LUANG P. SKY",
+     14,
+     "6cb4e8",
+     "111111",
+     1200,
+     "Luang Prabang Ground"
+    ],
+    [
+     "SAY",
+     "Savannakhet Sky",
+     "SAVANNA. SKY",
+     12,
+     "6cb4e8",
+     "0055a4",
+     800,
+     "Savannakhet Park"
+    ],
+    [
+     "PAK",
+     "Pakse Black",
+     "PAKSE BLA",
+     12,
+     "111111",
+     "0055a4",
+     800,
+     "Pakse Stadium"
+    ],
+    [
+     "PAN",
+     "Pakse Maroon",
+     "PAKSE MAR",
+     11,
+     "8b1a3c",
+     "111111",
+     800,
+     "Pakse Park"
+    ]
+   ]
+  },
+  {
+   "id": "LAO2",
+   "name": "LAOS DIVISION 2",
+   "short": "DIVISION 2",
+   "tier": 2,
+   "rounds": 4,
+   "up": 2,
+   "fin": {
+    "ticket": 4,
+    "tv": 7775,
+    "tv_spread": 0.2,
+    "run": [
+     300,
+     0.4
+    ],
+    "prize": [
+     3887,
+     1000
+    ],
+    "wage": 0.3,
+    "value": 0.19,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "THA",
+     "Thakhek",
+     "THAKHEK",
+     7,
+     "ffffff",
+     "ffd200",
+     800,
+     "Thakhek Stadium"
+    ],
+    [
+     "XAM",
+     "Xam Neua",
+     "XAM NEUA",
+     7,
+     "f58220",
+     "111111",
+     800,
+     "Xam Neua Stadium"
+    ],
+    [
+     "LAN",
+     "Luang Namtha",
+     "LUANG NAMTHA",
+     6,
+     "111111",
+     "ffffff",
+     800,
+     "Luang Namtha Stadium"
+    ],
+    [
+     "PHO",
+     "Phonsavan",
+     "PHONSAVAN",
+     4,
+     "ffffff",
+     "ffd200",
+     800,
+     "Phonsavan Stadium"
+    ],
+    [
+     "VAN",
+     "Vang Vieng",
+     "VANG VIENG",
+     3,
+     "f58220",
+     "111111",
+     800,
+     "Vang Vieng Stadium"
+    ],
+    [
+     "ATT",
+     "Attapeu",
+     "ATTAPEU",
+     3,
+     "008c45",
+     "0055a4",
+     800,
+     "Attapeu Stadium"
+    ],
+    [
+     "SAL",
+     "Salavan",
+     "SALAVAN",
+     3,
+     "6cb4e8",
+     "111111",
+     800,
+     "Salavan Stadium"
+    ],
+    [
+     "SYA",
+     "Sayabouly",
+     "SAYABOULY",
+     3,
+     "8b1a3c",
+     "ffd200",
+     800,
+     "Sayabouly Stadium"
+    ]
+   ]
+  }
+ ]
+}

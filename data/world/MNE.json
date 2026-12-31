@@ -1,0 +1,21 @@
+{
+  "code": "MNE", "name": "MONTENEGRO", "rank": 52, "coeff": 6.0,
+  "flag": {"t": "h", "c": ["c40308"], "dot": "d4af3a"},
+  "cups": [{"id": "MNEC", "name": "MONTENEGRIN CUP", "short": "MNE CUP", "venue": "Podgorica City Stadium", "cap": 11264}],
+  "leagues": [
+    {"id": "MNE1", "name": "MONTENEGRIN DIVISION 1", "short": "DIVISION 1", "tier": 1, "rounds": 4,
+     "fin": {"ticket": 2, "tv": 80000, "run": [700, 0.5], "prize": [50000, 5000], "wage": 0.12, "value": 0.15, "com": 0.2, "crowd": 0.25},
+     "clubs": [
+      ["BUD", "Podgorica", "PODGORICA", 36, "0055a4", "ffffff", 11264, "Podgorica City Stadium"],
+      ["DEC", "Tuzi", "TUZI", 32, "e30613", "ffffff", 2000, "Tusko Polje"],
+      ["SUT", "Niksic", "NIKSIC", 33, "0055a4", "ffffff", 5214, "Gradski stadion Niksic"],
+      ["MOR", "Bar", "BAR", 30, "0055a4", "ffffff", 2500, "Stadion Topolica"],
+      ["PET", "Petrovac", "PETROVAC", 29, "0055a4", "ffffff", 1630, "Stadion pod Malim brdom"],
+      ["JEZ", "Plav", "PLAV", 28, "0055a4", "ffffff", 2000, "Stadion Pod Racinom"],
+      ["MLA", "Donja Gorica", "DONJA GORICA", 30, "e30613", "ffffff", 2500, "Stadion DG Arena"],
+      ["ARS", "Tivat", "TIVAT", 29, "e30613", "ffffff", 2000, "Stadion u Parku"],
+      ["JED", "Bijelo Polje", "BIJELO POLJE", 28, "0055a4", "ffffff", 4000, "Gradski stadion Bijelo Polje"],
+      ["BOK", "Kotor", "KOTOR", 29, "0055a4", "ffffff", 3000, "Stadion pod Vrmcem"]
+    ]}
+  ]
+}

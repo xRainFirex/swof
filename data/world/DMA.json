@@ -1,0 +1,260 @@
+{
+ "code": "DMA",
+ "name": "DOMINICA",
+ "rank": 239,
+ "coeff": 0.0,
+ "conf": "CONCACAF",
+ "bg": true,
+ "flag": {
+  "t": "h",
+  "c": [
+   "008c45"
+  ],
+  "dot": "e30613"
+ },
+ "cups": [
+  {
+   "id": "DMAC",
+   "name": "DOMINICA CUP",
+   "short": "DOMINICA CUP",
+   "venue": "Roseau Stadium",
+   "cap": 1200
+  }
+ ],
+ "leagues": [
+  {
+   "id": "DMA1",
+   "name": "DOMINICA DIVISION 1",
+   "short": "DIVISION 1",
+   "tier": 1,
+   "rounds": 3,
+   "down": 2,
+   "fin": {
+    "ticket": 3,
+    "tv": 13122,
+    "tv_spread": 0.2,
+    "run": [
+     500,
+     0.4
+    ],
+    "prize": [
+     6561,
+     2000
+    ],
+    "wage": 0.3,
+    "value": 0.18,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "ROS",
+     "Roseau Blue",
+     "ROSEAU BLUE",
+     14,
+     "0055a4",
+     "111111",
+     1200,
+     "Roseau Stadium"
+    ],
+    [
+     "RON",
+     "Roseau Maroon",
+     "ROSEAU MAR",
+     13,
+     "8b1a3c",
+     "111111",
+     800,
+     "Roseau Park"
+    ],
+    [
+     "ROW",
+     "Roseau Yellow",
+     "ROSEAU YEL",
+     12,
+     "ffd200",
+     "0055a4",
+     800,
+     "Roseau Ground"
+    ],
+    [
+     "POR",
+     "Portsmouth Black",
+     "PORTSMO. BLA",
+     10,
+     "111111",
+     "e30613",
+     800,
+     "Portsmouth Stadium"
+    ],
+    [
+     "POE",
+     "Portsmouth Orange",
+     "PORTSMO. ORA",
+     9,
+     "f58220",
+     "ffffff",
+     800,
+     "Portsmouth Park"
+    ],
+    [
+     "POW",
+     "Portsmouth Yellow",
+     "PORTSMO. YEL",
+     7,
+     "ffd200",
+     "0055a4",
+     800,
+     "Portsmouth Ground"
+    ],
+    [
+     "MAR",
+     "Marigot Sky",
+     "MARIGOT SKY",
+     7,
+     "6cb4e8",
+     "ffd200",
+     800,
+     "Marigot Stadium"
+    ],
+    [
+     "MAE",
+     "Marigot Orange",
+     "MARIGOT ORA",
+     5,
+     "f58220",
+     "111111",
+     800,
+     "Marigot Park"
+    ],
+    [
+     "BER",
+     "Berekua Navy",
+     "BEREKUA NAVY",
+     3,
+     "14215c",
+     "0055a4",
+     800,
+     "Berekua Stadium"
+    ],
+    [
+     "BED",
+     "Berekua Red",
+     "BEREKUA RED",
+     3,
+     "e30613",
+     "008c45",
+     800,
+     "Berekua Park"
+    ]
+   ]
+  },
+  {
+   "id": "DMA2",
+   "name": "DOMINICA DIVISION 2",
+   "short": "DIVISION 2",
+   "tier": 2,
+   "rounds": 4,
+   "up": 2,
+   "fin": {
+    "ticket": 3,
+    "tv": 3280,
+    "tv_spread": 0.2,
+    "run": [
+     300,
+     0.4
+    ],
+    "prize": [
+     1640,
+     1000
+    ],
+    "wage": 0.3,
+    "value": 0.18,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "MAH",
+     "Mahaut",
+     "MAHAUT",
+     3,
+     "ffd200",
+     "0055a4",
+     800,
+     "Mahaut Stadium"
+    ],
+    [
+     "SAI",
+     "Saint Joseph",
+     "SAINT JOSEPH",
+     3,
+     "6cb4e8",
+     "0055a4",
+     800,
+     "Saint Joseph Stadium"
+    ],
+    [
+     "WES",
+     "Wesley",
+     "WESLEY",
+     3,
+     "ffd200",
+     "e30613",
+     800,
+     "Wesley Stadium"
+    ],
+    [
+     "CAS",
+     "Castle Bruce",
+     "CASTLE BRUCE",
+     3,
+     "ffffff",
+     "0055a4",
+     800,
+     "Castle Bruce Stadium"
+    ],
+    [
+     "LAP",
+     "La Plaine",
+     "LA PLAINE",
+     3,
+     "8b1a3c",
+     "ffffff",
+     800,
+     "La Plaine Stadium"
+    ],
+    [
+     "CAL",
+     "Calibishie",
+     "CALIBISHIE",
+     3,
+     "e30613",
+     "0055a4",
+     800,
+     "Calibishie Stadium"
+    ],
+    [
+     "POI",
+     "Pointe Michel",
+     "POINTE MICH.",
+     3,
+     "ffd200",
+     "008c45",
+     800,
+     "Pointe Michel Stadium"
+    ],
+    [
+     "GRA",
+     "Grand Bay",
+     "GRAND BAY",
+     3,
+     "ffffff",
+     "ffd200",
+     800,
+     "Grand Bay Stadium"
+    ]
+   ]
+  }
+ ]
+}

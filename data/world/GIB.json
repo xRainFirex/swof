@@ -1,0 +1,21 @@
+{
+  "code": "GIB", "name": "GIBRALTAR", "rank": 57, "coeff": 2.0,
+  "flag": {"t": "h", "c": ["ffffff", "da000c"]},
+  "cups": [{"id": "GIBC", "name": "GIBRALTAR CUP", "short": "GIBRALTAR CUP", "venue": "Europa Point Stadium", "cap": 8066}],
+  "leagues": [
+    {"id": "GIB1", "name": "GIBRALTAR DIVISION 1", "short": "DIVISION 1", "tier": 1, "split": {"groups": [[1, 5], [6, 10]], "rounds": [1, 1]},
+     "fin": {"ticket": 5, "tv": 60000, "run": [300, 0.5], "prize": [20000, 2000], "wage": 0.1, "value": 0.1, "com": 0.15, "crowd": 0.08},
+     "clubs": [
+      ["LRI", "Upper Town", "UPPER TOWN", 26, "e30613", "ffffff", 2300, "Victoria Stadium"],
+      ["STJ", "Rosia", "ROSIA", 20, "0055a4", "ffffff", 2300, "Victoria Stadium"],
+      ["EUR", "Westside", "WESTSIDE", 20, "008c45", "ffffff", 2300, "Victoria Stadium"],
+      ["BRU", "Catalan Bay", "CATALAN BAY", 19, "111111", "ffffff", 2300, "Victoria Stadium"],
+      ["GLA", "Glacis", "GLACIS", 15, "0055a4", "ffffff", 2300, "Victoria Stadium"],
+      ["M62", "Camp Bay", "CAMP BAY", 15, "e30613", "ffffff", 2300, "Victoria Stadium"],
+      ["LIO", "South District", "SOUTH DIST.", 14, "ffd200", "111111", 2300, "Victoria Stadium"],
+      ["MCA", "Mons Calpe", "MONS CALPE", 15, "0055a4", "ffffff", 2300, "Victoria Stadium"],
+      ["COL", "Moorish Castle", "MOORISH CAST", 13, "ffd200", "0055a4", 2300, "Victoria Stadium"],
+      ["EPO", "Europa Point", "EUROPA POINT", 13, "0055a4", "ffffff", 2300, "Victoria Stadium"]
+    ]}
+  ]
+}

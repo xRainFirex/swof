@@ -1,0 +1,260 @@
+{
+ "code": "MDV",
+ "name": "MALDIVES",
+ "rank": 220,
+ "coeff": 0.0,
+ "conf": "AFC",
+ "bg": true,
+ "flag": {
+  "t": "h",
+  "c": [
+   "e30613"
+  ],
+  "dot": "008c45"
+ },
+ "cups": [
+  {
+   "id": "MDVC",
+   "name": "MALDIVES CUP",
+   "short": "MALDIVES CUP",
+   "venue": "Male Park",
+   "cap": 3800
+  }
+ ],
+ "leagues": [
+  {
+   "id": "MDV1",
+   "name": "MALDIVES DIVISION 1",
+   "short": "DIVISION 1",
+   "tier": 1,
+   "rounds": 3,
+   "down": 2,
+   "fin": {
+    "ticket": 5,
+    "tv": 39546,
+    "tv_spread": 0.2,
+    "run": [
+     500,
+     0.4
+    ],
+    "prize": [
+     19773,
+     2000
+    ],
+    "wage": 0.3,
+    "value": 0.19,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "MAE",
+     "Male White",
+     "MALE WHI",
+     27,
+     "ffffff",
+     "111111",
+     3800,
+     "Male Park"
+    ],
+    [
+     "MAL",
+     "Male Red",
+     "MALE RED",
+     25,
+     "e30613",
+     "ffd200",
+     2500,
+     "Male Stadium"
+    ],
+    [
+     "MAK",
+     "Male Black",
+     "MALE BLA",
+     24,
+     "111111",
+     "e30613",
+     3500,
+     "Male Ground"
+    ],
+    [
+     "ADD",
+     "Addu Black",
+     "ADDU BLA",
+     22,
+     "111111",
+     "e30613",
+     2500,
+     "Addu Stadium"
+    ],
+    [
+     "ADN",
+     "Addu Green",
+     "ADDU GRE",
+     21,
+     "008c45",
+     "111111",
+     2400,
+     "Addu Park"
+    ],
+    [
+     "ADE",
+     "Addu Blue",
+     "ADDU BLUE",
+     19,
+     "0055a4",
+     "111111",
+     1700,
+     "Addu Ground"
+    ],
+    [
+     "FUV",
+     "Fuvahmulah Blue",
+     "FUVAHM. BLUE",
+     19,
+     "0055a4",
+     "e30613",
+     2000,
+     "Fuvahmulah Stadium"
+    ],
+    [
+     "KUY",
+     "Kulhudhuffushi Sky",
+     "KULHUDH. SKY",
+     14,
+     "6cb4e8",
+     "008c45",
+     900,
+     "Kulhudhuffushi Park"
+    ],
+    [
+     "FUE",
+     "Fuvahmulah White",
+     "FUVAHMU. WHI",
+     13,
+     "ffffff",
+     "ffd200",
+     900,
+     "Fuvahmulah Park"
+    ],
+    [
+     "KUL",
+     "Kulhudhuffushi Green",
+     "KULHUDH. GRE",
+     13,
+     "008c45",
+     "0055a4",
+     800,
+     "Kulhudhuffushi Stadium"
+    ]
+   ]
+  },
+  {
+   "id": "MDV2",
+   "name": "MALDIVES DIVISION 2",
+   "short": "DIVISION 2",
+   "tier": 2,
+   "rounds": 4,
+   "up": 2,
+   "fin": {
+    "ticket": 5,
+    "tv": 9886,
+    "tv_spread": 0.2,
+    "run": [
+     300,
+     0.4
+    ],
+    "prize": [
+     4943,
+     1000
+    ],
+    "wage": 0.3,
+    "value": 0.19,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "THI",
+     "Thinadhoo",
+     "THINADHOO",
+     13,
+     "111111",
+     "ffd200",
+     1100,
+     "Thinadhoo Stadium"
+    ],
+    [
+     "HUL",
+     "Hulhumale",
+     "HULHUMALE",
+     11,
+     "111111",
+     "ffffff",
+     800,
+     "Hulhumale Stadium"
+    ],
+    [
+     "NAI",
+     "Naifaru",
+     "NAIFARU",
+     8,
+     "0055a4",
+     "ffd200",
+     800,
+     "Naifaru Stadium"
+    ],
+    [
+     "VIL",
+     "Villimale",
+     "VILLIMALE",
+     6,
+     "8b1a3c",
+     "0055a4",
+     800,
+     "Villimale Stadium"
+    ],
+    [
+     "DHI",
+     "Dhidhdhoo",
+     "DHIDHDHOO",
+     4,
+     "ffd200",
+     "0055a4",
+     800,
+     "Dhidhdhoo Stadium"
+    ],
+    [
+     "EYD",
+     "Eydhafushi",
+     "EYDHAFUSHI",
+     3,
+     "008c45",
+     "ffffff",
+     800,
+     "Eydhafushi Stadium"
+    ],
+    [
+     "MAH",
+     "Mahibadhoo",
+     "MAHIBADHOO",
+     3,
+     "0055a4",
+     "ffffff",
+     800,
+     "Mahibadhoo Stadium"
+    ],
+    [
+     "KUD",
+     "Kudahuvadhoo",
+     "KUDAHUVADHOO",
+     3,
+     "0055a4",
+     "e30613",
+     800,
+     "Kudahuvadhoo Stadium"
+    ]
+   ]
+  }
+ ]
+}

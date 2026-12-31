@@ -1,0 +1,362 @@
+{
+ "code": "CAN",
+ "name": "CANADA",
+ "rank": 136,
+ "coeff": 0.0,
+ "conf": "CONCACAF",
+ "bg": true,
+ "flag": {
+  "t": "v",
+  "c": [
+   "e30613",
+   "ffffff",
+   "e30613"
+  ],
+  "dot": "e30613"
+ },
+ "cups": [
+  {
+   "id": "CANC",
+   "name": "CANADA CUP",
+   "short": "CANADA CUP",
+   "venue": "Toronto Stadium",
+   "cap": 25600
+  }
+ ],
+ "leagues": [
+  {
+   "id": "CAN1",
+   "name": "CANADA DIVISION 1",
+   "short": "DIVISION 1",
+   "tier": 1,
+   "rounds": 2,
+   "down": 2,
+   "fin": {
+    "ticket": 10,
+    "tv": 354294,
+    "tv_spread": 0.2,
+    "run": [
+     4428,
+     0.4
+    ],
+    "prize": [
+     177147,
+     14171
+    ],
+    "wage": 0.3,
+    "value": 0.23,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "TOR",
+     "Toronto Orange",
+     "TORONTO ORA",
+     63,
+     "f58220",
+     "111111",
+     25600,
+     "Toronto Stadium"
+    ],
+    [
+     "TOY",
+     "Toronto Sky",
+     "TORONTO SKY",
+     62,
+     "6cb4e8",
+     "ffd200",
+     31500,
+     "Toronto Ground"
+    ],
+    [
+     "TOE",
+     "Toronto White",
+     "TORONTO WHI",
+     61,
+     "ffffff",
+     "111111",
+     27900,
+     "Toronto Park"
+    ],
+    [
+     "TRO",
+     "Toronto Blue",
+     "TORONTO BLUE",
+     60,
+     "0055a4",
+     "111111",
+     36500,
+     "Toronto Arena"
+    ],
+    [
+     "HAM",
+     "Hamilton Orange",
+     "HAMILTON ORA",
+     59,
+     "f58220",
+     "0055a4",
+     24100,
+     "Hamilton Stadium"
+    ],
+    [
+     "HAD",
+     "Hamilton Red",
+     "HAMILTON RED",
+     59,
+     "e30613",
+     "ffffff",
+     37700,
+     "Hamilton Arena"
+    ],
+    [
+     "HAK",
+     "Hamilton Black",
+     "HAMILTON BLA",
+     58,
+     "111111",
+     "ffffff",
+     36400,
+     "Hamilton Park"
+    ],
+    [
+     "CAL",
+     "Calgary Green",
+     "CALGARY GRE",
+     58,
+     "008c45",
+     "0055a4",
+     34900,
+     "Calgary Stadium"
+    ],
+    [
+     "CAK",
+     "Calgary Black",
+     "CALGARY BLA",
+     57,
+     "111111",
+     "ffd200",
+     22000,
+     "Calgary Park"
+    ],
+    [
+     "CAE",
+     "Calgary Orange",
+     "CALGARY ORA",
+     56,
+     "f58220",
+     "ffd200",
+     25100,
+     "Calgary Ground"
+    ],
+    [
+     "HAW",
+     "Hamilton Yellow",
+     "HAMILTON YEL",
+     55,
+     "ffd200",
+     "008c45",
+     22100,
+     "Hamilton Ground"
+    ],
+    [
+     "HAL",
+     "Halifax Navy",
+     "HALIFAX NAVY",
+     54,
+     "14215c",
+     "e30613",
+     22000,
+     "Halifax Stadium"
+    ],
+    [
+     "HLI",
+     "Halifax Red",
+     "HALIFAX RED",
+     52,
+     "e30613",
+     "ffffff",
+     21700,
+     "Halifax Park"
+    ],
+    [
+     "H10",
+     "Halifax Yellow",
+     "HALIFAX YEL",
+     51,
+     "ffd200",
+     "111111",
+     24800,
+     "Halifax Ground"
+    ]
+   ]
+  },
+  {
+   "id": "CAN2",
+   "name": "CANADA DIVISION 2",
+   "short": "DIVISION 2",
+   "tier": 2,
+   "rounds": 2,
+   "up": 2,
+   "fin": {
+    "ticket": 10,
+    "tv": 88573,
+    "tv_spread": 0.2,
+    "run": [
+     1180,
+     0.4
+    ],
+    "prize": [
+     44286,
+     3542
+    ],
+    "wage": 0.3,
+    "value": 0.23,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "WIN",
+     "Winnipeg",
+     "WINNIPEG",
+     48,
+     "6cb4e8",
+     "ffffff",
+     25200,
+     "Winnipeg Stadium"
+    ],
+    [
+     "VIC",
+     "Victoria",
+     "VICTORIA",
+     48,
+     "0055a4",
+     "ffd200",
+     22900,
+     "Victoria Stadium"
+    ],
+    [
+     "OTT",
+     "Ottawa",
+     "OTTAWA",
+     47,
+     "14215c",
+     "008c45",
+     22200,
+     "Ottawa Stadium"
+    ],
+    [
+     "EDM",
+     "Edmonton",
+     "EDMONTON",
+     45,
+     "ffd200",
+     "008c45",
+     14700,
+     "Edmonton Stadium"
+    ],
+    [
+     "LAN",
+     "Langley",
+     "LANGLEY",
+     45,
+     "0055a4",
+     "e30613",
+     16600,
+     "Langley Stadium"
+    ],
+    [
+     "KIT",
+     "Kitchener",
+     "KITCHENER",
+     45,
+     "6cb4e8",
+     "e30613",
+     18200,
+     "Kitchener Stadium"
+    ],
+    [
+     "VAU",
+     "Vaughan",
+     "VAUGHAN",
+     43,
+     "0055a4",
+     "111111",
+     16900,
+     "Vaughan Stadium"
+    ],
+    [
+     "BRA",
+     "Brampton",
+     "BRAMPTON",
+     43,
+     "e30613",
+     "111111",
+     21500,
+     "Brampton Stadium"
+    ],
+    [
+     "SAS",
+     "Saskatoon",
+     "SASKATOON",
+     43,
+     "f58220",
+     "e30613",
+     11800,
+     "Saskatoon Stadium"
+    ],
+    [
+     "QUE",
+     "Quebec City",
+     "QUEBEC CITY",
+     41,
+     "f58220",
+     "008c45",
+     17700,
+     "Quebec City Stadium"
+    ],
+    [
+     "LAV",
+     "Laval",
+     "LAVAL",
+     40,
+     "0055a4",
+     "ffd200",
+     11400,
+     "Laval Stadium"
+    ],
+    [
+     "LON",
+     "London",
+     "LONDON",
+     40,
+     "008c45",
+     "e30613",
+     13100,
+     "London Stadium"
+    ],
+    [
+     "REG",
+     "Regina",
+     "REGINA",
+     40,
+     "14215c",
+     "ffffff",
+     14900,
+     "Regina Stadium"
+    ],
+    [
+     "MIS",
+     "Mississauga",
+     "MISSISSAUGA",
+     35,
+     "0055a4",
+     "e30613",
+     12500,
+     "Mississauga Stadium"
+    ]
+   ]
+  }
+ ]
+}

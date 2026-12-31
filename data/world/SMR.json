@@ -1,0 +1,27 @@
+{
+  "code": "SMR", "name": "SAN MARINO", "rank": 56, "coeff": 2.5,
+  "flag": {"t": "h", "c": ["ffffff", "5eb6e4"]},
+  "cups": [{"id": "SMRC", "name": "SAMMARINESE CUP", "short": "SMR CUP", "venue": "San Marino Stadium", "cap": 4801}],
+  "leagues": [
+    {"id": "SMR1", "name": "SAMMARINESE DIVISION 1", "short": "DIVISION 1", "tier": 1,
+     "fin": {"ticket": 3, "tv": 60000, "run": [250, 0.5], "prize": [15000, 1000], "wage": 0.08, "value": 0.08, "com": 0.12, "crowd": 0.06},
+     "clubs": [
+      ["VIR", "Acquaviva", "ACQUAVIVA", 15, "ffd200", "0055a4", 700, "Stadio di Acquaviva"],
+      ["FIO", "Montegiardino", "MONTEGIARD.", 16, "5c2d91", "ffffff", 700, "Stadio di Montegiardino"],
+      ["TPE", "Serravalle", "SERRAVALLE", 15, "0055a4", "ffffff", 700, "Stadio di Serravalle"],
+      ["TFI", "Gualdicciolo", "GUALDICCIOLO", 14, "ffd200", "008c45", 700, "Stadio di Fiorentino"],
+      ["FOL", "Falciano", "FALCIANO", 14, "ffd200", "111111", 700, "Stadio di Serravalle"],
+      ["COS", "Rovereta", "ROVERETA", 13, "0055a4", "ffffff", 700, "Stadio di Serravalle"],
+      ["MUR", "Murata", "MURATA", 13, "e30613", "ffffff", 700, "Stadio di Serravalle"],
+      ["FAE", "Faetano", "FAETANO", 12, "0055a4", "ffffff", 700, "Stadio di Faetano"],
+      ["JUV", "Dogana", "DOGANA", 12, "e30613", "ffffff", 700, "Stadio di Serravalle"],
+      ["DOM", "Domagnano", "DOMAGNANO", 11, "e30613", "ffffff", 700, "Stadio di Domagnano"],
+      ["FIR", "Fiorentino", "FIORENTINO", 11, "0055a4", "ffffff", 700, "Stadio di Fiorentino"],
+      ["LIB", "Borgo Maggiore", "BORGO MAGG.", 12, "e30613", "ffffff", 700, "Stadio di Borgo Maggiore"],
+      ["PEN", "Chiesanuova", "CHIESANUOVA", 11, "e30613", "ffffff", 700, "Stadio di Chiesanuova"],
+      ["SGI", "San Giovanni", "SAN GIOVANNI", 11, "0055a4", "ffffff", 700, "Stadio di Borgo Maggiore"],
+      ["CAI", "Cailungo", "CAILUNGO", 10, "008c45", "ffffff", 700, "Stadio di Borgo Maggiore"],
+      ["VSM", "San Marino", "SAN MARINO", 12, "0055a4", "ffffff", 700, "San Marino Stadium"]
+    ]}
+  ]
+}

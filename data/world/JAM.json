@@ -1,0 +1,361 @@
+{
+ "code": "JAM",
+ "name": "JAMAICA",
+ "rank": 154,
+ "coeff": 0.0,
+ "conf": "CONCACAF",
+ "bg": true,
+ "flag": {
+  "t": "h",
+  "c": [
+   "008c45",
+   "ffd200",
+   "111111"
+  ]
+ },
+ "cups": [
+  {
+   "id": "JAMC",
+   "name": "JAMAICA CUP",
+   "short": "JAMAICA CUP",
+   "venue": "Kingston Stadium",
+   "cap": 30000
+  }
+ ],
+ "leagues": [
+  {
+   "id": "JAM1",
+   "name": "JAMAICA DIVISION 1",
+   "short": "DIVISION 1",
+   "tier": 1,
+   "rounds": 2,
+   "down": 2,
+   "fin": {
+    "ticket": 9,
+    "tv": 248831,
+    "tv_spread": 0.2,
+    "run": [
+     3110,
+     0.4
+    ],
+    "prize": [
+     124415,
+     9953
+    ],
+    "wage": 0.3,
+    "value": 0.22,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "KIN",
+     "Kingston White",
+     "KINGSTON WHI",
+     56,
+     "ffffff",
+     "111111",
+     30000,
+     "Kingston Stadium"
+    ],
+    [
+     "KIY",
+     "Kingston Navy",
+     "KINGST. NAVY",
+     55,
+     "14215c",
+     "111111",
+     32600,
+     "Kingston Ground"
+    ],
+    [
+     "KIE",
+     "Kingston Orange",
+     "KINGSTON ORA",
+     53,
+     "f58220",
+     "111111",
+     18700,
+     "Kingston Park"
+    ],
+    [
+     "MOD",
+     "Montego Bay Red",
+     "MONTEGO. RED",
+     52,
+     "e30613",
+     "0055a4",
+     20100,
+     "Montego Bay Park"
+    ],
+    [
+     "KNG",
+     "Kingston Maroon",
+     "KINGSTON MAR",
+     51,
+     "8b1a3c",
+     "ffffff",
+     22400,
+     "Kingston Arena"
+    ],
+    [
+     "MON",
+     "Montego Bay Black",
+     "MONTEGO. BLA",
+     51,
+     "111111",
+     "008c45",
+     17900,
+     "Montego Bay Stadium"
+    ],
+    [
+     "MOY",
+     "Montego Bay Sky",
+     "MONTEGO. SKY",
+     51,
+     "6cb4e8",
+     "e30613",
+     17400,
+     "Montego Bay Ground"
+    ],
+    [
+     "K10",
+     "Kingston Blue",
+     "KINGST. BLUE",
+     50,
+     "0055a4",
+     "e30613",
+     22100,
+     "Kingston Field"
+    ],
+    [
+     "MOW",
+     "Montego Bay Yellow",
+     "MONTEGO. YEL",
+     47,
+     "ffd200",
+     "008c45",
+     25400,
+     "Montego Bay Arena"
+    ],
+    [
+     "SPA",
+     "Spanish Town Maroon",
+     "SPANISH. MAR",
+     45,
+     "8b1a3c",
+     "ffffff",
+     18600,
+     "Spanish Town Stadium"
+    ],
+    [
+     "SPK",
+     "Spanish Town Black",
+     "SPANISH. BLA",
+     45,
+     "111111",
+     "ffffff",
+     17100,
+     "Spanish Town Park"
+    ],
+    [
+     "MNT",
+     "Montego Bay Maroon",
+     "MONTEGO. MAR",
+     44,
+     "8b1a3c",
+     "ffd200",
+     15700,
+     "Montego Bay Field"
+    ],
+    [
+     "SPE",
+     "Spanish Town Blue",
+     "SPANIS. BLUE",
+     42,
+     "0055a4",
+     "111111",
+     14600,
+     "Spanish Town Ground"
+    ],
+    [
+     "SPW",
+     "Spanish Town Yellow",
+     "SPANISH. YEL",
+     42,
+     "ffd200",
+     "e30613",
+     13500,
+     "Spanish Town Arena"
+    ]
+   ]
+  },
+  {
+   "id": "JAM2",
+   "name": "JAMAICA DIVISION 2",
+   "short": "DIVISION 2",
+   "tier": 2,
+   "rounds": 2,
+   "up": 2,
+   "fin": {
+    "ticket": 9,
+    "tv": 62207,
+    "tv_spread": 0.2,
+    "run": [
+     829,
+     0.4
+    ],
+    "prize": [
+     31103,
+     2488
+    ],
+    "wage": 0.3,
+    "value": 0.22,
+    "com": 0.4,
+    "crowd": 0.3
+   },
+   "clubs": [
+    [
+     "PON",
+     "Portmore Green",
+     "PORTMORE GRE",
+     42,
+     "008c45",
+     "ffd200",
+     19200,
+     "Portmore Ground"
+    ],
+    [
+     "POK",
+     "Portmore Black",
+     "PORTMORE BLA",
+     42,
+     "111111",
+     "ffd200",
+     20600,
+     "Portmore Arena"
+    ],
+    [
+     "POR",
+     "Portmore White",
+     "PORTMORE WHI",
+     41,
+     "ffffff",
+     "ffd200",
+     19400,
+     "Portmore Stadium"
+    ],
+    [
+     "MAN",
+     "Mandeville",
+     "MANDEVILLE",
+     40,
+     "6cb4e8",
+     "0055a4",
+     15700,
+     "Mandeville Stadium"
+    ],
+    [
+     "POE",
+     "Portmore Orange",
+     "PORTMORE ORA",
+     39,
+     "f58220",
+     "e30613",
+     11600,
+     "Portmore Park"
+    ],
+    [
+     "MAY",
+     "May Pen",
+     "MAY PEN",
+     39,
+     "111111",
+     "0055a4",
+     17300,
+     "May Pen Stadium"
+    ],
+    [
+     "OCH",
+     "Ocho Rios",
+     "OCHO RIOS",
+     36,
+     "008c45",
+     "111111",
+     8200,
+     "Ocho Rios Stadium"
+    ],
+    [
+     "SAV",
+     "Savanna-la-Mar",
+     "SAVANNA-LA.",
+     36,
+     "0055a4",
+     "008c45",
+     12900,
+     "Savanna-la-Mar Stadium"
+    ],
+    [
+     "POO",
+     "Port Antonio",
+     "PORT ANTONIO",
+     35,
+     "0055a4",
+     "ffffff",
+     12400,
+     "Port Antonio Stadium"
+    ],
+    [
+     "OLD",
+     "Old Harbour",
+     "OLD HARBOUR",
+     35,
+     "0055a4",
+     "008c45",
+     12600,
+     "Old Harbour Stadium"
+    ],
+    [
+     "FAL",
+     "Falmouth",
+     "FALMOUTH",
+     35,
+     "ffffff",
+     "e30613",
+     12100,
+     "Falmouth Stadium"
+    ],
+    [
+     "STA",
+     "St Ann's Bay",
+     "ST ANN'S BAY",
+     33,
+     "6cb4e8",
+     "008c45",
+     11600,
+     "St Ann's Bay Stadium"
+    ],
+    [
+     "LIN",
+     "Linstead",
+     "LINSTEAD",
+     31,
+     "f58220",
+     "008c45",
+     9000,
+     "Linstead Stadium"
+    ],
+    [
+     "MOR",
+     "Morant Bay",
+     "MORANT BAY",
+     28,
+     "8b1a3c",
+     "008c45",
+     7800,
+     "Morant Bay Stadium"
+    ]
+   ]
+  }
+ ]
+}

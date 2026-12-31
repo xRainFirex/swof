@@ -1,0 +1,21 @@
+{
+  "code": "IRL", "name": "REP. OF IRELAND", "rank": 35, "coeff": 17.0,
+  "flag": {"t": "v", "c": ["169b62", "ffffff", "ff883e"]},
+  "cups": [{"id": "IRLC", "name": "IRISH CUP", "short": "IRISH CUP", "venue": "Lansdowne Road", "cap": 51700}],
+  "leagues": [
+    {"id": "IRL1", "name": "IRISH DIVISION 1", "short": "DIVISION 1", "tier": 1, "rounds": 4,
+     "fin": {"ticket": 15, "tv": 200000, "tv_spread": 0.2, "run": [2000, 0.5], "prize": [150000, 15000], "wage": 0.2, "value": 0.25, "com": 0.35, "crowd": 0.45},
+     "clubs": [
+      ["SHR", "Tallaght", "TALLAGHT", 48, "008c45", "ffffff", 9000, "Tallaght Stadium"],
+      ["SHE", "Drumcondra", "DRUMCONDRA", 44, "e30613", "ffffff", 4100, "Tolka Park"],
+      ["DER", "Derry", "DERRY", 44, "e30613", "ffffff", 3700, "Brandywell Stadium"],
+      ["STP", "Inchicore", "INCHICORE", 44, "e30613", "ffffff", 5340, "Richmond Park"],
+      ["BOH", "Phibsborough", "PHIBSBORO", 43, "e30613", "111111", 3640, "Dalymount Park"],
+      ["DRO", "Drogheda", "DROGHEDA", 40, "8ac3ee", "8b1a3c", 3500, "Weavers Park"],
+      ["SLI", "Sligo", "SLIGO", 40, "e30613", "ffffff", 3873, "The Showgrounds"],
+      ["GAL", "Galway", "GALWAY", 40, "8b1a3c", "0055a4", 5000, "Eamonn Deacy Park"],
+      ["WAT", "Waterford", "WATERFORD", 39, "0055a4", "ffffff", 5160, "Waterford Sports Centre"],
+      ["COR", "Cork", "CORK", 41, "008c45", "ffffff", 7485, "Turners Cross"]
+    ]}
+  ]
+}
