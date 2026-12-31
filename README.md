@@ -65,7 +65,7 @@ The game is still in development, so please report bugs from the **SETTINGS** me
 
 ## Playing in your browser
 
-Open the [itch.io page](https://xrainfirex.itch.io/swof) and press **Run game**. There's nothing to install. It should work on iPhones and iPads too, but that's still being tested.
+Open the [itch.io page](https://xrainfirex.itch.io/swof) and press **Run game**. There's nothing to install, and it works on iPhones too.
 
 Saves are kept in your browser, which can clear them, so upload your career to **CLOUD SAVES** regularly. The same cloud code brings it to the Android version, and back.
 
