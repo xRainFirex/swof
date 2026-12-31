@@ -6,6 +6,10 @@
   <b>A retro pixel football management game. Pick a club from 210 nations and take them to the top.</b>
 </p>
 
+<p align="center">
+  <a href="https://xrainfirex.itch.io/swof"><img src="itch/download_button.png" alt="Download on itch.io" width="360"></a>
+</p>
+
 Take charge of a football club, pick your team, and see how far you can go. Sensational World of Football is a fast, chunky-pixel management game inspired by the football games of the 1990s. Matches play out instantly, so a season flies by.
 
 ## Screenshots
@@ -47,13 +51,13 @@ Take charge of a football club, pick your team, and see how far you can go. Sens
 - 5 save slots, plus cloud saves with no account needed
 - Almost all players are fictional, and clubs go by place-based names. You can load your own names and kits with data packs
 
-The game is still in development, so please report bugs from the **SETTINGS** menu.
+The game is still in development, so please report bugs from the **SETTINGS** menu or in the comments on [itch.io](https://xrainfirex.itch.io/swof).
 
 ## Installing on Android
 
 Needs Android 7.0 or newer and a 64-bit phone or tablet. 3 GB of memory or more is recommended.
 
-1. Download the APK on your phone and open it.
+1. Download the APK from [itch.io](https://xrainfirex.itch.io/swof) on your phone and open it.
 2. If asked, allow your browser or file manager to install unknown apps.
 3. If Play Protect warns you, choose **More details**, then **Install anyway**. The game isn't on the Play Store, so Android doesn't recognise it.
 4. To update, install the new version over the old one. Your saves are kept.

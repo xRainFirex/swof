@@ -39,6 +39,7 @@ func _init() -> void:
 	print("COVER %dx%d" % [img.get_width(), img.get_height()])
 	_banner(out)
 	_background(out)
+	_button(out)
 	quit(0)
 
 
@@ -79,6 +80,23 @@ func _background(out: String) -> void:
 					_px(at.x + x, at.y + y, Color("0e1450"))
 	img.resize(W * 3, H * 3, Image.INTERPOLATE_NEAREST)
 	img.save_png(out + "background_tile.png")
+
+
+## The README's download button, bevelled like the game's own.
+func _button(out: String) -> void:
+	W = 180
+	H = 28
+	img = Image.create_empty(W, H, false, Image.FORMAT_RGB8)
+	img.fill(Color("04061c"))
+	_rect(1, 1, W - 2, H - 2, Pal.GREEN.lightened(0.4))
+	_rect(2, 2, W - 3, H - 3, Pal.GREEN.darkened(0.45))
+	_rect(2, 2, W - 4, H - 4, Pal.GREEN)
+	var t := "DOWNLOAD ON ITCH.IO"
+	var x := (W - _text_w(t, 1)) / 2
+	_text(t, x + 1, 11, 1, Color("04061c"))
+	_text(t, x, 10, 1, Color.WHITE)
+	img.resize(W * 2, H * 2, Image.INTERPOLATE_NEAREST)
+	img.save_png(out + "download_button.png")
 
 
 func _px(x: int, y: int, c: Color) -> void:
