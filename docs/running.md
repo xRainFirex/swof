@@ -87,6 +87,7 @@ To try it, serve the folder (`python -m http.server 8765 --bind 127.0.0.1`), as 
 - **No threads** (they need page headers that Safari and itch.io don't handle well), so building the world and the summer hold up the page; `LoadingScreen` draws itself first.
 - **Layout** follows the window's shape: landscape gets PC, portrait phone or tablet, and it swaps when the window turns (`Ui.web_layout`, `_web_reshape` in `main.gd`).
 - **Even pixels:** a script in the preset's `html/head_include` picks the canvas size. If a whole-number scale would leave more than an eighth of the page empty, the game is drawn at the next scale up and the browser shrinks it smoothly. Stretching by a fraction instead makes the font's strokes uneven.
+- **Typing** on a phone goes through hidden text boxes Godot puts on the page. `head_include` makes their text 16px, as Safari zooms in on anything smaller when it's tapped, and doesn't zoom back out.
 - **Music** is played by the page from the two mp3s (`Music.WEB_PLAYER`), not packed in the game.
 - **Saves** are in the browser's storage, which Safari may clear after a week or so without a visit. The game also saves when its tab is hidden.
 - **Cloud saves and feedback** need the CORS headers in both Workers, so deploy them again after changing those (`docs/online.md`).
